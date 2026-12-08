@@ -1,0 +1,11 @@
+unit	location	class	defect	fix
+T02.07	beat 7	E5	Sign of ac-b^2 said to decide ellipse/hyperbola/degenerate, but ac-b^2>0 with a<0 gives the empty set, not an ellipse.	Added '(or empty set, if a<0)'.
+T04.09	beat 2	E5	Kernel says each nearby y has exactly one preimage; true only for preimages near a.	Added 'near a'.
+T06.09	diagram 1	E5	|phi(t/sqrt n)|^n for 'a uniform law' compared with e^{-t^2/2}; for U[-1,1] the limit is e^{-t^2/6}, so the law must have variance 1.	Specified the uniform law on [-sqrt3,sqrt3].
+T08.07	beat 2	E1	'Ruled and developable surfaces have K=0' is false: ruled surfaces (helicoid, hyperboloid of one sheet, z=xy) have K<=0, often K<0.	Now: ruled surfaces have K<=0, developable surfaces K=0.
+T08.07	beat 7, P12	E5	K(X,Y)=1/4|[X,Y]|^2 holds only for orthonormal X,Y under the builder-notes definition of K(X,Y).	Added 'for orthonormal X,Y' in both places.
+T08.07	Reader arrives knowing 2	E5	Holonomy around a latitude stated as minus the cap's area mod 2pi; for the counterclockwise loop it is plus the area (checked numerically), as beat 5 itself says. The error originates in T08.06 beat 4.	Restated as the cap's area mod 2pi for the loop traversed counterclockwise about the cap.
+T10.04	beat 1	E1	Third integrality criterion 'b lies in a finitely generated faithful R[b]-module' holds for every b (take R[b] itself); finite generation must be over R.	Now: some faithful R[b]-module is finitely generated as an R-module.
+T10.04	beat 4	E5	Maximal ideals of R[x,y] called 'conjugate pairs' of points of C^2; real points form orbits of size one.	Now: points of C^2 up to complex conjugation.
+T12.03	beat 7	E5	F_2 said to be the union of four disjoint pieces; the pieces W(a),W(a^-1),W(b),W(b^-1) used in the kernel and P8 miss e.	Now: contains four disjoint pieces (all of F_2 but e).
+T12.03	beat 8	E5	'ZFC cannot prove an inaccessible exists' lacks the hypothesis that ZFC is consistent.	Added 'if consistent'.

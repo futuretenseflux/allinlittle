@@ -1,0 +1,19 @@
+# CW2 canon crosswalk notes
+
+Provenance: all chapter lists and page counts are from memory [from memory]; no web check succeeded (one Springer fetch for Lee gave only a chapter count of 22). Lee chapters 17-22, Marcus, Davenport (grouped by ranges), van Lint-Wilson (grouped, 2nd ed.), Jech Part II and Hartshorne III.10-12 are the least certain. Counts below are TSV rows; a split or grouped chapter counts once per row. Where a unit is cited as `S##` it is a shared rung; `D-LO` is a field rung of the logic destination.
+
+- Dummit-Foote: kept 12, merged 7, demoted 2, ladder 0, cut 2; about 930 pages [from memory]. Drops Groebner bases and Hall/transfer group theory, and teaches vector spaces early and commutative algebra and algebraic geometry in Book 10 rather than in the algebra course.
+- Atiyah-Macdonald: kept 2, merged 7, demoted 1, ladder 1, cut 0; about 130 pages [from memory]. Completions and full dimension theory move to ladder S16, and the rest is merged into the geometric 'rings as spaces' units.
+- Hartshorne: kept 8, merged 4, demoted 5, ladder 16, cut 8; about 500 pages [from memory]. Schemes become an L2 overview (T10.12) with the real machinery on ladder rungs S03-S05, and the surface classification chapters are cut.
+- Marcus: kept 5, merged 1, demoted 2, ladder 0, cut 0; about 280 pages [from memory]. Almost fully kept, but the analytic chapters are cut to L2 statements and class field theory moves to ladder S13.
+- Davenport: kept 3, merged 0, demoted 2, ladder 1, cut 0; about 180 pages [from memory]. Core theory through the prime number theorem is kept inside T10.07, but sieve, zero-density and Vinogradov-type chapters are not taught.
+- Silverman: kept 4, merged 2, demoted 1, ladder 1, cut 3; about 520 pages [from memory]. Formal groups, integral points and algorithms are cut, and local and global arithmetic is condensed with Selmer theory pushed to ladder S13.
+- Munkres: kept 6, merged 4, demoted 4, ladder 0, cut 0; about 540 pages [from memory]. Point-set topology is shortened (metrization, paracompactness, dimension theory dropped or L1), with homotopy kept in full.
+- Hatcher: kept 5, merged 3, demoted 1, ladder 2, cut 0; about 550 pages [from memory]. Homotopy theory beyond the definition of higher homotopy groups and the cohomology operations sections move to ladder S11 and S06.
+- Lee: kept 16, merged 4, demoted 2, ladder 0, cut 0; about 700 pages [from memory]. Nearly everything is kept; Sard and the de Rham theorem are shortened, and covering-space and fundamental-group material is taught in topology Book 7.
+- do Carmo: kept 5, merged 5, demoted 2, ladder 2, cut 0; about 300 pages [from memory]. The comparison and global theory (Rauch, Morse index, sphere theorem) is demoted or sent to ladder S20; core Levi-Civita and curvature kept.
+- Enderton: kept 5, merged 1, demoted 2, ladder 0, cut 0; about 320 pages [from memory]. Fully kept except second-order logic and nonstandard analysis, which are reduced to L1-L2 remarks.
+- Jech: kept 4, merged 1, demoted 5, ladder 2, cut 0; about 770 pages [from memory]. Basic set theory is kept in one unit, T12.03, while combinatorial set theory, forcing and large cardinals are L1-L2 ideas only, with depth in field rung D-LO.
+- van Lint-Wilson: kept 5, merged 3, demoted 1, ladder 0, cut 1; about 600 pages [from memory]. The design, code and association scheme chapters are cut to L1-L2 selections, and narrow applications (de Bruijn, hashing) are dropped.
+- Diestel: kept 8, merged 2, demoted 1, ladder 0, cut 1; about 440 pages [from memory]. Almost entirely kept, but graph minors and WQO are cut and the flow chapter is reduced to max-flow min-cut.
+- Sipser: kept 5, merged 2, demoted 2, ladder 0, cut 2; about 480 pages [from memory]. Finite automata and context-free languages are cut entirely; computability and complexity are kept.

@@ -1,0 +1,27 @@
+items rated by all three raters: 238
+
+Distribution of types by rater:
+  opus    NEW 42 (18%)  MOVE 183 (77%)  TRANSFER 13 (5%)
+  sonnet  NEW 51 (21%)  MOVE 169 (71%)  TRANSFER 18 (8%)
+  haiku   NEW 39 (16%)  MOVE 190 (80%)  TRANSFER 9 (4%)
+
+Pairwise agreement on type (three categories):
+  opus-sonnet: raw agreement 0.773, Cohen kappa 0.449
+  opus-haiku: raw agreement 0.828, Cohen kappa 0.515
+  sonnet-haiku: raw agreement 0.782, Cohen kappa 0.447
+  all three: Fleiss kappa 0.467
+  unanimous on type: 166 of 238 (70%)
+
+NEW versus not-NEW (two categories):
+  opus-sonnet: raw agreement 0.828, Cohen kappa 0.453
+  opus-haiku: raw agreement 0.870, Cohen kappa 0.539
+  sonnet-haiku: raw agreement 0.849, Cohen kappa 0.509
+
+Agreement on WHICH move, among items both raters call MOVE:
+  opus-sonnet: both MOVE on 151 items; same main move 117 (77%), kappa 0.762; main or second move in common 141 (93%)
+  opus-haiku: both MOVE on 167 items; same main move 111 (66%), kappa 0.646; main or second move in common 147 (88%)
+  sonnet-haiku: both MOVE on 154 items; same main move 107 (69%), kappa 0.678; main or second move in common 135 (88%)
+  all three call it MOVE: 145 items; all three name the same main move: 87 (60%)
+
+Moves named (all raters pooled): EXTREMIZE 48, SYMMETRIZE 42, TRANSLATE 40, BOUND 36, ENCODE 34, APPROXIMATE 33, SPLIT 32, INDUCT 31, DOUBLE-COUNT 31, LINEARIZE 30, CHARACTERIZE 23, DUALIZE 22, COMPUTE 21, FIX 18, LOCALIZE 14, COMPACTIFY 13, OBSTRUCT 12, RANDOMIZE 12, DEFORM 11, COMPLETE 11, GLUE 9, EXTEND 9, DENSIFY 8, TRANSFER 2
+distinct moves used: 24

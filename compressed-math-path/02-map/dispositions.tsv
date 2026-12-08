@@ -1,0 +1,814 @@
+id	status	where	reason
+AGE-C-001	trunk	T05.04;T10.03	ideals, prime and maximal, correspondence, prime avoidance (L2) in T05.04; spectrum in T10.03
+AGE-C-006	trunk	T05.12;T05.13;T07.11	tensor right exactness proved, projective, injective and flat modules in T05.13; flatness via Tor in T07.11
+AGE-C-007	partial	T05.13;T07.11;T10.04	flat as Tor_1 vanishing and examples (L1); faithful flatness over local rings and base change missing
+AGE-C-013	partial	T10.04	Krull principal ideal and height theorems only L1 (stated, used); L3 proof missing
+AGE-C-016	ladder	S16	Cohen-Macaulay rings, depth, regular sequences in S16 beats 1,5
+AGE-C-020	trunk	T07.11	Tor and Ext as derived functors with long exact sequences
+AGE-C-024	ladder	S16	Groebner bases and Buchberger in S16 beat 7
+AGE-C-054	excluded		dual varieties and Gauss map: specialist, statement-level, frequency 2
+AGE-C-055	partial	T10.08	quadric rulings and Segre in T10.08; 27 lines only L1 by dimension count; no proof
+AGE-C-056	partial	T10.08;S04	smooth locus open and fibre dimension taught; generic smoothness of morphisms in char 0 not stated
+AGE-C-057	ladder	S04	Bertini is stated and used in shared rung S04 (beat 4); the trunk's T10.08 stays at smoothness and dimension
+AGE-C-061	partial	T10.08;T10.12	Bezout, Hilbert polynomial, adjunction for plane curves; general complete intersection and canonical sheaf only in S04 problems
+AGE-C-063	partial	T10.08;T10.04	A^2 minus origin Hartogs example and normality taught; general normal-variety extension in codimension 2 missing
+AGE-C-064	excluded		Zariski main theorem untaught; only connectedness mention in S05; L1, frequency 2
+AGE-C-065	trunk	T10.10	group law three ways via Pic^0, abelian varieties named; algebraic groups in S10
+AGE-C-067	ladder	S04	etale, unramified, smooth via Omega in S04 beat 7; trunk only ramification of primes
+AGE-C-068	ladder	S01	sheaves at L3 on any space in S01 beat 1; T10.12 L2 only
+AGE-C-070	ladder	S01	abelian category of sheaves, stalkwise exactness at L3 in S01 beat 1; T10.12 L2
+AGE-C-071	ladder	S03	locally ringed spaces and schemes at L3 in S03 beat 1; T10.12 L2
+AGE-C-072	ladder	S03	modules, tensor, pullback at L3 in S03 beat 6; Hom sheaf and Ext in S05
+AGE-C-073	ladder	S03	QCoh(Spec A) equals A-modules at L3 in S03 beat 6; T10.12 L2
+AGE-C-074	ladder	S04	line bundles, CaCl equals Pic at L3 in S04 beat 2; T10.12 L2
+AGE-C-076	ladder	S03	Proj, M~ on Proj, O(n) in S03 beat 5; T10.12 gives O(d) at L2
+AGE-C-080	ladder	S04	Kahler differentials, conormal sequences in S04 beat 6; T10.12 only uses canonical sheaf
+AGE-C-083	ladder	S04	Euler sequence in S04 beat 6
+AGE-C-085	ladder	S04	Weil divisors and Cl, excision sequence at L3 in S04 beat 1; T10.12 L2
+AGE-C-086	ladder	S04	Cartier divisors, CaCl equals Cl for locally factorial at L3 in S04 beat 2
+AGE-C-088	excluded		reflexive sheaves untaught; L1, frequency 1; specialist
+AGE-C-089	ladder	S03	affine and projective morphisms in S03 beats 2,4
+AGE-C-091	partial	T10.04;S03	finite maps of rings and varieties in T10.04; scheme-level finite, finite type in S03
+AGE-C-092	ladder	S03	immersions and closed subschemes as ideal sheaves in S03 beat 2
+AGE-C-095	ladder	S03	reduced, integral, irreducible components at L3 in S03 beat 1
+AGE-C-096	partial	T10.04;T10.08	dimension, regularity, finite-type dimension for varieties; scheme-level local properties at L3 in S03
+AGE-C-097	partial	T10.08;S04	Jacobian criterion for varieties in T10.08; smooth morphisms via Omega in S04 beat 7
+AGE-C-098	partial	T10.04;T10.12;S05	flatness examples at L1 and flat families via Hilbert polynomial; definition and theory in S05 beat 5
+AGE-C-100	partial	T10.04;T10.05	normalization of rings and curves (cusp, Z[sqrt-3]); scheme normalization not stated
+AGE-C-101	trunk	T10.08	beat 3: rational maps, dominance, birational iff function fields isomorphic (varieties)
+AGE-C-103	ladder	S03	Spec as anti-equivalence and morphisms from ring maps at L3 in S03; T10.12 L2
+AGE-C-104	ladder	S03	schemes and gluing at L3 in S03 beat 1; T10.12 L2
+AGE-C-105	ladder	S03	Proj of a graded ring in general in S03 beat 5; T10.12 L2
+AGE-C-106	ladder	S03	schemes over a base, varieties as schemes at L3 in S03
+AGE-C-108	ladder	S03	quasi-compact, finite type conditions in S03 beat 2; T10.12 only L2
+AGE-C-113	ladder	S01;S05	Cech vs derived cohomology at L3 in S01 beat 4; S05 beat 2
+AGE-C-114	ladder	S01	long exact sequence of sheaf cohomology at L3 in S01 beat 3; T10.12 L2
+AGE-C-115	ladder	S05	Serre vanishing on affines at L3 in S05 beat 1
+AGE-C-117	ladder	S05	cohomology of O(d) on P^n at L3 in S05 beat 2
+AGE-C-120	ladder	S05	Serre criterion for affineness at L2 in S05 beat 1
+AGE-C-123	ladder	S05;S01	higher direct images in S05 beat 5 and S01 beat 7
+AGE-C-124	ladder	S05	formal functions, Zariski connectedness at L1 in S05 beat 7
+AGE-C-125	ladder	S05	Ext sheaves, local-to-global Ext in S05 beat 4
+AGE-C-126	ladder	S05	flat base change at L3 in S05 beat 5
+AGE-C-128	trunk	T08.08	Hodge decomposition on compact Kahler manifolds; S07, S08 deepen
+AGE-T-009	ladder	S16	elimination and Groebner computation in S16 beat 7; T10.08 only resultant idea
+AGE-T-018	ladder	S01	sheaf axioms and stalkwise exactness at L3 in S01; T10.12 P1,P2 give L2 first look
+AGE-T-019	ladder	S05;S03	global sections and twists on P^n at L3 in S05 beat 2 and S03 beat 5; T10.12 P8 L2
+AGE-T-020	ladder	S04	Weil/Cartier divisors and Pic computations at L3 in S04 beats 1-2
+AGE-T-022	partial	T10.12;S04	adjunction for plane curves only in T10.12; Euler and conormal computations in S04 beats 6-8
+AGE-T-026	ladder	S03	gluing and Proj at L3 in S03; T10.12 P3 does the L2 case
+AGE-T-028	ladder	S05	Cech cohomology on P^n at L3 in S05 beat 2; T10.12 P9 does P^1
+AGE-T-029	ladder	S05	long exact sequence computations and Riemann-Roch in S05 beats 3,7; T10.12 P11 L2
+AGE-P-009	ladder	S04	Picard and class groups of singular curves and quadric cone at L3 in S04
+AGE-P-012	ladder	S03	gluing and non-separatedness at L3 in S03 beats 1,4; T10.12 P3 L2
+AGE-P-014	ladder	S05	cohomology on P^1, P^2 and curves at L3 in S05; T10.12 P9 for P^1
+ALG-C-015	partial	T05.02	A_5 proved in full; A_n n>=5 given at L2, idea only; L3 proof missing
+ALG-C-018	trunk	T03.06;T05.12;T08.04	O(n),U(n) in T03.06; symplectic group T05.12; classical matrix groups and compact forms T08.04
+ALG-C-037	excluded		wreath products and Sylow subgroups of S_n: specialist, L1, frequency 2
+ALG-C-040	ladder	R-GR-01	transfer and normal p-complement theorems taught at L2 in R-GR-01
+ALG-C-041	ladder	R-GR-01	Fitting subgroup in R-GR-01; Frattini argument in T05.02; Frattini subgroup itself not taught
+ALG-C-044	excluded		monoids and semigroups: no unit teaches them; L1, frequency 2
+ALG-C-074	partial	T05.08;T10.08	discriminant and cubic resolvent taught in T05.08; resultant only named in T10.08 elimination; no root criterion
+ALG-C-105	trunk	T10.06	beat 10: profinite Galois groups, Krull topology, correspondence, absolute Galois group of F_p
+ALG-C-106	trunk	T10.05	number fields, rings of integers, discriminants in beat 1
+ALG-C-116	trunk	T07.10;T05.13	snake lemma with kernel in T07.10 beat 1; five lemma proved in T05.13 P7
+ALG-C-126	partial	T05.07;T10.03	annihilators and associated primes taught; support of a module not defined
+ALG-C-135	partial	T10.05;T05.13	ideals invertible and f.g. projective over PID taught; Steinitz-type structure over Dedekind not stated
+ALG-C-180	trunk	T08.04	beat 9: weights, V_n, Clebsch-Gordan, SO(3) as even n
+ALG-C-197	trunk	T10.05	beats 3-4: Dedekind domains and unique factorization of ideals proved
+ALG-C-200	ladder	S16	Groebner bases and Buchberger in S16 beat 7; no trunk unit
+ALG-C-220	partial	T05.13;T07.11	exact functors and additivity in T05.13; abelian categories only a one-paragraph L1 mention in T07.11
+ALG-P-008	partial	T05.02;T05.01	conjugacy classes and A_5 simplicity by class sizes; generation of A_n by 3-cycles and A_n simplicity only L2
+ANA-C-007	trunk	T07.07, T09.01	Baire proved in T07.07 beat 8 and used in T09.01 beats 7-8
+ANA-C-008	trunk	T07.07	separable, second countable, Lindelof at L2 in beat 4
+ANA-C-009	trunk	T07.07	bases, subspace and product topology; subbasic sets reused in T09.02
+ANA-C-010	excluded		T07.07 builder note says nets and filters are out; L1, frequency 2
+ANA-C-011	trunk	T07.07	Hausdorff, regular, normal; compact Hausdorff is normal (L3)
+ANA-C-012	trunk	T07.07	Urysohn lemma and Tietze at L2 in beat 5
+ANA-C-013	trunk	T07.07, T09.02	Tychonoff proved by Zorn at L2; used for Banach-Alaoglu
+ANA-C-014	trunk	T07.07	one-point compactification and locally compact Hausdorff in beat 6
+ANA-C-016	trunk	T01.10	countability of Q and algebraic numbers, Cantor diagonal, proved in T01.10
+ANA-C-026	partial	T04.08	taught at L2 (statement, |t| trick, consequences); item is L3, full proof and lattice version missing
+ANA-C-071	trunk	T06.10	uniform integrability, de la Vallee-Poussin criterion in beat 8
+ANA-C-072	trunk	T06.10	L1 convergence iff in probability plus UI, on probability spaces; finite measure follows verbatim
+ANA-C-097	trunk	T09.01, T06.05	reflexivity of L^p via (L^p)*=L^q; Clarkson/uniform convexity route not taught
+ANA-C-126	partial	T06.05, T06.08	signed measures and total variation taught; complex measures only mentioned, T06.08 does only signed
+ANA-C-133	partial	T06.02, T06.04	Lusin and density of C_c for Lebesgue measure; Radon-measure version not stated
+ANA-C-154	trunk	T07.03, T07.10, T09.15	Brouwer proved in T07.03/T07.10; Schauder at L2 in T09.15 beat 7 (old T09.08)
+ANA-C-221	trunk	T09.07	trace theorem and Poincare inequality proved in beats 3 and 5
+ANA-C-222	trunk	T09.05, T09.08	Weyl lemma by mollifying (T09.05 beat 5) and via regularity (T09.08)
+ANA-P-003	partial	T04.08	exercised in P4 but theorem only L2; L3 proof-level use missing
+ANA-P-019	partial	T06.10, T06.02	UI/Vitali-type L1 convergence and DCT taught; Scheffe and L^p version not practised
+APM-C-015	trunk	T11.07	P, NP, NP-completeness taught
+APM-C-054	partial	T09.13,R-OC-01	Trust regions only L1 in T09.13; L2 in R-OC-01
+APM-C-068	trunk	T09.02,T09.08	Direct method with coercivity and weak lower semicontinuity
+APM-C-072	trunk	T09.07,T09.03,T09.12	Galerkin (T09.07), Rayleigh-Ritz bounds (T09.03 P12, T09.12)
+APM-C-073	partial	T09.13,R-OC-03	Optimal control only L1 in T09.13; formulation and proofs in R-OC-03
+APM-C-074	partial	T09.13,R-OC-03	Pontryagin stated at L1; maximum principle proved in R-OC-03
+APM-C-075	partial	T09.13,R-OC-03	Bang-bang and switching only in R-OC-03; trunk gives no examples
+APM-C-076	partial	T09.13,R-OC-03	LQR and Riccati named at L1; derived in R-OC-03
+APM-C-103	trunk	T06.07	Fourier transform, Schwartz space, Plancherel, inversion, convolution
+APM-C-105	partial	T10.07	Mellin transform used for zeta only; Hankel absent; T09.14 omits both deliberately
+APM-C-106	trunk	T06.07	Sampling theorem (L2) and Heisenberg inequality
+APM-C-107	trunk	T06.07	Distributions, delta, weak derivatives (beat 8)
+APM-C-108	trunk	T06.07	Tempered distributions, delta transform, principal value (beat 9)
+APM-C-109	trunk	T07.04	Residue evaluation of real integrals, branch contours
+APM-C-115	trunk	T09.05,T09.06,T09.14	Heat kernel, d'Alembert, Duhamel; causal Green's function via Laplace P6
+APM-C-118	trunk	T06.05	Projection, Riesz representation, Parseval
+APM-C-119	trunk	T09.07	Lax-Milgram and weak solvability
+APM-C-120	trunk	T04.08,T04.09	Contraction mapping and inverse and implicit function theorems
+APM-C-124	trunk	T09.05,T09.06,T09.15	Energy uniqueness and decay for heat and waves, Gronwall energy estimates
+APM-C-126	trunk	T09.06	Burgers, Rankine-Hugoniot, entropy, rarefaction, Riemann problems
+APM-C-127	trunk	T09.06,T09.15	Plane waves, phase and group velocity at L2; dispersion in Schrodinger
+APM-C-129	partial	T06.12,T09.05	Brownian scaling limit and heat equation; no derivation of advection-diffusion from random walks
+APM-C-138	trunk	T04.11,T09.06	Continuity equation from Gauss on small regions; conservation laws with flux
+APM-C-139	ladder	R-AM-01	Reynolds transport theorem in R-AM-01
+APM-C-140	ladder	R-AM-01	Stress tensor and Cauchy momentum equation in R-AM-01
+APM-C-141	ladder	R-AM-01	Euler and Navier-Stokes modelling in R-AM-01; trunk only L1 Navier-Stokes problem
+APM-C-142	ladder	R-AM-01	Linear elasticity in R-AM-01
+APM-C-143	partial	T04.11,T09.06,R-AM-02	Fourier law and traffic flow taught; Fick, advection-diffusion, reaction-diffusion modelling in R-AM-02
+APM-C-144	ladder	R-AM-01,R-AP-02	Water waves and shallow water in R-AM-01 and R-AP-02
+APM-T-017	partial	T09.13,R-OC-03	Applying Pontryagin: only L1 in trunk; worked in R-OC-03
+APM-T-030	trunk	T09.05,T06.07	Fundamental solutions (T06.07) and images for half-space and ball (T09.05)
+APM-T-034	trunk	T04.11	Derive heat equation from conservation (P9), small-region limit
+APM-P-011	partial	T09.13,R-OC-03	Solving simple control problems: trunk L1 only; R-OC-03 does it
+APM-P-022	trunk	T09.05	Green's function by images for half space and ball; quadrant by iterated reflection
+APM-P-025	partial	T04.11,T09.06,R-AM-02	Modelling from conservation done for heat and traffic only; no systematic choice of flux, constitutive law, boundary conditions
+CMB-C-013	partial	T11.01	inversions and q-factorial taught; descents, major index, Eulerian numbers absent (descent sets only in R-CO-02)
+CMB-C-048	partial	T11.03	Kruskal-Katona named at L1 in T11.03 beat 6; no proof or cascade form
+CMB-C-049	excluded		specialist extremal set theory; freq 1; linear-algebra method covers similar ground
+CMB-C-054	ladder	S29	Sauer-Shelah proved in S29 beat 5 and P5
+CMB-C-056	excluded		elementary degree-sequence exercise; freq 2; no unit states it
+CMB-C-066	excluded		specialist structural graph theory; freq 1, L1
+CMB-C-069	trunk	T11.02	gap found by the coverage audit and closed in T11.02
+CMB-C-071	excluded		short lemma; freq 2; would be added with ear decompositions (CMB-C-069)
+CMB-C-075	trunk	T11.02	per revision of T11.02: Tutte and Tutte-Berge at L3
+CMB-C-082	excluded		L1 variant of max-flow min-cut; freq 1; flows via LP duality suffice
+CMB-C-085	trunk	T11.02,T11.06	T11.02 beat 7 states Edmonds-Karp polynomial time; T11.06 beat 5 proves the bound
+CMB-C-088	trunk	T11.02	per revision of T11.02: Brooks at L3
+CMB-C-089	trunk	T11.02	per revision of T11.02: Vizing at L3 (fan argument)
+CMB-C-091	ladder	R-CO-02	Tutte polynomial in R-CO-02 beats 3,4,7; trunk has chromatic polynomial deletion-contraction only
+CMB-C-092	excluded		specialist colouring; freq 2; no unit teaches choosability or Galvin
+CMB-C-093	partial	T11.02,R-CO-03	perfect graphs only L1 (T11.02, R-CO-03 beat 5); weak perfect graph theorem unproved
+CMB-C-098	excluded		niche multigraph bound; freq 1, L1; Vizing taught instead
+CMB-C-100	partial	T11.02,R-CO-03	Kuratowski stated only (T11.02 says do not prove); Wagner at L2 in R-CO-03; item L3 freq 6
+CMB-C-104	excluded		L1 peripheral; outerplanar and planarity-testing algorithms unused later
+CMB-C-115	ladder	R-CO-01	dependent random choice taught in R-CO-01 beat 2 (L2)
+CMB-C-116	excluded		freq 0; follows from the removal lemma but no unit states it
+CMB-C-134	excluded		Janson cited only in S28 bibliography; freq 2; second moment taught instead
+CMB-C-135	ladder	S28	FKG proved via Holley coupling in S28 beat 3; Harris/Kleitman combinatorial forms not stated
+CMB-C-136	ladder	R-IT-03	Shearer's lemma proved at L3 in R-IT-03 beat 1
+CMB-C-144	partial	T11.07	Fagin's theorem named at L1 in T11.07 beat 8; zero-one law and extension axioms not taught
+CMB-C-145	ladder	R-CO-01	perfect-matching threshold appears only in R-CO-01 spread-family problem; Hall/Tutte thresholds not taught
+CMB-C-158	excluded		freq 1, L1; loop-erased walk only named in R-PR-02 as SLE limit
+CMB-C-164	trunk	T11.08	T11.08 beat 4: linear codes, generator, parity-check, minimum distance
+CMB-C-165	trunk	T11.08	T11.08 beat 5: Hamming, Singleton, Gilbert-Varshamov, Plotkin
+CMB-C-166	trunk	T11.08	T11.08 beats 4 and 6: Hamming codes; Reed-Solomon with Berlekamp-Welch decoding
+CMB-C-167	partial	T11.05,R-CO-02	matroid axiom systems at L2 only (T11.05 beat 6, R-CO-02 beat 4); cryptomorphism not proved; item L3
+CMB-C-172	excluded		matroid intersection absent everywhere; L1 freq 1
+CMB-C-173	excluded		transversal matroids absent; L1 freq 1; Hall's theorem taught in T11.02
+CMB-C-175	partial	T11.02,T09.13	total unimodularity taught; regular matroids and Tutte's characterisation absent
+CMB-C-184	excluded		freq 0; classical gem but no later use in plan
+CMB-C-186	trunk	T02.08,T11.05	projective planes (T02.08, T11.05 beat 7) and geometric lattices of flats (beat 6); Desargues not proved
+CMB-T-016	partial	T11.02	deletion-contraction induction taught (beats 3, 9); ear decompositions absent
+CMB-T-025	ladder	R-CO-01	Rodl nibble taught in R-CO-01 beat 4 (L2)
+CMB-T-026	ladder	R-IT-03	Shearer-type entropy counting in R-IT-03 beat 1 (L3)
+CMB-T-033	ladder	R-CO-01	dependent random choice in R-CO-01 beat 2
+CPX-C-042	partial	T07.04, R-DS-03	great Picard only at L1 in T07.04; Montel three-value kernel in R-DS-03; no proof of little Picard
+CPX-C-055	partial	T11.01, T07.04	Lagrange inversion proved formally by residues in T11.01; analytic argument-principle version absent
+CPX-C-066	excluded		univalent function theory; L1, frequency 1, specialist
+CPX-C-074	excluded		Marty theorem; L1, frequency 1, normal families covered by Montel only
+CPX-C-088	trunk	T09.05	subharmonic functions at L2 in beat 5
+CPX-C-089	partial	T09.05	Perron method given one paragraph; no proof, item is L2
+CPX-C-090	trunk	T09.05	barrier defined in beat 5 with Perron
+CPX-C-092	partial	T07.05	Blaschke factors and finite products only; H^p spaces and boundary values absent
+CPX-C-093	partial	T07.06, T07.05	Jensen formula (L2) and Poisson integral separately; Poisson-Jensen not stated
+CPX-C-106	ladder	R-NTB-04	used at L3 for convexity bounds; classical principle not in trunk
+CPX-C-107	excluded		three-circles theorem; L1, frequency 0
+CPX-C-108	excluded		Nevanlinna theory; specialist, L1, frequency 0
+CPX-C-113	excluded		Pringsheim and singular points on circle of convergence; frequency 1, low value
+CPX-C-121	trunk	T10.07	completed zeta and functional equation via theta in beat 6
+CPX-C-122	trunk	T10.07	nonvanishing on Re s=1 and Newman PNT proof
+CPX-C-129	partial	T07.06, T10.10	group law via C/Lambda equals addition theorem, but explicit p(u+v) formula not required; T07.06 defers it
+CPX-C-131	excluded		Jacobi elliptic functions; L1, frequency 2, special-function topic
+CPX-C-132	partial	T10.07, T10.11	theta function, Poisson identity and theta^2, theta^4 taught; triple product only cited, quasi-periodicity not stressed
+CPX-C-137	trunk	T10.09, T07.06	maps of curves, degree, ramification index in T10.09 beat 2
+CPX-C-140	trunk	T10.09	Riemann-Hurwitz proved in beat 2
+CPX-C-141	trunk	T10.09, T07.07	genus topological and algebraic; classification of surfaces in T07.07
+CPX-C-142	trunk	T10.09	divisors of functions and differentials, deg K=2g-2, residue duality
+CPX-C-143	trunk	T10.09	Riemann-Roch stated with proof strategy and uses
+CPX-C-144	trunk	T10.09	hyperelliptic curves, genus, forms x^i dx/y in beats and P10
+CPX-C-145	trunk	T07.05, T10.09	Aut of disc, plane, sphere in T07.05; Hurwitz bound 84(g-1) at L1
+DYN-C-017	partial	T04.12	Separable and linear taught; exact, Bernoulli, Riccati, homogeneous only named in one sentence by design
+DYN-C-018	partial	T04.12,T04.11	Integrating factor taught; exact equations only named; closed-form potential idea is in T04.11
+DYN-C-021	trunk	T05.07,T04.12	Jordan form from ranks and e^{tA}=e^{lambda t} sum t^j N^j/j! in T05.07 beat 8; T04.12 beat 4
+DYN-C-022	trunk	T04.12,T05.07	Real planar classification and rotation-scaling blocks; dim 3 is direct sum of these
+DYN-C-023	partial	T04.12,T09.09	Constant-coefficient e^{tA} and Floquet P(t)e^{tB}; general fundamental matrix of x'=A(t)x and uniqueness up to constant matrix not stated
+DYN-C-035	ladder	R-CA-04	Frobenius and regular singular points in R-CA-04
+DYN-C-037	trunk	T04.12	gap found by the coverage audit and closed in T04.12
+DYN-C-038	partial	T09.03	Regular problem with p>0 and separated BCs; weight w and periodic BCs missing
+DYN-C-039	partial	T09.03	Self-adjointness via symmetric Green kernel; Lagrange identity and Green formula not stated
+DYN-C-040	trunk	T09.03	Real eigenvalues and orthonormal eigenfunctions from spectral theorem for compact self-adjoint L^{-1}
+DYN-C-041	trunk	T09.03	Eigenvalues real, simple, tend to infinity (beat 8)
+DYN-C-042	trunk	T09.03	Eigenfunction basis and Green kernel series (beats 7-8, P9, P10)
+DYN-C-043	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-C-044	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-C-045	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-C-046	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-C-047	trunk	T09.03	Green's function by two solutions with symmetric kernel, modified Green's function (beat 8, P9, P11)
+DYN-C-048	trunk	T09.03	Fredholm alternative for BVPs with zero eigenvalue (beat 8, P11)
+DYN-C-049	trunk	T09.03,T03.07	Courant-Fischer min-max (L2) and Rayleigh bound P12
+DYN-C-062	partial	T09.09,T04.12	Lyapunov and Floquet for autonomous and periodic systems; no nonautonomous uniform stability definitions
+DYN-C-089	trunk	T08.09	Hamilton's equations and symplectic phase space (beats 5-6)
+DYN-C-092	trunk	T08.09,T05.12,T08.04	Flows preserve omega (Liouville); symplectic bases T05.12, Sp(2n,R) T08.04
+DYN-C-093	trunk	T08.09	Poisson bracket, conserved quantities, integrable systems at L1
+DYN-C-094	trunk	T08.09	Legendre transform and Euler-Lagrange equals Hamilton's equations (beat 5, P9)
+DYN-C-095	trunk	T09.06,T08.09	Hamilton-Jacobi equations stated at L1
+DYN-C-113	ladder	R-DS-03	Julia and Fatou sets, Mandelbrot set in R-DS-03
+DYN-C-125	partial	T09.10,T09.09,R-DS-01	Shadowing and structural stability only L1 in trunk; proved in R-DS-01 (L2 needed)
+DYN-C-127	excluded		L2 freq 1; cone fields are a hyperbolic-dynamics specialist technique
+DYN-C-145	ladder	R-DS-02	Kingman subadditive theorem in R-DS-02
+DYN-C-148	partial	T09.10,R-DS-01	Transfer operator and invariant densities in T09.10; pressure, Gibbs, Ruelle theorem in R-DS-01
+DYN-C-149	ladder	R-DS-01,S31	Geodesic flow ergodicity, Hopf argument in R-DS-01 and S31 beat 5
+DYN-T-004	partial	T04.12	Separable and linear methods drilled; exact, Bernoulli, substitution types not drilled. Freq 5 L3: add problems
+DYN-T-022	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-T-023	trunk	T09.03	Green function and eigenfunction expansion problems P9, P10, P11
+DYN-T-024	trunk	T09.03	Rayleigh quotient trial functions P12; monotonicity via min-max
+DYN-P-014	trunk	T09.03	SL eigenvalue computation P10, P12, orthogonality via spectral theorem
+DYN-P-015	trunk	T09.03	gap found by the coverage audit and closed in T09.03
+DYN-P-016	trunk	T09.03	BVP solvability, uniqueness, Green's function and Fredholm alternative P9, P11
+GEO-C-011	partial	T08.01	Sard proved only for dim M<=dim N at L2 and general case stated; item is L3, freq 8
+GEO-C-055	partial	T08.03,S01	T08.03 uses compactly supported forms and top-degree integral; H_c, Poincare lemma with compact supports not developed
+GEO-C-059	partial	T08.08,S06	Euler class via Chern-Weil and Gauss-Bonnet in T08.08; Thom class and Gysin sequence in S06
+GEO-C-066	trunk	T08.01	gap found by the coverage audit and closed in T08.01
+GEO-C-067	trunk	T07.03,T07.10,T04.11	Winding number as degree (T07.03), Jordan-Brouwer separation L2 (T07.10)
+GEO-C-085	trunk	T08.04	gap found by the coverage audit and closed in T08.04
+GEO-C-099	ladder	S09	Weyl integration formula in S09 beat 6; T08.04 has only the SU(2) case in P10
+GEO-C-102	trunk	T08.04	gap found by the coverage audit and closed in T08.04
+GEO-C-105	partial	T08.07,T06.06,T11.05	Umlaufsatz (L2) and isoperimetric inequality taught; Whitney-Graustein, four-vertex theorem, convex curves missing
+GEO-C-142	partial	T08.06,T08.07,R-DG-01	Riemannian coverings and quotient surfaces taught; submersions and O'Neill formula only in R-DG-01
+GEO-C-145	ladder	S20	Yamabe and Ricci flow context in S20 beat 7 and R-DG-01
+GEO-C-146	partial	T08.06,R-MG-03	Riemannian distance and Hopf-Rinow taught; geodesic and length metric spaces only in R-MG-03
+GEO-T-019	trunk	T08.01	gap found by the coverage audit and closed in T08.01
+LOG-C-003	partial	T11.07; R-LO-05	SAT and NP-completeness taught; resolution calculus, soundness and completeness not; R-LO-05 only SAT certificates (L1)
+LOG-C-015	ladder	R-LO-05	sequent calculus LK and cut in beat 1 and P1-P2
+LOG-C-023	excluded		specialist abstract model theory; L1, frequency 0, no unit mentions it
+LOG-C-024	excluded		interpolation theorem taught nowhere; frequency 1, specialist model theory
+LOG-C-025	excluded		Beth definability taught nowhere; frequency 1, specialist model theory
+LOG-C-026	excluded		joint consistency taught nowhere; L1, frequency 0
+LOG-C-028	excluded		preservation theorems (Los-Tarski etc.) taught nowhere; frequency 1
+LOG-C-029	partial	T12.01	Tarski-Vaught and downward LS taught; union-of-elementary-chains theorem not stated
+LOG-C-030	partial	T12.04	embedding criterion in QE test uses diagrams implicitly; diagram method never stated
+LOG-C-032	partial	T12.01	Los taught at L2 (statement, use, P12); item is L3 freq 3; proof by induction on formulas should be added
+LOG-C-033	trunk	T12.01	beat 10 gives ultraproduct proof of compactness (L2)
+LOG-C-035	excluded		Keisler-Shelah not mentioned; L1, frequency 0
+LOG-C-036	partial	T12.04	back-and-forth and random graph taught; Fraisse limits and directed systems not
+LOG-C-037	trunk	T12.04	gap found by the coverage audit and closed in T12.04
+LOG-C-039	trunk	T12.04	gap found by the coverage audit and closed in T12.04
+LOG-C-040	trunk	T12.04	gap found by the coverage audit and closed in T12.04
+LOG-C-044	partial	T12.04; R-LO-01	trunk Morley at L1 only; R-LO-01 beat 2 gives outline at L2
+LOG-C-045	ladder	R-LO-01	Morley outline via prime models and strongly minimal sets (beats 2-3), no named Baldwin-Lachlan
+LOG-C-046	excluded		two-cardinal theorem taught nowhere; specialist, frequency 1
+LOG-C-047	partial	T12.04	back-and-forth taught (beat 2); Ehrenfeucht-Fraisse games and quantifier rank not
+LOG-C-048	trunk	T12.04	beat 2 and P2: back-and-forth for dense orders and random graph (L2)
+LOG-C-049	ladder	R-LO-01	beat 1 indiscernible sequences via Ramsey (L3); Ehrenfeucht-Mostowski models not named
+LOG-C-050	excluded		abstract elementary classes taught nowhere; L1, specialist
+LOG-C-051	excluded		infinitary logic taught nowhere; L1, specialist
+LOG-C-057	partial	T12.04	QE method taught on DLO, ACF, RCF; divisible groups and Presburger not done
+LOG-C-061	partial	T12.04; R-LO-01	trunk types at L2 only; R-LO-01 beat 1 raises to L3
+LOG-C-062	partial	T12.04; R-LO-01	isolated types L1 in trunk; Cantor-Bendixson rank of types only via Morley rank in R-LO-01
+LOG-C-063	ladder	R-LO-01	beat 2 Morley rank and degree; P1
+LOG-C-064	partial	T12.04; R-LO-01	trunk gives strongly minimal definition for ACF; dimension theory only in R-LO-01 beat 3
+LOG-C-065	ladder	R-LO-01	beat 3 algebraic closure and pregeometries
+LOG-C-066	ladder	R-LO-01	beat 2 order property and stability
+LOG-C-067	ladder	R-LO-01	beat 2 forking independence (L2)
+LOG-C-068	ladder	R-LO-01	beat 3 Zilber trichotomy and Hrushovski counterexample (L1)
+LOG-C-069	excluded		imaginaries taught nowhere; L1, frequency 0
+LOG-C-071	ladder	R-LO-01	beat 4 NIP, VC dimension, Sauer-Shelah; P3-P4
+LOG-C-080	partial	T12.02; R-LO-04	trunk recursion theorem at L2 (beat 5); no rung raises it to L3
+LOG-C-081	partial	T12.02	many-one reductions taught; one-one, creative and productive sets absent
+LOG-C-082	partial	T12.02; R-LO-04	Post's problem stated at L1; solved via Friedberg-Muchnik in R-LO-04; simple sets absent
+LOG-C-083	partial	T12.02; R-LO-04	trunk Turing reducibility and jump at L2; R-LO-04 beat 1 starts from it without raising
+LOG-C-084	partial	T12.02; R-LO-04	trunk has upper bounds only (P6); Post's theorem L3 in R-LO-04 beat 1
+LOG-C-085	ladder	R-LO-04	beat 1 Kleene-Post
+LOG-C-086	ladder	R-LO-04	beat 1 Friedberg-Muchnik by finite injury (L3), P1
+LOG-C-087	ladder	R-LO-04	beat 2 low basis theorem and Pi^0_1 classes
+LOG-C-088	excluded		limit lemma not mentioned anywhere; L1, frequency 0
+LOG-C-089	partial	T12.03; R-LO-03	projective and Borel hierarchies taught; hyperarithmetical sets and analytical hierarchy absent
+LOG-C-093	trunk	T11.08	Kolmogorov complexity at L2 (invariance, counting); T12.02 beat 5 adds recursion link
+LOG-C-098	partial	T12.02	second incompleteness at L2 (derivability conditions); L3 proof not required in spec
+LOG-C-102	partial	T12.02	Church's theorem by finite axiomatized essential undecidability; interpretability itself not defined
+LOG-C-119	partial	T12.03	Mostowski collapse cited only in beat 9, not taught
+LOG-C-121	excluded		club and stationary sets, Fodor not taught anywhere; set-theory specialist, frequency 1
+LOG-C-122	partial	T12.03; R-LO-02	trunk cites delta-system lemma; R-LO-02 P2 proves it
+LOG-C-123	ladder	R-LO-02	beat 5 Souslin trees (Aronszajn not named)
+LOG-C-124	ladder	R-LO-02	beat 5 diamond principle (square absent)
+LOG-C-125	partial	T12.03; R-LO-02	relative consistency of L taught; absoluteness never stated; R-LO-02 assumes it as prerequisite
+LOG-C-126	excluded		reflection theorem taught nowhere; frequency 1, set-theory specialist
+LOG-C-127	partial	T12.01	closing-off argument taught in downward Lowenheim-Skolem; not applied to V_theta in set theory
+LOG-C-130	trunk	T11.03	infinite Ramsey by repeated pigeonhole, hypergraph Ramsey, compactness
+LOG-C-134	excluded		HOD taught nowhere; L1, specialist
+LOG-C-139	trunk	T12.03	beat 9: ccc preserves cardinals (L2); R-LO-02 extends
+LOG-C-140	ladder	R-LO-02	beat 3 Easton's theorem; independence of AC not covered
+LOG-C-141	ladder	R-LO-02	beat 6 MA and finite-support iteration (L2)
+LOG-C-145	trunk	T04.03; T09.01	Baire theorem proved (T04.03), used in uniform boundedness; Baire property in T12.03/R-LO-03
+LOG-C-146	ladder	R-LO-03	beat 3 projective hierarchy; R-LO-02 beat 3 Shoenfield absoluteness
+LOG-C-147	partial	T12.04; T12.05	Stone space of types and duality list; general Stone duality not stated
+LOG-C-148	partial	T12.04; R-LO-05	trunk normalization at L1 (natural deduction); R-LO-05 beat 3 proves STLC normalization at L3
+LOG-C-149	partial	T12.04; R-LO-05	trunk cut elimination L1; R-LO-05 beat 1 gives L3 propositional
+LOG-C-150	ladder	R-LO-05	beat 1 Herbrand's theorem as cut-elimination consequence (L2)
+LOG-C-151	partial	T12.04; R-LO-05	intuitionistic logic named; Kripke semantics deliberately omitted; R-LO-05 proof-theoretic only
+LOG-C-152	excluded		modal logic taught nowhere; L1, frequency 0
+LOG-C-157	ladder	R-LO-05	beat 3 System F (L2)
+LOG-T-006	partial	T12.01	Tarski-Vaught closure used; union of elementary chain not isolated or practised
+LOG-T-007	partial	T12.01	Los computations at L2 (P12); item is L3 freq 3, add a proof of Los and more computations
+LOG-T-009	partial	T12.04	diagram technique implicit in QE embedding test; no problem uses it
+LOG-T-010	trunk	T12.04	gap found by the coverage audit and closed in T12.04
+LOG-T-011	partial	T12.04	back-and-forth constructions only; no Fraisse construction
+LOG-T-016	ladder	R-LO-01	P1 computes Morley rank of A^n (tag LOG-T-016)
+LOG-T-020	partial	T12.02; R-LO-04	trunk P6 upper bounds only; R-LO-04 P2 adds lower bound for Fin
+LOG-T-021	ladder	R-LO-04	P1 finite-injury construction
+LOG-T-026	partial	T12.01	closing off under Skolem functions in LS; not applied to set-theoretic V_theta
+LOG-T-027	partial	T12.03; R-LO-02	L and V_kappa checks in P10; no systematic absoluteness checks
+LOG-T-029	ladder	R-LO-05	P1 induction on cut-free derivations, subformula property
+LOG-P-004	trunk	T12.01	P7 builds nonstandard model with element above all numerals; overspill
+LOG-P-008	trunk	T12.04	gap found by the coverage audit and closed in T12.04
+LOG-P-009	partial	T12.01	closure under ultraproducts via Los; preservation theorem methods absent
+LOG-P-011	partial	T12.02; R-LO-04	T12.02 P6 upper bounds; completeness proofs only in R-LO-04 P2
+LOG-P-012	ladder	R-LO-04	P1 finite-injury existence of incomparable c.e. degrees
+LOG-P-019	partial	T12.03	P10 on inaccessibles and L rank taught; absoluteness never stated
+LOG-P-021	excluded		club argument absent; no stationary sets, frequency 1
+LOG-P-022	partial	T12.04; R-LO-05	T12.04 P10 natural deduction and lambda terms; sequent derivations in R-LO-05 P2
+NTH-C-019	partial	T01.04	Legendre formula for v_p(n!) in T01.04 P9; lifting the exponent not taught
+NTH-C-020	trunk	T11.06	Miller-Rabin with proof kernel and worked Carmichael number 561
+NTH-C-024	trunk	T05.06;T05.08	T05.06 factorization of Phi_n mod p; T05.08 beat 7 and P8 prove irreducibility over Q
+NTH-C-027	trunk	T10.04	beats 1-2: integral closure, transitivity, lying over, going up, incomparability proved
+NTH-C-035	ladder	S13	the different and relative discriminant are taught in shared rung S13 (beat 5)
+NTH-C-051	excluded		Dirichlet S-unit theorem untaught; only implicit in weak Mordell-Weil; frequency 2
+NTH-C-056	ladder	S13	higher ramification groups, tame and wild, are taught in shared rung S13 (beat 5)
+NTH-C-062	trunk	T05.09	beat: Kummer theory at L2 (cyclic extension of degree n is k(a^(1/n)))
+NTH-C-063	trunk	T05.09	Artin-Schreier extensions x^p-x-a at L1; also S13
+NTH-C-064	partial	T10.05;T10.09	discriminant/branch-point dictionary and Riemann-Hurwitz taught; discriminant-different formula absent
+NTH-C-071	partial	T10.06	unique extension of absolute value only L2 proof idea (beat 7); L3 proof missing
+NTH-C-072	partial	T10.06	unramified extensions and Frobenius lift given at L2 in beat 8, no proof
+NTH-C-073	partial	T10.06;T10.05	Eisenstein extensions stated at L2 (beat 8); Eisenstein used for Z[zeta_p] in T10.05
+NTH-C-074	excluded		tame local extensions untaught; frequency 2; subsumed by tame/wild hole NTH-C-056
+NTH-C-075	partial	T10.06	Krasner lemma only named at L1 in beat 8
+NTH-C-077	trunk	T10.06	gap found by the coverage audit and closed in T10.06
+NTH-C-081	partial	T10.06	decomposition and inertia groups taught; wild inertia and structure of absolute Galois group of Q_p missing
+NTH-C-083	partial	T10.02;S13	T10.02 gives adeles and ideles at L1 (Q only); S13 states idele class group; L2 detail missing
+NTH-C-084	ladder	S13	idele class group and reciprocity statements in S13 beat 7; trunk has Hilbert class field only
+NTH-C-088	ladder	S13	global existence theorem and reciprocity statements in S13 beat 7; ray class groups and conductor not named explicitly
+NTH-C-091	ladder	S13	first and second inequalities, existence theorem in S13 beat 7
+NTH-C-093	partial	T10.06;T10.10	Hilbert class field of Q(sqrt-5) and CM endomorphisms taught; j-invariant generation of class fields absent
+NTH-C-094	ladder	S13	H^1, H^2, Hilbert 90, Br of local fields in S13 beats 1-5
+NTH-C-095	ladder	S13	Artin L-functions and conductors are taught at L2 in shared rung S13 (beat 7)
+NTH-C-097	partial	T10.07;S15	completed zeta and theta proof for Q; L(s,chi) stated; Hecke's ζ_K equation only via Tate thesis in S15
+NTH-C-098	ladder	S15	Hecke characters in S15 beat 1
+NTH-C-099	excluded		Brauer-Siegel statement only; L1, frequency 2; peripheral to class number work
+NTH-C-106	partial	T10.07	Euler product and continuation to Re s>0 proved; functional equation of L(s,chi) only stated at L2
+NTH-C-109	trunk	T10.07;T10.06	beat 5 second route via class number formula; T10.06 states analytic class number formula at L2
+NTH-C-113	partial	T10.07;R-NTB-01	T10.07 proves zeta(1+it) nonzero by 3-4-1; zero-free region and error term in R-NTB-01 beat 1
+NTH-C-114	ladder	R-NTB-01	Perron formula in R-NTB-01 beat 1; T10.07 avoids it via Newman
+NTH-C-115	partial	T10.07	Newman contour lemma replaces Wiener-Ikehara; the Tauberian theorem itself is not stated
+NTH-C-118	ladder	R-NTB-01	exceptional zero and Siegel's theorem at L2 in R-NTB-01 beat 2
+NTH-C-119	partial	T10.07;R-NTB-01	PNT in progressions only L1 in T10.07; Siegel-Walfisz L2 in R-NTB-01
+NTH-C-120	ladder	R-NTB-01	large sieve and Bombieri-Vinogradov in R-NTB-01 beats 3-4
+NTH-C-127	ladder	S15	Tate's thesis in S15 beat 2
+NTH-C-132	partial	T10.10;R-NTA-01	Weil pairing only named (L1) in T10.10; L2 in R-NTA-01 beat 3
+NTH-C-148	partial	T10.10;R-NTA-02	Tate module and Galois action taught; Serre open image statement absent
+NTH-C-161	ladder	S15	newforms and strong multiplicity one stated in S15 beat 5; T10.11 deliberately omits
+NTH-C-163	trunk	T10.11	beat 7: Weil converse theorem named as reverse direction, L1
+NTH-C-166	partial	T10.11	theta of weight 1/2 named; half-integral weight theory and Shimura correspondence absent
+NTH-C-168	ladder	S15;R-NTA-02	Galois representations of newforms, Eichler-Shimura, Deligne stated in S15 beat 7
+NTH-C-170	ladder	S15;R-NTA-04	Eichler-Shimura relation stated in S15 beat 7 and R-NTA-04 hook
+NTH-C-173	partial	T10.01;T10.10	Roth stated at L1 in T10.01, Siegel in T10.10; Thue equations not taught
+NTH-C-178	trunk	T10.09;T10.10	zeta of curves, Hasse-Weil, Weil conjectures (L1) and elliptic zeta as RH analogue
+NTH-C-179	excluded		Kummer regular-prime criterion for FLT untaught; L1, frequency 2; peripheral
+NTH-T-011	trunk	T10.06	gap found by the coverage audit and closed in T10.06
+NTH-T-019	ladder	S13	computing the different from an Eisenstein polynomial is a problem of shared rung S13
+NUM-C-017	trunk	T05.07,T09.11	Jordan form for powers (T05.07 beat 8); nonnormal sensitivity and pseudospectra (T09.11)
+NUM-C-147	partial	T09.12,T09.16,R-NA-02	Chebyshev points and Fourier spectral methods taught; Chebyshev differentiation matrices only in R-NA-02
+PDE-C-005	partial	T09.06	Cauchy-Kovalevskaya only at L1 in beat 10; no statement of analytic existence proof at L2
+PDE-C-006	excluded		Holmgren and Lewy example; L1, frequency 0, specialist
+PDE-C-010	trunk	T09.06	gap found by the coverage audit and closed in T09.06
+PDE-C-011	trunk	T09.06	gap found by the coverage audit and closed in T09.06
+PDE-C-017	trunk	T09.06	gap found by the coverage audit and closed in T09.06
+PDE-C-018	partial	T09.06	Kruzhkov/Oleinik uniqueness only stated; vanishing viscosity via Cole-Hopf for Burgers; L1 depth
+PDE-C-019	ladder	R-NA-03	Euler gas dynamics and Riemann solvers at L1 in numerics rung; trunk has scalar laws only
+PDE-C-020	trunk	T09.06	gap found by the coverage audit and closed in T09.06
+PDE-C-021	trunk	T09.02, T08.09	Legendre-Fenchel transform and duality in T09.02 beat 7; mechanics form in T08.09
+PDE-C-022	ladder	S23	viscosity solutions defined, stability, comparison at L2 in beat 4; also R-OC-04
+PDE-C-026	excluded		constant-coefficient first-order systems; frequency 2, subsumed by hole PDE-C-146
+PDE-C-045	partial	T09.05, T09.08	Newtonian potential C^2 for f in C_c^2; Holder estimates only L1 in T09.08; S23 proves Schauder for Laplacian
+PDE-C-054	partial	T09.05	backward heat ill-posed and energy decay stated; backward uniqueness by log-convexity not taught
+PDE-C-057	ladder	S23	parabolic Harnack with time lag at L2 in beat 3
+PDE-C-066	ladder	S24	wave decay from stationary phase and Strichartz proved in S24 beats 1-2
+PDE-C-068	trunk	T06.06	Dirichlet kernel, Dini, Parseval, L2 theory in beats 3-6
+PDE-C-069	trunk	T09.03	Sturm-Liouville via Green function, compact self-adjoint, completeness in beat 8
+PDE-C-072	trunk	T06.07	Fourier transform on R^n, inversion, Plancherel, Riemann-Lebesgue in beats 2-5
+PDE-C-073	trunk	T06.07	Schwartz space and Fourier isomorphism in beat 4
+PDE-C-075	trunk	T09.14, T09.06	Laplace transform for half-line IVPs in T09.14 beat 5; sine/cosine transforms by reflection only
+PDE-C-076	trunk	T06.04	convolution, Young by Riesz-Thorin, approximate identities
+PDE-C-077	trunk	T06.04, T06.07	mollification and approximate identities in L^p
+PDE-C-078	trunk	T06.07	Poisson summation and Heisenberg uncertainty proved in beats 5-6
+PDE-C-079	trunk	T06.07	test functions, seminorm continuity, delta, p.v., L^1_loc in beat 8
+PDE-C-080	partial	T06.07	derivative, smooth multiplier, support, translation taught; convolution and change of variables of distributions not
+PDE-C-081	trunk	T06.07	tempered distributions and transforms, beat 9
+PDE-C-084	excluded		Malgrange-Ehrenpreis; L1, frequency 1; explicit fundamental solutions given instead
+PDE-C-085	excluded		structure theorem for distributions; L1, frequency 1, specialist
+PDE-C-086	excluded		homogeneous distributions; L1, frequency 1, specialist
+PDE-C-088	ladder	S26	wavefront set and propagation of singularities in S26 beat 7; T06.07 gives singular support at L1
+PDE-C-089	trunk	T09.02	weak limits: oscillation, concentration, escape; delta as weak-star limit
+PDE-C-091	trunk	T06.04	Holder, Minkowski, Jensen, Young, inclusions between L^p
+PDE-C-102	trunk	T09.07	gap found by the coverage audit and closed in T09.07
+PDE-C-104	ladder	S21	Rademacher proved in S21 beat 3; trunk T06.08 does one variable only
+PDE-C-107	ladder	R-MP-01	Hardy inequality proved at L3 for hydrogen stability
+PDE-C-108	partial	T09.07, S22	failure at p=n noted; BMO and John-Nirenberg in S22; Moser-Trudinger absent
+PDE-C-110	ladder	S24	Aubin-Lions used for Leray solutions in beat 5
+PDE-C-111	trunk	T09.02	Banach-Alaoglu proved, weak compactness in reflexive spaces, weak lsc of norm
+PDE-C-112	trunk	T06.05	Riesz representation and closest-point projection
+PDE-C-113	trunk	T09.03	Fredholm alternative and Riesz-Schauder in beat 5
+PDE-C-114	trunk	T09.03	spectral theorem for compact self-adjoint operators, Hilbert-Schmidt
+PDE-C-115	partial	T04.08, T04.03, T09.15	Arzela-Ascoli and Banach proved; Schauder only L2 in T09.15, item is L3
+PDE-C-117	trunk	T06.02, T06.08	MCT, Fatou, DCT; Lebesgue differentiation and Lebesgue points
+PDE-C-131	partial	T09.08, S23	Harnack and Moser at L1 in trunk; Moser iteration proved in S23
+PDE-C-133	partial	T09.08, S22	Calderon-Zygmund W^{2,p} only L1 in trunk; proved in S22 beat 3
+PDE-C-134	partial	T09.08, S23	Schauder estimates only L1 in trunk; proved in S23 beat 1
+PDE-C-136	excluded		Aleksandrov-Bakelman-Pucci; L1, frequency 1, nondivergence specialist
+PDE-C-137	ladder	R-AM-01	Lame constants and elasticity derived; Korn inequality not taught
+PDE-C-138	partial	T09.15	weak parabolic solutions in L^2(H^1_0) taught at L2 only; item is L3
+PDE-C-139	partial	T09.15	Galerkin for parabolic equations at L2 only; item is L3
+PDE-C-142	partial	T09.05, T09.08	parabolic weak and strong principle at L2 for heat; general operators and Harnack not at L3
+PDE-C-143	partial	T09.15	hyperbolic weak solutions by Galerkin at L2 only; item is L3
+PDE-C-145	partial	T09.15, T09.06	energy and finite speed taught; propagation of regularity and no smoothing not explicit
+PDE-C-146	excluded		Friedrichs symmetric hyperbolic systems: specialist hyperbolic theory; the energy method is taught on the wave equation in T09.15, and no rung yet teaches the general systems (recorded as a known gap)
+PDE-C-147	partial	T09.15, T09.04	C0 semigroups, Hille-Yosida, Lumer-Phillips at L2; item is L3
+PDE-C-153	partial	T08.09	Legendre and Jacobi conditions in one variable; multi-dimensional Legendre-Hadamard absent
+PDE-C-156	excluded		quasiconvexity and polyconvexity; L1, frequency 1, specialist
+PDE-C-158	trunk	T08.09	Noether theorem proved in beat 4
+PDE-C-159	partial	T09.08, S23	De Giorgi-Nash-Moser mentioned L1; Hilbert 19th problem in S23
+PDE-C-160	ladder	S23	mountain pass with Palais-Smale proved by deformation lemma, beat 6
+PDE-C-161	partial	T09.15, S23	direct method for convex nonlinearity; subcritical growth and compactness only in S23
+PDE-C-167	partial	T09.15, S23	comparison and sub/supersolution iteration in trunk; Fisher-KPP and invariant regions in S23, R-AM-02
+PDE-C-168	excluded		p-Laplacian and porous medium; L1, frequency 1, specialist nonlinear diffusion
+PDE-C-172	trunk	T06.08	maximal function, weak (1,1), covering lemma, differentiation
+PDE-C-173	trunk	T06.04, S22	Riesz-Thorin stated and used; both interpolation theorems proved in S22
+PDE-C-174	partial	T09.08, S22	singular integrals only L1 in trunk; Calderon-Zygmund theorem proved in S22
+PDE-C-175	excluded		Riesz potentials and HLS; L1, frequency 1; used only as input in S24
+PDE-C-176	ladder	S22	Mikhlin-Hormander multiplier theorem in beat 4
+PDE-C-177	ladder	S22	Littlewood-Paley square function in beat 4; Besov spaces not taught
+PDE-C-178	trunk	T09.14, S22	stationary phase in T09.14; oscillatory integrals in S22
+PDE-C-179	ladder	S22	Bernstein inequalities proved in beat 4 and P-problem
+PDE-C-180	trunk	T09.12	upwind, Lax-Friedrichs, Lax-Wendroff, CFL in beat 9
+PDE-C-181	trunk	T09.12	von Neumann analysis and Lax equivalence in beats 7-8
+PDE-T-016	partial	T09.15	Galerkin scheme at L2 only; item is L3
+PDE-T-032	partial	T09.08, S20	max principle for sup bounds; applied to derived quantities (|Du|^2) only in S20 Yau estimate
+PDE-T-033	trunk	T06.08	covering lemma and weak-type argument
+PDE-T-034	ladder	S22	Calderon-Zygmund decomposition in beat 2
+PDE-T-035	ladder	S23	Moser iteration in beat 2
+PDE-T-036	trunk	T09.12	von Neumann stability check of FTCS and schemes
+PDE-P-018	partial	T09.15	existence by Galerkin at L2 only; item is L3
+PRB-C-005	partial	T01.11, T06.09, T06.14	binomial and geometric moments taught; Poisson only as limit; hypergeometric and negative binomial moments absent
+PRB-C-010	partial	T01.11, T06.09, T06.13	PGF (T01.11) and log-mgf (T06.09, T06.13) taught; no standalone mgf uniqueness and moment extraction at L3
+PRB-C-014	partial	T06.10, T06.14	Polya urn limit and exchangeable permutation tests only; de Finetti theorem not stated
+PRB-C-024	partial	T06.10	one sentence only; existence on Polish spaces and disintegration not developed
+PRB-C-031	trunk	T06.04, T06.10	Jensen in T06.04 beat 3, conditional Jensen in T06.10 beat 2
+PRB-C-042	excluded		single-source L2 item; Kolmogorov and Levy zero-one laws cover usual uses
+PRB-C-048	trunk	T06.02, T06.04, T06.10	T06.10 beat 8: convergence in Lp iff in probability plus UI; mode table in T06.02
+PRB-C-053	partial	T06.09, T06.10	Skorokhod representation and UI taught separately; moment convergence only a remark
+PRB-C-054	partial	T06.02	metrization of convergence in probability given; Cauchy-in-probability criterion not stated
+PRB-C-058	excluded		freq 0; strong law proved by truncation and martingales, never needs Kronecker
+PRB-C-060	partial	T06.12	Brownian LIL stated at L1; Hartman-Wintner random-walk form not stated
+PRB-C-061	excluded		renewal theory absent; freq 1, renewal SLLN is the ordinary strong law on interarrivals
+PRB-C-082	excluded		specialist method beyond qualifying level; freq 0
+PRB-C-101	excluded		alternative proof; Radon-Nikodym proved in T06.05 by Hilbert space argument
+PRB-C-105	partial	T06.10, S27	discrete Doob decomposition and quadratic variation existence only; continuous Doob-Meyer not stated
+PRB-C-119	partial	T06.11, S27	T06.11 beat 10 teaches generator and Kolmogorov equations at L2, not L3
+PRB-C-120	partial	T06.11	M/M/1 and birth-death taught; M/M/c and Little law absent
+PRB-C-122	excluded		general-state-space Markov theory, specialist; freq 1
+PRB-C-124	excluded		renewal processes absent; freq 2, inspection paradox and key renewal theorem peripheral
+PRB-C-125	partial	T06.11	Poisson process taught at L2 in one beat; equivalence of definitions not proved (item L3, freq 5)
+PRB-C-126	partial	T06.11	thinning, superposition, uniform arrival times taught at L2 without proofs (item L3)
+PRB-C-127	partial	T06.10, T06.11	random sums and Wald in T06.10; compound Poisson char. function not given
+PRB-C-128	excluded		time-change variant of Poisson process; freq 1, peripheral
+PRB-C-129	excluded		Poisson random measures: random-measure specialist topic; freq 1
+PRB-C-130	partial	T06.09	infinitely divisible and stable laws named at L1; Levy-Khintchine and Levy processes absent
+PRB-C-131	partial	T06.11	only thinning (two colours) taught; general colouring theorem absent
+PRB-C-133	partial	T06.12	Kolmogorov continuity criterion proved at L2 by dyadic chaining, item asks L3
+PRB-C-141	excluded		Brownian bridge absent; freq 1, one exercise from Brownian motion
+PRB-C-144	ladder	S27	local time and Levy identity at S27 beat 7
+PRB-C-146	ladder	S27	continuous-time regularization and optional stopping at S27 beat 1
+PRB-C-147	ladder	S27	local martingales, quadratic variation, semimartingales at S27 beat 1; T06.12 only L1
+PRB-C-149	ladder	S27	localization of the Ito integral at S27 beat 2
+PRB-C-152	ladder	S27	Levy characterization proved at S27 beat 3
+PRB-C-153	ladder	S27	Girsanov at L2 in S27 beat 4; T06.12 gives L1
+PRB-C-154	excluded		martingale representation taught nowhere; freq 2, needed only for market completeness
+PRB-C-155	ladder	S27	Dambis-Dubins-Schwarz at S27 beat 3
+PRB-C-159	trunk	T09.10	measure-preserving maps and examples in beat 5
+PRB-C-160	trunk	T09.10	Poincare recurrence with proof in beat 5
+PRB-C-161	partial	T06.11	Kac formula taught for Markov chains only, not for measure-preserving maps
+PRB-C-162	trunk	T09.10	ergodicity and invariant functions in beat 6; ergodic decomposition not stated
+PRB-C-163	trunk	T09.10	Birkhoff via maximal ergodic theorem, beat 8
+PRB-C-164	trunk	T09.10	von Neumann mean ergodic theorem, beat 8
+PRB-C-165	trunk	T09.10	mixing and weak mixing, beat 6
+PRB-C-166	trunk	T09.10, T06.11	Bernoulli and Markov shifts, Borel normal numbers by Birkhoff
+PRB-C-170	excluded		abstract LDP machinery; freq 0, Chernoff and Cramer suffice at this level
+PRB-C-171	excluded		Gartner-Ellis: general LDP theory, freq 0; Cramer's theorem taught in T06.09
+PRB-C-173	excluded		Schilder LDP for Brownian paths; specialist, freq 0
+PRB-C-174	partial	T06.10, S29	Hoeffding and McDiarmid via Azuma in T06.10; Bernstein only in S29
+PRB-C-175	partial	T06.09	relative entropy and Gibbs inequality taught; Donsker-Varadhan variational formula absent
+PRB-C-176	excluded		Skorokhod topology on D; specialist, freq 1; Donsker taught on C[0,1]
+PRB-C-177	partial	T06.11, S34	total variation in T06.11; Wasserstein only in S34
+PRB-T-014	ladder	S29	symmetrization and Rademacher complexity in S29
+PRB-T-028	partial	T06.09, T06.10, T06.12	exponential tilting and likelihood ratios taught; Girsanov only L1 (full in S27)
+PRB-T-029	ladder	S27	time change via Dambis-Dubins-Schwarz in S27
+PRB-T-031	trunk	T09.10, T06.11	Birkhoff and chain ergodic theorem applied to identify limits
+PRB-T-032	partial	T06.14, T06.10	permutation tests and Polya urn use symmetry; no general technique treatment
+PRB-T-034	trunk	T06.09	Skorokhod representation at L2 in beat 2
+PRB-T-036	trunk	T06.09	Legendre-transform rate function and tilting in beat 9
+PRB-P-006	trunk	T06.02, T06.04, T06.09, T06.10	mode table with counterexamples, then in distribution and UI
+PRB-P-020	partial	T06.11	Poisson problem (P11) set at L2 only; item L3, freq 4
+PRB-P-026	ladder	S27	Girsanov computations at L2 in S27 beat 4
+PRB-P-027	trunk	T09.10	problems P9, P11, P12 prove ergodicity and mixing and apply Birkhoff
+PRB-P-031	trunk	T06.02, T06.10, T06.12	counterexamples: mode separation, doubling gambler, T06.12 P8
+SCH-C-034	partial	T02.01	tangent, Thales and inscribed angle taught; chord and alternate-segment catalogue omitted
+SCH-C-035	excluded		quadrilateral taxonomy; later work uses only parallelogram law and area
+SCH-C-038	excluded		construction as a drill; T05.06 treats constructibility theoretically
+SCH-C-039	trunk	T05.06	constructible numbers as field-theory towers, beat 5
+SCH-C-043	partial	T02.02, T02.07	parabola focus-directrix and quadratic-form classification; ellipse and hyperbola focal definitions absent
+SCH-C-054	excluded		notation only; later uses restate through sin and cos
+SCH-C-058	excluded		drill; addition formulas proved in T02.04 give every identity
+SCH-C-062	excluded		SSA ambiguous case drill, no later use
+SCH-C-065	partial	T02.04	general solutions of sin x=c, cos x=c taught; interval enumeration omitted
+SCH-C-068	trunk	T07.01, T08.06	cosh and sinh and relations in T07.01 beat 4; hyperbolic distance in T08.06
+SCH-C-069	excluded		applied surveying drill with no later use
+SCH-C-080	excluded		graphing drill; poles handled via Laurent series in T07.04
+SCH-C-081	excluded		sketching catalogue; T04.05 supplies the underlying tests
+SCH-C-120	excluded		word-problem drill; geometric series taught in T04.02
+SCH-C-130	trunk	T11.01	generating functions and symbolic method, beat 2
+SCH-C-144	trunk	T06.09, T06.11	Poisson limit in T06.09 beat 6; Poisson process in T06.11
+SCH-C-145	trunk	T06.03	densities and laws as push-forwards, beat 4
+SCH-C-146	trunk	T06.03, T06.09	normal in T06.03 catalogue; multivariate normal and CLT in T06.09
+SCH-C-147	excluded		table lookup; standardisation is a one-line affine change
+SCH-C-149	trunk	T06.09	central limit theorem proved, beat 6
+SCH-C-153	excluded		descriptive-statistics vocabulary with no later use
+SCH-C-155	excluded		display drill; the sampler instrument draws histograms
+SCH-C-156	excluded		grouped-data arithmetic drill, no later use
+SCH-C-157	trunk	T06.03	covariance and correlation with |rho|<=1, beat 3
+SCH-C-158	trunk	T06.14	least squares as projection, beat 9
+SCH-C-159	trunk	T06.13	normal sampling theory and sampling laws, beat 10
+SCH-C-160	trunk	T06.14	tests, p-values, beat 1
+SCH-C-161	trunk	T06.14	type I and II errors and power, beat 1
+SCH-C-171	trunk	T07.01	complex exp and branches of log, beats 4-5
+SCH-C-184	excluded		applied mechanics; T08.09 starts from variational principles
+SCH-C-185	excluded		applied mechanics; later projectile ODE is an exercise in T09.14
+SCH-C-214	trunk	T05.07	Jordan form from the PID structure theorem
+SCH-C-235	excluded		chain-rule drill with no later use
+SCH-C-236	excluded		graph-analysis drill; T04.05 gives extremum and convexity tests
+SCH-C-299	trunk	T12.03	axiom of choice and Zorn's lemma; used in T05.04, T09.01
+SCH-T-011	trunk	T01.04, T01.10	contradiction in T01.04 beat 3; contrapositive in T01.10 beat 2
+SCH-T-014	excluded		construction steps drill; no later use
+SCH-T-015	excluded		formal two-column proof format; proofs taught in prose
+SCH-T-021	excluded		manipulation drill; addition formulas proved in T02.04
+SCH-T-022	partial	T02.04	general solutions taught; interval case enumeration omitted
+SCH-T-044	trunk	T04.07	gap found by the coverage audit and closed in T04.07
+SCH-T-045	excluded		trig substitution trick; weak later use (note: T04.06 promises it to T04.07)
+SCH-T-046	excluded		reduction drill with no later use
+SCH-T-047	excluded		special trick, no later use
+SCH-T-048	excluded		drill; one recursion (Beta integral) appears in T04.06 P6
+SCH-T-068	excluded		table lookup skill; no later use
+SCH-T-069	trunk	T06.14	testing procedure as Neyman-Pearson and likelihood ratio tests
+SCH-P-001	trunk	T01.02, T01.08	linear word problems in T01.02 P6; quadratics in T01.08
+SCH-P-011	trunk	T02.02	locus equations: parabola as locus, circles and lines
+SCH-P-012	excluded		formula application drill; volumes derived in T02.01
+SCH-P-013	trunk	T02.04	laws of sines and cosines, beat 5
+SCH-P-014	excluded		manipulation drill; no later use
+SCH-P-015	partial	T02.04	general solution taught; interval enumeration omitted
+SCH-P-016	excluded		modelling drill; amplitude-phase form a sin x+b cos x in T02.04
+SCH-P-019	excluded		finance drill; exponential growth in T01.08 and T04.07
+SCH-P-026	trunk	T01.11, T06.03, T06.09	binomial computation and normal approximation by CLT
+SCH-P-028	trunk	T06.14	testing a claim, beats 1-3
+SCH-P-029	trunk	T06.14, T06.03	regression output as projection and correlation
+SCH-P-035	trunk	T04.05, T04.07	L'Hopital in T04.05; limits by series in T04.07 P7
+SCH-P-037	excluded		chain-rule drill with no later use
+SCH-P-038	excluded		sketching drill; T04.05 supplies tests
+SCH-P-040	trunk	T04.07	gap found by the coverage audit and closed in T04.07
+SCH-P-042	excluded		trick integration with exotic substitutions; no later use
+STA-C-001	trunk	T06.01,T06.03	probability space dictionary, independence, laws and distribution functions taught
+STA-C-003	trunk	T06.03	Jacobian method and convolution in beats and P5
+STA-C-007	partial	T06.09,T06.14	normal law, linear maps, independence taught; conditionals, Wishart, Hotelling absent (Cochran P11 gives chi-square only)
+STA-C-012	trunk	T06.04,T06.02,T06.09	Holder, Jensen, Cauchy-Schwarz, Chebyshev all taught at L3
+STA-C-013	trunk	T06.02,T06.09	a.s., probability, L1 in T06.02 beat 7; distribution in T06.09
+STA-C-018	trunk	T06.09	characteristic functions and Levy continuity, beats 4-5
+STA-C-019	trunk	T06.09	Lindeberg-Feller and Lyapunov, beat 6 at L3
+STA-C-020	partial	T06.09,R-ST-02	Berry-Esseen at L1 in T06.09; Edgeworth only in R-ST-02 beat 6 (L1)
+STA-C-021	partial	T06.09,T06.10,S29	Chernoff and Azuma-Hoeffding in trunk; sub-Gaussian classes and Bernstein only in S29 beat 1
+STA-C-023	partial	T06.14,S29	Glivenko-Cantelli at L2 in T06.14; VC and Rademacher only in S29 beat 5
+STA-C-024	ladder	R-ST-02	Donsker classes and empirical processes in beat 4; functional delta in beat 6
+STA-C-025	partial	T06.09,R-IT-03	KL in T06.09 beat 10, TV in measure units, Pinsker in R-IT-03; Hellinger and inequality chain not taught
+STA-C-026	excluded		specialist dependence topic, frequency 0
+STA-C-034	partial	T06.14	likelihood principle only at L1 in beat 7; item is L2
+STA-C-035	ladder	R-ST-03	only the Brown-Low instance (L1); Blackwell comparison of experiments not taught
+STA-C-041	ladder	R-ST-01	beat 8 generalized linear models, IRLS, deviance
+STA-C-042	excluded		specialist, frequency 0; exponential-family convexity only implicit in T06.13
+STA-C-045	ladder	R-ST-01	beat 7 estimating equations and sandwich variance
+STA-C-052	excluded		higher-order information bounds; only Cramer-Rao taught, frequency 2 at L1
+STA-C-053	ladder	R-ST-02	beat 7 U-statistics and Hoeffding decomposition
+STA-C-054	ladder	R-ST-01	beat 4 equivariance and Pitman estimator
+STA-C-056	excluded		profile and conditional likelihood not taught, frequency 0
+STA-C-057	ladder	R-ST-01	beats 7-8 misspecification, KL projection, quasi-likelihood
+STA-C-058	excluded		EM algorithm taught nowhere, frequency 1
+STA-C-059	partial	T06.14,R-ST-03,R-ST-02	empirical distribution and plug-in in T06.14; kernel estimators in R-ST-03 beat 3
+STA-C-060	ladder	R-ST-03	beat 3 kernel density estimators, bias-variance and rates
+STA-C-061	ladder	R-ST-03	beat 3 kernel and projection regression estimators, rates
+STA-C-062	ladder	R-ST-03	beat 4 thresholding and SURE; oracle inequalities
+STA-C-063	partial	T06.14,R-ST-01	trunk gives decision theory at L2; L3 in R-ST-01 beat 1
+STA-C-064	partial	T06.14,R-ST-01	trunk: unique Bayes admissible, Stein phenomenon L1; Blyth and complete class in R-ST-01
+STA-C-065	partial	T06.14,R-ST-01	Bayes rule pointwise minimization proved at L2 (P9); L3 breadth in R-ST-01 beat 1
+STA-C-066	partial	T06.14,R-ST-01	constant-risk Bayes minimax proved (P9); limiting Bayes sequence for minimax not stated anywhere
+STA-C-067	ladder	S29,R-IT-03,R-ST-03	Le Cam, Fano, Assouad in S29 beat 6 and R-IT-03 beat 3; packing used in R-ST-03
+STA-C-068	ladder	R-ST-01	beat 2 James-Stein risk formula and inadmissibility; trunk only a sentence
+STA-C-069	ladder	R-ST-01,R-ST-03	Stein lemma and SURE in R-ST-01 beat 2, used in R-ST-03 beat 4
+STA-C-070	ladder	R-ST-01	only the empirical Bayes reading of James-Stein; Robbins formula not taught
+STA-C-071	ladder	R-ST-01	complete classes at L2 in beat 1
+STA-C-074	ladder	R-ST-01	Jeffreys priors L2 in beat 1; reference priors not taught
+STA-C-075	ladder	R-ST-01	Bayes factors L2 in beat 1; Lindley paradox not mentioned
+STA-C-076	ladder	R-ST-02,T06.14	proof idea in R-ST-02 beat 8; trunk only L1 statement
+STA-C-077	ladder	R-ST-03	posterior contraction theorem beat 7 subsumes consistency; Doob and Schwartz not named
+STA-C-078	ladder	R-ST-03	Dirichlet process mixtures L1 in beat 7
+STA-C-083	ladder	R-ST-02,R-ST-01	convolution theorem and LAN in R-ST-02 beat 2; Hodges in T06.13 and R-ST-01
+STA-C-084	ladder	R-ST-01	Pitman ARE in beat 5
+STA-C-085	ladder	R-ST-01	one-step estimators in beat 6
+STA-C-086	ladder	R-ST-01,R-ST-02	argmax consistency and normality in R-ST-01 beat 7, general in R-ST-02 beat 5
+STA-C-087	partial	T06.14,R-ST-01	LRT Wilks at L3, Wald and score at L2; local alternatives noncentral limit only in R-ST-01 beat 6
+STA-C-089	ladder	R-ST-02	contiguity, Le Cam lemmas, LAN in beats 1-2
+STA-C-090	partial	T06.13,R-ST-01	exact order statistics in T06.13; sample-median asymptotics in R-ST-01 P7; Bahadur not stated
+STA-C-094	ladder	R-ST-02	Edgeworth corrections L1 in beat 6
+STA-C-095	ladder	R-ST-04	proportional asymptotics and spiked models, beats 2-3
+STA-C-099	ladder	R-ST-01	UMPU via conditioning in beat 3; trunk only one L1 sentence
+STA-C-103	ladder	R-ST-01	similar tests and Neyman structure, beat 3
+STA-C-104	ladder	R-ST-01	invariance and maximal invariants, beat 4
+STA-C-105	partial	T06.14,R-ST-01	score test in T06.14 beat 3; locally most powerful tests only in R-ST-01 beat 3
+STA-C-108	excluded		union-intersection tests appear nowhere; specialist, frequency 2
+STA-C-109	ladder	R-ST-01,R-ST-05	SPRT in R-ST-01 beat 5; recovered from e-values in R-ST-05 beat 3
+STA-C-110	partial	T06.14,R-ST-01	Neyman-Pearson and Bayes rules taught but Bayes and minimax tests not stated as such
+STA-C-113	ladder	R-ST-04,R-ST-05	higher criticism in R-ST-04 beat 4; selective inference R-ST-05 beat 4
+STA-C-114	partial	T06.14,R-ST-01	chi-square GOF in T06.14; Kolmogorov-Smirnov in R-ST-01 beat 5; Anderson-Darling absent
+STA-C-115	ladder	R-ST-01	Wilcoxon, Mann-Whitney, signed-rank in beat 5; Kruskal-Wallis not named
+STA-C-116	ladder	R-ST-01	local alternatives and noncentral limit beat 6, Pitman efficiency beat 5
+STA-C-117	excluded		boundary and nonstandard null limits not taught, frequency 0
+STA-C-124	partial	T06.14,S29	Glivenko-Cantelli in T06.14, DKW at L1 in S29 beat 5; bands not stated
+STA-C-125	partial	T06.14,R-ST-02	bootstrap plug-in in T06.14; interval corrections only L1 in R-ST-02 beat 6; BCa absent
+STA-C-126	partial	T06.14	Scheffe and Tukey intervals are taught at L1 (what they are for); the item asks L2
+STA-C-127	excluded		prediction and tolerance intervals not taught, frequency 1 at L1
+STA-C-132	ladder	R-ST-01	estimability at L2 in beat 8
+STA-C-133	ladder	R-ST-01	generalized least squares at L2 in beat 8
+STA-C-135	partial	T06.14	one-way ANOVA and Bonferroni taught; Tukey, Scheffe, contrasts missing (see STA-C-126)
+STA-C-136	partial	T06.14	leverage and residual diagnostics are taught at L1; the item asks L2
+STA-C-137	ladder	R-ST-02	AIC and BIC at L2 in beat 8; Cp and cross-validation absent
+STA-C-139	excluded		mixed models, REML, BLUP not taught; frequency 2 at L1
+STA-C-140	ladder	R-ST-01	Aitken and generalized least squares in beat 8
+STA-C-141	partial	T06.14	hat matrix and t-tests taught; prediction intervals and leave-one-out not stated
+STA-C-143	partial	T06.13	variance-stabilizing transforms taught; Box-Cox family not named
+STA-C-144	ladder	R-ST-01	logistic regression and GLM asymptotics in beat 8
+STA-C-145	ladder	R-ST-04,S29	lasso bounds R-ST-04 beat 1; rate stated in S29 beat 7
+STA-C-146	ladder	R-ST-04,S29	restricted eigenvalue, irrepresentable condition, RIP
+STA-C-147	ladder	S29	sparse recovery and RIP beat 7
+STA-C-148	ladder	S29	nets and Dudley chaining beats 3-4
+STA-C-149	ladder	S29	operator norm of sub-Gaussian matrices beat 3
+STA-C-150	ladder	R-ST-04,R-PR-01	Marchenko-Pastur edge in R-ST-04 beat 2; semicircle law proved in R-PR-01
+STA-C-151	ladder	R-ST-04,S29	spiked model, BBP transition, covariance estimation
+STA-C-152	partial	T06.14,R-ST-01,R-ST-04	ridge in T06.14; Stein phenomenon in R-ST-01; thresholding in R-ST-03
+STA-C-153	excluded		RKHS and representer theorem taught nowhere; frequency 1 at L1
+STA-C-154	excluded		graphical lasso and precision matrices taught nowhere; frequency 1 at L1
+STA-C-155	ladder	R-ST-04	debiased lasso L2 in beat 1
+STA-C-156	ladder	R-ST-04	irrepresentable condition in beat 1; sure screening not named
+STA-C-157	partial	T06.14,S29	Glivenko-Cantelli in T06.14; DKW rate at L1 in S29 beat 5
+STA-C-158	ladder	R-ST-03	minimax rates over Holder and Sobolev classes, beat 3
+STA-C-159	ladder	R-ST-02,R-ST-01	influence function and functional delta method
+STA-C-160	excluded		classical jackknife absent; only jackknife+ in R-ST-05; frequency 2 at L1
+STA-C-161	partial	T06.13,R-ST-01,T06.14	order statistics and exchangeable permutation tests in trunk; rank-statistic theory in R-ST-01 beat 5
+STA-C-162	ladder	R-ST-02	tangent sets and efficient influence function, beat 3
+STA-C-163	ladder	R-ST-01,R-ST-04	influence function, breakdown, Huber in R-ST-01 beat 7; robust estimation R-ST-04
+STA-C-164	excluded		quantile regression taught nowhere, frequency 0
+STA-C-165	partial	T06.10,R-ST-01,R-ST-05	optional stopping and Wald identities in T06.10; SPRT in R-ST-01
+STA-C-168	ladder	R-ST-01	UMPU in exponential families via conditioning, beat 3
+STA-C-169	ladder	R-ST-05	ignorability and inverse weighting only in causal setting; survey sampling absent
+STA-C-170	ladder	R-ST-05	potential outcomes and identification, beat 5
+STA-C-171	excluded		time series not taught, frequency 0 at L1
+STA-C-172	ladder	R-ST-01	Fisher exact test in beat 3 and P3
+STA-T-008	partial	T06.14,R-ST-01	single constant-risk prior (P9); limit-of-priors minimax argument not taught
+STA-T-009	ladder	R-ST-01	Blyth method and unique Bayes in beat 1 and P2; Stein and information methods absent
+STA-T-011	partial	T06.14,R-ST-01	MLR and Karlin-Rubin in T06.14; UMPU construction in R-ST-01 beat 3
+STA-T-021	ladder	S29	Hoeffding, Bernstein, union bounds to high-probability rates, beats 1,5
+STA-T-022	ladder	S29,R-IT-03	Le Cam two-point method in S29 beat 6; R-IT-03 P6
+STA-T-023	ladder	S29	Fano and Assouad in S29 beat 6
+STA-T-024	ladder	R-ST-01	Stein identity risk calculation in P1
+STA-T-028	ladder	R-ST-01	conditioning on sufficient statistic for exact tests, beat 3, P3
+STA-T-029	partial	T06.14	restricted least squares only as nested projection; Lagrange-multiplier constrained MLE absent
+STA-T-031	ladder	R-ST-01	invariance reduction by maximal invariants, beat 4, P4
+STA-T-032	excluded		Schur complement, Woodbury, matrix differentiation not taught as a toolkit; frequency 2
+STA-P-009	partial	T06.14,R-ST-01	UMP in T06.14 P3; UMPU half in R-ST-01 P3
+STA-P-022	partial	T06.14,R-ST-01	Wald, score, LRT in T06.14 beat 3; asymptotic power in R-ST-01 beat 6
+STA-P-024	ladder	R-ST-01	James-Stein risk calculation, P1
+STA-P-025	ladder	R-ST-04,S29	lasso oracle bound beat 1; thresholding R-ST-03
+STA-P-026	ladder	S29,R-IT-03	Le Cam and Fano reduction to testing; R-IT-03 P6
+STA-P-029	partial	T06.14,R-ST-02	hat matrix and AIC/BIC; leverage, influence absent (see STA-C-136)
+TCS-C-006	excluded		niche L1 data structure; freq 1; amortized analysis taught without it
+TCS-C-007	excluded		niche L1 data structure; freq 1; no later use
+TCS-C-008	excluded		niche L1 data structure; freq 1; no later use
+TCS-C-010	partial	T11.06	word RAM model taught (beat 1); van Emde Boas and integer structures absent
+TCS-C-015	partial	T09.13,T11.06	min-cost flow as a TU linear program only; cycle-canceling and shortest-path algorithms absent
+TCS-C-018	excluded		freq 0, L1; edit distance DP and hashing taught, string indexing not
+TCS-C-019	excluded		specialist algorithms topic; freq 1; no unit or rung teaches competitive analysis
+TCS-C-020	excluded		freq 1, L1; convex hull and sweep line absent; polytopes taught instead
+TCS-C-021	excluded		specialist systems-flavoured topic; freq 1, L1
+TCS-C-022	ladder	R-CS-01	AMS sketch, count-min, JL sketch in R-CS-01 beat 2
+TCS-C-025	ladder	S33	SETH and fine-grained complexity at L1 in S33 beat 8
+TCS-C-028	trunk	T09.13	T09.13 beat 4: pivoting, degeneracy, cycling; exponential worst case only L1 (R-OC-02 beat 3)
+TCS-C-029	partial	T09.13,T11.06,R-OC-02	interior point L2 in T09.13 beat 9; ellipsoid L1 only; separation-optimization at L2 in R-OC-02 beat 3
+TCS-C-031	partial	T09.13,T11.06,R-OC-02,R-CS-01	SDP and Goemans-Williamson only L1 in trunk; L2-L3 in R-OC-02 beat 5, R-CS-01 beat 5
+TCS-C-032	partial	T09.13,S30	gradient descent rates at L2 in T09.13 beat 8; mirror descent only in S30 beat 6
+TCS-C-033	ladder	R-CS-01,S30	multiplicative weights at L3 in R-CS-01 beat 1; S30 beat 6
+TCS-C-034	partial	T11.05	matroids and greedy optimality L2; matroid intersection algorithms absent
+TCS-C-035	trunk	T11.05	T11.05 beat 2: Cheeger inequality, Laplacian spectrum, expansion
+TCS-C-036	trunk	T09.11	conjugate gradients in T09.11; Laplacian solvers overview in R-CS-01 beat 4
+TCS-C-039	trunk	T11.02	T11.02 beat 8: Euler formula, Kuratowski statement, five-colour theorem
+TCS-C-040	trunk	T11.02,T11.03	Brooks, Vizing (revised T11.02) and Ramsey bounds (T11.03 beat 3)
+TCS-C-041	trunk	T11.05	T11.05 beat 2: expanders, mixing lemma, existence at L2
+TCS-C-042	trunk	T12.02	gap found by the coverage audit and closed in T12.02
+TCS-C-043	partial	T12.02	context-free languages and pushdown automata are taught at L1; the item asks L2
+TCS-C-044	trunk	T11.07,T12.02	T11.07 beat 1 and P2 prove multitape simulation; nondeterminism via verifiers; RAM equivalence stated
+TCS-C-045	trunk	T12.02,T11.07	T12.02 beat 1 (L2) and T11.07 beat 1 on polynomial robustness
+TCS-C-055	partial	T11.07	coNP taught; polynomial hierarchy and quantifier characterisation only L1 (beat 6)
+TCS-C-060	partial	T11.07	TQBF PSPACE-complete at L2 with P7; item is L3
+TCS-C-061	partial	T11.07	NL, PATH and Immerman-Szelepcsenyi only L1 (beat 6)
+TCS-C-063	partial	T11.07,S33	relativization named at L1 (T11.07 beat 8, S33 beat 7); Baker-Gill-Solovay not proved
+TCS-C-069	ladder	S33	extractors and leftover hash lemma proved in S33 beat 5
+TCS-C-070	partial	T11.07,R-CS-03	IP=PSPACE named at L1; sum-check unproved anywhere; R-CS-03 beat 4 has interactive proofs for GI
+TCS-C-071	partial	T11.07,T11.08,R-CS-03	zero knowledge at L1 in trunk; L2 in R-CS-03 beat 4 (GI, three-colouring, simulators)
+TCS-C-072	partial	T11.07,S33	PCP named at L1 in T11.07; S33 beat 2 gives L2 (Hadamard PCP, Dinur outline)
+TCS-C-075	ladder	S33	communication complexity in S33 beat 6 (fooling sets, rank, equality)
+TCS-C-085	trunk	T06.11	T06.11 beats 1-7: stationary laws, coupling, convergence, spectral gap
+TCS-C-086	trunk	T06.11	T06.11 beat 8: Metropolis-Hastings, Gibbs; counting-sampling link in R-CO-04 beat 5
+TCS-C-090	ladder	R-CS-01,S29	Johnson-Lindenstrauss in S29 beat on random projections and R-CS-01 beat 2
+TCS-C-095	excluded		Steiner tree and facility location add no technique beyond the rounding and primal-dual arguments taught on set cover, vertex cover and the travelling salesman in T11.06
+TCS-C-096	excluded		list scheduling and bin packing absent; freq 1; four other ratio proofs taught
+TCS-C-098	excluded		primal-dual method absent from approximation context; freq 2; LP rounding taught instead
+TCS-C-099	partial	T11.06,R-CS-01,R-OC-02	Goemans-Williamson only L1 in T11.06; L3 in R-CS-01 beat 5 and R-OC-02 beat 5
+TCS-C-101	partial	T11.07,S33	gap reductions at L1 (TSP gap, T11.07 beat 4); S33 beat 3 gives FGLSS and label cover
+TCS-C-106	partial	T11.08,R-CS-03	Goldreich-Levin only L1 in T11.08 beat 8; proved at L3 in R-CS-03 beat 2
+TCS-C-108	partial	T11.08,R-CS-03	pseudorandom functions only L1 in T11.08; GGM at L3 in R-CS-03 beat 2
+TCS-C-110	ladder	R-CS-03	MACs in R-CS-03 beat 3; collision-resistant hashing and Merkle-Damgard taught nowhere
+TCS-C-114	partial	T11.08	signatures only L1 (beat 9); no unit gives security definitions or Lamport
+TCS-C-115	excluded		freq 1; random oracle model mentioned nowhere in plan
+TCS-C-116	partial	T11.08,R-CS-03	ZK identification at L1; commitments and Fiat-Shamir in R-CS-03 beat 4; Sigma protocols unnamed
+TCS-C-117	ladder	R-CS-03	secret sharing, oblivious transfer, garbled circuits in R-CS-03 beat 6
+TCS-C-119	excluded		freq 2, L1; differential privacy appears in no unit or rung
+TCS-C-128	ladder	R-IT-01	Slepian-Wolf, multiple-access channel, broadcast in R-IT-01 beat 4
+TCS-C-142	partial	T11.07,R-CS-04	QFT on Z/2^n at L2 in T11.07 beat 10; abelian hidden subgroup at L3 in R-CS-04 beat 2
+TCS-C-143	partial	T11.07,R-CS-04	Shor at L2 (order-finding reduction proved, P10); L3 treatment in R-CS-04 beat 2
+TCS-C-146	ladder	R-CS-04,R-IT-04	stabilizer, CSS, Knill-Laflamme in R-IT-04 beat 6 (L3) and R-CS-04 beat 6
+TCS-C-147	excluded		specialist quantum cryptography; freq 1, L1; QKD appears nowhere
+TCS-C-148	ladder	R-CS-04	threshold theorem stated in R-CS-04 beat 6
+TCS-T-020	trunk	T11.04	T11.04 beats 1-2: first moment and alterations
+TCS-T-022	trunk	T06.11	T06.11 beat 5: coupling inequality and convergence by coupling
+TCS-T-024	partial	T11.06	LP rounding for vertex cover and derandomised MAX-3SAT; Raghavan-Thompson rounding with concentration absent
+TCS-T-025	partial	T11.07,S33	only the TSP gap reduction proved (T11.07 P5); general gap-preserving reductions in S33 beat 3
+TCS-P-013	trunk	T11.04	T11.04 beats 1-2 and problems
+TCS-P-024	trunk	T12.02	gap found by the coverage audit and closed in T12.02
+TCS-P-025	partial	T11.07	amplification and class inclusions drilled (P7, P8); pumping lemma and language-class closure absent
+TOP-C-012	trunk	T04.03,T07.07	Heine-Borel and extreme value theorem proved in T04.03; general compactness T07.07
+TOP-C-013	trunk	T04.03	Sequential, cover, and complete-plus-totally-bounded compactness proved equivalent in metric spaces
+TOP-C-023	partial	T07.07	Urysohn metrization only at L1; no Hilbert-cube embedding proof; item needs L2 (freq 5)
+TOP-C-024	excluded		L1 freq 2; T07.07 uses covers and sequences, nets never taught
+TOP-C-026	partial	T04.08,T07.07	Pointwise vs uniform and Arzela-Ascoli in metric setting; no compact-open topology or exponential law
+TOP-C-029	excluded		L1 freq 1; Tychonoff proved by Zorn, ultrafilters only in logic (T12.04)
+TOP-C-030	trunk	T12.03,T05.04,T07.07	Zorn and choice used and stated at L1+ in set theory and Tychonoff proof
+TOP-C-044	ladder	S11	Cofibrations and homotopy extension in S11 beat 1; trunk has only deformation retractions
+TOP-C-062	ladder	S11	Cellular approximation (L3) in S11 beat 2; trunk never states it
+TOP-C-078	trunk	T05.13	Categories, functors, natural transformations, Yoneda taught in T05.13
+TOP-C-096	excluded		L1 freq 2; transfer maps never taught, specialist
+TOP-C-107	ladder	S11	Steenrod squares and Bockstein in S11 beat 7
+TOP-C-108	ladder	S01	Local systems and twisted coefficients in S01 beat 6; T07.12 uses Z/2 for nonorientable
+TOP-C-111	partial	T07.12,T08.04,S06	Rings of RP^n, CP^n, SU(2) only; SU(n), Grassmannian and flag Betti numbers in S06
+TOP-C-112	partial	T08.03,S01	T08.03 uses compactly supported forms but explicitly does not develop H_c; S01 names compact supports
+TOP-C-119	ladder	S06	Thom class, Thom isomorphism, Gysin sequence in S06 beat 3
+TOP-C-120	partial	T07.12,S06	Lefschetz duality (L2) and intersection form taught; transverse intersection as cup product, Poincare dual of submanifold absent
+TOP-C-124	partial	T07.08,T08.01,S11	pi_k(S^n)=0 k<n, Hopf map, pi_n(S^n)=Z stated at L1 only; S11 proves them via fibration sequence
+TOP-C-125	partial	T07.09,T07.08,S11	Hurewicz only in degree one (T07.09); general and relative Hurewicz only in S11 (L3). Should be trunk at L2
+TOP-C-126	ladder	S11	Whitehead theorem (L3) only in S11 beat 2; freq 5 L2 so arguably belongs in T07.08
+TOP-C-127	partial	T07.12,S11	K(G,n) representability stated L1 in T07.12; existence, uniqueness, Postnikov towers in S11
+TOP-C-129	ladder	S11	Freudenthal suspension and loop-suspension adjunction in S11; trunk has suspension only on homology
+TOP-C-130	ladder	S11	Obstruction theory in S11 beat 5
+TOP-C-131	ladder	S11	CW approximation in S11 beat 2
+TOP-C-132	ladder	S11	Brown representability (L1) in S11 beat 4
+TOP-C-134	partial	T08.02,T08.08,S06	Smooth bundles, sections, sums, pullbacks taught; classification by Grassmannians only in S06
+TOP-C-136	partial	T08.08,S06	Transition functions and Hopf-bundle clutching degree in T08.08; general clutching classification in S06
+TOP-C-137	partial	T07.07,T08.01,T08.02,R-AT-03	Topological and smooth manifolds, Euler characteristic taught; smooth versus topological structures (exotic) only in R-AT-03
+TOP-C-141	partial	T07.07,T07.12,S18,R-GT-03	Surfaces classified in T07.07; 3-manifolds in S18, 4-manifold phenomena in R-GT-03; trunk gives only intersection forms
+TOP-C-142	partial	T07.08,S18	Knot groups by mapping cylinders (trefoil) in T07.08; Alexander polynomial via Seifert matrix in S18; no Wirtinger presentation
+TOP-T-030	ladder	S11	Hurewicz plus Whitehead to identify homotopy type: S11 beat 2-3 and P3; trunk lacks Whitehead
+TOP-T-032	ladder	S11	Cellular approximation vanishing of pi_k below dimension: S11 P2
+TOP-P-024	partial	T07.08,T07.09,S11	Trunk gives pi_n(S^1)=0, low spheres, degree-one Hurewicz; Moore spaces and wedges via full Hurewicz in S11 P1

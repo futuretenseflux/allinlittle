@@ -1,0 +1,128 @@
+unit	title	hours	unique_items	shared_items	direct_dependents	all_dependents	ladder_dependents	verdict
+T01.01	Counting and the laws of arithmetic	8	3	0	1	126	120	keep
+T01.02	Unknowns: algebra as arithmetic with a blank	10	5	0	2	125	120	keep
+T01.03	New numbers: negatives and fractions	10	3	2	3	124	120	keep
+T01.04	Divisibility and the primes	10	7	2	3	123	120	keep
+T01.05	Induction and recursion	10	14	2	2	122	120	keep
+T01.06	The art of counting	12	25	0	4	114	120	keep
+T01.07	Clock arithmetic	12	7	1	3	106	120	keep
+T01.08	Powers, roots and the irrational	12	16	2	4	117	120	keep
+T01.09	Polynomials, the other integers	10	9	1	2	104	120	keep
+T01.10	Sets, maps and infinity	10	22	2	4	108	120	keep
+T01.11	Chance by counting	12	25	1	1	38	76	keep
+T02.01	Measuring: length, area, angle	12	8	1	1	114	120	keep
+T02.02	Coordinates and graphs	10	17	2	2	113	120	keep
+T02.03	Vectors	10	15	6	2	108	120	keep
+T02.04	The circle and its functions	10	21	0	1	110	120	keep
+T02.05	Complex numbers: the plane as a number system	12	12	2	4	109	120	keep
+T02.06	Symmetry	14	4	0	3	100	120	keep
+T02.07	Linear maps of the plane	12	3	6	2	106	120	keep
+T02.08	Other geometries: sphere, projective plane, hyperbolic plane	10	2	0	2	12	35	keep
+T03.01	Linear systems and elimination	8	8	4	1	104	120	keep
+T03.02	Vector spaces and linear maps	12	7	1	4	103	120	keep
+T03.03	New spaces from old: quotients, duals, sums	10	3	1	2	97	120	keep
+T03.04	Determinants and volume	8	4	5	3	89	120	keep
+T03.05	Eigenvalues: the modes of a map	12	11	5	5	87	120	keep
+T03.06	Inner products and orthogonality	10	5	4	2	80	115	keep
+T03.07	The spectral theorem and the singular value decomposition	14	8	13	7	79	115	keep
+T04.01	The real numbers	10	4	2	1	82	114	keep
+T04.02	Limits and distance	12	9	3	2	81	114	keep
+T04.03	Continuity and compactness	14	20	2	3	78	112	keep
+T04.04	The derivative as best linear approximation	12	21	1	3	77	112	keep
+T04.05	Extremes, convexity and Taylor	12	15	10	2	74	112	keep
+T04.06	The integral	14	18	4	3	75	112	keep
+T04.07	Power series and the exponential	14	21	2	3	73	112	keep
+T04.08	Functions as points	14	17	6	4	71	112	keep
+T04.09	Inverse and implicit functions	10	7	1	2	52	98	keep
+T04.10	Integration in several variables	10	9	0	3	61	110	keep
+T04.11	Vector calculus and the one theorem	12	11	0	2	51	98	keep
+T04.12	Differential equations: a first encounter	14	29	27	4	18	53	keep
+T05.01	Groups	12	6	0	2	73	114	keep
+T05.02	Groups in action	12	24	0	5	66	113	keep
+T05.03	Building and breaking groups	10	19	0	5	50	102	keep
+T05.04	Rings and ideals	14	19	1	2	69	113	keep
+T05.05	Factorization	10	17	3	4	67	113	keep
+T05.06	Fields and their extensions	14	14	6	3	47	96	keep
+T05.07	Modules and the structure theorem	12	27	2	5	51	99	keep
+T05.08	Galois theory	12	14	3	3	46	96	keep
+T05.09	Solving equations, or not	10	17	0	2	0	2	keep
+T05.10	Symmetry made linear: representations	14	20	0	8	31	78	keep
+T05.11	Representations II and semisimple algebras	12	19	1	6	2	10	keep
+T05.12	Tensor products and multilinear algebra	10	12	3	3	27	62	keep
+T05.13	Categories and exactness	12	19	2	7	17	39	keep
+T06.01	Measure: from coin flips to Lebesgue	14	23	1	1	37	76	keep
+T06.02	The integral, completed	14	54	1	2	36	76	keep
+T06.03	Products, independence and the law of large numbers	14	38	0	2	17	46	keep
+T06.04	$L^p$ spaces and the great inequalities	12	31	1	1	34	76	keep
+T06.05	Hilbert space	14	27	0	4	33	76	keep
+T06.06	Fourier series	14	14	3	1	16	41	keep
+T06.07	The Fourier transform and distributions	14	29	3	8	15	41	keep
+T06.08	Differentiation and the fine structure of functions	14	33	1	4	1	12	keep
+T06.09	Limit laws: the central limit theorem	16	42	2	6	11	26	keep
+T06.10	Conditional expectation and martingales	14	45	0	5	15	44	keep
+T06.11	Markov chains and random walks	16	27	1	9	10	36	keep
+T06.12	Brownian motion and stochastic calculus	16	25	0	6	7	18	keep
+T06.13	Statistics I: likelihood and estimation	14	68	2	1	1	2	keep
+T06.14	Statistics II: testing, Bayes and linear models	16	57	0	2	0	2	keep
+T07.01	Holomorphic functions	10	16	0	1	48	98	keep
+T07.02	Cauchy's theorem	14	37	0	2	47	98	keep
+T07.03	Loops, lifts and coverings	14	8	15	2	42	95	keep
+T07.04	Singularities and residues	12	46	0	4	13	37	keep
+T07.05	Conformal maps and the geometry of the disc	14	40	0	5	10	32	keep
+T07.06	Entire functions, continuation and elliptic functions	16	41	0	2	5	12	keep
+T07.07	Topological spaces	16	41	0	9	37	89	keep
+T07.08	The fundamental group, computed	14	26	14	4	11	33	keep
+T07.09	Homology: cycles and boundaries	12	8	5	1	10	31	keep
+T07.10	Homology: the machinery	14	27	6	2	9	31	keep
+T07.11	Homological algebra	12	24	3	12	4	19	keep
+T07.12	Cohomology and duality	14	33	3	7	2	9	keep
+T08.01	Manifolds	16	39	1	2	11	35	keep
+T08.02	Vector fields, flows and Morse functions	12	26	3	3	10	34	keep
+T08.03	Differential forms and Stokes	14	33	0	3	5	19	keep
+T08.04	Lie groups and Lie algebras	16	33	1	8	5	25	keep
+T08.05	Root systems and the ADE pattern	12	11	0	3	0	3	keep
+T08.06	Riemannian metrics and geodesics	14	21	0	2	4	18	keep
+T08.07	Curvature	18	36	0	10	2	14	keep
+T08.08	Bundles, connections and Hodge theory	12	21	2	6	1	5	keep
+T08.09	Mechanics, symplectic geometry and relativity	14	30	0	5	0	5	keep
+T09.01	Banach spaces and the big theorems	16	33	0	4	17	49	keep
+T09.02	Weak convergence, compactness and convex duality	12	17	0	4	14	36	keep
+T09.03	Compact operators and Fredholm theory	18	47	2	8	6	25	keep
+T09.04	The spectral theorem and quantum mechanics	12	6	2	9	0	9	keep
+T09.05	Laplace and heat	14	58	4	2	6	13	keep
+T09.06	Waves, characteristics and shocks	14	41	3	5	4	9	keep
+T09.07	Sobolev spaces and weak solutions	14	46	2	7	4	12	keep
+T09.08	Regularity and maximum principles	12	18	2	6	2	5	keep
+T09.15	Evolution equations and nonlinear problems	12	39	2	1	1	0	keep
+T09.09	Dynamics I: flows, stability, bifurcation	14	69	22	5	1	12	keep
+T09.10	Dynamics II: chaos and ergodic theory	14	75	0	9	0	9	keep
+T09.11	Numerical linear algebra	12	58	21	5	2	6	keep
+T09.16	Approximation, interpolation and quadrature	12	32	11	1	1	3	keep
+T09.12	Numerical solution of differential equations	16	63	23	3	0	3	keep
+T09.13	Optimization and convexity	14	83	0	7	9	22	keep
+T09.14	Asymptotics and perturbation	14	48	1	4	0	4	keep
+T10.01	Quadratic reciprocity and the arithmetic of squares	14	15	1	1	3	9	keep
+T10.02	$p$-adic numbers and local methods	12	19	3	3	3	11	keep
+T10.03	Rings as spaces	14	30	0	3	10	20	keep
+T10.04	Integrality, dimension and local rings	12	30	0	4	8	17	keep
+T10.05	Dedekind domains: number rings and curves at once	14	30	1	2	6	14	keep
+T10.06	Finiteness theorems and the Galois theory of primes	16	39	0	4	2	9	keep
+T10.07	Primes and analysis	14	33	0	3	1	6	keep
+T10.08	Algebraic varieties	14	46	0	4	5	14	keep
+T10.09	Curves and Riemann surfaces	18	65	0	5	4	11	keep
+T10.10	Elliptic curves	14	31	1	3	1	6	keep
+T10.11	Modular forms and the unity of number theory	14	23	0	4	0	4	keep
+T10.12	Sheaves and schemes	16	30	0	3	1	2	keep
+T11.01	Generating functions and enumeration	14	42	0	4	10	20	keep
+T11.02	Graphs	16	61	0	3	8	17	keep
+T11.03	Extremal combinatorics and Ramsey theory	12	39	0	2	2	8	keep
+T11.04	The probabilistic method and additive combinatorics	12	40	0	6	1	8	keep
+T11.05	Algebraic combinatorics and discrete geometry	16	51	0	7	1	6	keep
+T11.06	Algorithms	12	61	0	3	4	8	keep
+T11.07	Complexity and quantum computation	12	43	0	5	3	7	keep
+T11.08	Information, codes and cryptography	14	38	0	3	0	3	keep
+T12.01	Formal logic and completeness	14	33	0	2	4	4	keep
+T12.02	Computability and incompleteness	16	40	0	3	2	3	keep
+T12.03	Set theory	14	39	0	2	0	2	keep
+T12.04	Model theory and the logic of proof	16	36	0	3	1	2	keep
+T12.05	The architecture of mathematics	8	0	0	0	0	0	CANDIDATE

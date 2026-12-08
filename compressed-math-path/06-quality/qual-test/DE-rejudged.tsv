@@ -1,0 +1,8 @@
+problem_no	source	paraphrase	old_verdict	new_verdict	units	missing
+5	Univ. New Mexico 2024	Solve a fully nonlinear first-order PDE with data on a line	partial	partial	T09.06 b1	Charpit system for fully nonlinear first-order PDE still only L2
+A3	Univ. Utah 2019	Prove all solutions of damped oscillator with variable positive damping decay to zero	partial	partial	T09.09 b4; T09.15 b1 (Gronwall)	Lyapunov method and LaSalle autonomous only; perturbed-energy construction for time-dependent damping not taught
+A1	Univ. Utah 2018	Show continuous right side gives local solution; discuss uniqueness	partial	partial	T04.08 b8; T09.09 b1	Peano existence (Euler polygons plus Arzela-Ascoli) still L2
+5 (second PDE problem)	New Mexico Tech 2018	Solve damped wave equation on interval with Dirichlet end and time-dependent flux at other end, zero data	partial	partial	T09.06 b9; T09.05; T09.03	Wave Duhamel taught; lifting for time-dependent boundary data and damped-wave modes not taught
+1	UCLA 2022	Show origin is a center for nonlinear damped oscillator under parity/sign conditions	partial	partial	T09.09 b4-5; T04.12 b8	Center via reversibility (time-reversal symmetry) not taught; first-integral centers are
+5	UCLA 2022	Find similarity solution of porous-medium equation on expanding interval with unit mass	partial	partial	T09.05 b8; T09.14 b6	Similarity solutions L2 and only for heat; porous-medium/Barenblatt absent
+5	Texas Tech 2022	Contraction bound in sup norm for two weak solutions of Hamilton-Jacobi equation with convex Hamiltonian	not covered	not covered	T09.06 b4, P12 (Hopf-Lax L2)	HJ weak-solution uniqueness, semiconcavity and sup-norm contraction not taught; rung R-OC-03 touches HJ

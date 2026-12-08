@@ -1,0 +1,58 @@
+E2 word counts: standalone (A) vs delta with move card (B)
+  ALG-C-015  SYMMETRIZE    A= 195 B= 197 B/A=1.01
+  STA-C-044  EXTREMIZE     A= 150 B= 186 B/A=1.24
+  AGE-C-158  DOUBLE-COUNT  A= 176 B= 187 B/A=1.06
+  NUM-C-089  APPROXIMATE   A= 206 B= 203 B/A=0.99
+  ANA-C-040  LINEARIZE     A= 175 B= 189 B/A=1.08
+  APM-C-049  BOUND         A=  91 B= 115 B/A=1.26
+  PRB-C-156  FIX           A= 228 B= 225 B/A=0.99
+  ALG-C-152  SPLIT         A= 214 B= 211 B/A=0.99
+  CMB-C-005  ENCODE        A= 115 B= 119 B/A=1.03
+  AGE-C-094  CHARACTERIZE  A= 248 B= 239 B/A=0.96
+  LOG-C-041  INDUCT        A= 242 B= 224 B/A=0.93
+  CPX-C-070  COMPACTIFY    A= 207 B= 241 B/A=1.16
+  TCS-C-067  RANDOMIZE     A= 193 B= 207 B/A=1.07
+  AGE-C-043  TRANSLATE     A= 291 B= 249 B/A=0.86
+  APM-C-040  DUALIZE       A= 198 B= 194 B/A=0.98
+  ANA-C-018  COMPLETE      A= 167 B= 178 B/A=1.07
+  CPX-C-053  DEFORM        A= 183 B= 188 B/A=1.03
+  PDE-C-096  DENSIFY       A= 194 B= 200 B/A=1.03
+  GEO-C-032  OBSTRUCT      A= 232 B= 224 B/A=0.97
+  ALG-C-113  COMPUTE       A= 268 B= 271 B/A=1.01
+  ANA-C-169  R2            A= 327 B= 357 B/A=1.09
+  ALG-C-053  R1            A= 161 B= 228 B/A=1.42
+  ALG-C-184  R6            A= 204 B= 237 B/A=1.16
+totals: A=4665 B=4869 B/A=1.044; median item ratio 1.03; items where B shorter: 8 of 23
+geometric mean ratio 1.054, bootstrap 95% interval [1.010, 1.103] (n=23 items, 10000 resamples)
+
+Spec review (24 specs, four reviewers)
+  RV1.tsv columns: ['unit', 'location', 'class', 'defect', 'fix'] rows: 8
+  RV2.tsv columns: ['unit', 'location', 'class', 'defect', 'fix'] rows: 8
+  RV3.tsv columns: ['unit', 'location', 'class', 'defect', 'fix'] rows: 7
+  RV4.tsv columns: ['unit', 'location', 'class', 'defect', 'fix'] rows: 10
+  defects by kind: {'E1': 5, 'E3': 1, 'E4': 1, 'E5': 18} total 25
+  units seen in logs: 24 | units with at least one defect: 16
+
+Held-out examination problems (verdicts before repairs)
+  ALG     n= 30 covered= 26 partial=  4 not covered=  0
+  REAL    n= 30 covered= 29 partial=  1 not covered=  0
+  CPLX    n= 20 covered= 19 partial=  1 not covered=  0
+  TOPGEO  n= 30 covered= 25 partial=  5 not covered=  0
+  PROB    n= 30 covered= 26 partial=  2 not covered=  2
+  DE      n= 30 covered= 23 partial=  6 not covered=  1
+  NUMER   n= 20 covered= 15 partial=  4 not covered=  1
+  COMB    n= 15 covered= 11 partial=  3 not covered=  1
+  LOGIC   n= 15 covered=  5 partial=  3 not covered=  7
+  NT      n= 15 covered= 14 partial=  1 not covered=  0
+  ALL     n=235 covered=193 (82.1%) partial=30 (12.8%) not covered=12 (5.1%); fetched from published papers: 235
+review recount: {'none': 8, 'E1': 5, 'E5': 18, 'E4': 1, 'E3': 1}; defects 25 in 24 specs (1.04 per spec); specs with none 8; E1-E4 7; E5 18
+
+E2 reconstruction test: 23 items, reconstructor = Haiku, blind grader = Sonnet (grades 0/1/2)
+  from the free-standing text            n=23 grade2=16 grade1=5 grade0=2 mean=1.61 | steps self-marked as from outside: total 45, mean 1.96
+  from the delta text plus move card     n=23 grade2=14 grade1=7 grade0=2 mean=1.52 | steps self-marked as from outside: total 58, mean 2.52
+  from the delta text alone              n=23 grade2=14 grade1=9 grade0=0 mean=1.61 | steps self-marked as from outside: total 58, mean 2.52
+  paired Bcard vs Bnocard: Bcard better on 1, worse on 3, tied on 19; sign test p=0.62
+  paired A vs Bcard: A better on 6, worse on 3, tied on 14; sign test p=0.51
+  paired A vs Bnocard: A better on 5, worse on 4, tied on 14; sign test p=1.00
+
+held-out test: 57 distinct source strings, 84 distinct papers

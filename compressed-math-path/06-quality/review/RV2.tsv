@@ -1,0 +1,9 @@
+unit	location	class	defect	fix
+T01.06	P7	E5	Asks to prove both "two are coprime" and "one divides another" by pigeonhole on odd parts; odd parts give only divisibility, coprimality needs the consecutive pairs {2i-1,2i}	Gave each claim its own boxes: consecutive pairs for coprime, odd parts for divides
+T03.07	beat 4	E5	Defines positive definite and semidefinite together by <Av,v> > 0 and lists equivalences (B invertible, leading minors, Cholesky) that hold only for definite	Separated: definite >0 for v!=0; semidefinite >=0 (eigenvalues >=0); equivalences stated for definite maps
+T03.07	beat 7	E5	1- and infinity-norms stated as maximum column and row sums (false without absolute values)	Said maximum absolute column and row sums
+T05.11	beat 9	E1	Upper bound lemma stated as bounding the distance to uniform by (1/4) sum d^2 |Q^(rho)|^{2k}; it bounds the square of the total variation distance (as stated it would give decay 9^-k in P11, contradicting the stated 3^-k); distance also left undefined	Said it bounds the square of the total variation distance, defined as half the l1 distance
+T05.11	P7	E5	For Z/5 x| Z/4 divisibility and sum d_i^2=20 with four linear characters leave 16=4^2 or 4*2^2; the class count (5) is needed but the problem says to use only divisibility and the sum of squares	Added the number of conjugacy classes to the tools named
+T07.04	-	none	No defect found; all integrals, residues, Rouche counts and gate answers verified	-
+T09.10	-	none	No defect found; hook frequency (exactly 1/2 for both starts), multipliers, periodic counts, Gauss density and gate answers verified	-
+T11.06	P1	E5	Says 1234x5678 uses three two-digit products; (a+b)(c+d) is 46x134, a two-by-three-digit product	Said three half-size products and listed them, noting sums may gain a digit

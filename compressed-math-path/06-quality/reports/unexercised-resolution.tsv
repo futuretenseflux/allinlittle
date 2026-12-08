@@ -1,0 +1,55 @@
+id	unit	action	problem	note
+AGE-P-025	T10.09	tagged	P9	existing problem exercises it
+ANA-T-007	T06.02	extended	P3	added one clause to the statement: Then prove $\int g\,d(\mu\circ X^{-1})=\int g\circ X\,d\mu$ for a measurable map $X$ and Borel $g$ by the standard machine: indicators, simple functio
+ANA-T-025	T06.08	none		Rising-sun lemma is not exercised by any problem (P8 uses Vitali covering); no small extension fits, so left alone
+ANA-P-011	T06.02	tagged	P4	existing problem exercises it
+APM-T-016	T08.09	extended	P2	added one clause to the statement: Check by the Jacobi equation $h''=0$, $h(0)=0$, that there is no conjugate point on $(0,1]$ (the second variation $\int_0^1h'^2$ is positive), so this
+APM-T-030	T09.05	tagged	P4	existing problem exercises it
+APM-T-032	T09.06	tagged	P4	existing problem exercises it
+APM-T-034	T04.11	tagged	P9	existing problem exercises it
+APM-P-022	T09.05	tagged	P4	existing problem exercises it
+APM-P-024	T09.06	tagged	P5	existing problem exercises it
+APM-P-027	T09.09	tagged	P4	existing problem exercises it
+CMB-T-015	T11.02	extended	P11	added one clause to the statement: For its key lemma, obtain a vertex of degree at most 5 in a connected simple planar graph by discharging: give each vertex charge $d(v)-6$ and each fa
+CMB-T-028	T11.03	extended	P9	added one clause to the statement: Also show that the shift $S_{ij}$ (replace $j$ by $i$ in a set when no clash results) preserves the size and the intersecting property of a family, so
+CPX-T-008	T07.04	extended	P5	added one clause to the statement: Also show $\int_{-\infty}^\infty\frac{dx}{\cosh x}=\pi$ by integrating over the rectangle with vertices $\pm R$, $\pm R+i\pi$, using $\cosh(z+i\pi)=-\
+CPX-T-009	T07.04	extended	P7	added one clause to the statement: Also show the Fresnel integral $\int_0^\infty e^{ix^2}dx=\frac{\sqrt\pi}2e^{i\pi/4}$ over a sector of angle $\pi/4$.
+CPX-T-014	T07.04	extended	P10	added one clause to the statement: Also show that $z^3+z+1$ has two zeros in $\operatorname{Re}z>0$ by following the change of argument around a large half-disc (the imaginary axis cont
+CPX-T-030	T07.04	extended	P6	added one clause to the statement: Also show $\int_{-\infty}^\infty e^{-x^2}\cos bx\,dx=\sqrt\pi\,e^{-b^2/4}$ by shifting the line of integration of $e^{-z^2}$ to $\operatorname{Im}z=b/
+DYN-T-001	T04.12	tagged	P12	existing problem exercises it
+DYN-T-003	T04.12	extended	P8	added one clause to the statement: Then re-solve the first equation as the system $z'=Az+b(t)$ for $z=(x,x')$ by variation of parameters, $z(t)=\int_0^te^{(t-s)A}b(s)\,ds$, and read off
+DYN-T-023	T09.03	tagged	P9	existing problem exercises it
+DYN-T-024	T09.03	tagged	P12	existing problem exercises it
+DYN-T-034	T09.10	extended	P12	added one clause to the statement: Show by Krylov-Bogolyubov averaging that every continuous map $f$ of the circle has an invariant probability measure: weak-star limit points of $\frac
+DYN-P-014	T09.03	tagged	P10	existing problem exercises it
+DYN-P-016	T09.03	tagged	P11	existing problem exercises it
+GEO-T-013	T08.03	tagged	P3	existing problem exercises it
+LOG-T-005	T12.01	extended	P9	added one clause to the statement: Use the Tarski-Vaught test to show $(\mathbb Q,<)\preceq(\mathbb R,<)$: given rational parameters, an order-automorphism of $\mathbb R$ fixing them mo
+LOG-P-002	T12.01	tagged	P6	existing problem exercises it
+NTH-P-026	T10.10	extended	P5	added one clause to the statement: Also compute $j(E)=1728$ and check that $(x,y)\mapsto(-x,iy)$ is an automorphism of $E$ over $\mathbb F_p$ when $p\equiv1\pmod4$ ($i^2=-1$).
+PDE-T-011	T09.07	extended	P4	added one clause to the statement: Extend the first inequality to compactly supported $u\in W^{1,1}(\mathbb{R}^2)$ by mollification, using Fatou for the left side.
+PDE-T-033	T06.08	tagged	P2	existing problem exercises it
+PDE-T-036	T09.12	tagged	P9	existing problem exercises it
+PRB-T-006	T06.02	extended	P3	added one clause to the statement: Then prove $\int g\,d(\mu\circ X^{-1})=\int g\circ X\,d\mu$ for a measurable map $X$ and Borel $g$ by the standard machine: indicators, simple functio (shared with ANA-T-007 clause)
+PRB-T-008	T06.09	extended	P6	added one clause to the statement: Also prove the IID case by Lindeberg's replacement method: for $g\in C_b^3$ swap the summands one at a time for independent normals of equal variance,
+PRB-T-026	T06.12	extended	P2	added one clause to the statement: Check Kolmogorov's moment condition $\mathbb E|B_t-B_s|^4=3|t-s|^2$, which gives a continuous version that is Hölder of every order below $1/4$.
+PRB-T-031	T09.10	tagged	P11	existing problem exercises it
+PRB-T-034	T06.09	extended	P2	added one clause to the statement: Give a second proof of the forward implication by Skorokhod's representation: with $U$ uniform, $F_n^{-1}(U)\to F^{-1}(U)$ almost surely, and bounded 
+PRB-T-036	T06.09	tagged	P11	existing problem exercises it
+PRB-P-027	T09.10	tagged	P9	existing problem exercises it
+SCH-T-024	T02.04	extended	P1	added one clause to the statement: Convert $\pi/6$, $\pi/4$, $3\pi/4$ to degrees and $60^\circ$, $135^\circ$ to radians.
+SCH-T-069	T06.14	tagged	P5	existing problem exercises it
+SCH-P-011	T02.02	tagged	P1	existing problem exercises it
+SCH-P-026	T01.11	extended	P7	added one clause to the statement: Also compute the exact binomial probability $\mathbb P(|S_{100}-50|\ge10)$ from binomial coefficients and compare with the bound.
+SCH-P-028	T06.14	tagged	P5	existing problem exercises it
+SCH-P-029	T06.14	extended	P10	added one clause to the statement: For simple linear regression with intercept show $R^2=r^2$, the squared sample correlation, and interpret the slope and $R^2$ (the fraction of varianc
+SCH-P-035	T04.05	tagged	P11	existing problem exercises it
+SCH-P-036	T04.05	tagged	P5	existing problem exercises it
+STA-T-033	T06.13	extended	P10	added one clause to the statement: Find also the method-of-moments estimators of $(\alpha,\beta)$ for the Gamma law with mean $\alpha/\beta$ and variance $\alpha/\beta^2$ ($\hat\beta=\b
+STA-P-017	T06.13	extended	P6	added one clause to the statement: Derive the law of $X_{(1)}$ from $\mathbb P(X_{(1)}>x)=e^{-n(x-\theta)}$ to confirm the claim.
+TCS-T-017	T12.02	tagged	P4	existing problem exercises it
+TCS-T-020	T11.04	tagged	P2	existing problem exercises it
+TCS-T-022	T06.11	tagged	P6	existing problem exercises it
+TCS-P-013	T11.04	tagged	P2	existing problem exercises it
+TOP-T-007	T07.07	extended	P6	added one clause to the statement: Show via ultrafilters (Zorn) that a space is compact iff every ultrafilter on it converges, and deduce Tychonoff's theorem.
+TOP-P-008	T07.08	tagged	P3	existing problem exercises it

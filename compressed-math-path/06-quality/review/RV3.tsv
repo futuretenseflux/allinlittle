@@ -1,0 +1,8 @@
+unit	location	class	defect	fix
+T02.06	-	none	no defect found	-
+T04.02	-	none	no defect found	-
+T06.01	-	none	no defect found	-
+T08.02	Reader arrives knowing; beat 2	E3	Claims smooth dependence on initial conditions for ODEs from T04.08/T04.12, which teach only continuous dependence (Gronwall); smoothness of flows is used throughout	Reader-arrives bullet says continuous dependence; beat 2 now states smoothness of the flow in (t,x) as L2 with proof idea
+T10.02	beat 5	E5	"(Z/n)^x cyclic iff n=1,2,4,p^k,2p^k" omits "p odd" (false for 2^k, k>=3, as the same beat says)	Added "with p odd"
+T10.02	beat 8	E5	Product formula "checked for a,b odd primes" is said to give reciprocity with its supplements; supplements need a=-1,2	Reworded: odd primes give reciprocity, a in {-1,2} gives the supplements
+T12.01	P8	E5	Asks to show (N,S,0) is determined up to isomorphism by the second-order induction axiom alone; false as worded (a finite cycle satisfies induction); needs the other Peano axioms	Now "Peano axioms with the second-order induction axiom", with the finite-cycle remark

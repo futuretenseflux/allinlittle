@@ -1,0 +1,141 @@
+book	chapter	title	disposition	where	note
+Lang, Basic Mathematics	1	Numbers	merged	T01.01,T01.03,T01.08	integers, rationals, reals taught in sequence; decimals folded in
+Lang, Basic Mathematics	2	Linear Equations	kept	T01.02,T02.02	equations T01.02; lines and 2x2 systems T02.02
+Lang, Basic Mathematics	3	Real Numbers	merged	T01.08,T04.01	exponents and irrationals T01.08; completeness via Cauchy sequences T04.01
+Lang, Basic Mathematics	4	Quadratic Equations	kept	T01.08	completing the square, discriminant
+Lang, Basic Mathematics	5	Distance and Angles	kept	T02.01,T02.03	Pythagoras and angles; dot product
+Lang, Basic Mathematics	6	Isometries	merged	T02.06	folded into symmetry and groups
+Lang, Basic Mathematics	7	Area and Applications	kept	T02.01	area by cutting; Cavalieri
+Lang, Basic Mathematics	8	Coordinates and Geometry	kept	T02.02	
+Lang, Basic Mathematics	9	Operations on Points	merged	T02.03	becomes vectors
+Lang, Basic Mathematics	10	Segments, Rays, and Lines	merged	T02.02,T02.03	lines in parametric and normal form
+Lang, Basic Mathematics	11	Trigonometry	merged	T02.04,T02.05	circle functions; few identities; rest from complex exponentials
+Lang, Basic Mathematics	12	Some Analytic Geometry	merged	T02.02,T02.07	conics, circles, parabolas; conics as quadratic forms
+Lang, Basic Mathematics	13	Functions	kept	T01.10,T02.02	maps in T01.10; graphs in T02.02
+Lang, Basic Mathematics	14	Mappings	kept	T01.10	injective, surjective, composition
+Lang, Basic Mathematics	15	Complex Numbers	kept	T02.05	
+Lang, Basic Mathematics	16	Induction and Summations	kept	T01.05	
+Lang, Basic Mathematics	17	Determinants	merged	T02.03,T03.04	2x2 and 3x3 as area and volume; general case by alternating forms
+Stewart, Calculus: Early Transcendentals	1	Functions and Models	merged	T02.02,T01.08,T04.07	function families, exponentials, logs; most precalculus review cut
+Stewart, Calculus: Early Transcendentals	2	Limits and Derivatives	merged	T04.02,T04.03,T04.04	epsilon-delta given in metric setting; derivative as linear approximation
+Stewart, Calculus: Early Transcendentals	3	Differentiation Rules	merged	T04.04,T04.07	rules kept; trig and exp derivatives from series; drills cut
+Stewart, Calculus: Early Transcendentals	4	Applications of Differentiation	merged	T04.04,T04.05	extremes, MVT, Newton, convexity; curve-sketching and optimization drills cut
+Stewart, Calculus: Early Transcendentals	5	Integrals	kept	T04.06	Riemann sums replaced by step-function limits; FTC both directions
+Stewart, Calculus: Early Transcendentals	6	Applications of Integration	merged	T04.06,T04.10	area and volume; many word-problem types cut
+Stewart, Calculus: Early Transcendentals	7	Techniques of Integration	demoted	T04.06 (L2)	substitution and parts kept; partial fractions, trig substitution cut as technique drills
+Stewart, Calculus: Early Transcendentals	7b	Numerical integration and improper integrals	kept	T04.06	quadrature error; improper integrals; also T09.16
+Stewart, Calculus: Early Transcendentals	8	Further Applications of Integration	cut	none	arc length kept in T04.06 but mass, centroids, probability applications cut: standard applications with no later use
+Stewart, Calculus: Early Transcendentals	9	Differential Equations	merged	T04.12	separable and linear first-order; direction fields via Flow Field
+Stewart, Calculus: Early Transcendentals	10	Parametric Equations and Polar Coordinates	merged	T02.04,T04.06	polar in T02.04; parametric curves as maps; conic polar forms cut
+Stewart, Calculus: Early Transcendentals	11	Infinite Sequences and Series	kept	T04.02,T04.07	tests, power series, Taylor; test-by-test drills cut
+Stewart, Calculus: Early Transcendentals	12	Vectors and the Geometry of Space	kept	T02.03,T02.02	quadric surface catalog cut
+Stewart, Calculus: Early Transcendentals	13	Vector Functions	merged	T04.04,T04.09	space curves as maps; TNB frame and Kepler cut or later T08.07
+Stewart, Calculus: Early Transcendentals	14	Partial Derivatives	kept	T04.04,T04.05,T04.09	Jacobian, Hessian, Lagrange multipliers
+Stewart, Calculus: Early Transcendentals	15	Multiple Integrals	kept	T04.10	
+Stewart, Calculus: Early Transcendentals	16	Vector Calculus	kept	T04.11,T08.03	green, Gauss, Stokes as one theorem
+Stewart, Calculus: Early Transcendentals	17	Second-Order Differential Equations	merged	T04.12	constant coefficients, resonance; series solutions cut
+Spivak, Calculus	1	Basic Properties of Numbers	merged	T01.01,T01.03	field axioms emerge from laws of arithmetic
+Spivak, Calculus	2	Numbers of Various Sorts	merged	T01.05,T01.10	induction; rationals; irrationals
+Spivak, Calculus	3	Functions	kept	T01.10	
+Spivak, Calculus	4	Graphs	kept	T02.02	
+Spivak, Calculus	5	Limits	kept	T04.02	
+Spivak, Calculus	6	Continuous Functions	kept	T04.03	
+Spivak, Calculus	7	Three Hard Theorems	kept	T04.03	IVT, extreme value, boundedness via compactness
+Spivak, Calculus	8	Least Upper Bounds	kept	T04.01	
+Spivak, Calculus	9	Derivatives	kept	T04.04	
+Spivak, Calculus	10	Differentiation	kept	T04.04	
+Spivak, Calculus	11	Significance of the Derivative	kept	T04.04,T04.05	MVT, convexity
+Spivak, Calculus	12	Inverse Functions	merged	T04.09	folded into inverse function theorem
+Spivak, Calculus	13	Integrals	kept	T04.06	via step functions rather than Darboux sums
+Spivak, Calculus	14	The Fundamental Theorem of Calculus	kept	T04.06	
+Spivak, Calculus	15	The Trigonometric Functions	merged	T04.07	defined by power series
+Spivak, Calculus	16	Pi is Irrational	cut	none	result outside later use; approach by series in T04.07
+Spivak, Calculus	17	Planetary Motion	cut	none	application with no later use
+Spivak, Calculus	18	The Logarithm and Exponential Functions	kept	T04.07	
+Spivak, Calculus	19	Integration in Elementary Terms	cut	none	technique drill; integration in closed form not needed
+Spivak, Calculus	20	Approximation by Polynomial Functions	kept	T04.05,T04.07	Taylor's theorem
+Spivak, Calculus	21	e is Transcendental	cut	none	specialized; algebraic numbers handled in T05.06
+Spivak, Calculus	22	Infinite Sequences	kept	T04.02	
+Spivak, Calculus	23	Infinite Series	kept	T04.02	
+Spivak, Calculus	24	Uniform Convergence and Power Series	kept	T04.07,T04.08	
+Spivak, Calculus	25	Complex Numbers	kept	T02.05	
+Spivak, Calculus	26	Complex Functions	merged	T07.01	holomorphic functions given a full Book
+Spivak, Calculus	27	Complex Power Series	merged	T04.07,T07.02	via Cauchy theory
+Spivak, Calculus	28	Fields	merged	T01.03,T05.06	field axioms; extensions later
+Spivak, Calculus	29	Construction of the Real Numbers	kept	T04.01	by Cauchy sequences
+Spivak, Calculus	30	Uniqueness of the Real Numbers	kept	T04.01	complete ordered field characterization
+Hammack, Book of Proof	1	Sets	kept	T01.10	
+Hammack, Book of Proof	2	Logic	kept	T01.10	quantifiers and negation
+Hammack, Book of Proof	3	Counting	merged	T01.06	
+Hammack, Book of Proof	4	Direct Proof	merged	T01.01,T01.04	taught by example from the start
+Hammack, Book of Proof	5	Contrapositive Proof	merged	T01.10	
+Hammack, Book of Proof	6	Proof by Contradiction	merged	T01.04,T01.08	irrationality, infinite primes
+Hammack, Book of Proof	7	Proving Non-Conditional Statements	merged	T01.10	
+Hammack, Book of Proof	8	Proofs Involving Sets	merged	T01.10	
+Hammack, Book of Proof	9	Disproof	merged	T01.10	
+Hammack, Book of Proof	10	Mathematical Induction	kept	T01.05	
+Hammack, Book of Proof	11	Relations	kept	T01.10	equivalence relations and partitions
+Hammack, Book of Proof	12	Functions	kept	T01.10	
+Hammack, Book of Proof	13	Cardinality of Sets	kept	T01.10	Cantor diagonal; larger theory in T12.03
+Axler, Linear Algebra Done Right	1	Vector Spaces	kept	T03.02	
+Axler, Linear Algebra Done Right	2	Finite-Dimensional Vector Spaces	kept	T03.02	
+Axler, Linear Algebra Done Right	3	Linear Maps	merged	T03.02,T03.03	with quotients and duals
+Axler, Linear Algebra Done Right	4	Polynomials	merged	T01.09	moved earlier as the other integers
+Axler, Linear Algebra Done Right	5	Eigenvalues and Eigenvectors	merged	T03.05	determinant-based, not Axler's determinant-free route
+Axler, Linear Algebra Done Right	6	Inner Product Spaces	kept	T03.06	
+Axler, Linear Algebra Done Right	7	Operators on Inner Product Spaces	kept	T03.07	spectral theorem and SVD
+Axler, Linear Algebra Done Right	8	Operators on Complex Vector Spaces	demoted	T03.05 (L2)	Jordan form via generalized eigenvectors; see also T05.07
+Axler, Linear Algebra Done Right	9	Operators on Real Vector Spaces	demoted	T03.05 (L2)	
+Axler, Linear Algebra Done Right	10	Trace and Determinant	merged	T03.04	determinant introduced as volume form
+Strang, Introduction to Linear Algebra	1	Introduction to Vectors	merged	T02.03	
+Strang, Introduction to Linear Algebra	2	Solving Linear Equations	kept	T03.01	
+Strang, Introduction to Linear Algebra	3	Vector Spaces and Subspaces	merged	T03.02	four subspaces via T03.03
+Strang, Introduction to Linear Algebra	4	Orthogonality	kept	T03.06	least squares, Gram-Schmidt
+Strang, Introduction to Linear Algebra	5	Determinants	kept	T03.04	
+Strang, Introduction to Linear Algebra	6	Eigenvalues and Eigenvectors	kept	T03.05	
+Strang, Introduction to Linear Algebra	7	The Singular Value Decomposition	kept	T03.07	
+Strang, Introduction to Linear Algebra	8	Linear Transformations	merged	T02.07,T03.02	
+Strang, Introduction to Linear Algebra	9	Complex Vectors and Matrices	merged	T03.06,T03.07	unitary and Hermitian within T03.06,T03.07; FFT stub in T03.06
+Strang, Introduction to Linear Algebra	10	Applications	demoted	T03.05 (L2)	Markov and network examples as examples; many applications cut
+Strang, Introduction to Linear Algebra	11	Numerical Linear Algebra	merged	T09.11	
+Strang, Introduction to Linear Algebra	12	Linear Algebra in Probability and Statistics	merged	T06.14	least squares, covariance in statistics
+Rudin, Principles of Mathematical Analysis	1	The Real and Complex Number Systems	merged	T04.01,T02.05	Cauchy completion rather than Dedekind cuts
+Rudin, Principles of Mathematical Analysis	2	Basic Topology	merged	T04.02,T04.03,T07.07	metric then general topology
+Rudin, Principles of Mathematical Analysis	3	Numerical Sequences and Series	kept	T04.02	
+Rudin, Principles of Mathematical Analysis	4	Continuity	kept	T04.03	
+Rudin, Principles of Mathematical Analysis	5	Differentiation	merged	T04.04	derivative as linear approximation; vector-valued included
+Rudin, Principles of Mathematical Analysis	6	The Riemann-Stieltjes Integral	merged	T04.06,T06.02	step-function integral then Lebesgue; Stieltjes cut
+Rudin, Principles of Mathematical Analysis	7	Sequences and Series of Functions	kept	T04.07,T04.08	
+Rudin, Principles of Mathematical Analysis	8	Some Special Functions	merged	T04.07,T07.01	exponential, trig; gamma in T04.10
+Rudin, Principles of Mathematical Analysis	9	Functions of Several Variables	kept	T04.04,T04.09	
+Rudin, Principles of Mathematical Analysis	10	Integration of Differential Forms	merged	T04.11,T08.03	
+Rudin, Principles of Mathematical Analysis	11	The Lebesgue Theory	kept	T06.01,T06.02,T06.04	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	1	Introduction	merged	T04.12	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	2	First Order Differential Equations	merged	T04.12	separable, linear; exact and integrating factor drills cut
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	3	Second Order Linear Equations	kept	T04.12	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	4	Higher Order Linear Equations	merged	T04.12	via linear systems
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	5	Series Solutions of Second Order Linear Equations	cut	none	technique drill; special functions beyond path
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	6	The Laplace Transform	cut	none	superseded by Fourier transform (T06.07) and matrix exponential
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	7	Systems of First Order Linear Equations	kept	T04.12,T03.05	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	8	Numerical Methods	merged	T04.12,T09.12	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	9	Nonlinear Differential Equations and Stability	merged	T09.09	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	10	Partial Differential Equations and Fourier Series	merged	T06.06,T09.05	
+Boyce and DiPrima, Elementary Differential Equations and Boundary Value Problems	11	Boundary Value Problems and Sturm-Liouville Theory	merged	T09.03,T09.05	via compact operators
+Ross, A First Course in Probability	1	Combinatorial Analysis	kept	T01.06	
+Ross, A First Course in Probability	2	Axioms of Probability	merged	T01.11,T06.01	
+Ross, A First Course in Probability	3	Conditional Probability and Independence	kept	T01.11	
+Ross, A First Course in Probability	4	Random Variables	kept	T01.11	
+Ross, A First Course in Probability	5	Continuous Random Variables	merged	T06.01,T06.02,T06.03	
+Ross, A First Course in Probability	6	Jointly Distributed Random Variables	merged	T06.03	
+Ross, A First Course in Probability	7	Properties of Expectation	merged	T01.11,T06.10	conditional expectation in T06.10
+Ross, A First Course in Probability	8	Limit Theorems	kept	T06.03,T06.09	LLN and CLT
+Ross, A First Course in Probability	9	Additional Topics in Probability	merged	T06.11,T06.12	Poisson process, Markov chains; entropy in T11.08
+Ross, A First Course in Probability	10	Simulation	demoted	T01.11 (L1)	Sampler instrument
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	0	Preliminaries	merged	T01.10,T04.02	sets, logic, real numbers, sequences, in earlier Books
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	1	Vectors, Matrices, and Derivatives	merged	T02.03,T03.01,T04.04	
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	2	Solving Equations	merged	T03.01,T04.09	Newton and inverse function theorem
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	3	Manifolds, Taylor Polynomials, Quadratic Forms, and Curvature	merged	T04.05,T04.09,T08.01,T08.07	
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	4	Integration	merged	T04.10,T06.01	
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	5	Volumes of Manifolds	merged	T04.10,T08.01	
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	6	Forms and Vector Calculus	kept	T04.11,T08.03	
+Hubbard and Hubbard, Vector Calculus, Linear Algebra, and Differential Forms	A	Appendix: Some Harder Proofs	merged	T04.09,T04.10	proofs placed inline

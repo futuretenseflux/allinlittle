@@ -1,0 +1,70 @@
+label	grade	outside	unclear	reason
+ALG-C-015-X	2	0	0	All commutator computations correct; case analysis complete
+ALG-C-015-Y	2	1	0	Correct; (d) second commutator not shown but routine
+ALG-C-015-Z	2	1	0	Correct; 5-cycle and final 3-cycle stated, routine
+STA-C-044-X	2	0	0	Invariance and standard MLEs correct with global-max justification
+STA-C-044-Y	1	1	1	Results stated without derivation; asymptotics unproved, regularity undefined
+STA-C-044-Z	2	0	0	Correct; normal global max argued; invariance proved
+AGE-C-158-X	2	2	1	Euler characteristic count correct; monodromy form included
+AGE-C-158-Y	2	3	0	Correct triangulation count; lifting flagged standard
+AGE-C-158-Z	2	3	0	Correct count; standard facts flagged
+NUM-C-089-X	1	3	1	Step needs J*S=S, false for positive kernel; fixable by using g=f-S
+NUM-C-089-Y	0	2	1	C^r gain step only sketched; kernel-derivative claim vague
+NUM-C-089-Z	0	4	0	Asserts false kernel reproduction J*S=S as key step
+ANA-C-040-X	2	2	0	Standard proof: cubes, inequality both ways, correct
+ANA-C-040-Y	2	4	0	Correct; standard measure facts flagged
+ANA-C-040-Z	2	3	0	Correct and complete modulo standard facts
+APM-C-049-X	2	1	0	Both rates derived correctly; descent lemma taken as given
+APM-C-049-Y	2	1	0	Complete, includes descent lemma proof
+APM-C-049-Z	2	2	0	Complete and correct, PL inequality derived
+PRB-C-156-X	2	3	0	Picard iteration with correct estimates; uniqueness by stopping
+PRB-C-156-Y	2	6	0	Contraction argument correct, tools cited
+PRB-C-156-Z	2	5	0	Contraction on H_T correct; uniqueness via iteration
+ALG-C-152-X	1	2	0	Real case misstated as rotation blocks; otherwise correct
+ALG-C-152-Y	2	2	0	Spectral theorem and polar existence correct
+ALG-C-152-Z	2	2	0	Spectral theorem and polar existence correct
+CMB-C-005-X	2	2	0	Recurrence, ODE, Dobinski all correct
+CMB-C-005-Y	2	2	0	Correct; exponential formula cited
+CMB-C-005-Z	2	2	0	Correct recurrence, ODE and Dobinski
+AGE-C-094-X	1	2	1	Yoneda right; Grassmannian cover and gluing unproved
+AGE-C-094-Y	1	2	0	Yoneda right; Grassmannian cover and gluing outsourced
+AGE-C-094-Z	1	2	0	Grassmannian well done; Yoneda injectivity not shown
+LOG-C-041-X	2	1	0	Back-and-forth and QE correct, negations handled
+LOG-C-041-Y	2	2	0	Correct; QE brief but sound
+LOG-C-041-Z	1	1	1	QE ignores negated literals in conjunction
+CPX-C-070-X	2	2	0	Ascoli sufficiency and Montel both correct
+CPX-C-070-Y	1	3	0	Claims iff for Ascoli; necessity of equicontinuity not proved
+CPX-C-070-Z	1	4	0	Claims Ascoli iff; necessity never proved
+TCS-C-067-X	2	1	0	Adleman and Sipser-Lautemann correct
+TCS-C-067-Y	2	1	0	Correct; parameters handled
+TCS-C-067-Z	2	2	0	Correct; constants asserted for large n
+AGE-C-043-X	1	2	1	Conic fine; cubic surface and unirationality claims unargued
+AGE-C-043-Y	1	3	0	Conic correct; cubic surface birationality outsourced
+AGE-C-043-Z	1	3	1	Conic correct; cubic surface birationality outsourced
+APM-C-040-X	1	2	0	Weak duality fine; strong duality proof absent
+APM-C-040-Y	2	2	0	Weak and strong duality argued with separation
+APM-C-040-Z	1	1	0	Weak duality fine; strong duality proof absent
+ANA-C-018-X	2	2	0	Completeness and separability correct
+ANA-C-018-Y	2	3	0	Correct; complex case outsourced
+ANA-C-018-Z	2	2	0	Correct completeness and separability
+CPX-C-053-X	2	3	0	Contour method and Gaussian computation correct
+CPX-C-053-Y	2	3	0	Correct contour and Gaussian derivations
+CPX-C-053-Z	0	2	1	States inversion theorem but never proves it
+PDE-C-096-X	1	4	0	Kernel characterization relies on outsourced Gauss-Green step
+PDE-C-096-Y	2	2	0	Trace bound and zero-trace argument correct
+PDE-C-096-Z	1	3	0	Converse direction asserted, not argued
+GEO-C-032-X	1	4	0	Straightening commuting fields outsourced; rest correct
+GEO-C-032-Y	2	2	0	Frobenius proved via commuting flows
+GEO-C-032-Z	1	3	0	Key straightening step outsourced
+ALG-C-113-X	2	2	0	Reduction and gcd-minor uniqueness correct
+ALG-C-113-Y	2	3	0	Correct existence and uniqueness
+ALG-C-113-Z	2	2	0	Correct existence and uniqueness
+ANA-C-169-X	0	5	0	Sign error in bracket; closed range, index 0 unproved
+ANA-C-169-Y	1	4	0	Mostly right; index 0 asserted not proved
+ANA-C-169-Z	1	2	0	Index zero muddled; duality claim unproved
+ALG-C-053-X	2	2	0	PID and Z[i] correct; PID implies UFD cited
+ALG-C-053-Y	1	2	0	Euclid algorithm and Bezout claimed, not shown
+ALG-C-053-Z	2	3	0	PID and Z[i] correct; standard facts flagged
+ALG-C-184-X	2	2	0	All topology facts correct
+ALG-C-184-Y	2	4	0	Correct; standard algebra facts flagged
+ALG-C-184-Z	2	2	0	Correct

@@ -1,0 +1,9 @@
+unit	location	class	defect	fix
+T01.03	all	none	no defect found (P1, P5 answers 2/5 and 7/16, P7, P8, P9 3/22, P10 48, P11 (0,1)(0,1)=(1,0), gate checked)	none
+T03.01	beat 6; Leaves	E1	LU factorization claimed unique whenever elimination needs no swaps; false for singular A (e.g. [[0,0],[0,1]] = LU with any multiplier in L)	added 'for invertible A' in beat 6 and in Leaves (matches P7)
+T03.01	beat 4	E5	'standard basis vector' contradicts the builder note forbidding the word basis before T03.02	changed to 'the jth unit column e_j'
+T05.07	all	none	no defect found (P1 Z/2+Z/10, P5 diag(2,6,12), P6 6 groups and Z/6+Z/12, P7 ranks 2,1,0, P8, P9 6 and 20, P11 indices 1 and 2, gates checked)	none
+T07.01	P6	E1	stated answer for Log(z^2)=2Log z is -pi/2<Arg z<pi/2; the positive imaginary axis (Arg z = pi/2) also satisfies it	answer changed to -pi/2<Arg z<=pi/2, z!=0
+T07.01	beat 3	E5	'radius is the distance to the nearest complex trouble' stated as new fact without level; it needs Cauchy's integral formula (T07.02)	marked (L1 here; proved from Cauchy's integral formula in T07.02)
+T09.02	all	none	no defect found (hook norms 1/sqrt2 and 1, P6 norm 1/sqrt(2N), P7 x(1-x)/2, P8 sawtooth F=1/(12n^2), P9 transforms, gate 4 checked)	none
+T11.05	beat 7	E4	MOLS kernel 'two of them agree on at most one cell pair' is wrong/misleading: L_a and L_b agree on a whole row x=0; orthogonality is that each pair of symbols occurs once	kernel replaced: for a!=b, ax+y=s, bx+y=t has exactly one solution

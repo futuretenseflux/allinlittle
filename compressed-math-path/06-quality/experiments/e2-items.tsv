@@ -1,0 +1,24 @@
+id	type	move_or_stone	unit	name	detail	level
+ALG-C-015	MOVE	SYMMETRIZE	T05.02	Alternating groups and simplicity of A_n, n>=5	Proof via 3-cycles and normal closure	L3
+STA-C-044	MOVE	EXTREMIZE	T06.13	Maximum likelihood estimator	Definition, invariance, calculation in standard models	L3
+AGE-C-158	MOVE	DOUBLE-COUNT	T10.09	Riemann-Hurwitz via topology	Euler characteristic count; branched covers, monodromy	L3
+NUM-C-089	MOVE	APPROXIMATE	T09.16	Approximation rates vs smoothness	Jackson-type theorems, spectral vs algebraic convergence	L1
+ANA-C-040	MOVE	LINEARIZE	T06.08	Change of variables for diffeomorphisms	Jacobian formula for Lebesgue integrals	L2
+APM-C-049	MOVE	BOUND	T09.13	Gradient descent rates	O(1/k) for convex L-smooth; linear rate for strongly convex; descent lemma	L3
+PRB-C-156	MOVE	FIX	T06.12	Stochastic differential equations	Existence and uniqueness under Lipschitz conditions, strong versus weak	L2
+ALG-C-152	MOVE	SPLIT	T03.07	Hermitian, unitary, orthogonal, normal operators	Properties, polar decomposition	L2
+CMB-C-005	MOVE	ENCODE	T11.01	Bell numbers	Total set partitions, recurrence, EGF	L2
+AGE-C-094	MOVE	CHARACTERIZE	T10.12	Functor of points and representable functors	Yoneda; Grassmannian as representing functor	L2
+LOG-C-041	MOVE	INDUCT	T12.04	Dense linear orders without endpoints	Cantor back and forth, aleph0-categoricity, QE	L3
+CPX-C-070	MOVE	COMPACTIFY	T07.05	Normal families and Arzela-Ascoli	Equicontinuity, locally uniform boundedness, compactness in H(Omega)	L3
+TCS-C-067	MOVE	RANDOMIZE	T11.07	BPP and P/poly and Sipser-Lautemann	BPP in polynomial hierarchy	L1
+AGE-C-043	MOVE	TRANSLATE	T10.08	Rational and unirational varieties; examples	Quadrics, cubic surface 27 lines, conic parameterization	L2
+APM-C-040	MOVE	DUALIZE	T09.13	Lagrangian duality	Dual function concave, weak duality, duality gap, dual problem	L3
+ANA-C-018	MOVE	COMPLETE	T04.08	Metric space of continuous functions C(K) with sup norm	Completeness; separability for compact metric K	L3
+CPX-C-053	MOVE	DEFORM	T07.04	Fourier transform and inversion via contours	Fourier integrals of rational and Gaussian-type functions	L2
+PDE-C-096	MOVE	DENSIFY	T09.07	Trace theorem and the space W^{1,p}_0	boundary values, characterization by zero trace	L3
+GEO-C-032	MOVE	OBSTRUCT	T08.02	Distributions and involutivity	Rank-k subbundle of TM, involutive, integral manifolds	L3
+ALG-C-113	MOVE	COMPUTE	T05.07	Smith normal form	Reduction of integer or polynomial matrices; uniqueness	L3
+ANA-C-169	TRANSFER	R2	T09.03	Riesz-Schauder theory and Fredholm alternative	Spectrum of compact operators; I-K Fredholm	L3
+ALG-C-053	TRANSFER	R1	T05.05	Euclidean domains	Examples Z, k[x], Z[i]; Euclid algorithm implies PID	L3
+ALG-C-184	TRANSFER	R6	T10.03	Spectrum of a ring and Zariski topology	Spec R, closed sets V(I), basic opens	L2

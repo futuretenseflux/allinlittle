@@ -1,0 +1,239 @@
+id	area	name	detail	level
+PRB-C-176	PRB	Cadlag paths and Skorokhod space	Space D and its topology, convergence of processes	L1
+PDE-C-156	PDE	Quasiconvexity and polyconvexity	vector-valued problems; recognition	L1
+CPX-C-038	CPX	Laurent series	Existence, uniqueness, convergence in annulus, coefficient formulas	L3
+AGE-C-094	AGE	Functor of points and representable functors	Yoneda; Grassmannian as representing functor	L2
+ANA-C-085	ANA	Polar coordinates and integration on spheres	Volume of balls, radial integrals	L2
+PDE-C-171	PDE	Minimal surface and mean curvature equations	quasilinear elliptic example, gradient estimates	L1
+STA-C-112	STA	False discovery rate and Benjamini-Hochberg	BH procedure, positive dependence, proof under independence	L2
+PDE-C-044	PDE	Dirichlet principle	harmonic function minimizes Dirichlet energy	L2
+STA-C-121	STA	Wald, score and likelihood-ratio intervals	Asymptotic intervals, coverage	L3
+PDE-C-114	PDE	Spectral theorem for compact self-adjoint operators	eigenbasis, Hilbert-Schmidt	L3
+GEO-C-124	GEO	Gauss lemma	Radial geodesics orthogonal to geodesic spheres; geodesics locally minimize	L3
+STA-C-117	STA	Testing composite null with nuisance parameters	Boundary problems, nonstandard limiting distributions	L1
+NUM-C-051	NUM	SOR and optimal relaxation	Kahan and Ostrowski-Reich theorems; optimal omega for consistently ordered matrices	L2
+ALG-C-123	ALG	Extension and restriction of scalars	Base change, tensor of algebras, k[x]/(f) tensor products	L2
+ALG-C-095	ALG	Hilbert's Theorem 90	Additive and multiplicative forms; use in Kummer theory	L2
+STA-C-064	STA	Admissibility and inadmissibility	Dominance, complete class, Stein paradox	L3
+DYN-C-057	DYN	Quadratic Lyapunov functions and Lyapunov matrix equation	A^T P + P A = -Q for linear systems	L2
+NUM-C-089	NUM	Approximation rates vs smoothness	Jackson-type theorems, spectral vs algebraic convergence	L1
+DYN-C-037	DYN	Reduction of order and second-order linear theory	Abel's formula, Wronskian, linear independence	L3
+LOG-C-104	LOG	Paris-Harrington and Goodstein independence	natural independent statements, proof-theoretic ordinal link	L1
+DYN-C-004	DYN	Picard-Lindelof theorem	Local existence and uniqueness via Picard iteration	L3
+DYN-C-129	DYN	Standard examples of measure-preserving systems	Rotations, doubling map, Gauss map, shifts, toral automorphisms	L3
+APM-C-056	APM	Convergence rate classification	Q-linear, superlinear, quadratic; sublinear for first-order methods	L2
+CPX-C-058	CPX	Classification of Mobius transformations	Elliptic, parabolic, hyperbolic, loxodromic by trace and fixed points	L2
+TCS-C-040	TCS	Graph coloring and Ramsey basics	Brooks, Vizing, Ramsey bounds	L1
+NTH-C-011	NTH	Quadratic reciprocity	Statement, supplementary laws, Gauss sum or Eisenstein proof	L3
+AGE-C-115	AGE	Vanishing of cohomology on affine schemes	Serre: H^i(X,F)=0 for quasicoherent F, affine X	L3
+TOP-C-026	TOP	Compact-open topology and function spaces	Pointwise vs uniform convergence, exponential law, Ascoli theorem	L2
+TCS-C-045	TCS	Church-Turing thesis and model robustness	polynomial-time equivalence of reasonable models	L2
+PRB-C-081	PRB	Delta method	Asymptotic distribution of smooth functions of asymptotically normal variables	L2
+LOG-C-119	LOG	Mostowski collapse	well-founded extensional relations	L2
+ALG-C-162	ALG	Characters and class functions	Character definition, class function space, inner product	L3
+NTH-C-079	NTH	Hasse principle and Hasse-Minkowski theorem	Quadratic forms over Q: local-global for representation; Hilbert symbol	L2
+TCS-C-110	TCS	MACs and collision-resistant hashing	CBC-MAC, Merkle-Damgard	L2
+NUM-C-076	NUM	Interpolation error formula	f-p = f^(n+1)(xi) w(x)/(n+1)! via Rolle	L3
+CPX-C-020	CPX	Cauchy integral formula	Values and all derivatives from boundary values on a circle	L3
+PDE-C-154	PDE	Direct method of the calculus of variations	coercivity, weak lower semicontinuity, minimizing sequence	L3
+ANA-C-199	ANA	Plancherel theorem	Unitary extension of Fourier transform to L^2	L3
+SCH-C-290	SCH	Strong induction and well-ordering	variants	L3
+GEO-C-001	GEO	Smooth manifold, charts, atlas, smooth structure	Compatible atlases, maximal atlas, Hausdorff and second countable, manifolds with boundary	L3
+CMB-C-077	CMB	Stable matchings (Gale-Shapley)	Existence, algorithm, optimality	L2
+LOG-C-092	LOG	Word problems and Hilbert's tenth problem	undecidable problems in algebra, MRDP statement	L1
+TCS-C-047	TCS	Reductions and Rice theorem	many-one reductions, undecidable properties	L3
+CPX-C-124	CPX	Basic Liouville theorems for elliptic functions	No poles implies constant; residues sum to zero; order equals zeros count	L3
+APM-C-087	APM	Regular perturbation theory	Straightforward expansion in small parameter; algebraic and ODE examples	L3
+ANA-C-082	ANA	Fubini theorem	Integrable functions; completion version for Lebesgue measure	L3
+TOP-C-039	TOP	Free products, amalgams, presentations of groups	Free groups, generators and relations, Tietze moves, abelianization	L3
+TOP-C-141	TOP	Classification of low-dimensional manifolds	Surfaces complete; 3-manifold and 4-manifold phenomena as context	L1
+ALG-C-152	ALG	Hermitian, unitary, orthogonal, normal operators	Properties, polar decomposition	L2
+STA-C-146	STA	Sparse recovery conditions	Restricted eigenvalue, restricted null space, incoherence	L1
+GEO-C-073	GEO	Sards theorem consequences and regular value theorem	Fundamental theorem of algebra proof, existence of regular values	L2
+CMB-C-105	CMB	Surface embeddings, genus, Heawood bound	Euler characteristic, Edmonds embedding	L1
+SCH-C-003	SCH	Divisibility, primes, fundamental theorem of arithmetic	unique factorisation of integers	L3
+APM-C-083	APM	Watson's lemma	Expansion of Laplace-type integrals from small-t behaviour	L3
+PRB-C-008	PRB	Transformations of random variables	Jacobian change of variables, distributions of sums, max and min	L3
+CPX-C-033	CPX	Schwarz lemma	Self-maps of disc fixing 0; equality case	L3
+DYN-C-127	DYN	Invariant cone criteria	Cone fields for establishing hyperbolicity	L2
+APM-C-106	APM	Sampling theorem and uncertainty principle	Band-limited signals, Heisenberg inequality	L1
+DYN-C-134	DYN	Maximal ergodic theorem	Key inequality for pointwise theorem	L2
+CMB-C-097	CMB	Hadwiger's conjecture	Statement, known cases	L1
+AGE-C-009	AGE	Normal domains and normalization	Integrally closed domain; normalization of a curve; finiteness	L2
+LOG-C-037	LOG	Atomic, prime and homogeneous models	isolated types, uniqueness of prime models	L3
+STA-C-043	STA	Method of moments	Equating sample and population moments, properties	L3
+ALG-C-068	ALG	Semisimple modules and rings; Maschke's theorem as ring result	Equivalent characterizations of semisimplicity	L2
+TOP-C-047	TOP	Group actions and fundamental group of orbit spaces	Free properly discontinuous action gives pi_1 extension	L2
+TOP-C-071	TOP	Universal coefficient theorem for homology	Split exact sequence with Tor, noncanonical splitting	L3
+TCS-C-064	TCS	Circuit complexity and P/poly	Boolean circuits, Shannon counting, Karp-Lipton	L2
+PRB-C-048	PRB	Convergence in Lp	Relations to other modes, Lp convergence iff in prob plus UI	L3
+TOP-C-133	TOP	Higher homotopy of covering spaces and aspherical spaces	pi_n(cover)=pi_n for n>=2; K(G,1)=aspherical	L2
+PDE-C-072	PDE	Fourier transform on R^n	definition, inversion, Plancherel, Riemann-Lebesgue	L3
+AGE-C-138	AGE	Genus formula for plane curves and for singular plane curves	g = (d-1)(d-2)/2 - sum delta_P; delta invariants	L3
+STA-C-062	STA	Estimating sparse means and thresholding	Hard and soft thresholding, oracle inequalities	L1
+LOG-C-112	LOG	Cardinals and alephs	cardinality, Hartogs, Schroeder-Bernstein	L3
+PRB-C-110	PRB	Stationary distributions and invariant measures	Existence, uniqueness for irreducible recurrent chains, Kac formula	L3
+ANA-C-115	ANA	Derivative of a measure with respect to Lebesgue	Symmetric derivative; relation to Radon-Nikodym derivative	L2
+TCS-C-083	TCS	Hashing and applications	Bloom filters, universal families, fingerprints	L2
+ALG-C-018	ALG	Orthogonal, unitary, symplectic groups	Definitions, compact forms; basic matrix group facts	L1
+LOG-C-085	LOG	Kleene-Post theorem	incomparable degrees by finite extension	L2
+CPX-C-108	CPX	Value distribution and Nevanlinna theory	Characteristic function, first main theorem (overview)	L1
+NTH-C-019	NTH	Lifting the exponent and p-adic valuation of factorials	Legendre formula, v_p of binomials	L2
+ANA-C-024	ANA	Equicontinuity and equiboundedness	Pointwise and uniform equicontinuity	L3
+TCS-C-051	TCS	Class NP and certificates	verifier definition, nondeterministic machines	L3
+DYN-C-147	DYN	Multiple recurrence and Szemeredi's theorem	Furstenberg correspondence principle statement	L1
+TCS-C-033	TCS	Multiplicative weights method	regret, applications to LP and games	L2
+GEO-C-016	GEO	Tangent vectors and tangent space	Derivations, curves, chart-based definitions and their equivalence	L3
+CMB-C-084	CMB	Flow-based proofs of Hall, Menger, König	Reduction of min-max theorems to max-flow	L3
+PDE-C-037	PDE	Harnack inequality for positive harmonic functions	consequence of mean value; convergence theorem	L2
+LOG-C-052	LOG	Quantifier elimination definition and consequences	model completeness, completeness, decidability	L3
+STA-C-044	STA	Maximum likelihood estimator	Definition, invariance, calculation in standard models	L3
+TCS-C-129	TCS	Linear codes and Hamming distance	generator and parity-check matrices, distance, singleton bound	L3
+TOP-C-079	TOP	Homology with coefficients and field coefficients	H_*(X;G) via tensoring chains, Betti numbers vs torsion	L3
+PDE-C-096	PDE	Trace theorem and the space W^{1,p}_0	boundary values, characterization by zero trace	L3
+PRB-C-138	PRB	Reflection principle	Law of maximum and hitting times	L3
+NTH-C-041	NTH	Minkowski convex body theorem	Statement and proof; lattice point lemma	L3
+STA-C-024	STA	Empirical processes and Donsker theorem	Weak convergence of empirical process, functional delta method	L1
+PRB-C-127	PRB	Compound Poisson process	Random sums, characteristic function, Wald identity	L2
+TCS-C-104	TCS	Computational security and negligible functions	indistinguishability, reductions in proofs	L3
+GEO-C-059	GEO	Thom class and Euler class in de Rham terms	Euler class of oriented bundle, Gysin sequence, Chern-Weil bridge	L1
+TCS-C-010	TCS	Van Emde Boas and integer data structures	word-RAM models	L1
+APM-C-066	APM	Several independent variables and higher derivatives	Euler-Lagrange PDE and fourth-order forms; systems	L2
+CMB-C-159	CMB	Block designs, BIBD parameters	v,b,r,k,lambda relations, necessary conditions	L3
+AGE-C-136	AGE	Genus: arithmetic and geometric genus	g = dim H^0(K) = dim H^1(O); relation for plane curves	L3
+PDE-C-176	PDE	Fourier multipliers and Mikhlin theorem	L^p boundedness of multipliers	L1
+APM-C-044	APM	Interpretation and sensitivity of multipliers	Perturbation function and derivative of optimal value	L2
+ANA-C-169	ANA	Riesz-Schauder theory and Fredholm alternative	Spectrum of compact operators; I-K Fredholm	L3
+ALG-C-053	ALG	Euclidean domains	Examples Z, k[x], Z[i]; Euclid algorithm implies PID	L3
+APM-C-008	APM	Farkas lemma and theorems of the alternative	Infeasibility certificates; proof via separation	L3
+SCH-C-117	SCH	Differentiation and integration of power series	termwise	L2
+TOP-C-112	TOP	Compactly supported cohomology	H_c^* and Borel-Moore homology; role in noncompact duality	L1
+CMB-C-081	CMB	Max-flow min-cut theorem	Statement and proof	L3
+STA-C-098	STA	Monotone likelihood ratio and Karlin-Rubin	UMP one-sided tests	L3
+CMB-C-016	CMB	q-binomial coefficients and q-analogues	Gaussian binomials, subspace counting over F_q	L2
+NUM-C-055	NUM	CG convergence bound via Chebyshev polynomials	Error <= 2((sqrt k -1)/(sqrt k +1))^m in A-norm	L3
+APM-C-045	APM	Penalty, barrier and augmented Lagrangian methods	Exact penalty idea, central path, multiplier updates	L2
+GEO-C-099	GEO	Weyl integration formula and character computations	Integrals of class functions over compact group via maximal torus	L1
+NTH-C-148	NTH	Galois representations attached to elliptic curves	Mod-l and l-adic, image statements (Serre open image)	L1
+NUM-C-044	NUM	QR algorithm	Unshifted and shifted QR iteration, link to simultaneous/power iteration, convergence	L3
+NTH-C-061	NTH	Galois groups of cyclotomic fields and Q(zeta_n) subfields	(Z/n)^* isomorphism, quadratic subfields via discriminant	L3
+TOP-C-003	TOP	Subspace, product, and order topologies	Box vs product topology, universal property of product	L3
+SCH-C-225	SCH	Derivative as slope, rate of change	interpretation	L3
+DYN-C-117	DYN	Counting periodic points and zeta function	Number of fixed points of sigma^n equals trace of A^n; zeta formula	L2
+GEO-C-082	GEO	Baker-Campbell-Hausdorff formula	Group law near identity from the Lie bracket; low-order terms	L1
+NTH-C-135	NTH	Zeta function of elliptic curve over F_q	Rationality, functional equation, Riemann hypothesis for curves	L2
+APM-C-070	APM	Noether's theorem	Symmetries imply conservation laws	L2
+SCH-C-240	SCH	Antiderivative, indefinite integral	reverse differentiation	L3
+LOG-C-132	LOG	Constructible universe L	definition via definable power set, L_alpha hierarchy	L2
+LOG-C-047	LOG	Ehrenfeucht-Fraisse games	n-round games, quantifier-rank equivalence	L2
+TOP-C-037	TOP	Fundamental groups of spheres and products	pi_1(S^n)=0 for n>=2, pi_1 of product is product	L3
+NUM-C-005	NUM	Forward and backward error	Distinction and relation: forward error <= condition number times backward error	L3
+APM-C-049	APM	Gradient descent rates	O(1/k) for convex L-smooth; linear rate for strongly convex; descent lemma	L3
+SCH-C-009	SCH	Linear equations and inequalities in one variable	basic solving	L2
+CPX-C-043	CPX	Great Picard theorem	Near essential singularity every value but at most one attained infinitely often	L1
+AGE-C-154	AGE	Compact Riemann surfaces and algebraic curves	Equivalence: compact Riemann surfaces = smooth projective complex curves	L2
+CMB-C-125	CMB	Ramsey numbers via Lovász local lemma	Improved lower bounds for R(3,k)	L2
+DYN-C-075	DYN	Homoclinic and heteroclinic orbits and connections	Saddle connections, loops, separatrices	L2
+ANA-C-183	ANA	Locally convex and topological vector spaces	Seminorms; Frechet spaces; examples C^infty, S	L2
+PRB-C-125	PRB	Poisson process: equivalent definitions	Counting process, exponential interarrivals, independent stationary increments	L3
+NTH-C-119	NTH	Prime number theorem for arithmetic progressions	Primes in progressions with error; Siegel-Walfisz statement	L2
+CPX-C-066	CPX	Koebe one-quarter theorem and area theorem	Distortion for univalent functions; Bieberbach conjecture statement	L1
+CPX-C-053	CPX	Fourier transform and inversion via contours	Fourier integrals of rational and Gaussian-type functions	L2
+GEO-C-020	GEO	Vector bundles: definition, sections, bundle maps	Local trivializations, transition functions, subbundles, frames	L3
+SCH-C-086	SCH	Sets, unions, intersections, complements	Venn diagrams	L3
+AGE-C-043	AGE	Rational and unirational varieties; examples	Quadrics, cubic surface 27 lines, conic parameterization	L2
+NUM-C-139	NUM	Piecewise linear finite elements and assembly	1D and 2D hat functions, stiffness and mass matrices	L3
+NTH-C-171	NTH	Automorphic forms viewpoint: adelic modular forms and GL2	Overview, Langlands program direction	L1
+LOG-C-041	LOG	Dense linear orders without endpoints	Cantor back and forth, aleph0-categoricity, QE	L3
+NUM-C-029	NUM	Sherman-Morrison-Woodbury formula	Rank-one and low-rank updates of inverses and solves [from memory]	L1
+NUM-C-124	NUM	Finite difference approximation of derivatives	Stencils, order, relation to interpolation	L3
+PRB-C-094	PRB	Upcrossing inequality	Counting upcrossings to prove convergence	L3
+SCH-C-282	SCH	Systems of linear ODEs via eigenvalues	matrix exponential link	L2
+NTH-C-113	NTH	Zero-free region of zeta	de la Vallee Poussin region and error term in PNT	L2
+AGE-C-131	AGE	Equivalence between curves and function fields	Category of nonsingular projective curves anti-equivalent to function fields of tr.deg 1	L3
+STA-C-103	STA	Similar tests and Neyman structure	Conditioning on complete sufficient statistic	L2
+PRB-C-131	PRB	Marked Poisson processes and Poisson point processes	Colouring theorem, Poisson process on general spaces	L2
+GEO-C-141	GEO	Isometries, Killing fields, and homogeneous Riemannian manifolds	Killing fields as infinitesimal isometries, Myers-Steenrod, symmetric spaces	L2
+CMB-C-191	CMB	Symmetric functions: monomial, elementary, complete, power sums	Bases, fundamental theorem, transition matrices	L3
+TOP-C-019	TOP	Countability axioms	First and second countable, separable, Lindelof, relations	L2
+AGE-C-158	AGE	Riemann-Hurwitz via topology	Euler characteristic count; branched covers, monodromy	L3
+TCS-C-091	TCS	Martingales and Azuma-Hoeffding	concentration with dependence	L1
+CMB-C-188	CMB	Cauchy-Davenport and Kneser theorems	Sumsets in Z_p and groups	L2
+CPX-C-093	CPX	Poisson-Jensen formula	Representation of log abs f by zeros and Poisson integral	L1
+ALG-C-113	ALG	Smith normal form	Reduction of integer or polynomial matrices; uniqueness	L3
+PRB-C-178	PRB	Local limit theorem	Lattice and non-lattice local CLT via characteristic functions	L2
+DYN-C-145	DYN	Subadditive ergodic theorem (Kingman)	Statement and applications to Lyapunov exponents	L1
+PDE-C-087	PDE	Hypoellipticity and Weyl's lemma	weakly harmonic implies smooth	L2
+ANA-C-218	ANA	Sobolev spaces W^{k,p} and H^s	Definition via weak derivatives or Fourier transform	L2
+GEO-C-095	GEO	Cartan subalgebras, roots and root space decomposition	Root system of sl_n, root spaces, Cartan matrix	L2
+ALG-C-133	ALG	Bimodules and endomorphism rings	End(M), Morita-type examples, End of semisimple module	L2
+GEO-C-084	GEO	Group actions on manifolds	Orbits, stabilizers, free, proper, transitive actions, orbit-stabilizer diffeomorphism	L2
+DYN-C-106	DYN	Expanding maps and Bernoulli shift as models	Doubling map, sensitive dependence	L3
+NTH-C-174	NTH	Mordell equation and class group method	y^2=x^3+k solved via UFD or class number in Z[sqrt d]	L2
+CPX-C-070	CPX	Normal families and Arzela-Ascoli	Equicontinuity, locally uniform boundedness, compactness in H(Omega)	L3
+LOG-C-154	LOG	Reverse mathematics big five	RCA0, WKL0, ACA0, ATR0, Pi11-CA0	L1
+APM-C-023	APM	Operations preserving convexity of functions	Sums, maxima, compositions, partial minimization, perspective	L2
+SCH-C-074	SCH	Graph transformations: shift, scale, reflect	f(x-a), af(x)	L2
+TOP-C-084	TOP	Excision theorem	Subdivision proof idea, consequence H(X,A)=H(X/A) for good pairs	L3
+NTH-C-131	NTH	Torsion points and Tate module	E[m] structure, l-adic Tate module, Galois representation	L2
+ALG-C-101	ALG	Transcendence degree and transcendence bases	Existence, invariance of cardinality	L2
+ALG-C-184	ALG	Spectrum of a ring and Zariski topology	Spec R, closed sets V(I), basic opens	L2
+ANA-C-152	ANA	Banach algebra basics and spectrum	Neumann series, invertibles open, spectrum compact nonempty	L2
+ANA-C-045	ANA	Lebesgue measure on R and R^n	Construction, regularity, translation invariance	L3
+LOG-C-003	LOG	Propositional resolution and SAT	resolution refutation, soundness, completeness; link to NP	L2
+ANA-C-015	ANA	Zorn's lemma and axiom of choice (uses in analysis)	Hahn-Banach, bases, nonmeasurable sets	L2
+AGE-C-082	AGE	Hurwitz and adjunction formulas	K_Y = f^*K_X + R; adjunction for divisors in smooth variety	L2
+PRB-C-114	PRB	Random walks on Z^d and gambler ruin	Polya recurrence theorem, ruin probabilities	L3
+ANA-C-178	ANA	Positive operators and square roots	Functional calculus preliminaries	L2
+PDE-C-027	PDE	Vanishing viscosity and Cole-Hopf transformation	linearization of viscous Burgers equation	L2
+ANA-C-018	ANA	Metric space of continuous functions C(K) with sup norm	Completeness; separability for compact metric K	L3
+APM-C-064	APM	First integrals	Beltrami identity when no explicit x-dependence; cyclic variables	L3
+STA-C-076	STA	Bernstein-von Mises theorem	Posterior asymptotic normality	L2
+NTH-C-043	NTH	Splitting in quadratic fields	Split, inert, ramified criteria via Legendre symbol and discriminant	L3
+LOG-C-031	LOG	Ultrafilters and filters	principal, nonprincipal, existence via Zorn	L3
+DYN-C-035	DYN	Series solutions and Frobenius method	Ordinary and regular singular points, indicial equation	L2
+GEO-C-006	GEO	Immersions, submersions, embeddings	Definitions, local forms, injective immersion vs embedding, proper embedding	L3
+STA-C-167	STA	Information and statistics: Fisher, KL	Relationship between information measures	L2
+TOP-C-119	TOP	Thom isomorphism and Thom class	Orientable vector bundle, Gysin sequence, Euler class	L1
+PRB-C-156	PRB	Stochastic differential equations	Existence and uniqueness under Lipschitz conditions, strong versus weak	L2
+CMB-C-072	CMB	Matchings: augmenting paths and Berge's theorem	Maximum matching characterisation	L3
+ALG-C-147	ALG	Bilinear forms	Matrices of forms, congruence, nondegeneracy, symmetric vs alternating	L3
+PRB-C-050	PRB	Relations among modes of convergence	Implications, counterexamples, subsequence principle	L3
+AGE-C-060	AGE	Projective curves: plane curves of degree d	Singularities, geometric genus, genus formula (d-1)(d-2)/2	L3
+LOG-C-030	LOG	Diagrams and elementary diagrams	method of diagrams, Robinson consistency tools	L3
+PDE-C-062	PDE	Method of descent and solution in R^2	Poisson formula, failure of sharp Huygens	L2
+SCH-C-167	SCH	Roots of unity and nth roots	regular polygon roots	L3
+ANA-C-040	ANA	Change of variables for diffeomorphisms	Jacobian formula for Lebesgue integrals	L2
+SCH-C-159	SCH	Sampling distribution of the mean	inference base	L2
+SCH-C-101	SCH	Sigma notation and sum manipulation	index shifting, linearity	L3
+ALG-C-033	ALG	Groups of small order classification	Orders up to about 30; pq, p^2 q, 8, 12 etc.	L3
+CMB-C-038	CMB	Symmetric chain decomposition	Boolean lattice via de Bruijn-Tengbergen-Kruyswijk	L2
+NUM-C-091	NUM	Fourier series convergence	Pointwise, uniform, L2; Gibbs phenomenon; decay of coefficients vs smoothness	L2
+GEO-C-024	GEO	Tensors and tensor fields	Covariant, contravariant, mixed tensors, contraction, symmetric and alternating tensors	L3
+TOP-C-135	TOP	Characteristic classes: Stiefel-Whitney, Chern, Euler	Axiomatic properties, splitting principle, Gysin	L1
+CMB-C-005	CMB	Bell numbers	Total set partitions, recurrence, EGF	L2
+CMB-C-186	CMB	Projective and combinatorial geometries	Desargues, collineations, lattices of flats	L1
+ALG-C-015	ALG	Alternating groups and simplicity of A_n, n>=5	Proof via 3-cycles and normal closure	L3
+DYN-C-036	DYN	Laplace transform for initial value problems	Transform of derivatives, inversion, convolution	L2
+GEO-C-032	GEO	Distributions and involutivity	Rank-k subbundle of TM, involutive, integral manifolds	L3
+CPX-C-089	CPX	Perron's method	Dirichlet problem solved as sup of subharmonic subsolutions	L2
+APM-C-040	APM	Lagrangian duality	Dual function concave, weak duality, duality gap, dual problem	L3
+CPX-C-047	CPX	Residue of a function at an isolated singularity	Coefficient a_{-1}; formulas for simple and higher-order poles	L3
+STA-C-047	STA	Unbiased estimators and UMVUE	Definition, uniqueness	L3
+NUM-C-136	NUM	Conservation laws and conservative schemes	Lax-Wendroff theorem, shocks, monotone schemes (entropy)	L1
+TCS-C-067	TCS	BPP and P/poly and Sipser-Lautemann	BPP in polynomial hierarchy	L1
+PDE-C-163	PDE	Method of sub- and supersolutions	monotone iteration, ordered pair	L2
+AGE-C-159	AGE	Jacobian and period matrix	Complex torus C^g/Lambda; Riemann bilinear relations statement	L1
+DYN-C-118	DYN	Perron-Frobenius theorem for matrices	Positive eigenvalue and eigenvector for nonnegative irreducible matrices	L2
+PDE-C-005	PDE	Noncharacteristic surfaces and Cauchy-Kovalevskaya theorem	real-analytic data, local analytic existence; statement and meaning	L2
+CPX-C-106	CPX	Phragmen-Lindelof principle	Maximum principle on unbounded sectors/strips with growth conditions	L2
+NUM-C-030	NUM	Linear least squares and normal equations	Existence, uniqueness for full rank; geometric projection view	L3
+APM-C-002	APM	Basic feasible solutions and vertices	Equivalence of BFS and extreme points; fundamental theorem of LP	L3
+NUM-C-011	NUM	Induced matrix norms and Frobenius norm	1-, 2-, infinity-norm formulas, submultiplicativity	L3
+AGE-C-031	AGE	Projective space and homogeneous coordinates	P^n, homogeneous ideals, projective Nullstellensatz	L3
+NTH-C-070	NTH	Completions of number fields	K_v for each place; Q_p and R,C	L3
+SCH-C-263	SCH	Triple integrals	volumes	L2
+NUM-C-023	NUM	LU factorization existence and uniqueness	Leading principal minors condition; relation to Gaussian elimination	L3
+TCS-C-042	TCS	Finite automata and regular languages	DFA, NFA, regular expressions, pumping lemma, Myhill-Nerode	L3
+SCH-C-142	SCH	Binomial distribution	n trials	L3
+AGE-C-133	AGE	Divisors on a curve	Degree, principal divisors have degree 0, divisor class group, Pic^0	L3

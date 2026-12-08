@@ -1,0 +1,54 @@
+---
+id: R-NTA-03
+title: 'p-adic Hodge theory and perfectoid methods'
+kind: field
+hours: 28
+requires: [S13, S14, T10.02, T10.04]
+destinations: [D-NTA]
+moves_used: [COMPLETE, TRANSLATE, TRANSFER, LOCALIZE, ENCODE]
+cast: [padics, roots-of-unity, cubics, torus]
+sources: ['Brinon and Conrad, CMI Summer School notes on p-adic Hodge theory (2009)', 'Fontaine and Ouyang, Theory of p-adic Galois representations (book draft, Ouyang’s page)', 'Scholze, Perfectoid spaces, Publ. Math. IHES 116 (2012) 245-313', 'Fargues and Fontaine, Courbes et fibers vectoriels en theorie de Hodge p-adique, Asterisque 406 (2018)', 'Bhatt and Scholze, Prisms and prismatic cohomology, arXiv:1905.08229', 'Scholze and Weinstein, Berkeley Lectures on p-adic Geometry, Annals of Math. Studies 207, Princeton 2020']
+---
+# R-NTA-03 p-adic Hodge theory and perfectoid methods
+
+## Purpose
+The reader learns how a $p$-adic Galois representation remembers the geometry it came from, learns tilting (the replacement of a mixed-characteristic field by one of characteristic $p$), and can read the first chapters of work on the Fargues-Fontaine curve and prismatic cohomology.
+
+## Reader arrives knowing
+- $\mathbb{Q}_p$, $\mathbb{Z}_p$, Hensel's lemma, completion of local rings (T10.02, T10.04).
+- Galois cohomology of local fields, the cyclotomic character, local class field theory (S13).
+- Etale cohomology with $\mathbb{Z}_p$ coefficients and the comparison with de Rham cohomology over $\mathbb{C}$ (S14, S01).
+
+## Narrative arc
+- Hook: over $\mathbb{C}$ the Hodge decomposition splits $H^n(X,\mathbb{C})$ into pieces $H^q(X,\Omega^p)$. Over $\mathbb{Q}_p$ the same decomposition appears in the Galois action on $p$-adic cohomology, once one tensors with a big enough ring.
+- Turn: the big ring is built by completing, and its Frobenius-fixed points form a curve. And $p$-adic fields with all $p$-power roots of $p$ look exactly like fields of characteristic $p$.
+- Payoff: tilting, the Fargues-Fontaine curve and the prisms of Bhatt-Scholze: the tools behind the geometrization of local Langlands and new proofs in commutative algebra.
+
+## Beats
+1. [NEW] The field $\mathbb{C}_p$; Tate's theorem that $\mathbb{C}_p^{G_{\mathbb{Q}_p}}=\mathbb{Q}_p$ and $H^0(G,\mathbb{C}_p(n))=0$ for $n\ne0$ (L3); the Hodge-Tate decomposition for abelian varieties (L2); Sen theory (L1).
+2. [MOVE:COMPLETE] Period rings $B_{\mathrm{dR}}$, $B_{\mathrm{cris}}$, $B_{\mathrm{st}}$ built by completing and adjoining; de Rham, crystalline and semistable representations; the comparison isomorphisms of $p$-adic cohomology (statements, L2); the Fontaine-Mazur conjecture (L1).
+3. [TRANSFER:R9] The dictionary between Hodge theory over $\mathbb{C}$ and over $\mathbb{Q}_p$: filtration to Hodge-Tate weights, Frobenius to the $\varphi$ of crystalline cohomology, monodromy to $N$. Where it breaks: there is no positivity and no polarization argument.
+4. [NEW] Perfectoid fields; the tilt $K^\flat=\varprojlim_{x\mapsto x^p}K$; the Fontaine-Wintenberger equality $G_{K}\cong G_{K^\flat}$ for $K=\widehat{\mathbb{Q}_p(p^{1/p^\infty})}$ (L3 for the example, L2 in general). Perfectoid spaces and almost purity as statements (L2).
+5. [MOVE:TRANSLATE] Tilting as a dictionary between characteristic 0 and characteristic $p$; applications as statements (L1): Scholze's weight-monodromy theorem for complete intersections, and the proof of Hochster's direct summand conjecture by Andre.
+6. [NEW] The Fargues-Fontaine curve as a scheme built from $B^{\varphi=p^n}$; vector bundles on it classified by slopes; $p$-adic Galois representations as bundles with extra structure (L2 on statements); diamonds and $\mathrm{Bun}_G$ (L1).
+7. [NEW] Prisms and prismatic cohomology: $\delta$-rings, a prism $(A,I)$, the prismatic site, comparison with etale, crystalline and de Rham cohomology (L1-L2 on statements).
+8. [RETURN:padics] The 2-adic and $p$-adic numbers revisited: $\mathbb{Z}_p$ is the first prism.
+
+## Problems
+**P1** [discover · prove · tags: LOCALIZE] @beat-1 — The cyclotomic character $\chi\colon G_{\mathbb{Q}_p}\to\mathbb{Z}_p^\times$ has open image. Deduce $H^0(G_{\mathbb{Q}_p},\mathbb{Q}_p(n))=0$ for $n\ne0$. *Why:* the cheap half of Tate's theorem, and the source of Hodge-Tate weights.
+**P2** [forge · prove · tags: COMPLETE] @beat-4 — For $K$ perfectoid with ring of integers $\mathcal{O}$, show $\varprojlim_{x\mapsto x^p}\mathcal{O}\to\varprojlim_{x\mapsto x^p}\mathcal{O}/p$ is a bijection of sets. *Why:* the construction that makes the tilt a ring.
+**P3** [wield · compute · tags: COMPLETE] @beat-4 — Let $\varepsilon=(1,\zeta_p,\zeta_{p^2},\dots)\in\mathcal{O}_{\mathbb{C}_p}^\flat$. Compute $v^\flat(\varepsilon-1)$ and show it equals $p/(p-1)$. *Why:* a first calculation in the tilt, and the origin of Fontaine's element $t=\log[\varepsilon]$.
+**P4** [forge · prove · tags: COMPLETE] @beat-4 — Show Frobenius on $\mathcal{O}_{\mathbb{C}_p}/p$ is surjective with kernel generated by $p^{1/p}$. *Why:* the defining property of a perfectoid ring.
+**P5** [wield · compute · tags: TRANSLATE] @beat-6 — The isocrystal with basis $e_1,e_2$ and $\varphi e_1=e_2$, $\varphi e_2=pe_1$ has slope $1/2$. Show it is simple, so it corresponds to a stable bundle of rank 2 on the curve. *Why:* the classification by slope, seen once by hand.
+**P6** [connect · explain · tags: TRANSFER] @beat-3 — For an elliptic curve with good reduction over $\mathbb{Q}_p$, compare $H^1(E,\mathbb{C})=H^0(\Omega)\oplus H^1(\mathcal{O})$ with the Hodge-Tate decomposition and list the weights. *Why:* the dictionary applied to the simplest case.
+**P7** [forge · prove · tags: ENCODE] @beat-7 — Prove that $\delta(a)=(a-a^p)/p$ on $\mathbb{Z}_p$ satisfies $\delta(xy)=x^p\delta(y)+y^p\delta(x)+p\delta(x)\delta(y)$. *Why:* the first $\delta$-ring axiom checked by hand.
+
+## Leaves the reader with
+- Terms: $\mathbb{C}_p$, Hodge-Tate weight, de Rham and crystalline representation, period ring, perfectoid field, tilt, almost purity, Fargues-Fontaine curve, $\delta$-ring, prism.
+- Results: Tate's theorem on $\mathbb{C}_p$-invariants; the Hodge-Tate decomposition; Fontaine-Wintenberger (Galois groups of the cyclotomic-tower field and $\mathbb{F}_p((t))$ agree); classification of bundles on the curve by slopes (statement).
+
+## Removal test
+Without it, D-NTA readers cannot read the geometrization of local Langlands or any paper using perfectoid or prismatic methods; Galois representations remain abstract objects with no geometric origin.
+
+## Builder notes
+Use Brinon-Conrad for beats 1 to 3 and Scholze-Weinstein for 4 to 6. Prisms are an active area; for beat 7 follow arXiv:1905.08229 and check for newer lecture notes. Pitfall: avoid heavy adic-space foundations; state what is needed and say where the proofs live.

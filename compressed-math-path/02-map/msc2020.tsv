@@ -1,0 +1,583 @@
+code	level	title	parent	source
+00	2	General and overarching topics; collections		fetched
+01	2	History and biography		fetched
+03	2	Mathematical logic and foundations		fetched
+05	2	Combinatorics		fetched
+06	2	Order, lattices, ordered algebraic structures		fetched
+08	2	General algebraic systems		fetched
+11	2	Number theory		fetched
+12	2	Field theory and polynomials		fetched
+13	2	Commutative algebra		fetched
+14	2	Algebraic geometry		fetched
+15	2	Linear and multilinear algebra; matrix theory		fetched
+16	2	Associative rings and algebras		fetched
+17	2	Nonassociative rings and algebras		fetched
+18	2	Category theory; homological algebra		fetched
+19	2	K-theory		fetched
+20	2	Group theory and generalizations		fetched
+22	2	Topological groups, Lie groups		fetched
+26	2	Real functions		fetched
+28	2	Measure and integration		fetched
+30	2	Functions of a complex variable		fetched
+31	2	Potential theory		fetched
+32	2	Several complex variables and analytic spaces		fetched
+33	2	Special functions		fetched
+34	2	Ordinary differential equations		fetched
+35	2	Partial differential equations		fetched
+37	2	Dynamical systems and ergodic theory		fetched
+39	2	Difference and functional equations		fetched
+40	2	Sequences, series, summability		fetched
+41	2	Approximations and expansions		fetched
+42	2	Harmonic analysis on Euclidean spaces		fetched
+43	2	Abstract harmonic analysis		fetched
+44	2	Integral transforms, operational calculus		fetched
+45	2	Integral equations		fetched
+46	2	Functional analysis		fetched
+47	2	Operator theory		fetched
+49	2	Calculus of variations and optimal control; optimization		fetched
+51	2	Geometry		fetched
+52	2	Convex and discrete geometry		fetched
+53	2	Differential geometry		fetched
+54	2	General topology		fetched
+55	2	Algebraic topology		fetched
+57	2	Manifolds and cell complexes		fetched
+58	2	Global analysis, analysis on manifolds		fetched
+60	2	Probability theory and stochastic processes		fetched
+62	2	Statistics		fetched
+65	2	Numerical analysis		fetched
+68	2	Computer science		fetched
+70	2	Mechanics of particles and systems		fetched
+74	2	Mechanics of deformable solids		fetched
+76	2	Fluid mechanics		fetched
+78	2	Optics, electromagnetic theory		fetched
+80	2	Classical thermodynamics, heat transfer		fetched
+81	2	Quantum theory		fetched
+82	2	Statistical mechanics, structure of matter		fetched
+83	2	Relativity and gravitational theory		fetched
+85	2	Astronomy and astrophysics		fetched
+86	2	Geophysics		fetched
+90	2	Operations research, mathematical programming		fetched
+91	2	Game theory, economics, social and behavioral sciences		fetched
+92	2	Biology and other natural sciences		fetched
+93	2	Systems theory; control		fetched
+94	2	Information and communication, circuits		fetched
+97	2	Mathematics education		fetched
+00A	3	General and miscellaneous specific topics	00	fetched
+00B	3	Conference proceedings and collections of papers	00	fetched
+01A	3	History of mathematics and mathematicians	01	fetched
+03A	3	Philosophical aspects of logic and foundations	03	memory
+03B	3	General logic	03	fetched
+03C	3	Model theory	03	fetched
+03D	3	Computability and recursion theory	03	fetched
+03E	3	Set theory	03	fetched
+03F	3	Proof theory and constructive mathematics	03	fetched
+03G	3	Algebraic logic	03	fetched
+03H	3	Nonstandard models	03	fetched
+05A	3	Enumerative combinatorics	05	fetched
+05B	3	Designs and configurations	05	fetched
+05C	3	Graph theory	05	fetched
+05D	3	Extremal combinatorics	05	fetched
+05E	3	Algebraic combinatorics	05	fetched
+06A	3	Ordered sets	06	fetched
+06B	3	Lattices	06	fetched
+06C	3	Modular lattices, complemented lattices	06	fetched
+06D	3	Distributive lattices	06	fetched
+06E	3	Boolean algebras (Boolean rings)	06	fetched
+06F	3	Ordered structures	06	fetched
+08A	3	Algebraic structures	08	fetched
+08B	3	Varieties	08	fetched
+08C	3	Other classes of algebras	08	fetched
+11A	3	Elementary number theory	11	fetched
+11B	3	Sequences and sets	11	fetched
+11C	3	Polynomials and matrices	11	fetched
+11D	3	Diophantine equations	11	fetched
+11E	3	Forms and linear algebraic groups	11	fetched
+11F	3	Discontinuous groups and automorphic forms	11	fetched
+11G	3	Arithmetic algebraic geometry (Diophantine geometry)	11	fetched
+11H	3	Geometry of numbers	11	fetched
+11J	3	Diophantine approximation, transcendental number theory	11	fetched
+11K	3	Probabilistic theory: distribution modulo 1; metric theory of algorithms	11	fetched
+11L	3	Exponential sums and character sums	11	fetched
+11M	3	Zeta and L-functions: analytic theory	11	fetched
+11N	3	Multiplicative number theory	11	fetched
+11P	3	Additive number theory; partitions	11	fetched
+11R	3	Algebraic number theory: global fields	11	fetched
+11S	3	Algebraic number theory: local fields	11	fetched
+11T	3	Finite fields and commutative rings (number-theoretic aspects)	11	fetched
+11U	3	Connections with logic	11	fetched
+11Y	3	Computational number theory	11	fetched
+11Z	3	Miscellaneous applications of number theory	11	memory
+12D	3	Real and complex fields	12	fetched
+12E	3	General field theory	12	fetched
+12F	3	Field extensions	12	fetched
+12G	3	Homological methods (field theory)	12	fetched
+12H	3	Differential algebra	12	fetched
+12J	3	Topological fields	12	fetched
+12K	3	Generalizations of fields	12	fetched
+12L	3	Connections with logic	12	fetched
+13A	3	General commutative ring theory	13	fetched
+13B	3	Ring extensions and related topics	13	fetched
+13C	3	Theory of modules and ideals in commutative rings	13	fetched
+13D	3	Homological methods in commutative ring theory	13	fetched
+13E	3	Chain conditions, finiteness conditions in commutative ring theory	13	fetched
+13F	3	Arithmetic rings and other special commutative rings	13	fetched
+13G	3	Integral domains	13	memory
+13H	3	Local rings and semilocal rings	13	fetched
+13J	3	Topological rings and modules	13	fetched
+13L	3	Applications of logic to commutative algebra	13	memory
+13M	3	Finite commutative rings	13	fetched
+13N	3	Differential algebra	13	fetched
+13P	3	Computational aspects and applications of commutative rings	13	fetched
+14A	3	Foundations of algebraic geometry	14	fetched
+14B	3	Local theory in algebraic geometry	14	fetched
+14C	3	Cycles and subschemes	14	fetched
+14D	3	Families, fibrations in algebraic geometry	14	fetched
+14E	3	Birational geometry	14	fetched
+14F	3	(Co)homology theory in algebraic geometry	14	fetched
+14G	3	Arithmetic problems. Diophantine geometry	14	fetched
+14H	3	Curves in algebraic geometry	14	fetched
+14J	3	Surfaces and higher-dimensional varieties	14	fetched
+14K	3	Abelian varieties and schemes	14	fetched
+14L	3	Algebraic groups	14	fetched
+14M	3	Special varieties	14	fetched
+14N	3	Projective and enumerative algebraic geometry	14	fetched
+14P	3	Real algebraic and real analytic geometry	14	fetched
+14Q	3	Computational aspects in algebraic geometry	14	fetched
+14R	3	Affine geometry	14	fetched
+14T	3	Tropical geometry	14	memory
+15A	3	Basic linear algebra	15	memory
+15B	3	Special matrices	15	memory
+16B	3	General and miscellaneous topics in associative rings and algebras	16	fetched
+16D	3	Modules, bimodules and ideals in associative algebras	16	fetched
+16E	3	Homological methods in associative algebras	16	fetched
+16G	3	Representation theory of associative rings and algebras	16	fetched
+16H	3	Associative algebras and orders	16	fetched
+16K	3	Division rings and semisimple Artin rings	16	fetched
+16L	3	Local rings and generalizations	16	fetched
+16N	3	Radicals and radical properties of rings	16	fetched
+16P	3	Chain conditions, growth conditions, and other forms of finiteness for associative rings and algebras	16	fetched
+16R	3	Associative rings and algebras with polynomial identity	16	fetched
+16S	3	Rings and algebras arising under various constructions	16	fetched
+16T	3	Hopf algebras, quantum groups and related topics	16	memory
+16U	3	Conditions on elements	16	fetched
+16W	3	Associative rings and algebras with additional structure	16	fetched
+16Y	3	Generalizations	16	fetched
+17A	3	General nonassociative rings	17	fetched
+17B	3	Lie algebras and Lie superalgebras	17	fetched
+17C	3	Jordan algebras	17	fetched
+17D	3	Other nonassociative rings and algebras	17	fetched
+18A	3	General theory of categories and functors	18	fetched
+18B	3	Special categories	18	fetched
+18C	3	Categories and theories	18	fetched
+18D	3	Categories with structure	18	fetched
+18E	3	Categorical algebra	18	fetched
+18F	3	Categories and geometry	18	fetched
+18G	3	Homological algebra in category theory, derived categories and functors	18	fetched
+18M	3	Monoidal categories and operads	18	memory
+18N	3	Higher categories and homotopical algebra	18	memory
+19A	3	Grothendieck groups and K_0	19	fetched
+19B	3	Whitehead groups and K_1	19	fetched
+19C	3	Steinberg groups and K_2	19	fetched
+19D	3	Higher algebraic K-theory	19	fetched
+19E	3	K-theory in geometry	19	fetched
+19F	3	K-theory in number theory	19	fetched
+19G	3	K-theory of forms	19	fetched
+19J	3	Obstructions from topology	19	fetched
+19K	3	K-theory and operator algebras	19	fetched
+19L	3	Topological K-theory	19	fetched
+19M	3	Miscellaneous applications of K-theory	19	memory
+20A	3	Foundations of group theory	20	fetched
+20B	3	Permutation groups	20	fetched
+20C	3	Representation theory of groups	20	fetched
+20D	3	Abstract finite groups	20	fetched
+20E	3	Structure and classification of infinite or finite groups	20	fetched
+20F	3	Special aspects of infinite or finite groups	20	fetched
+20G	3	Linear algebraic groups and related topics	20	fetched
+20H	3	Other groups of matrices	20	fetched
+20J	3	Connections with homological algebra and category theory	20	fetched
+20K	3	Abelian groups	20	fetched
+20L	3	Groupoids	20	memory
+20M	3	Semigroups	20	fetched
+20N	3	Other generalizations of groups	20	fetched
+20P	3	Probabilistic methods in group theory	20	memory
+22A	3	Topological and differentiable algebraic systems	22	fetched
+22B	3	Locally compact abelian groups (LCA groups)	22	fetched
+22C	3	Compact groups	22	memory
+22D	3	Locally compact groups and their algebras	22	fetched
+22E	3	Lie groups	22	fetched
+22F	3	Noncompact transformation groups	22	fetched
+26A	3	Functions of one variable	26	fetched
+26B	3	Functions of several variables	26	fetched
+26C	3	Polynomials, rational functions in real analysis	26	fetched
+26D	3	Inequalities	26	fetched
+26E	3	Miscellaneous topics in real functions	26	fetched
+28A	3	Classical measure theory	28	fetched
+28B	3	Set functions, measures and integrals with values in abstract spaces	28	fetched
+28C	3	Set functions and measures on spaces with additional structures	28	fetched
+28D	3	Measure-theoretic ergodic theory	28	fetched
+28E	3	Miscellaneous topics in measure theory	28	fetched
+30A	3	General properties of functions of one complex variable	30	fetched
+30B	3	Series expansions of functions of one complex variable	30	fetched
+30C	3	Geometric function theory	30	fetched
+30D	3	Entire and meromorphic functions, and related topics	30	fetched
+30E	3	Miscellaneous topics of analysis in the complex plane	30	fetched
+30F	3	Riemann surfaces	30	fetched
+30G	3	Generalized function theory	30	fetched
+30H	3	Spaces and algebras of analytic functions of one complex variable	30	memory
+30J	3	Function theory on the disc	30	memory
+30K	3	Universal holomorphic functions	30	memory
+30L	3	Analysis on metric spaces	30	memory
+31A	3	Two-dimensional potential theory	31	fetched
+31B	3	Higher-dimensional potential theory	31	fetched
+31C	3	Other generalizations of potential theory	31	fetched
+31D	3	Axiomatic potential theory	31	memory
+31E	3	Potential theory on metric spaces and other structures	31	memory
+32A	3	Holomorphic functions of several complex variables	32	fetched
+32B	3	Local analytic geometry	32	fetched
+32C	3	Analytic spaces	32	fetched
+32D	3	Analytic continuation	32	fetched
+32E	3	Holomorphic convexity	32	fetched
+32F	3	Geometric convexity in several complex variables	32	fetched
+32G	3	Deformations of analytic structures	32	fetched
+32H	3	Holomorphic mappings and correspondences	32	fetched
+32J	3	Compact analytic spaces	32	fetched
+32K	3	Generalizations of analytic spaces	32	fetched
+32L	3	Holomorphic fiber spaces	32	fetched
+32M	3	Complex spaces with infinite-dimensional groups	32	fetched
+32Q	3	Complex manifolds	32	fetched
+32S	3	Singularities in several complex variables	32	fetched
+32T	3	Pseudoconvex domains	32	fetched
+32U	3	Pluripotential theory	32	fetched
+32V	3	CR manifolds	32	fetched
+32W	3	Differential operators in several variables	32	fetched
+33B	3	Elementary classical functions	33	fetched
+33C	3	Hypergeometric functions	33	fetched
+33D	3	Basic hypergeometric functions	33	fetched
+33E	3	Other special functions	33	fetched
+33F	3	Computational aspects of special functions	33	fetched
+34A	3	General theory for ordinary differential equations	34	fetched
+34B	3	Boundary value problems for ordinary differential equations	34	fetched
+34C	3	Qualitative theory for ordinary differential equations	34	fetched
+34D	3	Stability theory for ordinary differential equations	34	fetched
+34E	3	Asymptotic theory for ordinary differential equations	34	fetched
+34G	3	Differential equations in abstract spaces	34	fetched
+34H	3	Control problems involving ordinary differential equations	34	memory
+34K	3	Functional-differential equations	34	fetched
+34L	3	Ordinary differential operators	34	fetched
+34M	3	Differential equations in the complex domain	34	fetched
+34N	3	Dynamic equations on time scales or measure chains	34	memory
+35A	3	General topics in partial differential equations	35	fetched
+35B	3	Qualitative properties of solutions to partial differential equations	35	fetched
+35C	3	Representations of solutions to partial differential equations	35	fetched
+35D	3	Generalized solutions to partial differential equations	35	fetched
+35E	3	Partial differential equations and systems of partial differential equations with constant coefficients	35	fetched
+35F	3	General first-order partial differential equations and systems	35	fetched
+35G	3	General higher-order partial differential equations and systems	35	fetched
+35H	3	Close-to-elliptic equations and systems	35	fetched
+35J	3	Elliptic equations and elliptic systems	35	fetched
+35K	3	Parabolic equations and parabolic systems	35	fetched
+35L	3	Hyperbolic equations and hyperbolic systems	35	fetched
+35M	3	Partial differential equations of mixed type and mixed-type systems	35	fetched
+35N	3	Overdetermined systems of partial differential equations	35	fetched
+35P	3	Spectral theory and eigenvalue problems for partial differential equations	35	fetched
+35Q	3	Partial differential equations of mathematical physics and other areas of application	35	fetched
+35R	3	Miscellaneous topics in partial differential equations	35	fetched
+35S	3	Pseudodifferential operators and other generalizations of partial differential operators	35	fetched
+37A	3	Ergodic theory	37	fetched
+37B	3	Topological dynamics	37	fetched
+37C	3	Smooth dynamical systems: general theory	37	fetched
+37D	3	Dynamical systems with hyperbolic behavior	37	fetched
+37E	3	Low-dimensional dynamical systems	37	fetched
+37F	3	Dynamical systems over complex numbers	37	fetched
+37G	3	Local and nonlocal bifurcation theory for dynamical systems	37	fetched
+37H	3	Random dynamical systems	37	fetched
+37J	3	Finite-dimensional Hamiltonian, Lagrangian, contact, and nonholonomic systems	37	fetched
+37K	3	Infinite-dimensional Hamiltonian systems	37	fetched
+37L	3	Infinite-dimensional dissipative dynamical systems	37	fetched
+37M	3	Approximation methods and numerical treatment of dynamical systems	37	fetched
+37N	3	Applications of dynamical systems	37	fetched
+37P	3	Arithmetic and non-Archimedean dynamical systems	37	memory
+39A	3	Difference equations	39	fetched
+39B	3	Functional equations and inequalities	39	fetched
+40A	3	Convergence and divergence of infinite limiting processes	40	fetched
+40B	3	Multiple sequences and series	40	memory
+40C	3	General summability methods	40	fetched
+40D	3	Direct theorems on summability	40	fetched
+40E	3	Inversion theorems	40	fetched
+40G	3	Special methods of summability	40	fetched
+40H	3	Functional analytic methods in summability	40	memory
+40J	3	Summability in abstract structures	40	memory
+41A	3	Approximations and expansions	41	memory
+42A	3	Harmonic analysis in one variable	42	fetched
+42B	3	Harmonic analysis in several variables	42	fetched
+42C	3	Nontrigonometric harmonic analysis	42	fetched
+43A	3	Abstract harmonic analysis	43	memory
+44A	3	Integral transforms, operational calculus	44	memory
+45A	3	Linear integral equations	45	memory
+45B	3	Fredholm integral equations	45	memory
+45C	3	Eigenvalue problems for integral equations	45	memory
+45D	3	Volterra integral equations	45	memory
+45E	3	Singular integral equations	45	fetched
+45F	3	Systems of linear integral equations	45	fetched
+45G	3	Nonlinear integral equations	45	fetched
+45J	3	Integro-ordinary differential equations	45	memory
+45K	3	Integro-partial differential equations	45	memory
+45L	3	Theoretical approximation of solutions to integral equations	45	memory
+45M	3	Qualitative behavior of solutions to integral equations	45	fetched
+45N	3	Abstract integral equations, integral equations in abstract spaces	45	memory
+45P	3	Integral operators	45	memory
+45Q	3	Inverse problems for integral equations	45	memory
+46A	3	Topological linear spaces and related structures	46	fetched
+46B	3	Normed linear spaces and Banach spaces; Banach lattices	46	fetched
+46C	3	Inner product spaces and their generalizations, Hilbert spaces	46	fetched
+46E	3	Linear function spaces and their duals	46	fetched
+46F	3	Distributions, generalized functions, distribution spaces	46	fetched
+46G	3	Measures, integration, derivative, holomorphy (all involving infinite-dimensional spaces)	46	fetched
+46H	3	Topological algebras, normed rings and algebras, Banach algebras	46	fetched
+46J	3	Commutative Banach algebras and commutative topological algebras	46	fetched
+46K	3	Topological (rings and) algebras with an involution	46	fetched
+46L	3	Selfadjoint operator algebras (C*-algebras, von Neumann (W*-) algebras, etc.)	46	fetched
+46M	3	Methods of category theory in functional analysis	46	fetched
+46N	3	Miscellaneous applications of functional analysis	46	fetched
+46S	3	Other (nonclassical) types of functional analysis	46	fetched
+46T	3	Nonlinear functional analysis	46	fetched
+47A	3	General theory of linear operators	47	fetched
+47B	3	Special classes of linear operators	47	fetched
+47C	3	Individual linear operators as elements of algebraic systems	47	fetched
+47D	3	Groups and semigroups of linear operators, their generalizations and applications	47	fetched
+47G	3	Integral, integro-differential, and pseudodifferential operators	47	fetched
+47H	3	Nonlinear operators and their properties	47	fetched
+47J	3	Equations and inequalities involving nonlinear operators	47	fetched
+47L	3	Linear spaces and algebras of operators	47	fetched
+47N	3	Miscellaneous applications of operator theory	47	fetched
+47S	3	Other (nonclassical) types of operator theory	47	fetched
+49J	3	Existence theories in calculus of variations and optimal control	49	fetched
+49K	3	Optimality conditions	49	fetched
+49L	3	Hamilton-Jacobi theories	49	fetched
+49M	3	Numerical methods in optimal control	49	fetched
+49N	3	Miscellaneous topics in calculus of variations and optimal control	49	fetched
+49Q	3	Manifolds and measure-geometric topics	49	fetched
+49R	3	Variational methods for eigenvalues of operators	49	memory
+49S	3	Variational principles of physics	49	memory
+51A	3	Linear incidence geometry	51	fetched
+51B	3	Nonlinear incidence geometry	51	fetched
+51C	3	Ring geometry	51	memory
+51D	3	Geometric closure systems	51	fetched
+51E	3	Finite geometry and special incidence structures	51	fetched
+51F	3	Metric geometry	51	fetched
+51G	3	Ordered geometry	51	memory
+51H	3	Topological geometry	51	fetched
+51J	3	Incidence groups	51	fetched
+51K	3	Distance geometry	51	fetched
+51L	3	Geometric order structures	51	fetched
+51M	3	Real and complex geometry	51	fetched
+51N	3	Analytic and descriptive geometry	51	fetched
+51P	3	Classical or axiomatic geometry and physics	51	memory
+52A	3	General convexity	52	fetched
+52B	3	Polytopes and polyhedra	52	fetched
+52C	3	Discrete geometry	52	fetched
+53A	3	Classical differential geometry	53	fetched
+53B	3	Local differential geometry	53	fetched
+53C	3	Global differential geometry	53	fetched
+53D	3	Symplectic geometry, contact geometry	53	fetched
+53E	3	Geometric evolution equations	53	memory
+53Z	3	Applications of differential geometry to sciences and engineering	53	memory
+54A	3	Generalities in general topology	54	fetched
+54B	3	Constructions in general topology	54	fetched
+54C	3	Maps and general types of topological spaces defined by maps	54	fetched
+54D	3	Fairly general properties of topological spaces	54	fetched
+54E	3	Spaces with richer structures	54	fetched
+54F	3	Special properties of topological spaces	54	fetched
+54G	3	Peculiar spaces	54	fetched
+54H	3	Connections of general topology with other structures, applications	54	fetched
+55M	3	Classical topics in algebraic topology	55	fetched
+55N	3	Homology and cohomology theories in algebraic topology	55	fetched
+55P	3	Homotopy theory	55	fetched
+55Q	3	Homotopy groups	55	fetched
+55R	3	Fiber spaces and bundles in algebraic topology	55	fetched
+55S	3	Operations and obstructions in algebraic topology	55	fetched
+55T	3	Spectral sequences in algebraic topology	55	fetched
+55U	3	Applied homological algebra and category theory in algebraic topology	55	fetched
+57K	3	Low-dimensional topology: knots and 3-manifolds	57	memory
+57M	3	Low-dimensional topology	57	fetched
+57N	3	Topological manifolds	57	fetched
+57P	3	Generalized manifolds	57	fetched
+57Q	3	PL-topology	57	fetched
+57R	3	Differential topology	57	fetched
+57S	3	Topological transformation groups	57	fetched
+57T	3	Homology and homotopy of topological groups and related structures	57	fetched
+57Z	3	Applications of manifolds and cell complexes to sciences and engineering	57	memory
+58A	3	General theory of differentiable manifolds	58	fetched
+58B	3	Infinite-dimensional manifolds	58	fetched
+58C	3	Calculus on manifolds; nonlinear operators	58	fetched
+58D	3	Spaces and manifolds of mappings	58	fetched
+58E	3	Variational problems in infinite-dimensional spaces	58	fetched
+58H	3	Pseudogroups, differentiable groupoids and general structures on manifolds	58	fetched
+58J	3	Partial differential equations on manifolds; differential operators	58	fetched
+58K	3	Theory of singularities and catastrophe theory	58	fetched
+58Z	3	Applications to physics	58	memory
+60A	3	Foundations of probability theory	60	fetched
+60B	3	Probability theory on algebraic and topological structures	60	fetched
+60C	3	Combinatorial probability	60	memory
+60D	3	Geometric probability and stochastic geometry	60	memory
+60E	3	Distribution theory	60	fetched
+60F	3	Limit theorems in probability theory	60	fetched
+60G	3	Stochastic processes	60	fetched
+60H	3	Stochastic analysis	60	fetched
+60J	3	Markov processes	60	fetched
+60K	3	Special processes	60	fetched
+60L	3	Rough analysis	60	memory
+62A	3	Foundational topics in statistics	62	memory
+62B	3	Sufficiency and information	62	fetched
+62C	3	Decision theory	62	fetched
+62D	3	Sampling theory, sample surveys	62	memory
+62E	3	Statistical distribution theory	62	fetched
+62F	3	Parametric inference	62	fetched
+62G	3	Nonparametric inference	62	fetched
+62H	3	Multivariate analysis	62	fetched
+62J	3	Linear inference, regression	62	fetched
+62K	3	Design of statistical experiments	62	fetched
+62L	3	Sequential statistical methods	62	fetched
+62M	3	Inference from stochastic processes	62	fetched
+62N	3	Survival analysis and censored data	62	fetched
+62P	3	Applications of statistics	62	fetched
+62Q	3	Statistical tables	62	memory
+62R	3	Statistics on algebraic and topological structures	62	memory
+65B	3	Acceleration of convergence in numerical analysis	65	fetched
+65C	3	Probabilistic methods, stochastic differential equations	65	fetched
+65D	3	Numerical approximation and computational geometry	65	fetched
+65E	3	Numerical methods for conformal mappings	65	memory
+65F	3	Numerical linear algebra	65	fetched
+65G	3	Error analysis and interval analysis	65	fetched
+65H	3	Nonlinear algebraic or transcendental equations	65	fetched
+65J	3	Numerical analysis in abstract spaces	65	fetched
+65K	3	Numerical methods for mathematical programming, optimization and variational techniques	65	fetched
+65L	3	Numerical methods for ordinary differential equations	65	fetched
+65M	3	Numerical methods for partial differential equations, initial value and time-dependent initial-boundary value problems	65	fetched
+65N	3	Numerical methods for partial differential equations, boundary value problems	65	fetched
+65P	3	Numerical problems in dynamical systems	65	fetched
+65Q	3	Numerical methods for difference and functional equations, recurrence relations	65	memory
+65R	3	Numerical methods for integral equations, integral transforms	65	fetched
+65T	3	Numerical methods in Fourier analysis	65	fetched
+65Y	3	Computer aspects of numerical algorithms	65	fetched
+65Z	3	Applications to the sciences	65	memory
+68M	3	Computer system organization	68	fetched
+68N	3	Computer software	68	fetched
+68P	3	Theory of data	68	fetched
+68Q	3	Theory of computing	68	fetched
+68R	3	Discrete mathematics in relation to computer science	68	fetched
+68T	3	Artificial intelligence	68	fetched
+68U	3	Computing methodologies and applications	68	fetched
+68V	3	Computer science support for mathematical research and practice	68	memory
+68W	3	Algorithms in computer science	68	fetched
+70A	3	Axiomatics, foundations	70	memory
+70B	3	Kinematics	70	fetched
+70C	3	Statics	70	memory
+70E	3	Dynamics of a rigid body and of multibody systems	70	fetched
+70F	3	Dynamics of a system of particles, including celestial mechanics	70	fetched
+70G	3	General models, approaches, and methods in mechanics of particles and systems	70	fetched
+70H	3	Hamiltonian and Lagrangian mechanics	70	fetched
+70J	3	Linear vibration theory	70	fetched
+70K	3	Nonlinear dynamics in mechanics	70	fetched
+70L	3	Random vibrations	70	memory
+70M	3	Orbital mechanics	70	memory
+70P	3	Variable mass, rockets	70	memory
+70Q	3	Control of mechanical systems	70	memory
+70S	3	Classical field theories	70	fetched
+74A	3	Generalities, axiomatics, foundations of continuum mechanics of solids	74	fetched
+74B	3	Elastic materials	74	fetched
+74C	3	Plastic materials, materials of stress-rate and internal-variable type	74	fetched
+74D	3	Materials of strain-rate type and history type, other materials with memory	74	fetched
+74E	3	Material properties given special treatment	74	fetched
+74F	3	Coupling of solid mechanics with other effects	74	fetched
+74G	3	Equilibrium (steady-state) problems	74	fetched
+74H	3	Dynamical problems in solid mechanics	74	fetched
+74J	3	Waves in solid mechanics	74	fetched
+74K	3	Thin bodies, structures	74	fetched
+74L	3	Special subfields of solid mechanics	74	fetched
+74M	3	Special kinds of problems in solid mechanics	74	fetched
+74N	3	Phase transformations in solids	74	fetched
+74P	3	Optimization problems in solid mechanics	74	fetched
+74Q	3	Inverse problems in solid mechanics	74	fetched
+74R	3	Fracture and damage	74	fetched
+74S	3	Numerical and other methods in solid mechanics	74	fetched
+76A	3	Foundations, constitutive equations, rheology	76	fetched
+76B	3	Incompressible inviscid fluids	76	fetched
+76D	3	Incompressible viscous fluids	76	fetched
+76E	3	Hydrodynamic stability	76	fetched
+76F	3	Turbulence	76	fetched
+76M	3	Basic methods in fluid mechanics	76	fetched
+76N	3	Compressible fluids and gas dynamics	76	fetched
+76P	3	Rarefied gas flows, Boltzmann equation	76	memory
+76Q	3	Hydro- and aero-acoustics	76	memory
+76R	3	Diffusion and convection	76	fetched
+76S	3	Flows in porous media; filtration; seepage	76	memory
+76T	3	Multiphase and multicomponent flows	76	fetched
+76U	3	Rotating fluids	76	memory
+76V	3	Reaction effects in flows	76	memory
+76W	3	Magnetohydrodynamics and electrohydrodynamics	76	memory
+76X	3	Biological fluid mechanics	76	memory
+76Y	3	Quantum hydrodynamics and relativistic hydrodynamics	76	memory
+76Z	3	Other special fluid dynamics	76	fetched
+78A	3	General topics in optics and electromagnetic theory	78	fetched
+78M	3	Basic methods for problems in optics and electromagnetic theory	78	fetched
+80A	3	Thermodynamics and heat transfer	80	fetched
+80M	3	Basic methods in thermodynamics and heat transfer	80	fetched
+81P	3	Quantum information, communication, networks	81	fetched
+81Q	3	General mathematical topics and methods in quantum theory	81	fetched
+81R	3	Groups and algebras in quantum theory	81	fetched
+81S	3	General quantum mechanics and problems of quantization	81	fetched
+81T	3	Quantum field theory	81	fetched
+81U	3	Scattering theory	81	fetched
+81V	3	Applications to specific physical systems	81	fetched
+81Z	3	Applications of quantum theory to other sciences	81	memory
+82B	3	Equilibrium statistical mechanics	82	fetched
+82C	3	Time-dependent statistical mechanics (dynamic and nonequilibrium)	82	fetched
+82D	3	Applications of statistical mechanics to specific types of physical systems	82	fetched
+82M	3	Basic methods in statistical mechanics	82	memory
+82Z	3	Applications of statistical mechanics to other sciences	82	memory
+83A	3	Special relativity	83	memory
+83B	3	Observational and experimental questions in relativity and gravitational theory	83	memory
+83C	3	General relativity	83	fetched
+83D	3	Relativistic gravitational theories other than Einstein's	83	memory
+83E	3	Unified, higher-dimensional and super field theories	83	fetched
+83F	3	Cosmology	83	memory
+85A	3	Astronomy and astrophysics	85	memory
+86A	3	Geophysics	86	memory
+90B	3	Operations research and management science	90	fetched
+90C	3	Mathematical programming	90	fetched
+91A	3	Game theory	91	fetched
+91B	3	Mathematical economics	91	fetched
+91C	3	Social and behavioral sciences: general topics	91	fetched
+91D	3	Mathematical sociology (including anthropology)	91	fetched
+91E	3	Mathematical psychology	91	fetched
+91F	3	Other social and behavioral sciences (mathematical treatment)	91	fetched
+91G	3	Actuarial science and mathematical finance	91	memory
+92B	3	Mathematical biology in general	92	fetched
+92C	3	Physiological, cellular and medical topics	92	fetched
+92D	3	Genetics and population dynamics	92	fetched
+92E	3	Chemistry	92	fetched
+92F	3	Other natural sciences (mathematical treatment)	92	memory
+93A	3	General systems theory	93	fetched
+93B	3	Controllability, observability, and system structure	93	fetched
+93C	3	Control/observation systems	93	fetched
+93D	3	Stability of control systems	93	fetched
+93E	3	Stochastic systems and control	93	fetched
+94A	3	Communication, information	94	fetched
+94B	3	Theory of error-correcting codes and error-detecting codes	94	fetched
+94C	3	Circuits, networks	94	fetched
+94D	3	Fuzzy sets and logic	94	memory
+97A	3	General mathematics education	97	fetched
+97B	3	Educational policy and systems	97	fetched
+97C	3	Psychology of mathematics education	97	fetched
+97D	3	Education and instruction in mathematics	97	fetched
+97E	3	Foundations of mathematics education	97	memory
+97F	3	Arithmetic, number theory education	97	memory
+97G	3	Geometry education	97	memory
+97H	3	Algebra education	97	memory
+97I	3	Analysis education	97	memory
+97K	3	Combinatorics, graph theory, probability theory, statistics education	97	memory
+97M	3	Mathematical modeling, applications of mathematics education	97	memory
+97N	3	Numerical mathematics education	97	memory
+97P	3	Computer science education	97	memory
+97U	3	Educational material and media, educational technology	97	fetched

@@ -1,0 +1,21 @@
+source	year	paper	problem_no	paraphrase	needs	origin
+Univ. Vermont	2025	Numerical qual Aug 2025	1	Find machine epsilon and normalized form in toy binary floating-point system; numbers sharing stored form under chopping	floating-point representation; machine epsilon; chopping vs rounding	fetched
+Univ. Vermont	2025	Numerical qual Aug 2025	3	Compute QR factorization of a 3x3 matrix; suggest and justify a use	QR (Gram-Schmidt/Householder); least squares	fetched
+Univ. Vermont	2025	Numerical qual Aug 2025	5	Describe shooting method for third-order BVP with mixed conditions	reduction to first-order system; IVP solver; Newton/secant on mismatch; parameter count	fetched
+Univ. Vermont	2026	Numerical qual Jan 2026	1	Describe secant method, relation to Newton, sketch an iteration, predict faster	secant/Newton iterations; superlinear convergence; geometry	fetched
+Univ. Vermont	2026	Numerical qual Jan 2026	3	Compute QR factorization of a 3x3 matrix; suggest and justify a use	QR; orthogonal matrices; least squares	fetched
+Univ. Vermont	2026	Numerical qual Jan 2026	5	Model thrown-ball as BVP; solve by shooting with Euler steps	BVP to IVP; shooting; Euler method; root finding	fetched
+UCLA	2025	Numerical Analysis qual Spring 2025	1	Algorithm for gradient of composed function with cost bound	chain rule; reverse-mode automatic differentiation; operation counts	fetched
+UCLA	2025	Numerical Analysis qual Spring 2025	3	Show fixed-point map has unique fixed point on interval; give iteration and iteration count for tolerance	contraction mapping; derivative bound; a priori error estimate	fetched
+UCLA	2025	Numerical Analysis qual Spring 2025	5	Show adjoint of order-p Runge-Kutta method has local error with sign (-1)^(p+1)	Runge-Kutta; flow map; local truncation error; Taylor expansion; inverse step	fetched
+Univ. Iowa	2026	Numerical Analysis qual Jan 2026 Part I	1	Choose best root-finding method for a scalar equation and then for a 2D system	bisection/fixed point/Newton/secant/Brent; convergence order; Newton for systems	fetched
+Univ. Iowa	2026	Numerical Analysis qual Jan 2026 Part I	3	Prove interpolation error bound via operator norm; explain Runge phenomenon, Chebyshev nodes, splines	Lebesgue constant; best approximation; Chebyshev points; cubic splines	fetched
+Univ. Iowa	2026	Numerical Analysis qual Jan 2026 Part I	5	Build three-point Gauss-Legendre rule on [0,1]; state degree of exactness	orthogonal polynomials; Gauss quadrature; interval change; exactness degree	fetched
+Univ. Iowa	2025	Numerical Analysis qual Jan 2025 Part I	1	Taylor polynomial of log(1-2x); relative condition number; avoid cancellation to compute expression accurately	Taylor expansion; condition number; cancellation; stable rewriting	fetched
+Univ. Iowa	2025	Numerical Analysis qual Jan 2025 Part I	3	Decide whether piecewise function is a cubic spline and whether periodic	spline smoothness conditions; periodic end conditions	fetched
+Univ. Iowa	2025	Numerical Analysis qual Jan 2025 Part I	5	Composite left-rectangle rule for Gaussian integral; choose n for error bound	composite rule error bound; derivative bound	fetched
+Temple Univ.	2025	Numerical qual Aug 2025	1 (Part I Q1)	Build C1 piecewise cubic Hermite interpolant from values and end derivatives; bound error	Hermite interpolation; interpolation error bounds	fetched
+Temple Univ.	2025	Numerical qual Aug 2025	3 (Part I Q3)	Define absolute stability; derive regions for forward Euler and leapfrog on 2x2 linear system	absolute stability regions; amplification factors; imaginary-axis eigenvalues; multistep methods	fetched
+Temple Univ.	2025	Numerical qual Aug 2025	5 (Part II Q1)	Add a derivative condition to an interpolating polynomial via correction polynomial; degree and uniqueness	Newton divided differences; Hermite interpolation; degree counting; uniqueness	fetched
+Temple Univ.	2024	Numerical qual Aug 2024	1 (Part I Q1)	Polynomial interpolation: uniqueness proof, error formula, convergence for equispaced nodes	Lagrange/Vandermonde; error remainder; Runge phenomenon	fetched
+Temple Univ.	2024	Numerical qual Aug 2024	3 (Part I Q3)	Three linear multistep schemes: truncation orders, zero-stability, Dahlquist equivalence, stiff suitability	local truncation error; root condition; Dahlquist theorem; absolute stability/stiffness	fetched

@@ -1,0 +1,215 @@
+book	chapter	title	disposition	where	note
+Dummit-Foote	0	Preliminaries	merged	T01.04,T01.07,T01.10	sets, maps, integers and mod n spread over Book 1
+Dummit-Foote	1	Introduction to Groups	kept	T05.01	
+Dummit-Foote	2	Subgroups	kept	T05.01	
+Dummit-Foote	3	Quotient Groups and Homomorphisms	kept	T05.01	isomorphism theorems stated once for all later uses
+Dummit-Foote	4	Group Actions	kept	T05.02	Sylow by action
+Dummit-Foote	5	Direct and Semidirect Products and Abelian Groups	merged	T05.02,T05.03,T05.07	abelian groups come from the module structure theorem
+Dummit-Foote	6a	Further Topics: Jordan-Holder, solvable, nilpotent, free groups	merged	T05.03	
+Dummit-Foote	6b	Further Topics: Hall subgroups, Schur-Zassenhaus, transfer	cut		specialist finite group theory
+Dummit-Foote	7	Introduction to Rings	kept	T05.04	
+Dummit-Foote	8	Euclidean Domains, PIDs and UFDs	kept	T05.05	
+Dummit-Foote	9a	Polynomial Rings: Gauss lemma, irreducibility	kept	T05.05	
+Dummit-Foote	9b	Polynomial Rings: Groebner bases	cut		computational algebra not in trunk
+Dummit-Foote	10	Introduction to Module Theory	merged	T05.07,T05.12,T05.13,T07.11	tensor, exactness and projective/injective modules are met in separate units
+Dummit-Foote	11	Vector Spaces	demoted	T03.02,T03.03	taught in Book 3 as linear algebra, L3 there but earlier than the book
+Dummit-Foote	12	Modules over Principal Ideal Domains	kept	T05.07	rational and Jordan forms as corollaries
+Dummit-Foote	13	Field Theory	kept	T05.06,T05.09	
+Dummit-Foote	14	Galois Theory	kept	T05.08,T05.09	solvability by radicals included
+Dummit-Foote	15	Commutative Rings and Algebraic Geometry	merged	T10.03,T10.04,T10.08	Nullstellensatz, Noether normalization, varieties
+Dummit-Foote	16	Artinian Rings, DVRs and Dedekind Domains	merged	T10.04,T10.05,T05.11	
+Dummit-Foote	17a	Homological Algebra: Tor, Ext, resolutions	kept	T07.11	
+Dummit-Foote	17b	Group Cohomology	demoted	T07.11	L2 low degrees; full theory on ladder S13
+Dummit-Foote	18	Representation Theory and Character Theory	kept	T05.10,T05.11	
+Dummit-Foote	19	Examples and Applications of Character Theory	merged	T05.10,T05.11	Burnside p^a q^b; symmetric group reps
+Atiyah-Macdonald	1	Rings and Ideals	merged	T05.04,T10.03	spectrum and Nullstellensatz view
+Atiyah-Macdonald	2	Modules	merged	T05.07,T05.12,T05.13	
+Atiyah-Macdonald	3	Rings and Modules of Fractions	merged	T05.04,T10.03,T10.04	localization, local rings
+Atiyah-Macdonald	4	Primary Decomposition	merged	T10.03	Noetherian decomposition; primary decomposition at L2
+Atiyah-Macdonald	5	Integral Dependence and Valuations	kept	T10.04	
+Atiyah-Macdonald	6	Chain Conditions	merged	T10.03	
+Atiyah-Macdonald	7	Noetherian Rings	merged	T10.03,T10.04	
+Atiyah-Macdonald	8	Artin Rings	demoted	T10.04	L2; artinian rings and length
+Atiyah-Macdonald	9	Discrete Valuation Rings and Dedekind Domains	kept	T10.04,T10.05	
+Atiyah-Macdonald	10	Completions	ladder	S16	p-adic case in T10.02; local ring completion at L2 in T10.04
+Atiyah-Macdonald	11	Dimension Theory	merged	T10.04	Hilbert-Samuel and full theory on ladder S16
+Hartshorne	I.1	Affine Varieties	kept	T10.03,T10.08	
+Hartshorne	I.2	Projective Varieties	kept	T10.08	
+Hartshorne	I.3	Morphisms	kept	T10.08	
+Hartshorne	I.4	Rational Maps	kept	T10.08	
+Hartshorne	I.5	Nonsingular Varieties	kept	T10.04,T10.08	
+Hartshorne	I.6	Nonsingular Curves	merged	T10.09	
+Hartshorne	I.7	Intersections in Projective Space	merged	T10.08	Bezout and Hilbert polynomial at L2
+Hartshorne	I.8	What Is Algebraic Geometry	cut		survey chapter; role played by the trunk's own overview
+Hartshorne	II.1	Sheaves	demoted	T10.12	L2
+Hartshorne	II.2	Schemes	demoted	T10.12	L2; full treatment on ladder S03
+Hartshorne	II.3	First Properties of Schemes	ladder	S03	
+Hartshorne	II.4	Separated and Proper Morphisms	ladder	S03	
+Hartshorne	II.5	Sheaves of Modules	ladder	S03	
+Hartshorne	II.6	Divisors	ladder	S04	curve case in T10.09
+Hartshorne	II.7	Projective Morphisms	ladder	S04	
+Hartshorne	II.8	Differentials	ladder	S04	
+Hartshorne	II.9	Formal Schemes	cut		specialist; not on shared rungs
+Hartshorne	III.1	Derived Functors	merged	T07.11,S02	
+Hartshorne	III.2	Cohomology of Sheaves	ladder	S01	
+Hartshorne	III.3	Cech Cohomology	ladder	S05	
+Hartshorne	III.4	Cohomology of a Noetherian Affine Scheme	ladder	S05	
+Hartshorne	III.5	Cohomology of Projective Space	ladder	S05	
+Hartshorne	III.6	Ext Groups and Sheaves	ladder	S05	
+Hartshorne	III.7	Serre Duality	ladder	S05	
+Hartshorne	III.8	Higher Direct Images	ladder	S05	
+Hartshorne	III.9	Flat Morphisms	ladder	S05	
+Hartshorne	III.10	Smooth Morphisms	ladder	S04	
+Hartshorne	III.11	Theorem on Formal Functions	cut		technical; not on shared rungs
+Hartshorne	III.12	Semicontinuity Theorem	ladder	S05	
+Hartshorne	IV.1	Riemann-Roch Theorem	kept	T10.09	
+Hartshorne	IV.2	Hurwitz Theorem	kept	T10.09	Riemann-Hurwitz
+Hartshorne	IV.3	Embeddings in Projective Space	merged	T10.09	
+Hartshorne	IV.4	Elliptic Curves	kept	T10.10	
+Hartshorne	IV.5	Canonical Embedding	demoted	T10.09	L2
+Hartshorne	IV.6	Classical Enumerative Geometry	cut		classical topic; not needed downstream
+Hartshorne	V.1	Geometry on a Surface	cut		surfaces not in trunk; Hodge and Kahler on ladder
+Hartshorne	V.2	Ruled Surfaces	cut		surface classification not taught
+Hartshorne	V.3	Monoidal Transformations	demoted	T10.08	blow-up at L1-L2; general blow-up on ladder S04
+Hartshorne	V.4	The Cubic Surface in P3	demoted	T10.08	27 lines at L1
+Hartshorne	V.5	Birational Transformations	cut		surface case not taught
+Hartshorne	V.6	Classification of Surfaces	cut		surface classification not taught
+Marcus	1	Number Fields and Number Rings	kept	T10.05	
+Marcus	2	Prime Decomposition in Number Rings	kept	T10.05	
+Marcus	3	Galois Theory Applied to Prime Decomposition	kept	T10.06	
+Marcus	4	Geometric Representation of Algebraic Integers	kept	T10.06	Minkowski
+Marcus	5	Ideal Class Group and the Unit Group	kept	T10.05,T10.06	Dirichlet unit theorem
+Marcus	6	Distribution of Ideals in a Number Ring	merged	T10.07	analytic side taken within primes and analysis
+Marcus	7	Dedekind Zeta Function and Class Number Formula	demoted	T10.07	L2 statements
+Marcus	8	Distribution of Primes and Introduction to Class Field Theory	demoted	T10.06	Chebotarev and Kronecker-Weber stated; theory on ladder S13
+Davenport	1-5	Dirichlet characters, primes in progressions, Gauss sums, primitive characters	kept	T10.01,T10.07	
+Davenport	6	Dirichlet's Class Number Formula	demoted	T10.07	L2
+Davenport	7-12	Distribution of primes, Riemann's memoir, functional equation, Gamma, order-1 functions, products for xi	kept	T10.07,T07.06	
+Davenport	13-19	Zero-free regions, explicit formulas, prime number theorem and progressions	kept	T10.07	
+Davenport	20-22	Siegel's theorem, uniform error terms, Polya-Vinogradov	demoted	T10.07	statements at L2
+Davenport	23-30	Zero density, large sieve, Bombieri-Vinogradov, Vinogradov methods, further topics	ladder	S15	no analytic number theory rung; partly in D-NT field rungs
+Silverman	1	Algebraic Varieties	kept	T10.08	
+Silverman	2	Algebraic Curves	kept	T10.09	
+Silverman	3	The Geometry of Elliptic Curves	kept	T10.10	
+Silverman	4	The Formal Group	cut		tool for local theory; not taught
+Silverman	5	Elliptic Curves over Finite Fields	merged	T10.10,T10.09	Hasse bound; Weil for curves at L1
+Silverman	6	Elliptic Curves over C	kept	T10.10,T07.06	
+Silverman	7	Elliptic Curves over Local Fields	ladder	S13	reduction mod p in T10.10
+Silverman	8	Elliptic Curves over Global Fields	merged	T10.10,S13	Mordell-Weil in trunk; Selmer on ladder
+Silverman	9	Integral Points on Elliptic Curves	cut		Siegel's theorem and Diophantine approximation not taught
+Silverman	10	Computing the Mordell-Weil Group	demoted	T10.10	descent for full 2-torsion; rest S13
+Silverman	11	Algorithmic Aspects of Elliptic Curves	cut		computational; not taught
+Munkres	1	Set Theory and Logic	merged	T01.10,T12.03,T12.01	
+Munkres	2	Topological Spaces and Continuous Functions	kept	T07.07,T04.03	
+Munkres	3	Connectedness and Compactness	kept	T07.07,T04.03	
+Munkres	4	Countability and Separation Axioms	kept	T07.07	Urysohn and Tietze at L2
+Munkres	5	The Tychonoff Theorem	demoted	T07.07	L2 proof
+Munkres	6	Metrization Theorems and Paracompactness	demoted	T07.07	L1; partitions of unity in T08.01
+Munkres	7	Complete Metric Spaces and Function Spaces	merged	T04.08,T07.07	
+Munkres	8	Baire Spaces and Dimension Theory	merged	T07.07	Baire kept; dimension theory cut
+Munkres	9	The Fundamental Group	kept	T07.03,T07.08	
+Munkres	10	Separation Theorems	demoted	T07.07	Jordan curve at L2
+Munkres	11	The Seifert-van Kampen Theorem	kept	T07.08	
+Munkres	12	Classification of Surfaces	demoted	T07.07,T07.08	polygons and fundamental groups; full classification L2
+Munkres	13	Classification of Covering Spaces	kept	T07.03,T07.08	
+Munkres	14	Applications to Group Theory	merged	T07.08,T05.03	subgroups of free groups
+Hatcher	0	Some Underlying Geometric Notions	merged	T07.07,T07.08	cell complexes, homotopy equivalence
+Hatcher	1.1-1.2	The Fundamental Group; Van Kampen	kept	T07.03,T07.08	
+Hatcher	1.3	Covering Spaces	kept	T07.03,T07.08	
+Hatcher	2.1-2.2	Simplicial and Singular Homology; Computations	kept	T07.09,T07.10	
+Hatcher	2.3	Applications of Homology	merged	T07.10	
+Hatcher	2.A-2.B	Homology and Fundamental Group; Classical Applications	merged	T07.10	
+Hatcher	3.1-3.2	Cohomology Groups and Cup Product	kept	T07.12,T07.11	
+Hatcher	3.3	Poincare Duality	kept	T07.12	L2 proof of general case
+Hatcher	3.A-3.C	Coefficients, Hopf invariant, Cohomology operations and further topics	ladder	S11,S06	
+Hatcher	4.1-4.2	Homotopy Groups; Elementary Methods	demoted	T07.08	definition and computation of low cases; theory on S11
+Hatcher	4.3-4.4	Connections with Cohomology; Fibrations and further	ladder	S11	
+Lee	1	Smooth Manifolds	kept	T08.01	
+Lee	2	Smooth Maps	kept	T08.01	
+Lee	3	Tangent Vectors	kept	T08.01	
+Lee	4	Submersions, Immersions and Embeddings	kept	T08.01	
+Lee	5	Submanifolds	kept	T08.01	
+Lee	6	Sard's Theorem	demoted	T08.01	stated with use
+Lee	7	Lie Groups	kept	T08.04	
+Lee	8	Vector Fields	kept	T08.02	
+Lee	9	Integral Curves and Flows	kept	T08.02	
+Lee	10	Vector Bundles	kept	T08.02,T08.08	
+Lee	11	The Cotangent Bundle	merged	T08.02,T08.03	
+Lee	12	Tensors	merged	T05.12,T08.02	
+Lee	13	Riemannian Metrics	kept	T08.06	
+Lee	14	Differential Forms	kept	T08.03	
+Lee	15	Orientations	kept	T08.03	
+Lee	16	Integration on Manifolds	kept	T08.03	Stokes
+Lee	17	De Rham Cohomology	kept	T08.03	
+Lee	18	The de Rham Theorem	demoted	T08.03	L2
+Lee	19	Distributions and Foliations	kept	T08.02	Frobenius
+Lee	20	The Lie Algebra of a Lie Group	kept	T08.04	
+Lee	21	Group Actions and Equivariant Maps	merged	T08.04,T05.02	homogeneous spaces
+Lee	22	Symplectic Manifolds	merged	T08.09	
+do Carmo	0	Differentiable Manifolds	merged	T08.01,T04.09	
+do Carmo	1	Riemannian Metrics	kept	T08.06	
+do Carmo	2	Affine and Riemannian Connections	kept	T08.06	
+do Carmo	3	Geodesics; Convex Neighborhoods	kept	T08.06	
+do Carmo	4	Curvature	kept	T08.07	
+do Carmo	5	Jacobi Fields	merged	T08.07	
+do Carmo	6	Isometric Immersions	merged	T08.07	second fundamental form, Gauss equation
+do Carmo	7	Complete Manifolds; Hopf-Rinow and Hadamard	kept	T08.06,T08.07	
+do Carmo	8	Spaces of Constant Curvature	merged	T08.07,T02.08	
+do Carmo	9	Variations of Energy	merged	T08.06	first variation kept; second variation L2
+do Carmo	10	The Rauch Comparison Theorem	demoted	T08.07	L2
+do Carmo	11	The Morse Index Theorem	demoted	T08.02	Morse theory at L2; index theorem on ladder S20
+do Carmo	12	Fundamental Group of Manifolds of Negative Curvature	ladder	S20	
+do Carmo	13	The Sphere Theorem	ladder	S20	
+Enderton	0	Useful Facts About Sets	merged	T01.10,T12.03	
+Enderton	1	Sentential Logic	kept	T12.01	
+Enderton	2a	First-Order Logic: languages, structures, deductive calculus	kept	T12.01	
+Enderton	2b	First-Order Logic: completeness and compactness, models of theories	kept	T12.01,T12.04	
+Enderton	2c	First-Order Logic: interpretations, nonstandard analysis	demoted	T12.01,T12.04	L1-L2
+Enderton	3a	Undecidability: number theory, representability	kept	T12.02	
+Enderton	3b	Undecidability: incompleteness, Church's theorem, recursive functions	kept	T12.02	
+Enderton	4	Second-Order Logic	demoted	T12.01	L1; remark on failure of compactness
+Jech	I.1	Axioms of Set Theory	kept	T12.03	
+Jech	I.2	Ordinal Numbers	kept	T12.03	
+Jech	I.3	Cardinal Numbers	kept	T12.03	
+Jech	I.4	Real Numbers	merged	T04.01,T12.03	
+Jech	I.5	The Axiom of Choice and Cardinal Arithmetic	kept	T12.03	
+Jech	I.6-I.8	Filters, Stationary Sets, Combinatorial Set Theory	ladder	D-LO	set theory II field rung; not a shared rung
+Jech	I.9	Measurable Cardinals	demoted	T12.03	L1
+Jech	I.10	Borel and Analytic Sets	demoted	T12.03	L2 descriptive set theory
+Jech	I.11	Models of Set Theory	demoted	T12.03	cumulative hierarchy L2
+Jech	II.12	Constructible Sets	demoted	T12.03	L2
+Jech	II.13-II.15	Forcing, Applications, Iterated Forcing and MA	demoted	T12.03	L1-L2 idea of Cohen's proof; full forcing on D-LO
+Jech	II.16-II.21	Large cardinals, determinacy and further advanced topics	ladder	D-LO	L1 in trunk
+van Lint-Wilson	1-2	Graphs; Trees	kept	T11.02	
+van Lint-Wilson	3-4	Colorings and Ramsey; Turan's theorem	kept	T11.02,T11.03	
+van Lint-Wilson	5-6	Distinct representatives; Dilworth and extremal set theory	kept	T11.02,T11.03	
+van Lint-Wilson	7	Flows in Networks	kept	T11.02	
+van Lint-Wilson	8-9	De Bruijn sequences; addressing and hash coding	cut		narrow applications
+van Lint-Wilson	10-12	Inclusion-exclusion; permanents; van der Waerden conjecture	merged	T11.01,T11.03	permanent conjecture proof cut
+van Lint-Wilson	13-16	Counting, recursions and generating functions, partitions, 0-1 matrices	kept	T11.01	
+van Lint-Wilson	17-22	Latin squares, Hadamard matrices, designs, codes, strongly regular graphs	merged	T11.05,T11.08	designs at L2
+van Lint-Wilson	23-30	Geometries, q-analogues, lattices, difference sets, association schemes	demoted	T11.05	L1-L2 selection
+van Lint-Wilson	31-37	Later chapters: further graph theory, algebraic and probabilistic topics	merged	T11.02,T11.04,T11.05	chapter list approximate
+Diestel	1	The Basics	kept	T11.02	
+Diestel	2	Matchings	kept	T11.02	
+Diestel	3	Connectivity	kept	T11.02	
+Diestel	4	Planar Graphs	kept	T11.02	Kuratowski statement
+Diestel	5	Colouring	kept	T11.02	
+Diestel	6	Flows	merged	T11.02	via max-flow min-cut; tension and flow polynomials cut
+Diestel	7	Extremal Graph Theory	kept	T11.03	regularity lemma on ladder
+Diestel	8	Infinite Graphs	demoted	T12.01,T12.03	compactness colorings
+Diestel	9	Ramsey Theory for Graphs	kept	T11.03	
+Diestel	10	Hamilton Cycles	merged	T11.02	Dirac kept
+Diestel	11	Random Graphs	kept	T11.04	
+Diestel	12	Minors, Trees and WQO	cut		graph minors theory not taught
+Sipser	0	Introduction	merged	T01.10,T01.05	
+Sipser	1	Regular Languages	cut		automata not in trunk
+Sipser	2	Context-Free Languages	cut		automata not in trunk
+Sipser	3	The Church-Turing Thesis	kept	T12.02,T11.07	
+Sipser	4	Decidability	kept	T12.02	
+Sipser	5	Reducibility	kept	T12.02	
+Sipser	6	Advanced Topics in Computability Theory	demoted	T12.02	recursion theorem, degrees at L2
+Sipser	7	Time Complexity	kept	T11.07	
+Sipser	8	Space Complexity	demoted	T11.07	L2
+Sipser	9	Intractability	kept	T11.07	
+Sipser	10	Advanced Topics in Complexity Theory	merged	T11.07,T11.08	interactive proofs, cryptography; circuit complexity L1

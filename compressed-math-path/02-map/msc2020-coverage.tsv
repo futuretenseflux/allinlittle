@@ -1,0 +1,583 @@
+code	level	title	status	trunk_units	destinations_or_rungs	note
+00	2	General and overarching topics; collections	excluded			general and collections; nothing to teach
+01	2	History and biography	excluded			history; carried inside the narrative, not a subject
+03	2	Mathematical logic and foundations	both	T12.01;T12.02;T12.03	D-LO	
+05	2	Combinatorics	both	T01.06;T11.01;T11.02	D-CO	
+06	2	Order, lattices, ordered algebraic structures	both	T11.01;T11.05;T12.04	D-CO;D-LO	lattice theory is thin; see 06B-06F
+08	2	General algebraic systems	pointer		D-CT	universal algebra not taught as such
+11	2	Number theory	both	T01.04;T10.01;T10.11	D-NTA;D-NTB	
+12	2	Field theory and polynomials	both	T05.06;T05.08;T05.09	D-NTA	
+13	2	Commutative algebra	both	T05.04;T10.03;T10.04	D-AC	
+14	2	Algebraic geometry	both	T10.08;T10.09;T10.12	D-AG	
+15	2	Linear and multilinear algebra; matrix theory	both	T03.01;T03.05;T03.07	D-NA	
+16	2	Associative rings and algebras	both	T05.04;T05.07;T05.11	D-RA	
+17	2	Nonassociative rings and algebras	both	T08.04;T08.05	D-RT;D-RA	
+18	2	Category theory; homological algebra	both	T05.13;T07.11	D-CT	
+19	2	K-theory	ladder		R-KT-01;S06;D-KT	
+20	2	Group theory and generalizations	both	T05.01;T05.02;T05.03	D-GR	
+22	2	Topological groups, Lie groups	both	T08.04	D-RT;D-GN	
+26	2	Real functions	both	T04.04;T04.06	D-CA	
+28	2	Measure and integration	both	T06.01;T06.02	S21;D-CA	
+30	2	Functions of a complex variable	both	T07.01;T07.02;T07.04	D-CV	
+31	2	Potential theory	both	T09.05;T07.01	D-CV	
+32	2	Several complex variables and analytic spaces	ladder		R-CV-01;S08;D-CV	
+33	2	Special functions	both	T04.07;T07.06	R-CA-04;D-CA	
+34	2	Ordinary differential equations	both	T04.12;T09.09	D-CA	
+35	2	Partial differential equations	both	T09.05;T09.07	D-AP	
+37	2	Dynamical systems and ergodic theory	both	T09.09;T09.10	D-DS	
+39	2	Difference and functional equations	trunk	T01.05;T11.01		
+40	2	Sequences, series, summability	trunk	T04.07;T06.06		
+41	2	Approximations and expansions	both	T09.16	D-NA;D-FA	
+42	2	Harmonic analysis on Euclidean spaces	both	T06.06;T06.07	D-CA;S22	
+43	2	Abstract harmonic analysis	ladder		S25;S09;R-GN-03	
+44	2	Integral transforms, operational calculus	trunk	T06.07;T04.12;T09.14		
+45	2	Integral equations	trunk	T09.03;T04.08		
+46	2	Functional analysis	both	T06.05;T09.01	D-FA	
+47	2	Operator theory	both	T09.03;T09.04	D-FA	
+49	2	Calculus of variations and optimal control; optimization	both	T09.13;T09.02	D-OC	
+51	2	Geometry	both	T02.01;T02.08	D-MG	
+52	2	Convex and discrete geometry	both	T11.05;T09.13	D-MG;D-CO	
+53	2	Differential geometry	both	T08.06;T08.07	D-DG	
+54	2	General topology	both	T07.07	D-GN	
+55	2	Algebraic topology	both	T07.08;T07.09	D-AT	
+57	2	Manifolds and cell complexes	both	T08.01;T08.02	D-GT	
+58	2	Global analysis, analysis on manifolds	both	T08.01;T08.03	D-DG	
+60	2	Probability theory and stochastic processes	both	T06.03;T06.11	D-PR	
+62	2	Statistics	both	T06.13;T06.14	D-ST	
+65	2	Numerical analysis	both	T09.11;T09.12	D-NA	
+68	2	Computer science	both	T11.06;T11.07	D-CS	
+70	2	Mechanics of particles and systems	trunk	T08.09		
+74	2	Mechanics of deformable solids	ladder		R-AM-01;D-AM	
+76	2	Fluid mechanics	ladder		R-AM-01;S24	
+78	2	Optics, electromagnetic theory	pointer		D-AM	
+80	2	Classical thermodynamics, heat transfer	pointer		D-AM	
+81	2	Quantum theory	both	T09.04;T11.07	D-MP;D-QA	
+82	2	Statistical mechanics, structure of matter	ladder		S28;D-MP	
+83	2	Relativity and gravitational theory	both	T08.09	D-MP	
+85	2	Astronomy and astrophysics	excluded			application domain; celestial mechanics in 70F and T08.09
+86	2	Geophysics	excluded			application domain; fluids in 76 and inverse problems in R-NA-05
+90	2	Operations research, mathematical programming	both	T09.13	S30;D-OC	
+91	2	Game theory, economics, social and behavioral sciences	ladder		R-AM-05	
+92	2	Biology and other natural sciences	ladder		R-AM-02	
+93	2	Systems theory; control	ladder		R-OC-03	
+94	2	Information and communication, circuits	both	T11.08	D-IT	
+97	2	Mathematics education	excluded			education
+00A	3	General and miscellaneous specific topics	excluded			general/miscellaneous; no subject matter
+00B	3	Conference proceedings and collections of papers	excluded			collections of papers
+01A	3	History of mathematics and mathematicians	excluded			history; carried inside the narrative, not a subject
+03A	3	Philosophical aspects of logic and foundations	pointer		D-LO	philosophy of mathematics touched only at L1 in T12.05 ?
+03B	3	General logic	both	T12.01	D-LO	
+03C	3	Model theory	both	T12.04	R-LO-01;D-LO	
+03D	3	Computability and recursion theory	both	T12.02	R-LO-04;D-LO	
+03E	3	Set theory	both	T12.03	R-LO-02;R-LO-03;D-LO	
+03F	3	Proof theory and constructive mathematics	ladder		R-LO-05;D-LO	proof theory and constructivism only on the ladder
+03G	3	Algebraic logic	pointer		D-LO	Boolean basics in T12.04; algebraic logic proper not taught ?
+03H	3	Nonstandard models	both	T12.01;T12.04	R-LO-01;D-LO	ultraproducts and nonstandard models; depth ?
+05A	3	Enumerative combinatorics	both	T01.06;T11.01	R-CO-04;D-CO	
+05B	3	Designs and configurations	both	T11.05	R-CO-02;D-CO	designs via finite fields ?
+05C	3	Graph theory	both	T11.02	R-CO-03;D-CO	
+05D	3	Extremal combinatorics	both	T11.03;T11.04	R-CO-01;D-CO	
+05E	3	Algebraic combinatorics	both	T11.05	R-CO-02;D-CO	
+06A	3	Ordered sets	both	T11.01;T11.05	R-CO-02;D-CO	posets as tools in enumeration
+06B	3	Lattices	ladder		R-CO-02;D-CO	lattices only via geometric lattices of matroids ?
+06C	3	Modular lattices, complemented lattices	pointer		D-CO	modular lattices not taught; subgroup lattices seen in T05.03
+06D	3	Distributive lattices	pointer		D-CO	distributive lattices (Birkhoff) not taught ?
+06E	3	Boolean algebras (Boolean rings)	both	T12.04;T05.04	D-LO;R-LO-03	Boolean algebras and rings; forcing algebras on ladder
+06F	3	Ordered structures	ladder		R-LO-01;D-LO	ordered fields via o-minimality; ordered groups not taught ?
+08A	3	Algebraic structures	trunk	T05.01;T05.04		algebraic structures via groups and rings; no universal algebra ?
+08B	3	Varieties	pointer		D-CT	varieties of algebras; Lawvere theories live in category theory II
+08C	3	Other classes of algebras	pointer		D-CT	other algebra classes not taught
+11A	3	Elementary number theory	both	T01.04;T01.07;T10.01	D-NTB	
+11B	3	Sequences and sets	both	T11.01;T10.07	D-NTB;S32	
+11C	3	Polynomials and matrices	trunk	T01.09;T05.05;T05.06		cyclotomic and resultant basics ?
+11D	3	Diophantine equations	both	T10.01;T10.10	R-NTA-01;D-NTA	
+11E	3	Forms and linear algebraic groups	both	T10.01;T10.02	S10;D-NTA	quadratic forms and local-global
+11F	3	Discontinuous groups and automorphic forms	both	T10.11	S15;R-NTA-04;D-NTA	
+11G	3	Arithmetic algebraic geometry (Diophantine geometry)	both	T10.10	R-NTA-01;D-NTA	
+11H	3	Geometry of numbers	trunk	T10.06;T11.05		Minkowski and lattices appear; depth ?
+11J	3	Diophantine approximation, transcendental number theory	both	T10.06;T10.01	R-NTB-05;D-NTB	
+11K	3	Probabilistic theory: distribution modulo 1; metric theory of algorithms	both	T06.06;T09.10	R-NTB-05;D-NTB	equidistribution via Fourier and ergodic ideas ?
+11L	3	Exponential sums and character sums	ladder		R-NTB-03;D-NTB	
+11M	3	Zeta and L-functions: analytic theory	both	T10.07;T10.11	R-NTB-01;R-NTB-04	
+11N	3	Multiplicative number theory	both	T10.07	R-NTB-01;R-NTB-02	
+11P	3	Additive number theory; partitions	both	T11.01;T10.11	R-NTB-03;S32	
+11R	3	Algebraic number theory: global fields	both	T10.05;T10.06	S13;D-NTA	
+11S	3	Algebraic number theory: local fields	both	T10.02	S13;R-NTA-03	
+11T	3	Finite fields and commutative rings (number-theoretic aspects)	trunk	T05.06;T10.01;T11.08		
+11U	3	Connections with logic	trunk	T12.02;T12.04		Hilbert's tenth and model theory of fields; depth ?
+11Y	3	Computational number theory	both	T11.06;T11.08	R-CS-03;D-CS	
+11Z	3	Miscellaneous applications of number theory	excluded			miscellaneous applications; crypto and codes covered by 94
+12D	3	Real and complex fields	trunk	T04.01;T02.05;T05.06		
+12E	3	General field theory	trunk	T05.06;T05.08		
+12F	3	Field extensions	both	T05.06;T05.08	S13;D-NTA	
+12G	3	Homological methods (field theory)	ladder		S13;R-RA-01	Galois cohomology and Brauer groups
+12H	3	Differential algebra	ladder		R-CA-04	differential Galois via complex-domain ODEs ?
+12J	3	Topological fields	both	T10.02;T04.01	S13;D-NTA	
+12K	3	Generalizations of fields	pointer		D-RA	skew fields and other generalizations
+12L	3	Connections with logic	both	T12.04	R-LO-01;D-LO	
+13A	3	General commutative ring theory	both	T05.04;T10.03	D-AC	
+13B	3	Ring extensions and related topics	both	T10.04	D-AC	
+13C	3	Theory of modules and ideals in commutative rings	both	T05.07;T10.03	D-AC	
+13D	3	Homological methods in commutative ring theory	ladder		S16;R-AC-02	
+13E	3	Chain conditions, finiteness conditions in commutative ring theory	trunk	T05.04;T10.04		
+13F	3	Arithmetic rings and other special commutative rings	both	T05.05;T10.05	D-AC	
+13G	3	Integral domains	trunk	T05.05;T10.05		
+13H	3	Local rings and semilocal rings	both	T10.04	S16;D-AC	
+13J	3	Topological rings and modules	trunk	T10.02		completions; topological rings generally not ?
+13L	3	Applications of logic to commutative algebra	pointer		D-LO	model theory of fields/rings
+13M	3	Finite commutative rings	trunk	T01.07;T05.04;T05.06		
+13N	3	Differential algebra	ladder		R-AC-04	differential algebra via D-modules ?
+13P	3	Computational aspects and applications of commutative rings	ladder		S16;R-AC-03	Grobner bases
+14A	3	Foundations of algebraic geometry	both	T10.08;T10.12	S03;D-AG	
+14B	3	Local theory in algebraic geometry	both	T10.04;T10.08	R-AC-01;D-AG	
+14C	3	Cycles and subschemes	ladder		R-AG-02	
+14D	3	Families, fibrations in algebraic geometry	ladder		S03;R-AG-03	
+14E	3	Birational geometry	ladder		R-AG-04	
+14F	3	(Co)homology theory in algebraic geometry	both	T10.12;T07.12	S05;D-AG	
+14G	3	Arithmetic problems. Diophantine geometry	both	T10.10	R-NTA-01;D-NTA	
+14H	3	Curves in algebraic geometry	both	T10.09	S04;D-AG	
+14J	3	Surfaces and higher-dimensional varieties	ladder		R-AG-01;R-AG-04	
+14K	3	Abelian varieties and schemes	both	T10.10	R-NTA-01;D-NTA	abelian varieties beyond elliptic curves on ladder
+14L	3	Algebraic groups	ladder		S10;D-RT	
+14M	3	Special varieties	ladder		S10;R-RT-02	Grassmannians and flag varieties
+14N	3	Projective and enumerative algebraic geometry	both	T10.08;T10.09	R-AG-02	
+14P	3	Real algebraic and real analytic geometry	ladder		R-LO-01	semialgebraic sets via o-minimality ?
+14Q	3	Computational aspects in algebraic geometry	ladder		S16;R-AC-03	
+14R	3	Affine geometry	trunk	T10.08		affine varieties only ?
+14T	3	Tropical geometry	pointer		D-AG	tropical geometry not taught
+15A	3	Basic linear algebra	both	T03.01;T03.02;T03.05	R-NA-02	
+15B	3	Special matrices	both	T03.07;T11.02	R-NA-02;R-CO-03	
+16B	3	General and miscellaneous topics in associative rings and algebras	both	T05.04;T05.07	D-RA	
+16D	3	Modules, bimodules and ideals in associative algebras	both	T05.07;T05.12	D-RA	
+16E	3	Homological methods in associative algebras	both	T07.11	S02;D-RA	
+16G	3	Representation theory of associative rings and algebras	both	T05.10;T05.11	R-RA-02;S36	
+16H	3	Associative algebras and orders	ladder		R-RA-01	orders only through central simple algebras ?
+16K	3	Division rings and semisimple Artin rings	both	T05.11	R-RA-01	Wedderburn
+16L	3	Local rings and generalizations	pointer		D-RA	noncommutative local rings; commutative case is 13H
+16N	3	Radicals and radical properties of rings	trunk	T05.11		radicals within semisimple theory ?
+16P	3	Chain conditions, growth conditions, and other forms of finiteness for associative rings and algebras	ladder		R-RA-03	growth and Noetherian conditions ?
+16R	3	Associative rings and algebras with polynomial identity	pointer		D-RA	polynomial identity rings not taught
+16S	3	Rings and algebras arising under various constructions	ladder		S09;S36;R-RA-03	group rings, enveloping algebras, Ore extensions
+16T	3	Hopf algebras, quantum groups and related topics	ladder		S36;R-QA-01	
+16U	3	Conditions on elements	pointer		D-RA	conditions on elements (units, idempotents)
+16W	3	Associative rings and algebras with additional structure	pointer		D-RA	graded and involutive algebras ?
+16Y	3	Generalizations	pointer		D-RA	semirings and near-rings
+17A	3	General nonassociative rings	ladder		D-RA	
+17B	3	Lie algebras and Lie superalgebras	both	T08.04;T08.05	S09;D-RT	
+17C	3	Jordan algebras	pointer		D-RA	Jordan algebras
+17D	3	Other nonassociative rings and algebras	pointer		D-RA	other nonassociative algebras
+18A	3	General theory of categories and functors	both	T05.13	R-CT-01;D-CT	
+18B	3	Special categories	trunk	T05.13		Set, Ab, Top and so on as examples
+18C	3	Categories and theories	ladder		R-CT-01	monads and theories
+18D	3	Categories with structure	ladder		R-CT-02	monoidal and enriched structure
+18E	3	Categorical algebra	both	T05.13;T07.11	S02;D-CT	
+18F	3	Categories and geometry	both	T10.12	R-CT-03	sheaves and sites; toposes on ladder
+18G	3	Homological algebra in category theory, derived categories and functors	both	T07.11	S02;D-CT	
+18M	3	Monoidal categories and operads	ladder		R-CT-02;S36	
+18N	3	Higher categories and homotopical algebra	ladder		S12;R-CT-03	
+19A	3	Grothendieck groups and K_0	ladder		R-KT-01	
+19B	3	Whitehead groups and K_1	ladder		R-KT-01	
+19C	3	Steinberg groups and K_2	ladder		R-KT-01	
+19D	3	Higher algebraic K-theory	ladder		R-KT-01;R-KT-03	
+19E	3	K-theory in geometry	ladder		S06;R-KT-01	
+19F	3	K-theory in number theory	ladder		R-KT-02;D-NTA	
+19G	3	K-theory of forms	pointer		D-KT	K-theory of forms
+19J	3	Obstructions from topology	ladder		R-AT-03	surgery and Whitehead torsion
+19K	3	K-theory and operator algebras	ladder		S25;R-OA-01	
+19L	3	Topological K-theory	ladder		S06	
+19M	3	Miscellaneous applications of K-theory	pointer		D-KT	miscellaneous applications
+20A	3	Foundations of group theory	trunk	T05.01		
+20B	3	Permutation groups	both	T05.02	R-GR-01	
+20C	3	Representation theory of groups	both	T05.10;T05.11	D-RT;R-GR-01	
+20D	3	Abstract finite groups	both	T05.02;T05.03	R-GR-01	
+20E	3	Structure and classification of infinite or finite groups	both	T05.03	D-GR	
+20F	3	Special aspects of infinite or finite groups	both	T05.03;T07.08	S19;D-GR	
+20G	3	Linear algebraic groups and related topics	ladder		S10;D-RT	
+20H	3	Other groups of matrices	ladder		R-GR-03	
+20J	3	Connections with homological algebra and category theory	ladder		S13	group cohomology
+20K	3	Abelian groups	trunk	T05.07;T05.01		
+20L	3	Groupoids	pointer		D-CT	groupoids
+20M	3	Semigroups	pointer		D-GR	semigroup theory not taught ?
+20N	3	Other generalizations of groups	pointer		D-GR	loops and quasigroups
+20P	3	Probabilistic methods in group theory	ladder		R-GR-04	
+22A	3	Topological and differentiable algebraic systems	trunk	T08.04;T07.07		topological groups; deeper on R-GN-03
+22B	3	Locally compact abelian groups (LCA groups)	trunk	T06.06;T06.07		Pontryagin duality seen in Fourier chapters
+22C	3	Compact groups	both	T08.04;T06.05	S09;D-RT	Haar measure and Peter-Weyl
+22D	3	Locally compact groups and their algebras	ladder		S25;R-GN-03	
+22E	3	Lie groups	both	T08.04	S09;D-RT	
+22F	3	Noncompact transformation groups	ladder		S31	
+26A	3	Functions of one variable	both	T04.03;T04.06	D-CA	
+26B	3	Functions of several variables	both	T04.09;T04.10	D-CA	
+26C	3	Polynomials, rational functions in real analysis	trunk	T01.09;T04.05		
+26D	3	Inequalities	both	T04.05;T06.04	S22;D-CA	
+26E	3	Miscellaneous topics in real functions	pointer		D-CA	miscellaneous topics
+28A	3	Classical measure theory	both	T06.01;T06.02	S21	
+28B	3	Set functions, measures and integrals with values in abstract spaces	ladder		R-FA-03	vector-valued integration
+28C	3	Set functions and measures on spaces with additional structures	both	T06.01;T06.08	S21;S25	Haar and Hausdorff measure
+28D	3	Measure-theoretic ergodic theory	both	T09.10	S31	
+28E	3	Miscellaneous topics in measure theory	pointer		D-LO	set-theoretic measure questions
+30A	3	General properties of functions of one complex variable	both	T07.01;T07.02	D-CV	
+30B	3	Series expansions of functions of one complex variable	trunk	T07.02;T04.07		
+30C	3	Geometric function theory	both	T07.05	R-CV-03;D-CV	
+30D	3	Entire and meromorphic functions, and related topics	both	T07.06	D-CV	
+30E	3	Miscellaneous topics of analysis in the complex plane	ladder		R-CA-05	Riemann-Hilbert problems ?
+30F	3	Riemann surfaces	both	T07.06;T10.09	R-CV-03;D-CV	
+30G	3	Generalized function theory	pointer		D-CV	generalized function theory
+30H	3	Spaces and algebras of analytic functions of one complex variable	ladder		S22	Hardy spaces
+30J	3	Function theory on the disc	both	T07.05	S22;D-CV	
+30K	3	Universal holomorphic functions	pointer		D-CV	universal holomorphic functions
+30L	3	Analysis on metric spaces	ladder		R-MG-03;S34	
+31A	3	Two-dimensional potential theory	both	T07.01;T09.05	D-CV	
+31B	3	Higher-dimensional potential theory	both	T09.05;T04.11	D-CV	
+31C	3	Other generalizations of potential theory	pointer		D-CV	Dirichlet spaces and harmonic spaces
+31D	3	Axiomatic potential theory	pointer		D-CV	axiomatic potential theory
+31E	3	Potential theory on metric spaces and other structures	ladder		R-MG-03	
+32A	3	Holomorphic functions of several complex variables	ladder		R-CV-01	
+32B	3	Local analytic geometry	ladder		R-CV-01	Weierstrass preparation ?
+32C	3	Analytic spaces	ladder		S01;R-CV-01	
+32D	3	Analytic continuation	both	T07.06	R-CV-01	one-variable continuation taught; several variables on ladder
+32E	3	Holomorphic convexity	ladder		R-CV-01	
+32F	3	Geometric convexity in several complex variables	ladder		R-CV-01	?
+32G	3	Deformations of analytic structures	ladder		R-AG-03	
+32H	3	Holomorphic mappings and correspondences	ladder		R-CV-01;R-CV-03	
+32J	3	Compact analytic spaces	ladder		S08;R-AG-01	
+32K	3	Generalizations of analytic spaces	pointer		D-CV	
+32L	3	Holomorphic fiber spaces	ladder		S08	
+32M	3	Complex spaces with infinite-dimensional groups	pointer		D-CV	
+32Q	3	Complex manifolds	ladder		S08	
+32S	3	Singularities in several complex variables	ladder		R-AG-04	singularities of pairs; analytic singularities ?
+32T	3	Pseudoconvex domains	ladder		R-CV-01	
+32U	3	Pluripotential theory	ladder		R-CV-02	
+32V	3	CR manifolds	pointer		D-CV	CR manifolds
+32W	3	Differential operators in several variables	ladder		R-CV-01	d-bar Neumann
+33B	3	Elementary classical functions	trunk	T04.07;T02.04;T10.07		exp, log, trig, Gamma
+33C	3	Hypergeometric functions	ladder		R-CA-04	
+33D	3	Basic hypergeometric functions	pointer		D-CA	q-series not taught ?
+33E	3	Other special functions	both	T07.06;T09.14	R-CA-05	elliptic and Bessel functions
+33F	3	Computational aspects of special functions	pointer		D-NA	
+34A	3	General theory for ordinary differential equations	both	T04.12	D-CA	
+34B	3	Boundary value problems for ordinary differential equations	both	T04.12;T09.03	D-CA	
+34C	3	Qualitative theory for ordinary differential equations	both	T09.09	D-DS	
+34D	3	Stability theory for ordinary differential equations	both	T09.09	D-DS	
+34E	3	Asymptotic theory for ordinary differential equations	both	T09.14	R-CA-04	
+34G	3	Differential equations in abstract spaces	both	T09.08;T09.15	R-FA-03	
+34H	3	Control problems involving ordinary differential equations	ladder		R-OC-03	
+34K	3	Functional-differential equations	pointer		D-DS	delay equations
+34L	3	Ordinary differential operators	both	T09.03;T09.04	S26;D-SP	
+34M	3	Differential equations in the complex domain	ladder		R-CA-04	
+34N	3	Dynamic equations on time scales or measure chains	excluded			niche unification of difference and differential equations; both halves taught in T01.05 and T04.12 ?
+35A	3	General topics in partial differential equations	both	T09.05;T09.07	D-AP	
+35B	3	Qualitative properties of solutions to partial differential equations	both	T09.08	S23;D-AP	
+35C	3	Representations of solutions to partial differential equations	both	T09.05;T09.06	D-AP	
+35D	3	Generalized solutions to partial differential equations	both	T09.07	S23;D-AP	
+35E	3	Partial differential equations and systems of partial differential equations with constant coefficients	both	T06.07	S26;D-AP	constant-coefficient operators and fundamental solutions
+35F	3	General first-order partial differential equations and systems	both	T09.06	D-AP	
+35G	3	General higher-order partial differential equations and systems	both	T09.07	D-AP	
+35H	3	Close-to-elliptic equations and systems	pointer		D-AP	
+35J	3	Elliptic equations and elliptic systems	both	T09.05;T09.07;T09.08	S23	
+35K	3	Parabolic equations and parabolic systems	both	T09.05;T09.15	S23	
+35L	3	Hyperbolic equations and hyperbolic systems	both	T09.06	S24	
+35M	3	Partial differential equations of mixed type and mixed-type systems	pointer		D-AP	mixed type
+35N	3	Overdetermined systems of partial differential equations	pointer		D-AP	overdetermined systems
+35P	3	Spectral theory and eigenvalue problems for partial differential equations	both	T09.03;T09.04;T09.05	S26;D-SP	
+35Q	3	Partial differential equations of mathematical physics and other areas of application	both	T09.05;T09.06	S24;D-AP;D-MP	
+35R	3	Miscellaneous topics in partial differential equations	ladder		R-NA-05;R-AM-03	inverse problems; fractional and other topics ?
+35S	3	Pseudodifferential operators and other generalizations of partial differential operators	ladder		S26	
+37A	3	Ergodic theory	both	T09.10	S31;D-DS	
+37B	3	Topological dynamics	both	T09.09;T09.10	R-GN-03;D-GN	
+37C	3	Smooth dynamical systems: general theory	both	T09.09	R-DS-02	
+37D	3	Dynamical systems with hyperbolic behavior	both	T09.10	R-DS-01	
+37E	3	Low-dimensional dynamical systems	both	T09.10	R-DS-03	
+37F	3	Dynamical systems over complex numbers	ladder		R-DS-03;R-CV-03	
+37G	3	Local and nonlocal bifurcation theory for dynamical systems	both	T09.09	D-DS	
+37H	3	Random dynamical systems	pointer		D-DS	random dynamical systems
+37J	3	Finite-dimensional Hamiltonian, Lagrangian, contact, and nonholonomic systems	both	T08.09	R-DS-04;S17;D-SG	
+37K	3	Infinite-dimensional Hamiltonian systems	ladder		R-MP-04	
+37L	3	Infinite-dimensional dissipative dynamical systems	both	T09.15	S23;S24	
+37M	3	Approximation methods and numerical treatment of dynamical systems	both	T09.12	R-NA-03	
+37N	3	Applications of dynamical systems	ladder		R-AM-02	?
+37P	3	Arithmetic and non-Archimedean dynamical systems	pointer		D-NTA	arithmetic dynamics
+39A	3	Difference equations	trunk	T01.05;T11.01		linear recurrences
+39B	3	Functional equations and inequalities	pointer		D-CA	functional equations and inequalities
+40A	3	Convergence and divergence of infinite limiting processes	trunk	T04.02;T04.07;T06.06		
+40B	3	Multiple sequences and series	trunk	T04.07		double series ?
+40C	3	General summability methods	trunk	T06.06		Cesaro and Fejer ?
+40D	3	Direct theorems on summability	pointer		D-CA	
+40E	3	Inversion theorems	ladder		R-NTB-01	Tauberian theorems in the prime number theorem ?
+40G	3	Special methods of summability	trunk	T04.07;T11.01		Abel summation ?
+40H	3	Functional analytic methods in summability	pointer		D-FA	
+40J	3	Summability in abstract structures	pointer		D-FA	
+41A	3	Approximations and expansions	both	T09.16	D-NA;R-ML-03	
+42A	3	Harmonic analysis in one variable	both	T06.06;T06.07	S22	
+42B	3	Harmonic analysis in several variables	both	T06.07	S22	
+42C	3	Nontrigonometric harmonic analysis	both	T06.05;T09.16	R-CA-05;R-CA-01	orthogonal systems; wavelets thin ?
+43A	3	Abstract harmonic analysis	ladder		S25;S09;R-GN-03	
+44A	3	Integral transforms, operational calculus	trunk	T06.07;T09.14		
+45A	3	Linear integral equations	trunk	T09.03		
+45B	3	Fredholm integral equations	trunk	T09.03		
+45C	3	Eigenvalue problems for integral equations	trunk	T09.03		
+45D	3	Volterra integral equations	trunk	T04.08;T04.12		Volterra via Picard iteration ?
+45E	3	Singular integral equations	ladder		S22;R-CA-05	
+45F	3	Systems of linear integral equations	trunk	T09.03		
+45G	3	Nonlinear integral equations	pointer		D-FA	nonlinear integral equations
+45J	3	Integro-ordinary differential equations	pointer		D-AM	
+45K	3	Integro-partial differential equations	ladder		R-AP-03	kinetic equations ?
+45L	3	Theoretical approximation of solutions to integral equations	pointer		D-NA	
+45M	3	Qualitative behavior of solutions to integral equations	pointer		D-DS	
+45N	3	Abstract integral equations, integral equations in abstract spaces	pointer		D-FA	
+45P	3	Integral operators	both	T09.03	S22	
+45Q	3	Inverse problems for integral equations	ladder		R-NA-05;R-AM-03	
+46A	3	Topological linear spaces and related structures	both	T09.01;T06.07	D-FA	
+46B	3	Normed linear spaces and Banach spaces; Banach lattices	both	T09.01;T09.02	R-FA-01;R-FA-02	
+46C	3	Inner product spaces and their generalizations, Hilbert spaces	both	T06.05	D-FA	
+46E	3	Linear function spaces and their duals	both	T06.04;T09.07	R-FA-03	
+46F	3	Distributions, generalized functions, distribution spaces	both	T06.07	D-FA	
+46G	3	Measures, integration, derivative, holomorphy (all involving infinite-dimensional spaces)	ladder		R-FA-03	
+46H	3	Topological algebras, normed rings and algebras, Banach algebras	both	T09.04;T09.01	S25	
+46J	3	Commutative Banach algebras and commutative topological algebras	both	T09.04;T09.01	S25	
+46K	3	Topological (rings and) algebras with an involution	ladder		S25	
+46L	3	Selfadjoint operator algebras (C*-algebras, von Neumann (W*-) algebras, etc.)	ladder		S25;R-OA-01;R-OA-02	
+46M	3	Methods of category theory in functional analysis	pointer		D-FA	
+46N	3	Miscellaneous applications of functional analysis	pointer		D-FA	
+46S	3	Other (nonclassical) types of functional analysis	pointer		D-FA	
+46T	3	Nonlinear functional analysis	both	T09.15;T09.02	D-FA	fixed-point and monotone methods ?
+47A	3	General theory of linear operators	both	T09.03;T09.04	S26	
+47B	3	Special classes of linear operators	both	T09.03;T09.04	S25	
+47C	3	Individual linear operators as elements of algebraic systems	ladder		S25	
+47D	3	Groups and semigroups of linear operators, their generalizations and applications	both	T09.15	R-FA-03	
+47G	3	Integral, integro-differential, and pseudodifferential operators	ladder		S26;S22	
+47H	3	Nonlinear operators and their properties	both	T09.02;T09.15	D-FA	?
+47J	3	Equations and inequalities involving nonlinear operators	both	T09.15	S23;D-FA	
+47L	3	Linear spaces and algebras of operators	ladder		S25;R-OA-01	
+47N	3	Miscellaneous applications of operator theory	pointer		D-FA	
+47S	3	Other (nonclassical) types of operator theory	pointer		D-FA	
+49J	3	Existence theories in calculus of variations and optimal control	both	T09.02;T09.13	S23;R-AP-04	
+49K	3	Optimality conditions	both	T09.13;T04.05	R-OC-01	
+49L	3	Hamilton-Jacobi theories	both	T09.06;T08.09	S23;R-OC-04	
+49M	3	Numerical methods in optimal control	pointer		D-OC	
+49N	3	Miscellaneous topics in calculus of variations and optimal control	pointer		D-OC	
+49Q	3	Manifolds and measure-geometric topics	ladder		S21;R-DG-03;R-AP-04	
+49R	3	Variational methods for eigenvalues of operators	both	T09.03;T09.04	S26;R-SP-03	
+49S	3	Variational principles of physics	both	T08.09	D-MP	
+51A	3	Linear incidence geometry	trunk	T02.08;T03.02		
+51B	3	Nonlinear incidence geometry	pointer		D-MG	
+51C	3	Ring geometry	pointer		D-MG	
+51D	3	Geometric closure systems	ladder		R-CO-02	matroids ?
+51E	3	Finite geometry and special incidence structures	both	T02.08;T11.05	D-CO;D-IT	finite fields and projective planes
+51F	3	Metric geometry	both	T04.02;T07.07	R-MG-03;S34	
+51G	3	Ordered geometry	trunk	T02.01		ordered geometry; Hilbert's axioms touched ?
+51H	3	Topological geometry	pointer		D-MG	
+51J	3	Incidence groups	pointer		D-MG	
+51K	3	Distance geometry	ladder		R-MG-02	
+51L	3	Geometric order structures	pointer		D-MG	
+51M	3	Real and complex geometry	both	T02.01;T02.08	D-MG	
+51N	3	Analytic and descriptive geometry	trunk	T02.02;T02.03		
+51P	3	Classical or axiomatic geometry and physics	trunk	T08.09		
+52A	3	General convexity	both	T04.05;T09.13	R-MG-01	
+52B	3	Polytopes and polyhedra	both	T11.05;T09.13	R-MG-02;D-CO	
+52C	3	Discrete geometry	both	T11.05	R-MG-02	
+53A	3	Classical differential geometry	both	T08.06;T08.07	D-DG	
+53B	3	Local differential geometry	both	T08.06;T08.08	D-DG	
+53C	3	Global differential geometry	both	T08.07;T08.08	R-DG-01;R-DG-02	
+53D	3	Symplectic geometry, contact geometry	both	T08.09	S17;D-SG	
+53E	3	Geometric evolution equations	ladder		R-DG-02;S20	
+53Z	3	Applications of differential geometry to sciences and engineering	pointer		D-MP	
+54A	3	Generalities in general topology	both	T07.07	D-GN	
+54B	3	Constructions in general topology	trunk	T07.07;T03.03		
+54C	3	Maps and general types of topological spaces defined by maps	trunk	T07.07;T04.03		
+54D	3	Fairly general properties of topological spaces	trunk	T07.07;T04.03		
+54E	3	Spaces with richer structures	both	T04.02;T07.07;T04.08	D-GN	
+54F	3	Special properties of topological spaces	ladder		R-GN-02	
+54G	3	Peculiar spaces	ladder		R-GN-01	
+54H	3	Connections of general topology with other structures, applications	ladder		R-GN-03;R-GN-01	
+55M	3	Classical topics in algebraic topology	both	T07.08;T07.10	D-AT	
+55N	3	Homology and cohomology theories in algebraic topology	both	T07.09;T07.12	S01;D-AT	
+55P	3	Homotopy theory	both	T07.08	S11	
+55Q	3	Homotopy groups	ladder		S11;R-AT-01	
+55R	3	Fiber spaces and bundles in algebraic topology	both	T08.08	S06;S11	
+55S	3	Operations and obstructions in algebraic topology	ladder		S11;S06	
+55T	3	Spectral sequences in algebraic topology	ladder		S02;S11	
+55U	3	Applied homological algebra and category theory in algebraic topology	ladder		S12;D-CT	
+57K	3	Low-dimensional topology: knots and 3-manifolds	ladder		S18;R-GT-02	
+57M	3	Low-dimensional topology	both	T07.03;T07.08	S18;R-GT-01	
+57N	3	Topological manifolds	both	T08.01;T07.12	R-GT-03	
+57P	3	Generalized manifolds	pointer		D-GT	
+57Q	3	PL-topology	pointer		D-GT	
+57R	3	Differential topology	both	T08.01;T08.02;T08.03	R-AT-03	
+57S	3	Topological transformation groups	ladder		R-GN-03	?
+57T	3	Homology and homotopy of topological groups and related structures	ladder		S11;S06	
+57Z	3	Applications of manifolds and cell complexes to sciences and engineering	pointer		D-AT	applied topology
+58A	3	General theory of differentiable manifolds	both	T08.01;T08.03	D-DG	
+58B	3	Infinite-dimensional manifolds	pointer		D-DG	
+58C	3	Calculus on manifolds; nonlinear operators	both	T08.01;T04.09	D-DG	
+58D	3	Spaces and manifolds of mappings	pointer		D-DG	
+58E	3	Variational problems in infinite-dimensional spaces	ladder		S20;R-DG-03	
+58H	3	Pseudogroups, differentiable groupoids and general structures on manifolds	pointer		D-DG	
+58J	3	Partial differential equations on manifolds; differential operators	ladder		S07	
+58K	3	Theory of singularities and catastrophe theory	pointer		D-DG	Morse functions in T08.02; singularity theory proper not taught
+58Z	3	Applications to physics	pointer		D-MP	
+60A	3	Foundations of probability theory	both	T01.11;T06.01;T06.03	D-PR	
+60B	3	Probability theory on algebraic and topological structures	both	T06.11	D-PR	random walks on groups ?
+60C	3	Combinatorial probability	both	T01.11;T11.04	R-CO-01;R-PR-04	
+60D	3	Geometric probability and stochastic geometry	pointer		D-PR	stochastic geometry
+60E	3	Distribution theory	trunk	T06.03;T06.09		
+60F	3	Limit theorems in probability theory	both	T06.03;T06.09	S29;R-PR-03	
+60G	3	Stochastic processes	both	T06.10;T06.11;T06.12	S27	
+60H	3	Stochastic analysis	both	T06.12	S27;R-PR-05	
+60J	3	Markov processes	both	T06.11;T06.12	S27	
+60K	3	Special processes	ladder		S28;R-PR-04	
+60L	3	Rough analysis	ladder		S27;R-PR-05	
+62A	3	Foundational topics in statistics	trunk	T06.13;T06.14		
+62B	3	Sufficiency and information	both	T06.13	R-ST-01;R-IT-03	
+62C	3	Decision theory	both	T06.14	R-ST-01;R-ST-03	
+62D	3	Sampling theory, sample surveys	pointer		D-ST	sample surveys
+62E	3	Statistical distribution theory	trunk	T06.03;T06.09		
+62F	3	Parametric inference	both	T06.13;T06.14	R-ST-01;R-ST-02	
+62G	3	Nonparametric inference	ladder		R-ST-03;R-ST-05	
+62H	3	Multivariate analysis	both	T03.07;T06.14	S29	multivariate normal and PCA ?
+62J	3	Linear inference, regression	both	T06.14	R-ST-04	
+62K	3	Design of statistical experiments	pointer		D-ST	designs of experiments; ANOVA seen in T06.14
+62L	3	Sequential statistical methods	both	T06.10	R-ML-05	stopping times; sequential tests ?
+62M	3	Inference from stochastic processes	ladder		R-ST-02	?
+62N	3	Survival analysis and censored data	pointer		D-ST	survival analysis
+62P	3	Applications of statistics	excluded			application domain; statistical method taught in T06.13-T06.14
+62Q	3	Statistical tables	excluded			tables; reference material
+62R	3	Statistics on algebraic and topological structures	pointer		D-ST	statistics on manifolds and topological data analysis
+65B	3	Acceleration of convergence in numerical analysis	trunk	T09.16		Richardson extrapolation ?
+65C	3	Probabilistic methods, stochastic differential equations	pointer		D-NA	Monte Carlo and SDE numerics
+65D	3	Numerical approximation and computational geometry	both	T09.16	D-NA	
+65E	3	Numerical methods for conformal mappings	pointer		D-NA	
+65F	3	Numerical linear algebra	both	T09.11	R-NA-02	
+65G	3	Error analysis and interval analysis	trunk	T09.11		conditioning; interval arithmetic not taught ?
+65H	3	Nonlinear algebraic or transcendental equations	both	T04.05;T09.12	D-NA	
+65J	3	Numerical analysis in abstract spaces	pointer		D-NA	
+65K	3	Numerical methods for mathematical programming, optimization and variational techniques	both	T09.13	S30;R-OC-01	
+65L	3	Numerical methods for ordinary differential equations	both	T09.12	R-NA-03	
+65M	3	Numerical methods for partial differential equations, initial value and time-dependent initial-boundary value problems	both	T09.12	R-NA-03	
+65N	3	Numerical methods for partial differential equations, boundary value problems	both	T09.12	R-NA-01	
+65P	3	Numerical problems in dynamical systems	ladder		R-NA-03	
+65Q	3	Numerical methods for difference and functional equations, recurrence relations	pointer		D-NA	
+65R	3	Numerical methods for integral equations, integral transforms	pointer		D-NA	
+65T	3	Numerical methods in Fourier analysis	trunk	T11.06;T09.16		FFT
+65Y	3	Computer aspects of numerical algorithms	excluded			computer architecture and software aspects; not mathematics proper
+65Z	3	Applications to the sciences	excluded			application domain; the methods are covered in the other 65 classes
+68M	3	Computer system organization	excluded			computer systems engineering
+68N	3	Computer software	excluded			software engineering and programming languages
+68P	3	Theory of data	both	T11.06;T11.08	D-CS	data structures, coding, cryptography
+68Q	3	Theory of computing	both	T11.06;T11.07;T12.02	S33;R-CS-02	
+68R	3	Discrete mathematics in relation to computer science	both	T11.02;T11.06	D-CS;D-CO	
+68T	3	Artificial intelligence	ladder		R-ML-01;R-ML-02	artificial intelligence via the mathematics of machine learning
+68U	3	Computing methodologies and applications	excluded			computing applications (graphics, vision); engineering
+68V	3	Computer science support for mathematical research and practice	ladder		R-LO-05	formalization and proof assistants
+68W	3	Algorithms in computer science	both	T11.06	R-CS-01;D-NA	
+70A	3	Axiomatics, foundations	trunk	T08.09		
+70B	3	Kinematics	trunk	T08.09		
+70C	3	Statics	pointer		D-AM	statics
+70E	3	Dynamics of a rigid body and of multibody systems	trunk	T08.09		rigid body
+70F	3	Dynamics of a system of particles, including celestial mechanics	trunk	T08.09	R-DS-04	celestial mechanics at Kepler level
+70G	3	General models, approaches, and methods in mechanics of particles and systems	trunk	T08.09		
+70H	3	Hamiltonian and Lagrangian mechanics	both	T08.09	S17;R-DS-04	
+70J	3	Linear vibration theory	trunk	T04.12;T03.05		
+70K	3	Nonlinear dynamics in mechanics	both	T09.09;T09.10	D-DS	
+70L	3	Random vibrations	pointer		D-AM	random vibrations
+70M	3	Orbital mechanics	excluded			engineering application; two-body problem in T08.09, perturbations in R-DS-04
+70P	3	Variable mass, rockets	excluded			engineering example (rockets)
+70Q	3	Control of mechanical systems	ladder		R-OC-03	
+70S	3	Classical field theories	both	T08.09;T04.11	S35;D-MP	
+74A	3	Generalities, axiomatics, foundations of continuum mechanics of solids	ladder		R-AM-01	
+74B	3	Elastic materials	ladder		R-AM-01	
+74C	3	Plastic materials, materials of stress-rate and internal-variable type	pointer		D-AM	
+74D	3	Materials of strain-rate type and history type, other materials with memory	pointer		D-AM	
+74E	3	Material properties given special treatment	pointer		D-AM	
+74F	3	Coupling of solid mechanics with other effects	pointer		D-AM	
+74G	3	Equilibrium (steady-state) problems	ladder		R-AM-01	
+74H	3	Dynamical problems in solid mechanics	pointer		D-AM	
+74J	3	Waves in solid mechanics	ladder		R-AM-01	
+74K	3	Thin bodies, structures	pointer		D-AM	
+74L	3	Special subfields of solid mechanics	excluded			engineering subfields (composites, soil, biomechanics); mathematics in 74A-74K
+74M	3	Special kinds of problems in solid mechanics	pointer		D-AM	
+74N	3	Phase transformations in solids	pointer		D-AM	
+74P	3	Optimization problems in solid mechanics	pointer		D-OC	shape optimization
+74Q	3	Inverse problems in solid mechanics	ladder		R-NA-05;R-AM-03	
+74R	3	Fracture and damage	pointer		D-AM	
+74S	3	Numerical and other methods in solid mechanics	ladder		R-NA-01	
+76A	3	Foundations, constitutive equations, rheology	ladder		R-AM-01	
+76B	3	Incompressible inviscid fluids	ladder		S24;R-AP-01	
+76D	3	Incompressible viscous fluids	ladder		S24;R-AP-01	
+76E	3	Hydrodynamic stability	pointer		D-AM	
+76F	3	Turbulence	ladder		R-AP-01	Onsager and turbulence mathematics ?
+76M	3	Basic methods in fluid mechanics	ladder		R-NA-03	
+76N	3	Compressible fluids and gas dynamics	both	T09.06	R-NA-03;R-AM-01	shocks and conservation laws
+76P	3	Rarefied gas flows, Boltzmann equation	ladder		R-AP-03	
+76Q	3	Hydro- and aero-acoustics	pointer		D-AM	
+76R	3	Diffusion and convection	trunk	T09.05		
+76S	3	Flows in porous media; filtration; seepage	ladder		R-AM-04	
+76T	3	Multiphase and multicomponent flows	pointer		D-AM	
+76U	3	Rotating fluids	pointer		D-AM	
+76V	3	Reaction effects in flows	ladder		S23;R-AM-02	
+76W	3	Magnetohydrodynamics and electrohydrodynamics	pointer		D-AM	
+76X	3	Biological fluid mechanics	pointer		D-AM	
+76Y	3	Quantum hydrodynamics and relativistic hydrodynamics	pointer		D-AM	
+76Z	3	Other special fluid dynamics	pointer		D-AM	miscellaneous ?
+78A	3	General topics in optics and electromagnetic theory	pointer		D-AM	Maxwell equations seen in T04.11, T08.03 and T08.09 but no optics problems
+78M	3	Basic methods for problems in optics and electromagnetic theory	pointer		D-AM	
+80A	3	Thermodynamics and heat transfer	pointer		D-AM	heat equation is T09.05; thermodynamic laws not taught
+80M	3	Basic methods in thermodynamics and heat transfer	pointer		D-NA	
+81P	3	Quantum information, communication, networks	both	T11.07;T09.04	R-IT-04;R-CS-04	
+81Q	3	General mathematical topics and methods in quantum theory	both	T09.03;T09.04	S26;R-MP-01	
+81R	3	Groups and algebras in quantum theory	both	T05.10;T08.04	S09;S36	
+81S	3	General quantum mechanics and problems of quantization	both	T09.04;T08.09	D-MP	
+81T	3	Quantum field theory	ladder		S35;R-MP-02;R-QA-03	
+81U	3	Scattering theory	ladder		S26;R-SP-03	
+81V	3	Applications to specific physical systems	ladder		R-MP-01	
+81Z	3	Applications of quantum theory to other sciences	excluded			application domain (quantum chemistry, biology)
+82B	3	Equilibrium statistical mechanics	ladder		S28;R-MP-02	
+82C	3	Time-dependent statistical mechanics (dynamic and nonequilibrium)	ladder		R-AP-03;R-PR-04	
+82D	3	Applications of statistical mechanics to specific types of physical systems	pointer		D-MP	
+82M	3	Basic methods in statistical mechanics	ladder		S28	
+82Z	3	Applications of statistical mechanics to other sciences	excluded			application domain
+83A	3	Special relativity	trunk	T08.09		
+83B	3	Observational and experimental questions in relativity and gravitational theory	excluded			observational and experimental questions
+83C	3	General relativity	both	T08.09;T08.07	R-MP-03	
+83D	3	Relativistic gravitational theories other than Einstein's	pointer		D-MP	
+83E	3	Unified, higher-dimensional and super field theories	ladder		R-MP-05;S35	
+83F	3	Cosmology	pointer		D-MP	cosmology
+85A	3	Astronomy and astrophysics	excluded			application domain; celestial mechanics in 70F and T08.09
+86A	3	Geophysics	excluded			application domain; fluids in 76 and inverse problems in R-NA-05
+90B	3	Operations research and management science	pointer		D-OC	operations research; networks in T11.02 and R-AM-05
+90C	3	Mathematical programming	both	T09.13	S30;R-OC-01;R-OC-02	
+91A	3	Game theory	both	T09.13	R-OC-04;R-AM-05	minimax and Nash in T09.13 ?
+91B	3	Mathematical economics	pointer		D-AM	
+91C	3	Social and behavioral sciences: general topics	excluded			social-science application domain
+91D	3	Mathematical sociology (including anthropology)	excluded			social-science application domain
+91E	3	Mathematical psychology	excluded			psychology application domain
+91F	3	Other social and behavioral sciences (mathematical treatment)	excluded			social-science application domain
+91G	3	Actuarial science and mathematical finance	ladder		R-AM-05;S27	
+92B	3	Mathematical biology in general	ladder		R-AM-02	
+92C	3	Physiological, cellular and medical topics	pointer		D-AM	
+92D	3	Genetics and population dynamics	ladder		R-AM-02	
+92E	3	Chemistry	excluded			chemistry application domain; reaction-diffusion in S23
+92F	3	Other natural sciences (mathematical treatment)	excluded			natural-science applications
+93A	3	General systems theory	ladder		R-OC-03	
+93B	3	Controllability, observability, and system structure	ladder		R-OC-03	
+93C	3	Control/observation systems	ladder		R-OC-03	
+93D	3	Stability of control systems	both	T09.09	R-OC-03	
+93E	3	Stochastic systems and control	ladder		R-OC-04;S27	
+94A	3	Communication, information	both	T11.08	R-IT-01;R-IT-03	
+94B	3	Theory of error-correcting codes and error-detecting codes	both	T11.08	R-IT-02;R-IT-05	
+94C	3	Circuits, networks	excluded			electrical engineering; graph theory in T11.02
+94D	3	Fuzzy sets and logic	excluded			fuzzy sets and logic; outside the core
+97A	3	General mathematics education	excluded			education
+97B	3	Educational policy and systems	excluded			education
+97C	3	Psychology of mathematics education	excluded			education
+97D	3	Education and instruction in mathematics	excluded			education
+97E	3	Foundations of mathematics education	excluded			education
+97F	3	Arithmetic, number theory education	excluded			education
+97G	3	Geometry education	excluded			education
+97H	3	Algebra education	excluded			education
+97I	3	Analysis education	excluded			education
+97K	3	Combinatorics, graph theory, probability theory, statistics education	excluded			education
+97M	3	Mathematical modeling, applications of mathematics education	excluded			education
+97N	3	Numerical mathematics education	excluded			education
+97P	3	Computer science education	excluded			education
+97U	3	Educational material and media, educational technology	excluded			education

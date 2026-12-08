@@ -1,0 +1,197 @@
+book	chapter	title	disposition	where	note
+Folland, Real Analysis	1	Measures	kept	T06.01	sigma-algebras, Caratheodory, Lebesgue measure
+Folland, Real Analysis	2a	Integration (Lebesgue integral, limit theorems, modes of convergence)	kept	T06.02	
+Folland, Real Analysis	2b	Integration (product measures, Fubini-Tonelli, change of variables)	kept	T06.03; T04.10	
+Folland, Real Analysis	3a	Signed measures and differentiation (Radon-Nikodym)	merged	T06.05	Radon-Nikodym proved inside the Hilbert space unit
+Folland, Real Analysis	3b	Signed measures and differentiation (Lebesgue differentiation, BV)	kept	T06.08	
+Folland, Real Analysis	4	Point set topology	merged	T07.07; T04.03	general topology reduced to what the path uses; Urysohn and Tietze not developed
+Folland, Real Analysis	5a	Elements of functional analysis (normed spaces, Hahn-Banach, Baire, weak topologies)	kept	T09.01; T09.02	
+Folland, Real Analysis	5b	Elements of functional analysis (Hilbert spaces)	kept	T06.05	
+Folland, Real Analysis	5c	Elements of functional analysis (locally convex spaces, Krein-Milman, fixed points)	cut	none	general locally convex theory not needed; only Banach duals and Schwartz space used
+Folland, Real Analysis	6	L^p spaces	kept	T06.04	
+Folland, Real Analysis	7	Radon measures	cut	none	regularity on locally compact spaces not needed; Lebesgue measure on R^n suffices
+Folland, Real Analysis	8	Elements of Fourier analysis	kept	T06.06; T06.07	Fourier series and transform taught as two units
+Folland, Real Analysis	9	Elements of distribution theory	merged	T06.07; T09.07	tempered distributions in the Fourier unit, Sobolev spaces in the PDE unit
+Folland, Real Analysis	10	Topics in probability theory	merged	T06.03; T06.09	laws of large numbers and CLT; martingales also in T06.10
+Folland, Real Analysis	11	Hausdorff measure and fractal dimension	ladder	S21	
+Stein and Shakarchi, Fourier Analysis	1	Origins of Fourier analysis	merged	T06.06; T09.05; T09.06	vibrating string and heat motivation taken into Fourier series and PDE units
+Stein and Shakarchi, Fourier Analysis	2	Basic properties of Fourier series	kept	T06.06	
+Stein and Shakarchi, Fourier Analysis	3	Convergence of Fourier series	kept	T06.06	kernels, Fejer, Dirichlet
+Stein and Shakarchi, Fourier Analysis	4	Some applications of Fourier series	merged	T06.06; T04.08; T09.10	isoperimetric, equidistribution, nowhere-differentiable function spread across units
+Stein and Shakarchi, Fourier Analysis	5	The Fourier transform on R	kept	T06.07	
+Stein and Shakarchi, Fourier Analysis	6	The Fourier transform on R^d	kept	T06.07; T09.06	wave equation applications in the PDE unit
+Stein and Shakarchi, Fourier Analysis	7a	Finite Fourier analysis	merged	T03.06; T05.10	characters of Z/N as orthonormal basis, then as representations
+Stein and Shakarchi, Fourier Analysis	7b	Finite Fourier analysis (Dirichlet's theorem)	kept	T10.07	
+Ahlfors, Complex Analysis	1	The algebra and geometry of complex numbers	kept	T02.05	
+Ahlfors, Complex Analysis	2	Complex functions (analytic functions, power series, exponential)	kept	T07.01; T04.07	
+Ahlfors, Complex Analysis	3	Analytic functions as mappings (conformality, Mobius maps)	kept	T07.01; T07.05	
+Ahlfors, Complex Analysis	4a	Complex integration (Cauchy theorem, integral formula)	kept	T07.02	
+Ahlfors, Complex Analysis	4b	Complex integration (residues)	kept	T07.04	
+Ahlfors, Complex Analysis	4c	Complex integration (harmonic functions)	merged	T09.05	mean value property and Dirichlet problem treated with Laplace equation
+Ahlfors, Complex Analysis	5a	Series and product developments (Taylor, Laurent)	kept	T07.02; T07.04	
+Ahlfors, Complex Analysis	5b	Series and product developments (partial fractions, products, entire functions)	kept	T07.06	
+Ahlfors, Complex Analysis	5c	Series and product developments (normal families)	kept	T07.05	
+Ahlfors, Complex Analysis	6a	Conformal mapping (Riemann mapping theorem, reflection)	kept	T07.05	
+Ahlfors, Complex Analysis	6b	Conformal mapping (Dirichlet problem, harmonic functions)	merged	T09.05	
+Ahlfors, Complex Analysis	6c	Conformal mapping (polygons, multiply connected canonical maps)	cut	none	Schwarz-Christoffel in stock of examples at most; canonical domains specialist
+Ahlfors, Complex Analysis	7	Elliptic functions	merged	T07.06; T10.10	doubly periodic functions then elliptic curves
+Ahlfors, Complex Analysis	8a	Global analytic functions (continuation, monodromy)	kept	T07.06	
+Ahlfors, Complex Analysis	8b	Global analytic functions (algebraic functions)	merged	T10.09	via curves and Riemann surfaces
+Ahlfors, Complex Analysis	8c	Global analytic functions (Picard theorem)	demoted	T07.04 L1	
+Ahlfors, Complex Analysis	8d	Global analytic functions (linear differential equations)	cut	none	hypergeometric and Fuchsian theory not taught
+Conway, A Course in Functional Analysis	I	Hilbert spaces	kept	T06.05	
+Conway, A Course in Functional Analysis	II	Operators on Hilbert space	merged	T09.03; T09.04	adjoints, compact operators, then spectral theory
+Conway, A Course in Functional Analysis	III	Banach spaces	kept	T09.01	Hahn-Banach, Baire consequences
+Conway, A Course in Functional Analysis	IV	Locally convex spaces	cut	none	general theory dropped; Schwartz space and Banach duals suffice
+Conway, A Course in Functional Analysis	V	Weak topologies	kept	T09.02	Banach-Alaoglu, reflexivity
+Conway, A Course in Functional Analysis	VI	Linear operators on a Banach space	merged	T09.01; T09.03	open mapping etc then compact operators
+Conway, A Course in Functional Analysis	VII-a	Banach algebras and spectral theory (spectrum, resolvent)	kept	T09.03	
+Conway, A Course in Functional Analysis	VII-b	Banach algebras and spectral theory (Gelfand theory)	ladder	S25	
+Conway, A Course in Functional Analysis	VIII	C*-algebras	ladder	S25	
+Conway, A Course in Functional Analysis	IX	Normal operators on Hilbert space	merged	T09.04	spectral theorem and functional calculus; multiplicity theory dropped
+Conway, A Course in Functional Analysis	X	Unbounded operators	kept	T09.04	
+Conway, A Course in Functional Analysis	XI	Fredholm theory	kept	T09.03	Fredholm alternative and index
+Evans, Partial Differential Equations	1	Introduction	merged	T09.05	classification of equations
+Evans, Partial Differential Equations	2a	Four important linear PDE (Laplace, heat)	kept	T09.05	
+Evans, Partial Differential Equations	2b	Four important linear PDE (transport, wave)	kept	T09.06	
+Evans, Partial Differential Equations	3a	Nonlinear first-order PDE (characteristics, conservation laws, shocks)	kept	T09.06	
+Evans, Partial Differential Equations	3b	Nonlinear first-order PDE (Hamilton-Jacobi, Hopf-Lax)	ladder	S23	
+Evans, Partial Differential Equations	4	Other ways to represent solutions	merged	T06.06; T06.07; T09.14	separation of variables, transforms, asymptotics and WKB
+Evans, Partial Differential Equations	5	Sobolev spaces	kept	T09.07	
+Evans, Partial Differential Equations	6	Second-order elliptic equations	kept	T09.07; T09.08	weak solutions, then regularity and maximum principles
+Evans, Partial Differential Equations	7	Linear evolution equations	kept	T09.15	Galerkin, semigroups
+Evans, Partial Differential Equations	8a	Calculus of variations (Euler-Lagrange, direct method)	merged	T09.02; T08.09	
+Evans, Partial Differential Equations	8b	Calculus of variations (critical point theory, mountain pass)	ladder	S23	
+Evans, Partial Differential Equations	9	Nonvariational techniques	demoted	T09.15 L2	fixed-point and sub/super-solution methods appear only as examples
+Evans, Partial Differential Equations	10	Hamilton-Jacobi equations and viscosity solutions	ladder	S23	
+Evans, Partial Differential Equations	11	Systems of conservation laws	demoted	T09.06 L1	
+Evans, Partial Differential Equations	12	Nonlinear wave equations	ladder	S24	
+Durrett, Probability: Theory and Examples	1	Measure theory	kept	T06.01; T06.02; T06.03	
+Durrett, Probability: Theory and Examples	2a	Laws of large numbers	kept	T06.03	weak and strong laws, Borel-Cantelli
+Durrett, Probability: Theory and Examples	2b	Laws of large numbers (large deviations)	demoted	T11.04 L2	Chernoff bounds only
+Durrett, Probability: Theory and Examples	3a	Central limit theorems	kept	T06.09	characteristic functions, Lindeberg-Feller
+Durrett, Probability: Theory and Examples	3b	Central limit theorems (stable laws, infinitely divisible laws)	cut	none	specialist
+Durrett, Probability: Theory and Examples	4a	Random walks (stopping times, recurrence)	merged	T06.10; T06.11	
+Durrett, Probability: Theory and Examples	4b	Random walks (Wiener-Hopf, renewal theory)	cut	none	specialist
+Durrett, Probability: Theory and Examples	5	Martingales	kept	T06.10	
+Durrett, Probability: Theory and Examples	6a	Markov chains (countable state space)	kept	T06.11	
+Durrett, Probability: Theory and Examples	6b	Markov chains (Harris chains, general state space)	ladder	S27	
+Durrett, Probability: Theory and Examples	7a	Ergodic theorems (Birkhoff)	merged	T09.10	folded into dynamics
+Durrett, Probability: Theory and Examples	7b	Ergodic theorems (subadditive ergodic theorem)	ladder	S31	
+Durrett, Probability: Theory and Examples	8a	Brownian motion (construction, strong Markov, reflection)	kept	T06.12	
+Durrett, Probability: Theory and Examples	8b	Brownian motion (Donsker, Skorokhod embedding, martingale CLT)	demoted	T06.12 L2	Donsker at L2; Skorokhod embedding dropped
+Casella and Berger, Statistical Inference	1	Probability theory	merged	T01.11; T06.01	
+Casella and Berger, Statistical Inference	2	Transformations and expectations	merged	T01.11; T06.03	
+Casella and Berger, Statistical Inference	3	Common families of distributions	merged	T06.03; T06.13	families met as examples and exponential families
+Casella and Berger, Statistical Inference	4	Multiple random variables	merged	T06.03; T06.10	
+Casella and Berger, Statistical Inference	5a	Properties of a random sample (convergence concepts, CLT)	kept	T06.09	
+Casella and Berger, Statistical Inference	5b	Properties of a random sample (normal sampling distributions)	merged	T06.13; T06.14	
+Casella and Berger, Statistical Inference	5c	Properties of a random sample (generating random variables)	cut	none	simulation recipes, not theory
+Casella and Berger, Statistical Inference	6a	Principles of data reduction (sufficiency, completeness)	kept	T06.13	
+Casella and Berger, Statistical Inference	6b	Principles of data reduction (equivariance principle)	cut	none	specialist
+Casella and Berger, Statistical Inference	7	Point estimation	kept	T06.13	
+Casella and Berger, Statistical Inference	8	Hypothesis testing	kept	T06.14	
+Casella and Berger, Statistical Inference	9	Interval estimation	kept	T06.14	
+Casella and Berger, Statistical Inference	10	Asymptotic evaluations	merged	T06.13; T06.14	
+Casella and Berger, Statistical Inference	11	Analysis of variance and regression	merged	T06.14	linear models in one unit
+Casella and Berger, Statistical Inference	12	Regression models	demoted	T06.14 L1	logistic and robust regression recognized only
+Trefethen and Bau, Numerical Linear Algebra	Part I (L1-5)	Fundamentals (matrix-vector view, orthogonality, norms, SVD)	merged	T03.06; T03.07; T09.11	
+Trefethen and Bau, Numerical Linear Algebra	Part II (L6-11)	QR factorization and least squares	kept	T09.11	T03.06 gives Gram-Schmidt and QR
+Trefethen and Bau, Numerical Linear Algebra	Part III (L12-19)	Conditioning and stability	kept	T09.11	
+Trefethen and Bau, Numerical Linear Algebra	Part IV (L20-23)	Systems of equations	kept	T09.11	
+Trefethen and Bau, Numerical Linear Algebra	Part V (L24-31)	Eigenvalues	kept	T09.11	detail of eigenvalue algorithms not verified against unit text
+Trefethen and Bau, Numerical Linear Algebra	Part VI (L32-40)	Iterative methods	kept	T09.11	Krylov methods; Lanczos link to quadrature in T09.16
+Suli and Mayers, An Introduction to Numerical Analysis	1	Solution of equations by iteration	merged	T04.03; T04.05	contraction mapping and Newton
+Suli and Mayers, An Introduction to Numerical Analysis	2	Solution of systems of linear equations	merged	T03.01; T09.11	
+Suli and Mayers, An Introduction to Numerical Analysis	3	Special matrices	merged	T09.11	
+Suli and Mayers, An Introduction to Numerical Analysis	4	Eigenvalues and eigenvectors	kept	T09.11	
+Suli and Mayers, An Introduction to Numerical Analysis	5	Polynomial interpolation	kept	T09.16	
+Suli and Mayers, An Introduction to Numerical Analysis	6	Numerical integration	merged	T04.06; T09.16	
+Suli and Mayers, An Introduction to Numerical Analysis	7	Polynomial approximation in the infinity-norm	demoted	T09.16 L2	equioscillation at L2
+Suli and Mayers, An Introduction to Numerical Analysis	8	Approximation in the 2-norm	merged	T09.16; T06.05	orthogonal polynomials
+Suli and Mayers, An Introduction to Numerical Analysis	9	Initial value problems for ODEs	kept	T09.12	
+Suli and Mayers, An Introduction to Numerical Analysis	10	Boundary value problems for ODEs	merged	T09.12; T09.07	
+Suli and Mayers, An Introduction to Numerical Analysis	11	Finite difference methods for PDEs	kept	T09.12	
+Suli and Mayers, An Introduction to Numerical Analysis	12	Finite element methods	merged	T09.07; T09.12	
+Boyd and Vandenberghe, Convex Optimization	1	Introduction	merged	T09.13	
+Boyd and Vandenberghe, Convex Optimization	2	Convex sets	kept	T09.13	
+Boyd and Vandenberghe, Convex Optimization	3	Convex functions	merged	T04.05; T09.13	
+Boyd and Vandenberghe, Convex Optimization	4a	Convex optimization problems (linear and quadratic programs)	kept	T09.13	
+Boyd and Vandenberghe, Convex Optimization	4b	Convex optimization problems (conic, SDP, geometric programs, vector optimization)	demoted	T09.13 L1	
+Boyd and Vandenberghe, Convex Optimization	5	Duality	kept	T09.13	Lagrangian duality, KKT
+Boyd and Vandenberghe, Convex Optimization	6	Approximation and fitting	merged	T03.06; T03.07; T09.13	
+Boyd and Vandenberghe, Convex Optimization	7	Statistical estimation	merged	T06.13; T09.13	
+Boyd and Vandenberghe, Convex Optimization	8	Geometric problems	cut	none	modeling catalogue; applications left to practice
+Boyd and Vandenberghe, Convex Optimization	9a	Unconstrained minimization (Newton's method)	merged	T04.05; T09.13	
+Boyd and Vandenberghe, Convex Optimization	9b	Unconstrained minimization (gradient-method rates, self-concordance)	ladder	S30	
+Boyd and Vandenberghe, Convex Optimization	10	Equality constrained minimization	demoted	T09.13 L2	
+Boyd and Vandenberghe, Convex Optimization	11	Interior-point methods	ladder	S30	
+Bender and Orszag, Advanced Mathematical Methods	1	Ordinary differential equations	merged	T04.12; T09.14	
+Bender and Orszag, Advanced Mathematical Methods	2	Difference equations	merged	T01.05; T03.05	linear recurrences by eigenvalues
+Bender and Orszag, Advanced Mathematical Methods	3	Approximate solution of linear differential equations	merged	T09.14	
+Bender and Orszag, Advanced Mathematical Methods	4	Approximate solution of nonlinear differential equations	cut	none	movable singularities and Painleve specialist
+Bender and Orszag, Advanced Mathematical Methods	5	Approximate solution of difference equations	cut	none	specialist
+Bender and Orszag, Advanced Mathematical Methods	6	Asymptotic expansion of integrals	kept	T09.14	Laplace, stationary phase, steepest descent
+Bender and Orszag, Advanced Mathematical Methods	7	Perturbation series	kept	T09.14	
+Bender and Orszag, Advanced Mathematical Methods	8	Summation of series	cut	none	Pade, Borel and Euler summation dropped; only the idea of divergent asymptotic series kept
+Bender and Orszag, Advanced Mathematical Methods	9	Boundary-layer theory	kept	T09.14	
+Bender and Orszag, Advanced Mathematical Methods	10	WKB theory	kept	T09.14	
+Bender and Orszag, Advanced Mathematical Methods	11	Multiple-scale analysis	kept	T09.14	
+Arnold, Mathematical Methods of Classical Mechanics	1	Experimental facts	demoted	T04.12 L2	Newtonian setup assumed
+Arnold, Mathematical Methods of Classical Mechanics	2	Investigation of the equations of motion	merged	T04.12; T09.09	
+Arnold, Mathematical Methods of Classical Mechanics	3	Variational principles	kept	T08.09	
+Arnold, Mathematical Methods of Classical Mechanics	4	Lagrangian mechanics on manifolds	merged	T08.09; T08.01	
+Arnold, Mathematical Methods of Classical Mechanics	5a	Oscillations (small oscillations, normal modes)	merged	T04.12; T03.07	
+Arnold, Mathematical Methods of Classical Mechanics	5b	Oscillations (parametric resonance)	cut	none	specialist
+Arnold, Mathematical Methods of Classical Mechanics	6	Rigid bodies	cut	none	rigid-body dynamics not developed; SO(3) appears in T08.04
+Arnold, Mathematical Methods of Classical Mechanics	7	Differential forms	kept	T08.03	
+Arnold, Mathematical Methods of Classical Mechanics	8	Symplectic manifolds	kept	T08.09	
+Arnold, Mathematical Methods of Classical Mechanics	9	Canonical formalism	merged	T08.09	Legendre transform, Liouville, Poisson bracket
+Arnold, Mathematical Methods of Classical Mechanics	10	Introduction to perturbation theory	merged	T08.09; T09.14	integrability at L1, averaging in asymptotics; KAM not developed
+Arnold, Mathematical Methods of Classical Mechanics	App 1-2	Riemannian curvature; geodesics of invariant metrics	merged	T08.06; T08.07	
+Arnold, Mathematical Methods of Classical Mechanics	App 3-4, 16	Symplectic structures on algebraic manifolds; contact structures; Poisson structures	ladder	S17	
+Arnold, Mathematical Methods of Classical Mechanics	App 5-11	Symmetries, normal forms, Kolmogorov theorem, Poincare geometric theorem	cut	none	specialist Hamiltonian dynamics
+Arnold, Mathematical Methods of Classical Mechanics	App 12-14	Fermat principle, short-wave asymptotics, Lagrangian singularities	cut	none	specialist
+Arnold, Mathematical Methods of Classical Mechanics	App 15	Korteweg-de Vries equation	ladder	S24	
+Strogatz, Nonlinear Dynamics and Chaos	1	Overview	merged	T04.12; T09.09	
+Strogatz, Nonlinear Dynamics and Chaos	2	Flows on the line	kept	T09.09	
+Strogatz, Nonlinear Dynamics and Chaos	3	Bifurcations	kept	T09.09	
+Strogatz, Nonlinear Dynamics and Chaos	4	Flows on the circle	merged	T09.09; T09.10	
+Strogatz, Nonlinear Dynamics and Chaos	5	Linear systems	kept	T04.12	
+Strogatz, Nonlinear Dynamics and Chaos	6	Phase plane	kept	T09.09	
+Strogatz, Nonlinear Dynamics and Chaos	7	Limit cycles	kept	T09.09	Poincare-Bendixson, van der Pol
+Strogatz, Nonlinear Dynamics and Chaos	8	Bifurcations revisited	kept	T09.09	Hopf core; global bifurcations lightly
+Strogatz, Nonlinear Dynamics and Chaos	9	Lorenz equations	demoted	T09.10 L1	Lorenz as motivating example only; not verified in unit text
+Strogatz, Nonlinear Dynamics and Chaos	10	One-dimensional maps	merged	T09.10; T04.02	
+Strogatz, Nonlinear Dynamics and Chaos	11a	Fractals (Cantor set)	kept	T04.03	
+Strogatz, Nonlinear Dynamics and Chaos	11b	Fractals (dimension)	ladder	S21	
+Strogatz, Nonlinear Dynamics and Chaos	12	Strange attractors	cut	none	catalogue of examples; hyperbolic sets give the theory
+Walters, An Introduction to Ergodic Theory	0	Preliminaries	merged	T06.01; T06.04; T06.05	
+Walters, An Introduction to Ergodic Theory	1	Measure-preserving transformations	kept	T09.10	
+Walters, An Introduction to Ergodic Theory	2a	Ergodicity and mixing	kept	T09.10	
+Walters, An Introduction to Ergodic Theory	2b	Ergodicity and mixing (spectral theory)	ladder	S31	
+Walters, An Introduction to Ergodic Theory	3	Ergodic theorems	kept	T09.10	von Neumann and Birkhoff
+Walters, An Introduction to Ergodic Theory	4a	Recurrence (Poincare)	kept	T09.10	
+Walters, An Introduction to Ergodic Theory	4b	Recurrence (multiple recurrence)	ladder	S31	
+Walters, An Introduction to Ergodic Theory	5	Entropy	demoted	T09.10 L2	Kolmogorov-Sinai entropy at L2; deeper theory S31
+Walters, An Introduction to Ergodic Theory	6	Topological dynamics	merged	T09.10; T04.03	
+Walters, An Introduction to Ergodic Theory	7	Invariant measures for continuous transformations	merged	T09.10; T09.02	unique ergodicity, weak-star compactness
+Walters, An Introduction to Ergodic Theory	8	Topological entropy	demoted	T09.10 L2	
+Walters, An Introduction to Ergodic Theory	9	Topological pressure and equilibrium states	cut	none	thermodynamic formalism not taught
+Cover and Thomas, Elements of Information Theory	1	Introduction and preview	merged	T11.08	
+Cover and Thomas, Elements of Information Theory	2	Entropy, relative entropy and mutual information	kept	T11.08	
+Cover and Thomas, Elements of Information Theory	3	Asymptotic equipartition property	merged	T11.08; T06.03	
+Cover and Thomas, Elements of Information Theory	4	Entropy rates of a stochastic process	merged	T11.08; T06.11	
+Cover and Thomas, Elements of Information Theory	5	Data compression	kept	T11.08	source coding theorem
+Cover and Thomas, Elements of Information Theory	6	Gambling and data compression	cut	none	application
+Cover and Thomas, Elements of Information Theory	7	Channel capacity	demoted	T11.08 L2	theorem stated; full proof by random coding at L2
+Cover and Thomas, Elements of Information Theory	8	Differential entropy	cut	none	continuous entropy not developed
+Cover and Thomas, Elements of Information Theory	9	Gaussian channel	cut	none	specialist
+Cover and Thomas, Elements of Information Theory	10	Rate distortion theory	cut	none	lossy compression specialist
+Cover and Thomas, Elements of Information Theory	11	Information theory and statistics	cut	none	method of types and Sanov not taught
+Cover and Thomas, Elements of Information Theory	12	Maximum entropy	merged	T06.13; T11.08	exponential families
+Cover and Thomas, Elements of Information Theory	13	Universal source coding	cut	none	Lempel-Ziv specialist
+Cover and Thomas, Elements of Information Theory	14	Kolmogorov complexity	cut	none	computability in T12.02 does not develop it
+Cover and Thomas, Elements of Information Theory	15	Network information theory	cut	none	specialist
+Cover and Thomas, Elements of Information Theory	16	Information theory and portfolio theory	cut	none	application
+Cover and Thomas, Elements of Information Theory	17	Inequalities in information theory	cut	none	specialist
