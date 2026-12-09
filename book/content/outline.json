@@ -1,0 +1,600 @@
+{
+ "series": "All in Little",
+ "subject": "Mathematics",
+ "title": "All Mathematics in Little",
+ "subtitle": "in twelve books",
+ "books": [
+  {
+   "n": 1,
+   "title": "The Laws of Number",
+   "question": "why do the rules of arithmetic work, and how far can they be pushed?",
+   "chapters": [
+    {
+     "id": "T01.01",
+     "title": "Counting and the laws of arithmetic"
+    },
+    {
+     "id": "T01.02",
+     "title": "Unknowns: algebra as arithmetic with a blank"
+    },
+    {
+     "id": "T01.03",
+     "title": "New numbers: negatives and fractions"
+    },
+    {
+     "id": "T01.04",
+     "title": "Divisibility and the primes"
+    },
+    {
+     "id": "T01.05",
+     "title": "Induction and recursion"
+    },
+    {
+     "id": "T01.06",
+     "title": "The art of counting"
+    },
+    {
+     "id": "T01.07",
+     "title": "Clock arithmetic"
+    },
+    {
+     "id": "T01.08",
+     "title": "Powers, roots and the irrational"
+    },
+    {
+     "id": "T01.09",
+     "title": "Polynomials, the other integers"
+    },
+    {
+     "id": "T01.10",
+     "title": "Sets, maps and infinity"
+    },
+    {
+     "id": "T01.11",
+     "title": "Chance by counting"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Shape of Space",
+   "question": "what is space, and when are two shapes the same?",
+   "chapters": [
+    {
+     "id": "T02.01",
+     "title": "Measuring: length, area, angle"
+    },
+    {
+     "id": "T02.02",
+     "title": "Coordinates and graphs"
+    },
+    {
+     "id": "T02.03",
+     "title": "Vectors"
+    },
+    {
+     "id": "T02.04",
+     "title": "The circle and its functions"
+    },
+    {
+     "id": "T02.05",
+     "title": "Complex numbers: the plane as a number system"
+    },
+    {
+     "id": "T02.06",
+     "title": "Symmetry"
+    },
+    {
+     "id": "T02.07",
+     "title": "Linear maps of the plane"
+    },
+    {
+     "id": "T02.08",
+     "title": "Other geometries: sphere, projective plane, hyperbolic plane"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Linearity",
+   "question": "what can be said about the simplest kind of relationship, and why does everything reduce to it?",
+   "chapters": [
+    {
+     "id": "T03.01",
+     "title": "Linear systems and elimination"
+    },
+    {
+     "id": "T03.02",
+     "title": "Vector spaces and linear maps"
+    },
+    {
+     "id": "T03.03",
+     "title": "New spaces from old: quotients, duals, sums"
+    },
+    {
+     "id": "T03.04",
+     "title": "Determinants and volume"
+    },
+    {
+     "id": "T03.05",
+     "title": "Eigenvalues: the modes of a map"
+    },
+    {
+     "id": "T03.06",
+     "title": "Inner products and orthogonality"
+    },
+    {
+     "id": "T03.07",
+     "title": "The spectral theorem and the singular value decomposition"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Infinite and the Infinitesimal",
+   "question": "how can we reason exactly about processes that never end?",
+   "chapters": [
+    {
+     "id": "T04.01",
+     "title": "The real numbers"
+    },
+    {
+     "id": "T04.02",
+     "title": "Limits and distance"
+    },
+    {
+     "id": "T04.03",
+     "title": "Continuity and compactness"
+    },
+    {
+     "id": "T04.04",
+     "title": "The derivative as best linear approximation"
+    },
+    {
+     "id": "T04.05",
+     "title": "Extremes, convexity and Taylor"
+    },
+    {
+     "id": "T04.06",
+     "title": "The integral"
+    },
+    {
+     "id": "T04.07",
+     "title": "Power series and the exponential"
+    },
+    {
+     "id": "T04.08",
+     "title": "Functions as points"
+    },
+    {
+     "id": "T04.09",
+     "title": "Inverse and implicit functions"
+    },
+    {
+     "id": "T04.10",
+     "title": "Integration in several variables"
+    },
+    {
+     "id": "T04.11",
+     "title": "Vector calculus and the one theorem"
+    },
+    {
+     "id": "T04.12",
+     "title": "Differential equations: a first encounter"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Structure",
+   "question": "which equations can be solved, and what does symmetry have to do with it?",
+   "chapters": [
+    {
+     "id": "T05.01",
+     "title": "Groups"
+    },
+    {
+     "id": "T05.02",
+     "title": "Groups in action"
+    },
+    {
+     "id": "T05.03",
+     "title": "Building and breaking groups"
+    },
+    {
+     "id": "T05.04",
+     "title": "Rings and ideals"
+    },
+    {
+     "id": "T05.05",
+     "title": "Factorization"
+    },
+    {
+     "id": "T05.06",
+     "title": "Fields and their extensions"
+    },
+    {
+     "id": "T05.07",
+     "title": "Modules and the structure theorem"
+    },
+    {
+     "id": "T05.08",
+     "title": "Galois theory"
+    },
+    {
+     "id": "T05.09",
+     "title": "Solving equations, or not"
+    },
+    {
+     "id": "T05.10",
+     "title": "Symmetry made linear: representations"
+    },
+    {
+     "id": "T05.11",
+     "title": "Representations II and semisimple algebras"
+    },
+    {
+     "id": "T05.12",
+     "title": "Tensor products and multilinear algebra"
+    },
+    {
+     "id": "T05.13",
+     "title": "Categories and exactness"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Measure and Chance",
+   "question": "how do we measure size and chance when there are infinitely many possibilities, and what survives of geometry in infinitely many dimensions?",
+   "chapters": [
+    {
+     "id": "T06.01",
+     "title": "Measure: from coin flips to Lebesgue"
+    },
+    {
+     "id": "T06.02",
+     "title": "The integral, completed"
+    },
+    {
+     "id": "T06.03",
+     "title": "Products, independence and the law of large numbers"
+    },
+    {
+     "id": "T06.04",
+     "title": "$L^p$ spaces and the great inequalities"
+    },
+    {
+     "id": "T06.05",
+     "title": "Hilbert space"
+    },
+    {
+     "id": "T06.06",
+     "title": "Fourier series"
+    },
+    {
+     "id": "T06.07",
+     "title": "The Fourier transform and distributions"
+    },
+    {
+     "id": "T06.08",
+     "title": "Differentiation and the fine structure of functions"
+    },
+    {
+     "id": "T06.09",
+     "title": "Limit laws: the central limit theorem"
+    },
+    {
+     "id": "T06.10",
+     "title": "Conditional expectation and martingales"
+    },
+    {
+     "id": "T06.11",
+     "title": "Markov chains and random walks"
+    },
+    {
+     "id": "T06.12",
+     "title": "Brownian motion and stochastic calculus"
+    },
+    {
+     "id": "T06.13",
+     "title": "Statistics I: likelihood and estimation"
+    },
+    {
+     "id": "T06.14",
+     "title": "Statistics II: testing, Bayes and linear models"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The Plane and Its Holes",
+   "question": "why does a hole in a domain change everything, and how can algebra detect shape?",
+   "chapters": [
+    {
+     "id": "T07.01",
+     "title": "Holomorphic functions"
+    },
+    {
+     "id": "T07.02",
+     "title": "Cauchy's theorem"
+    },
+    {
+     "id": "T07.03",
+     "title": "Loops, lifts and coverings"
+    },
+    {
+     "id": "T07.04",
+     "title": "Singularities and residues"
+    },
+    {
+     "id": "T07.05",
+     "title": "Conformal maps and the geometry of the disc"
+    },
+    {
+     "id": "T07.06",
+     "title": "Entire functions, continuation and elliptic functions"
+    },
+    {
+     "id": "T07.07",
+     "title": "Topological spaces"
+    },
+    {
+     "id": "T07.08",
+     "title": "The fundamental group, computed"
+    },
+    {
+     "id": "T07.09",
+     "title": "Homology: cycles and boundaries"
+    },
+    {
+     "id": "T07.10",
+     "title": "Homology: the machinery"
+    },
+    {
+     "id": "T07.11",
+     "title": "Homological algebra"
+    },
+    {
+     "id": "T07.12",
+     "title": "Cohomology and duality"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Smooth Worlds",
+   "question": "how do you do calculus on a curved space, and what is curvature?",
+   "chapters": [
+    {
+     "id": "T08.01",
+     "title": "Manifolds"
+    },
+    {
+     "id": "T08.02",
+     "title": "Vector fields, flows and Morse functions"
+    },
+    {
+     "id": "T08.03",
+     "title": "Differential forms and Stokes"
+    },
+    {
+     "id": "T08.04",
+     "title": "Lie groups and Lie algebras"
+    },
+    {
+     "id": "T08.05",
+     "title": "Root systems and the ADE pattern"
+    },
+    {
+     "id": "T08.06",
+     "title": "Riemannian metrics and geodesics"
+    },
+    {
+     "id": "T08.07",
+     "title": "Curvature"
+    },
+    {
+     "id": "T08.08",
+     "title": "Bundles, connections and Hodge theory"
+    },
+    {
+     "id": "T08.09",
+     "title": "Mechanics, symplectic geometry and relativity"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Equations of Change",
+   "question": "does the equation have a solution, and what does the solution do in the long run?",
+   "chapters": [
+    {
+     "id": "T09.01",
+     "title": "Banach spaces and the big theorems"
+    },
+    {
+     "id": "T09.02",
+     "title": "Weak convergence, compactness and convex duality"
+    },
+    {
+     "id": "T09.03",
+     "title": "Compact operators and Fredholm theory"
+    },
+    {
+     "id": "T09.04",
+     "title": "The spectral theorem and quantum mechanics"
+    },
+    {
+     "id": "T09.05",
+     "title": "Laplace and heat"
+    },
+    {
+     "id": "T09.06",
+     "title": "Waves, characteristics and shocks"
+    },
+    {
+     "id": "T09.07",
+     "title": "Sobolev spaces and weak solutions"
+    },
+    {
+     "id": "T09.08",
+     "title": "Regularity and maximum principles"
+    },
+    {
+     "id": "T09.15",
+     "title": "Evolution equations and nonlinear problems"
+    },
+    {
+     "id": "T09.09",
+     "title": "Dynamics I: flows, stability, bifurcation"
+    },
+    {
+     "id": "T09.10",
+     "title": "Dynamics II: chaos and ergodic theory"
+    },
+    {
+     "id": "T09.11",
+     "title": "Numerical linear algebra"
+    },
+    {
+     "id": "T09.16",
+     "title": "Approximation, interpolation and quadrature"
+    },
+    {
+     "id": "T09.12",
+     "title": "Numerical solution of differential equations"
+    },
+    {
+     "id": "T09.13",
+     "title": "Optimization and convexity"
+    },
+    {
+     "id": "T09.14",
+     "title": "Asymptotics and perturbation"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Arithmetic and Geometry",
+   "question": "what do the whole-number solutions of polynomial equations know about geometry, and geometry about them?",
+   "chapters": [
+    {
+     "id": "T10.01",
+     "title": "Quadratic reciprocity and the arithmetic of squares"
+    },
+    {
+     "id": "T10.02",
+     "title": "$p$-adic numbers and local methods"
+    },
+    {
+     "id": "T10.03",
+     "title": "Rings as spaces"
+    },
+    {
+     "id": "T10.04",
+     "title": "Integrality, dimension and local rings"
+    },
+    {
+     "id": "T10.05",
+     "title": "Dedekind domains: number rings and curves at once"
+    },
+    {
+     "id": "T10.06",
+     "title": "Finiteness theorems and the Galois theory of primes"
+    },
+    {
+     "id": "T10.07",
+     "title": "Primes and analysis"
+    },
+    {
+     "id": "T10.08",
+     "title": "Algebraic varieties"
+    },
+    {
+     "id": "T10.09",
+     "title": "Curves and Riemann surfaces"
+    },
+    {
+     "id": "T10.10",
+     "title": "Elliptic curves"
+    },
+    {
+     "id": "T10.11",
+     "title": "Modular forms and the unity of number theory"
+    },
+    {
+     "id": "T10.12",
+     "title": "Sheaves and schemes"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "The Discrete and the Computable",
+   "question": "how many are there, does one exist, and how hard is it to find?",
+   "chapters": [
+    {
+     "id": "T11.01",
+     "title": "Generating functions and enumeration"
+    },
+    {
+     "id": "T11.02",
+     "title": "Graphs"
+    },
+    {
+     "id": "T11.03",
+     "title": "Extremal combinatorics and Ramsey theory"
+    },
+    {
+     "id": "T11.04",
+     "title": "The probabilistic method and additive combinatorics"
+    },
+    {
+     "id": "T11.05",
+     "title": "Algebraic combinatorics and discrete geometry"
+    },
+    {
+     "id": "T11.06",
+     "title": "Algorithms"
+    },
+    {
+     "id": "T11.07",
+     "title": "Complexity and quantum computation"
+    },
+    {
+     "id": "T11.08",
+     "title": "Information, codes and cryptography"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Foundations",
+   "question": "what is a proof, what is a set, and what can never be known?",
+   "chapters": [
+    {
+     "id": "T12.01",
+     "title": "Formal logic and completeness"
+    },
+    {
+     "id": "T12.02",
+     "title": "Computability and incompleteness"
+    },
+    {
+     "id": "T12.03",
+     "title": "Set theory"
+    },
+    {
+     "id": "T12.04",
+     "title": "Model theory and the logic of proof"
+    },
+    {
+     "id": "T12.05",
+     "title": "The architecture of mathematics"
+    }
+   ]
+  }
+ ]
+}
