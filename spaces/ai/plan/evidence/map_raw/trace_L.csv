@@ -1,0 +1,314 @@
+item_id,status,where,depth,note
+L001,trunk,U05;U04;U09,derive,
+L002,trunk,U09;U18,derive,
+L003,gap,U09,,"L1 penalty appears only in U42 as an SAE sparsity term; the L1-vs-L2 contrast for knobs (sparsity, feature selection) is never taught in U09"
+L004,excluded,,,variant: L1 plus L2 penalty; a paragraph once ridge (U09) and lasso are known
+L005,trunk,U09,derive,
+L006,trunk,U08,derive,
+L007,trunk,U08,build,
+L008,excluded,,,variant: logistic and softmax regression (U08) and least squares as Gaussian surprise (U08) are the instances; the exponential-family generalisation is a paragraph
+L009,excluded,,,variant: a generative classifier like naive Bayes (U14) using the multivariate Gaussian of U17; a paragraph
+L010,excluded,,,variant: Gaussian class-conditional classifier with per-class covariance (U17 multivariate Gaussian); specialist weight 1
+L011,trunk,U14,build,
+L012,gap,U20,,the historical first learning machine and its XOR limitation are standard AI literacy; neither the perceptron rule nor its history appears (U13 tells symbolic history only)
+L013,trunk,U05;U15;U20,build,
+L014,excluded,,,specialist: statistical smoothing; made-up features (U05) and kernels (U15) cover the idea
+L015,excluded,,,specialist: statistical modelling
+L016,excluded,,,superseded: penalised fitting (U09) replaced combinatorial subset search
+L017,excluded,,,specialist: statistics of sparse linear models
+L018,excluded,,,variant: PCA (U17) followed by least squares (U05)
+L019,excluded,,,specialist: optimisation for sparse linear models
+L020,excluded,,,outside: signal processing and applied mathematics
+L021,excluded,,,"superseded: learned features and penalties (U09, U20) replaced hand selection; feature importance is taught in U16"
+L022,trunk,U15,build,
+L023,trunk,U15,derive,
+L024,trunk,U15,build,kernel regression with bandwidth is Nadaraya-Watson smoothing
+L025,trunk,U15;U19,derive,
+L026,trunk,U15,use,
+L027,trunk,U15,derive,
+L028,excluded,,,"variant: formal backing of the kernel trick (U15, kernel as dot product of implicit features); which functions qualify is a paragraph"
+L029,excluded,,,variant: seen concretely in U19's dual (solution as weighted sum of training points); the general theorem is a paragraph
+L030,trunk,U15,build,quadratic and Gaussian kernels; string kernels not taught
+L031,trunk,U18;U15,use,GP posterior mean is kernel ridge regression
+L032,excluded,,,variant: PCA (U17) with the kernel trick (U15)
+L033,excluded,,,variant: margin machinery of U15 applied to regression
+L034,excluded,,,"specialist: sparse Bayesian kernel method, now rarely used"
+L035,excluded,,,specialist: kernel approximation; random features appear in U27 only as a double-descent device
+L036,trunk,U16,build,
+L037,excluded,,,variant: controlling overfitting of a deep tree (U16) by cutting it back; a paragraph
+L038,trunk,U16,build,
+L039,trunk,U16,build,
+L040,trunk,U16,build,
+L041,gap,U16,,"U16 teaches boosting only as gradient boosting; the canonical reweighting algorithm (AdaBoost, exponential loss) is never named or built"
+L042,trunk,U16,derive,
+L043,trunk,U16,use,histogram gradient boosting used through a library in U16-E3; A16 deepens
+L044,excluded,,,variant: averaging committees as in bagging (U16); stacking a learned combiner is a paragraph
+L045,trunk,U38,meet,A01 B1 builds top-k routing
+L046,trunk,U16,use,feature importance shown and qualified; partial dependence not taught
+L047,excluded,,,superseded: softmax over classes (U08) handles multiclass directly
+L048,ascent,A16,,
+L049,trunk,U16,build,threshold chosen by costs; precision and recall
+L050,excluded,,,superseded: self-supervised pretraining then adaptation with few labels (U26) and self-generated data (U38) are the current route
+L051,ascent,A12,,
+L052,trunk,U17,build,
+L053,trunk,U17,derive,
+L054,excluded,,,"variant: clustering by distance (U15, U17); agglomerative merging is a paragraph"
+L055,excluded,,,variant: eigenvectors (U17) of a similarity graph followed by k-means (U17)
+L056,excluded,,,variant: neighbour counting (U15) used to define clusters; a paragraph
+L057,trunk,U28;U17,use,vector quantisation in U28; k-medoids is a k-means variant
+L058,excluded,,,"superseded: by learned embeddings and nonlinear maps (U17, U23)"
+L059,excluded,,,specialist: clustering algorithm
+L060,excluded,,,practice: cluster-quality scores for data analysis
+L061,excluded,,,outside: data mining
+L062,trunk,U17,derive,
+L063,excluded,,,variant: PCA (U17) recast as a Gaussian latent-variable model fitted by EM (U17); a paragraph
+L064,excluded,,,"variant: Gaussian latent-variable model like probabilistic PCA, fitted by EM (U17)"
+L065,ascent,A15,,
+L066,trunk,U17,build,
+L067,excluded,,,variant: low-rank factorisation by descent (U17) with a non-negativity constraint
+L068,excluded,,,specialist: classical embedding method
+L069,excluded,,,superseded: nonlinear maps such as t-SNE (U17)
+L070,excluded,,,specialist: spectral embedding
+L071,trunk,U17,use,
+L072,trunk,U17,use,covered by the must-teach item on nonlinear maps for looking at data; t-SNE is the named example
+L073,excluded,,,specialist: random-projection theory; U42 touches near-orthogonality only
+L074,trunk,U15,use,real data lie on thinner sets
+L075,excluded,,,variant: Gaussian kernel with a bandwidth as in kernel regression (U15)
+L076,trunk,U08,derive,
+L077,trunk,U09,derive,
+L078,excluded,,,"variant: Gaussian, Bernoulli, categorical and Beta are met (U07, U08, U18); the common exponential form is a paragraph"
+L079,trunk,U18,derive,
+L080,trunk,U17;U28,derive,
+L081,excluded,,,"superseded: by embeddings and language models (U23, U25)"
+L082,trunk,U14,build,
+L083,excluded,,,variant: HMM forward filtering (U14) with Gaussian states (U17 multivariate Gaussian); a paragraph
+L084,excluded,,,"variant: low density under a model (U17, U29) or large distance (U15) as the score; a paragraph"
+L085,trunk,U09,build,
+L086,trunk,U09,build,
+L087,trunk,U09,build,
+L088,trunk,U18;U16,build,
+L089,excluded,,,variant: crude approximations to model evidence (U18)
+L090,trunk,U18,derive,
+L091,trunk,U18,use,evidence used to choose model settings; A10 B2 fits hyperparameters this way
+L092,trunk,U21;U09,use,grid and random search; Bayesian optimisation in A10
+L093,trunk,U16,build,F-score not named
+L094,trunk,U16,build,
+L095,trunk,U16;U18,build,
+L096,trunk,U18;U44,build,
+L097,trunk,U14;U16,derive,
+L098,trunk,U08,derive,mutual information is never named; add one line in U08
+L099,ascent,A10;A14,,
+L100,trunk,U27;U36;U43,use,
+L101,excluded,,,specialist: statistical treatment of missing values
+L102,trunk,U19,derive,
+L103,trunk,U19;U09,derive,minimising average training loss throughout; the name ERM should be given in U19
+L104,trunk,U19,derive,union bound over a finite class
+L105,trunk,U19,use,
+L106,excluded,,,variant: another capacity measure in place of VC dimension (U19)
+L107,trunk,U19,derive,
+L108,trunk,U19,derive,
+L109,excluded,,,variant: penalised fitting (U09) justified by capacity bounds (U19)
+L110,excluded,,,specialist: learning theory
+L111,ascent,A09,,
+L112,trunk,U19,derive,which losses are convex; surrogacy for 0-1 loss not stated
+L113,excluded,,,specialist: learning theory
+L114,trunk,U31;U19,derive,
+L115,trunk,U31,derive,
+L116,ascent,A09,,
+L117,trunk,U18,derive,
+L118,trunk,U18,build,
+L119,excluded,,,variant: Laplace approximation (U18) applied to logistic regression (U08)
+L120,trunk,U18,derive,
+L121,ascent,A10,,
+L122,excluded,,,specialist: Bayesian statistics
+L123,excluded,,,specialist: Bayesian nonparametrics
+L124,ascent,A10,,
+L125,ascent,A10,,
+L126,trunk,U18,use,derived in A10 B2
+L127,trunk,U18;U15,use,
+L128,excluded,,,variant: GP (U18) with a logistic likelihood and Laplace approximation (U18)
+L129,ascent,A10,,
+L130,ascent,A10,,
+L131,ascent,A10,,
+L132,trunk,U27,meet,wide networks as kernel machines; A09 deepens
+L133,trunk,U17,derive,
+L134,trunk,U17;U28,derive,
+L135,trunk,U18;U28,derive,
+L136,trunk,U28,derive,VAE training with reparameterisation and score-function gradients is stochastic VI
+L137,trunk,U18,use,
+L138,excluded,,,specialist: approximate inference
+L139,trunk,U07,build,
+L140,gap,U07,,"only special cases appear (likelihood weighting U14, policy ratios U34); the general reweighting of proposal samples underlies off-policy RL, PPO and many estimators"
+L141,ascent,A13,,"speculative decoding proof; U38's rejection sampling is a filtering step, not the sampler"
+L142,trunk,U18;U14,build,
+L143,trunk,U18,build,
+L144,trunk,U14,build,
+L145,ascent,A10,,
+L146,trunk,U29,build,Langevin sampling; stochastic-gradient MCMC not taught
+L147,ascent,A10,,
+L148,ascent,A10,,
+L149,excluded,,,specialist: Monte Carlo methods
+L150,trunk,U14;U11,build,"exact message passing on chains and the (+,x) fold; loopy belief propagation not taught"
+L151,trunk,U14,build,
+L152,trunk,U14,derive,d-separation itself only in A15
+L153,excluded,,,variant: graph factorisation (U14) with undirected factors read as energies (U29)
+L154,trunk,U11;U14,build,
+L155,excluded,,,specialist: exact inference
+L156,excluded,,,"specialist: structured prediction, largely superseded by neural sequence models"
+L157,trunk,U14;U17,build,
+L158,ascent,A15,,
+L159,excluded,,,specialist: sparse covariance estimation
+L160,trunk,U14,derive,intervention as cutting arrows; causal discovery only in A15
+L161,trunk,U20;U08,build,
+L162,trunk,U20,build,
+L163,trunk,U20,derive,
+L164,trunk,U20;U08;U23,build,"ReLU, sigmoid, tanh in gates; GELU only via cards and A01"
+L165,trunk,U08,derive,
+L166,trunk,U08,derive,
+L167,trunk,U20;U21,build,width sweep and stacking; depth-efficiency results not taught
+L168,trunk,U21,derive,
+L169,trunk,U06;U20;U11,derive,
+L170,trunk,U06,derive,
+L171,trunk,U06,build,reverse mode only; forward mode never taught
+L172,trunk,U21;U29,derive,"Hessian named in U21, Jacobian determinant in U29; Hessian-vector products in A09"
+L173,trunk,U06,build,
+L174,excluded,,,specialist: implicit differentiation and differentiable programming
+L175,trunk,U03;U04,derive,
+L176,trunk,U21,derive,
+L177,trunk,U21,build,Nesterov not named
+L178,trunk,U21,build,per-knob step sizes; RMSProp implemented in U21-E2
+L179,trunk,U21,build,
+L180,trunk,U21,use,
+L181,trunk,U21,use,
+L182,trunk,U21;U23,derive,
+L183,trunk,U19;U03;U21,derive,convexity and many valleys; saddle points not named
+L184,trunk,U21,derive,Newton's step; natural gradient not taught
+L185,excluded,,,variant: approximating Newton's step (U21)
+L186,excluded,,,variant: follows from U21's minibatch-noise derivation; batch-size scaling rules are a paragraph
+L187,trunk,U37,use,
+L188,trunk,U37,meet,A13 derives
+L189,excluded,,,practice: memory engineering for training
+L190,trunk,U21,build,
+L191,trunk,U21;U24,build,
+L192,ascent,A01,,
+L193,trunk,U21;U24,build,
+L194,trunk,U09;U21;U27,derive,
+L195,trunk,U21,use,
+L196,trunk,U21,use,
+L197,trunk,U22,use,
+L198,excluded,,,variant: softened targets as in distillation (U26)
+L199,excluded,,,variant: data augmentation (U22) by blending examples
+L200,excluded,,,"variant: data augmentation (U22), dropout (U21) and denoising (U28)"
+L201,trunk,U22,build,
+L202,trunk,U16,build,deep ensembles in A10
+L203,ascent,A14,,
+L204,trunk,U27,meet,
+L205,trunk,U22,derive,
+L206,trunk,U22,build,
+L207,trunk,U22,derive,
+L208,excluded,,,superseded: by residual networks (U22); history not needed to use them
+L209,trunk,U21;U22,build,
+L210,excluded,,,superseded: by residual networks and transformers
+L211,excluded,,,specialist: efficient vision architectures
+L212,excluded,,,specialist: dense-prediction architecture detail
+L213,ascent,A06;A07,,
+L214,trunk,U22,meet,
+L215,trunk,U23,build,
+L216,trunk,U23,use,
+L217,trunk,U23,use,
+L218,trunk,U23,use,
+L219,excluded,,,variant: recurrent networks (U23) run both ways or stacked
+L220,trunk,U23,build,
+L221,trunk,U25,build,
+L222,excluded,,,specialist: reservoir computing
+L223,ascent,A01,,
+L224,trunk,U24,derive,
+L225,trunk,U24,derive,
+L226,trunk,U24,build,
+L227,trunk,U24,build,
+L228,trunk,U24;U26,build,
+L229,trunk,U26,build,
+L230,trunk,U25,build,
+L231,ascent,A13;A01,,
+L232,trunk,U25;U38,build,
+L233,trunk,U37,derive,
+L234,trunk,U38,meet,
+L235,trunk,U39;U25,use,
+L236,trunk,U22,build,
+L237,trunk,U22,build,instance of the message passing built in U22; GCN named in A16
+L238,excluded,,,variant: attention (U24) as the aggregator in message passing (U22)
+L239,trunk,U22,build,
+L240,ascent,A16,,
+L241,ascent,A16,,
+L242,trunk,U22;U24,derive,
+L243,ascent,A12,,
+L244,ascent,A12,,
+L245,trunk,U22,meet,
+L246,ascent,A16,,
+L247,excluded,,,specialist: continuous-depth networks
+L248,trunk,U28;U42,build,
+L249,trunk,U23;U26,build,
+L250,trunk,U26,derive,
+L251,trunk,U26,build,
+L252,ascent,A07,,
+L253,trunk,U26;U41,use,
+L254,excluded,,,variant: contrastive loss (U26)
+L255,ascent,A15,,
+L256,trunk,U25;U23,build,
+L257,trunk,U26,build,
+L258,trunk,U26,build,
+L259,excluded,,,specialist: adaptation under shift; fine-tuning (U26) and shift (U27) carry the idea
+L260,excluded,,,variant: one body with several heads (U22) and shared pretraining (U26)
+L261,ascent,A16,,
+L262,trunk,U26,build,
+L263,ascent,A16,,
+L264,trunk,U26;U38,build,
+L265,trunk,U25,build,
+L266,trunk,U28,derive,
+L267,trunk,U28,derive,
+L268,trunk,U28,use,
+L269,trunk,U29,build,
+L270,trunk,U29,use,
+L271,excluded,,,variant: a different critic distance in the GAN game (U29)
+L272,excluded,,,superseded: by guided diffusion (U30)
+L273,trunk,U29,derive,
+L274,trunk,U29,build,
+L275,trunk,U30,build,flow matching trains a continuous flow; the CNF name is not given
+L276,trunk,U29,derive,
+L277,excluded,,,"superseded: by score-based and diffusion models (U29, U30)"
+L278,excluded,,,superseded: historical deep generative models
+L279,trunk,U30;U29,derive,
+L280,trunk,U30,derive,
+L281,trunk,U30,derive,
+L282,trunk,U30,build,
+L283,trunk,U30,use,
+L284,trunk,U30,build,
+L285,trunk,U30,build,
+L286,trunk,U29,use,
+L287,trunk,U27,build,
+L288,trunk,U27,derive,
+L289,trunk,U27,meet,A09 derives
+L290,ascent,A09,,
+L291,trunk,U27,meet,
+L292,ascent,A09,,
+L293,trunk,U27,build,
+L294,trunk,U27,use,
+L295,ascent,A09,,
+L296,excluded,,,specialist: loss-landscape geometry
+L297,trunk,U27,meet,
+L298,excluded,,,specialist: approximation theory
+L299,excluded,,,specialist: late-training geometry
+L300,trunk,U27,build,
+L301,trunk,U27;U43,build,
+L302,trunk,U20,build,
+L303,trunk,U21,build,
+L304,trunk,U09;U44,build,
+L305,trunk,U21,build,
+L306,trunk,U21,use,
+L307,trunk,U38,use,labelling not covered
+L308,trunk,U09;U44,build,
+L309,trunk,U37,build,
+L310,trunk,U37,build,
+L311,trunk,U42;U27,build,
+L312,ascent,A10;A14,,"overconfidence under shift shown in U27; methods (ensembles, temperature scaling) only in Ascents"
+L313,excluded,,,specialist: robustness subfield

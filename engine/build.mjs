@@ -224,8 +224,8 @@ function buildSpace(slug, errors) {
   const cover = fs.existsSync(coverFile) ? draw(fs.readFileSync(coverFile, 'utf8'), `${slug}/cover.fig`) : '';
   fs.writeFileSync(path.join(out, 'index.html'), shell({
     title: outline.title, cls: 'cover', ...stack(0), prev: '../index.html',
-    head: `<header class="running"><a href="../index.html">${little(outline.series)}</a><span></span>${lamp}</header>`, next: pages[0]?.url,
-    body: `<main><section class="title-page"><h1>${little(outline.title)}</h1><p class="sub">${esc(outline.subtitle)}</p><div class="plate">${cover}</div><p class="begin"><a data-continue href="${pages[0]?.url}">Begin</a></p></section><section class="contents"><h2>Contents</h2>${toc}</section></main>`,
+    head: `<header class="running"><a href="../index.html">${little(outline.series)}</a><span></span>${lamp}</header>`, next: pages[0]?.url ?? '#b0',
+    body: `<main><section class="title-page"><h1>${little(outline.title)}</h1><p class="sub">${esc(outline.subtitle)}</p><div class="plate">${cover}</div><p class="begin"><a data-continue href="${pages[0]?.url ?? '#b0'}">Begin</a></p></section><section class="contents"><h2>Contents</h2>${toc}</section></main>`,
   }));
   fs.writeFileSync(path.join(out, 'end.html'), shell({
     title: 'To be continued', cls: 'page end', prev: pages.at(-1)?.url, ...stack(pages.length),
@@ -234,7 +234,7 @@ function buildSpace(slug, errors) {
   }));
   const keep = new Set([...pages.map(p => p.url), 'index.html', 'end.html']);
   for (const f of fs.readdirSync(out)) if (f.endsWith('.html') && !keep.has(f)) fs.rmSync(path.join(out, f), { force: true });
-  return { slug, outline, cover, first: pages[0]?.url, pages: pages.length, written: chapters.filter(c => c.pages.length).length, total };
+  return { slug, outline, cover, first: pages[0]?.url ?? 'index.html', pages: pages.length, written: chapters.filter(c => c.pages.length).length, total };
 }
 
 export function build() {

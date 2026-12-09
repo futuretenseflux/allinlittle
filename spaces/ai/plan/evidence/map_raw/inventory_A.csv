@@ -1,0 +1,399 @@
+item_id,area,subarea,item,kind,weight,sources
+A001,A_RL,Bandits,Multi-armed bandit problem,problem,2,SB;CS234
+A002,A_RL,Bandits,Epsilon-greedy action selection,method,2,SB;CS234
+A003,A_RL,Bandits,Upper confidence bound (UCB),method,2,SB;CS234
+A004,A_RL,Bandits,Thompson sampling,method,2,CS234;PML2
+A005,A_RL,Bandits,Gradient bandit algorithms,method,1,SB
+A006,A_RL,Bandits,Regret,concept,2,CS234
+A007,A_RL,MDPs,Markov decision process formalism,math,3,SB;CS234;CS285
+A008,A_RL,MDPs,Return and discounting,concept,3,SB;CS234
+A009,A_RL,MDPs,Value functions (state and action values),concept,3,SB;CS234;CS285
+A010,A_RL,MDPs,Bellman equations,math,3,SB;CS234
+A011,A_RL,MDPs,Bellman optimality equation,math,3,SB;CS234
+A012,A_RL,MDPs,Partially observable MDP (POMDP),concept,2,CS285;PML2
+A013,A_RL,MDPs,Markov games / stochastic games,concept,1,PML2
+A014,A_RL,Dynamic programming,Iterative policy evaluation,method,2,SB;CS234
+A015,A_RL,Dynamic programming,Policy iteration,method,2,SB;CS234
+A016,A_RL,Dynamic programming,Value iteration,method,2,SB;CS234
+A017,A_RL,Dynamic programming,Generalised policy iteration,concept,2,SB
+A018,A_RL,Monte Carlo and TD,Monte Carlo prediction and control,method,2,SB;CS234
+A019,A_RL,Monte Carlo and TD,Off-policy learning with importance sampling,technique,2,SB;CS234
+A020,A_RL,Monte Carlo and TD,TD(0) prediction,method,3,SB;CS234
+A021,A_RL,Monte Carlo and TD,SARSA,method,2,SB;CS234
+A022,A_RL,Monte Carlo and TD,Q-learning,method,3,SB;CS234;CS285
+A023,A_RL,Monte Carlo and TD,Expected SARSA,method,1,SB
+A024,A_RL,Monte Carlo and TD,Double Q-learning and maximisation bias,problem,1,SB
+A025,A_RL,Monte Carlo and TD,n-step bootstrapping,method,1,SB
+A026,A_RL,Monte Carlo and TD,Eligibility traces and TD(lambda),method,2,SB
+A027,A_RL,Monte Carlo and TD,Bootstrapping vs sampling trade-off,concept,2,SB
+A028,A_RL,Function approximation,Linear value function approximation and tile coding,method,1,SB
+A029,A_RL,Function approximation,Semi-gradient TD methods,method,2,SB;CS234
+A030,A_RL,Function approximation,The deadly triad,problem,2,SB;CS234
+A031,A_RL,Function approximation,Deep Q-network (DQN),method,3,CS234;CS285
+A032,A_RL,Function approximation,Experience replay and target networks,technique,2,CS234;CS285
+A033,A_RL,Function approximation,"DQN extensions (double, dueling, prioritised replay, Rainbow)",method,1,CS234;CS285
+A034,A_RL,Function approximation,"Distributional RL (C51, QR-DQN)",method,1,CS285;PML2
+A035,A_RL,Policy gradients,Policy gradient theorem,math,3,SB;CS234;CS285
+A036,A_RL,Policy gradients,REINFORCE,method,3,SB;CS285
+A037,A_RL,Policy gradients,Baselines and advantage functions,concept,2,SB;CS285
+A038,A_RL,Policy gradients,Actor-critic methods,method,3,SB;CS234;CS285
+A039,A_RL,Policy gradients,Generalised advantage estimation (GAE),technique,2,CS285
+A040,A_RL,Policy gradients,Natural policy gradient,method,1,CS285
+A041,A_RL,Policy gradients,Trust region policy optimisation (TRPO),method,2,CS234;CS285
+A042,A_RL,Policy gradients,Proximal policy optimisation (PPO),method,3,CS234;CS285
+A043,A_RL,Policy gradients,Deterministic policy gradient / DDPG / TD3,method,2,CS285
+A044,A_RL,Policy gradients,Soft actor-critic and maximum-entropy RL,method,2,CS285;PML2
+A045,A_RL,Policy gradients,Asynchronous advantage actor-critic (A3C/A2C),method,1,CS285
+A046,A_RL,Model-based RL,Planning with learned models (Dyna),method,2,SB;CS285
+A047,A_RL,Model-based RL,Model predictive control,method,2,CS285
+A048,A_RL,Model-based RL,Monte Carlo tree search,method,2,SB;CS234;CS285
+A049,A_RL,Model-based RL,AlphaGo / AlphaZero,method,2,SB;CS234;CS285
+A050,A_RL,Model-based RL,Latent world models (Dreamer),method,2,CS285;PML2
+A051,A_RL,Model-based RL,MuZero,method,1,CS285
+A052,A_RL,Model-based RL,Model-based policy optimisation and model error compounding,problem,1,CS285
+A053,A_RL,Model-based RL,"Trajectory optimisation (LQR, iLQR)",method,1,CS285
+A054,A_RL,Exploration,Intrinsic motivation and curiosity,concept,2,CS285;SB
+A055,A_RL,Exploration,Count-based exploration and RND,method,1,CS285
+A056,A_RL,Exploration,Posterior sampling for RL,method,1,CS234;PML2
+A057,A_RL,Exploration,Exploration-exploitation trade-off,concept,3,SB;CS234
+A058,A_RL,Exploration,Reward shaping,technique,1,SB;CS234
+A059,A_RL,Exploration,Sparse reward and hindsight experience replay,technique,1,CS285
+A060,A_RL,Offline RL,Offline RL and distribution shift,problem,2,CS285
+A061,A_RL,Offline RL,Conservative Q-learning (CQL),method,1,CS285
+A062,A_RL,Offline RL,Implicit Q-learning (IQL),method,1,CS285
+A063,A_RL,Offline RL,Off-policy evaluation,technique,1,CS234;CS285
+A064,A_RL,Offline RL,"Batch-constrained / policy-constraint methods (BCQ, AWAC)",method,1,CS285
+A065,A_RL,Imitation learning,Behavioural cloning,method,2,CS285
+A066,A_RL,Imitation learning,DAgger and compounding error,method,2,CS285
+A067,A_RL,Imitation learning,Inverse reinforcement learning,method,2,CS285;CS234
+A068,A_RL,Imitation learning,Generative adversarial imitation learning (GAIL),method,1,CS285
+A069,A_RL,Multi-agent and other,Self-play,technique,2,CS234;CS285
+A070,A_RL,Multi-agent and other,Nash equilibrium and game-theoretic RL,concept,1,PML2
+A071,A_RL,Multi-agent and other,"Cooperative multi-agent RL (QMIX, CTDE)",method,1,PML2
+A072,A_RL,Multi-agent and other,Hierarchical RL and options,method,1,SB;CS234
+A073,A_RL,Multi-agent and other,Meta-RL and goal-conditioned RL,method,1,CS285
+A074,A_RL,Multi-agent and other,Safe and constrained RL,problem,1,CS234;PML2
+A075,A_RL,Multi-agent and other,RL and psychology/neuroscience,concept,1,SB
+A076,A_RL,Multi-agent and other,Evolutionary and black-box policy search,method,1,CS285
+A077,B_NLP_LLM,Classical NLP,Text normalisation and regular expressions,skill,2,SLP3
+A078,B_NLP_LLM,Classical NLP,N-gram language models and smoothing,method,2,SLP3
+A079,B_NLP_LLM,Classical NLP,Perplexity,concept,3,SLP3;CS224N
+A080,B_NLP_LLM,Classical NLP,Naive Bayes text classification,method,2,SLP3
+A081,B_NLP_LLM,Classical NLP,Logistic regression for text classification,method,2,SLP3
+A082,B_NLP_LLM,Classical NLP,Part-of-speech tagging and HMMs,method,1,SLP3
+A083,B_NLP_LLM,Classical NLP,Conditional random fields for sequence labelling,method,1,SLP3
+A084,B_NLP_LLM,Classical NLP,Named entity recognition,problem,2,SLP3;ACL
+A085,B_NLP_LLM,Classical NLP,Constituency and dependency parsing,problem,1,SLP3;CS224N;ACL
+A086,B_NLP_LLM,Classical NLP,Coreference resolution,problem,1,SLP3
+A087,B_NLP_LLM,Classical NLP,Word senses and semantic lexicons,concept,1,SLP3
+A088,B_NLP_LLM,Classical NLP,Machine translation (statistical and neural),problem,2,SLP3;CS224N;ACL
+A089,B_NLP_LLM,Classical NLP,Information extraction and relation extraction,problem,1,SLP3;ACL
+A090,B_NLP_LLM,Classical NLP,Question answering,problem,2,SLP3;CS224N;ACL
+A091,B_NLP_LLM,Classical NLP,Summarisation,problem,1,ACL
+A092,B_NLP_LLM,Classical NLP,Dialogue systems,problem,1,SLP3;ACL
+A093,B_NLP_LLM,Classical NLP,Multilingual and low-resource NLP,problem,1,ACL;CS224N
+A094,B_NLP_LLM,Classical NLP,Sentiment analysis,problem,1,SLP3
+A095,B_NLP_LLM,Embeddings and sequence models,"Word2vec (skip-gram, CBOW, negative sampling)",method,3,SLP3;CS224N;UDL
+A096,B_NLP_LLM,Embeddings and sequence models,GloVe and count-based embeddings,method,2,SLP3;CS224N
+A097,B_NLP_LLM,Embeddings and sequence models,Contextual embeddings (ELMo),method,1,SLP3;CS224N
+A098,B_NLP_LLM,Embeddings and sequence models,Sentence embeddings and contrastive text encoders,method,2,SLP3;ACL
+A099,B_NLP_LLM,Embeddings and sequence models,Recurrent neural networks and LSTM,method,3,SLP3;CS224N;UDL
+A100,B_NLP_LLM,Embeddings and sequence models,Sequence-to-sequence with attention,method,2,SLP3;CS224N
+A101,B_NLP_LLM,Transformers,Self-attention,method,3,SLP3;CS224N;UDL
+A102,B_NLP_LLM,Transformers,Multi-head attention,method,3,SLP3;CS224N;UDL
+A103,B_NLP_LLM,Transformers,"Positional encodings (sinusoidal, RoPE, ALiBi)",technique,2,SLP3;CS224N;CS336
+A104,B_NLP_LLM,Transformers,Residual connections and layer normalisation in transformers,technique,2,UDL;CS336
+A105,B_NLP_LLM,Transformers,"Encoder-only, encoder-decoder and decoder-only architectures",concept,3,SLP3;CS224N;UDL
+A106,B_NLP_LLM,Transformers,BERT and masked language modelling,method,3,SLP3;CS224N
+A107,B_NLP_LLM,Transformers,GPT-style autoregressive language modelling,method,3,SLP3;CS224N;CS336
+A108,B_NLP_LLM,Transformers,Mixture-of-experts,method,2,CS336;ICML
+A109,B_NLP_LLM,Transformers,State-space models (Mamba) and linear attention,method,2,ICML;ICLR;CS336
+A110,B_NLP_LLM,Transformers,Long-context methods,technique,1,ICLR;ACL
+A111,B_NLP_LLM,Transformers,Scaling laws,concept,3,CS336;UDL
+A112,B_NLP_LLM,Pretraining and tokenisation,"Pretraining data collection, filtering and deduplication",technique,2,CS336;SLP3
+A113,B_NLP_LLM,Pretraining and tokenisation,Data mixtures and curriculum,technique,1,CS336
+A114,B_NLP_LLM,Pretraining and tokenisation,Byte-pair encoding,method,3,SLP3;CS224N;CS336
+A115,B_NLP_LLM,Pretraining and tokenisation,"WordPiece, unigram LM and SentencePiece",method,2,SLP3;CS336
+A116,B_NLP_LLM,Pretraining and tokenisation,Byte-level and tokenizer-free models,method,1,ICLR;ACL
+A117,B_NLP_LLM,Pretraining and tokenisation,Multi-token prediction and alternative pretraining objectives,method,1,ICLR
+A118,B_NLP_LLM,Decoding,Greedy and beam search decoding,method,2,SLP3;CS224N
+A119,B_NLP_LLM,Decoding,"Temperature, top-k and nucleus sampling",technique,3,SLP3;CS224N;CS336
+A120,B_NLP_LLM,Decoding,Constrained and structured decoding,technique,1,ACL;ICLR
+A121,B_NLP_LLM,Fine-tuning and alignment,Full fine-tuning and transfer learning,technique,3,SLP3;CS224N
+A122,B_NLP_LLM,Fine-tuning and alignment,Low-rank adaptation (LoRA),method,3,CS224N;CS336
+A123,B_NLP_LLM,Fine-tuning and alignment,QLoRA,method,2,CS336;HUYEN
+A124,B_NLP_LLM,Fine-tuning and alignment,"Adapters, prefix tuning and prompt tuning",method,2,CS224N;ACL
+A125,B_NLP_LLM,Fine-tuning and alignment,Instruction tuning,method,3,SLP3;CS224N;CS336
+A126,B_NLP_LLM,Fine-tuning and alignment,Reward modelling from human preferences,method,2,SLP3;CS336;HUYEN
+A127,B_NLP_LLM,Fine-tuning and alignment,RLHF,method,3,SLP3;CS224N;CS336
+A128,B_NLP_LLM,Fine-tuning and alignment,Direct preference optimisation (DPO),method,3,CS224N;CS336
+A129,B_NLP_LLM,Fine-tuning and alignment,Group relative policy optimisation (GRPO),method,2,CS336
+A130,B_NLP_LLM,Fine-tuning and alignment,Constitutional AI and RL from AI feedback,method,2,SURVEY
+A131,B_NLP_LLM,Fine-tuning and alignment,Synthetic data generation for training,technique,2,ACL;ICLR
+A132,B_NLP_LLM,Fine-tuning and alignment,Model merging,technique,1,ICLR;ACL
+A133,B_NLP_LLM,Fine-tuning and alignment,Continual learning and catastrophic forgetting,problem,1,ICML;ICLR
+A134,B_NLP_LLM,Fine-tuning and alignment,Knowledge editing,method,1,ACL;ICLR
+A135,B_NLP_LLM,Prompting and ICL,In-context learning and few-shot prompting,concept,3,SLP3;CS224N
+A136,B_NLP_LLM,Prompting and ICL,Chain-of-thought prompting,technique,3,SLP3;CS224N
+A137,B_NLP_LLM,Prompting and ICL,Self-consistency,technique,2,SLP3;SURVEY
+A138,B_NLP_LLM,Prompting and ICL,Prompt engineering,skill,2,HUYEN;SLP3
+A139,B_NLP_LLM,Retrieval,Retrieval-augmented generation,method,3,SLP3;HUYEN;CS224N
+A140,B_NLP_LLM,Retrieval,Dense retrieval and bi-encoders,method,2,SLP3;ACL
+A141,B_NLP_LLM,Retrieval,Chunking and indexing for RAG,technique,1,HUYEN
+A142,B_NLP_LLM,Retrieval,Reranking with cross-encoders,method,1,SLP3;HUYEN
+A143,B_NLP_LLM,Reasoning models,Reinforcement learning with verifiable rewards,method,2,CS336;SURVEY
+A144,B_NLP_LLM,Reasoning models,Test-time compute scaling,concept,2,CS336;ICLR
+A145,B_NLP_LLM,Reasoning models,Process reward models and verifiers,method,1,SURVEY;ICLR
+A146,B_NLP_LLM,Reasoning models,Best-of-n and search at inference,technique,1,SURVEY
+A147,B_NLP_LLM,Evaluation,"Reference-based metrics (BLEU, ROUGE, BERTScore)",technique,2,SLP3;ACL
+A148,B_NLP_LLM,Evaluation,Knowledge and reasoning benchmarks (MMLU etc.),technique,2,HUYEN;CS336
+A149,B_NLP_LLM,Evaluation,LLM-as-a-judge,technique,2,HUYEN;ACL
+A150,B_NLP_LLM,Evaluation,Human preference evaluation and arenas,technique,2,HUYEN
+A151,B_NLP_LLM,Evaluation,Benchmark contamination,problem,2,ACL;ICLR
+A152,B_NLP_LLM,Evaluation,Hallucination and factuality,problem,2,ACL;SURVEY
+A153,B_NLP_LLM,Evaluation,Code language models and code evaluation (pass@k),technique,2,ICLR;CS336
+A154,C_Vision_Speech_MM,Classical vision,Image formation and camera models,math,1,SZELISKI
+A155,C_Vision_Speech_MM,Classical vision,Image filtering and convolution,math,2,SZELISKI;CS231N
+A156,C_Vision_Speech_MM,Classical vision,"Edge and feature detection (SIFT, Harris)",method,1,SZELISKI
+A157,C_Vision_Speech_MM,Classical vision,Image pyramids and Fourier analysis of images,math,1,SZELISKI
+A158,C_Vision_Speech_MM,Classical vision,Optical flow and motion estimation,method,1,SZELISKI
+A159,C_Vision_Speech_MM,Classical vision,Stereo and structure from motion,method,1,SZELISKI
+A160,C_Vision_Speech_MM,Classical vision,Camera calibration and multi-view geometry,math,1,SZELISKI
+A161,C_Vision_Speech_MM,Classical vision,SLAM and visual odometry,method,1,SZELISKI;CS231N
+A162,C_Vision_Speech_MM,Classical vision,Image stitching and computational photography,method,1,SZELISKI
+A163,C_Vision_Speech_MM,Deep vision,Convolutional neural networks,method,3,CS231N;UDL
+A164,C_Vision_Speech_MM,Deep vision,ResNet and skip connections,method,3,CS231N;UDL
+A165,C_Vision_Speech_MM,Deep vision,Batch normalisation,technique,2,CS231N;UDL
+A166,C_Vision_Speech_MM,Deep vision,Image data augmentation,technique,2,CS231N;UDL
+A167,C_Vision_Speech_MM,Deep vision,Image classification and ImageNet,problem,3,CS231N;SZELISKI
+A168,C_Vision_Speech_MM,Deep vision,"Object detection (R-CNN family, YOLO, DETR)",method,2,CS231N;SZELISKI
+A169,C_Vision_Speech_MM,Deep vision,"Semantic segmentation (FCN, U-Net)",method,2,CS231N;SZELISKI
+A170,C_Vision_Speech_MM,Deep vision,Instance and panoptic segmentation,method,1,CS231N;SZELISKI
+A171,C_Vision_Speech_MM,Deep vision,Promptable segmentation (SAM),method,1,CS231N
+A172,C_Vision_Speech_MM,Deep vision,Vision transformers (ViT),method,3,CS231N;UDL
+A173,C_Vision_Speech_MM,Deep vision,Pose estimation and tracking,problem,1,SZELISKI;CS231N
+A174,C_Vision_Speech_MM,Deep vision,Video understanding,problem,1,CS231N
+A175,C_Vision_Speech_MM,Deep vision,Face recognition,problem,1,SZELISKI
+A176,C_Vision_Speech_MM,Deep vision,Monocular depth estimation,problem,1,SZELISKI;CS231N
+A177,C_Vision_Speech_MM,Self-supervised and 3D,"Contrastive self-supervised learning (SimCLR, MoCo)",method,2,CS231N;UDL
+A178,C_Vision_Speech_MM,Self-supervised and 3D,Masked autoencoders for vision,method,2,CS231N
+A179,C_Vision_Speech_MM,Self-supervised and 3D,DINO and self-distillation,method,1,CS231N
+A180,C_Vision_Speech_MM,Self-supervised and 3D,Neural radiance fields (NeRF),method,2,CS231N;SZELISKI
+A181,C_Vision_Speech_MM,Self-supervised and 3D,3D Gaussian splatting,method,1,CS231N;ICLR
+A182,C_Vision_Speech_MM,Self-supervised and 3D,Point cloud and 3D deep learning,method,1,CS231N;SZELISKI
+A183,C_Vision_Speech_MM,Generative models,Variational autoencoders,method,3,UDL;PML2;CS231N
+A184,C_Vision_Speech_MM,Generative models,Generative adversarial networks,method,3,UDL;CS231N
+A185,C_Vision_Speech_MM,Generative models,Denoising diffusion models,method,3,UDL;PML2;CS231N
+A186,C_Vision_Speech_MM,Generative models,Score matching and SDE view of diffusion,math,2,PML2;UDL
+A187,C_Vision_Speech_MM,Generative models,Classifier-free guidance,technique,2,PML2;CS231N
+A188,C_Vision_Speech_MM,Generative models,Latent diffusion,method,2,CS231N
+A189,C_Vision_Speech_MM,Generative models,Flow matching and rectified flows,method,2,PML2;ICLR
+A190,C_Vision_Speech_MM,Generative models,Normalising flows,method,1,UDL;PML2
+A191,C_Vision_Speech_MM,Generative models,Autoregressive image generation,method,1,PML2;ICLR
+A192,C_Vision_Speech_MM,Generative models,Video generation models,method,1,ICLR;CS231N
+A193,C_Vision_Speech_MM,Speech and audio,Spectrograms and MFCC features,concept,2,SLP3
+A194,C_Vision_Speech_MM,Speech and audio,Automatic speech recognition,problem,2,SLP3
+A195,C_Vision_Speech_MM,Speech and audio,Connectionist temporal classification (CTC),method,2,SLP3
+A196,C_Vision_Speech_MM,Speech and audio,Attention encoder-decoder ASR (Whisper),method,2,SLP3
+A197,C_Vision_Speech_MM,Speech and audio,Text-to-speech synthesis,problem,2,SLP3
+A198,C_Vision_Speech_MM,Speech and audio,Neural audio codecs,method,1,ICLR
+A199,C_Vision_Speech_MM,Speech and audio,Self-supervised speech representations (wav2vec),method,1,SLP3
+A200,C_Vision_Speech_MM,Speech and audio,Speaker recognition and diarisation,problem,1,SLP3
+A201,C_Vision_Speech_MM,Speech and audio,Music and audio generation,problem,1,ICLR;ICML
+A202,C_Vision_Speech_MM,Multimodal,Contrastive image-text pretraining (CLIP),method,3,CS231N;UDL
+A203,C_Vision_Speech_MM,Multimodal,Image captioning and visual question answering,problem,2,CS231N
+A204,C_Vision_Speech_MM,Multimodal,Vision-language models (LLaVA-style),method,2,CS231N;CS224N
+A205,C_Vision_Speech_MM,Multimodal,Text-to-image generation,problem,2,CS231N
+A206,C_Vision_Speech_MM,Multimodal,Audio-language and omni-modal models,method,1,ICLR;ACL
+A207,C_Vision_Speech_MM,Multimodal,Video-language models,method,1,CS231N;ICLR
+A208,D_Agents,Foundations,LLM agent loop (perceive-plan-act),concept,2,SURVEY;HUYEN
+A209,D_Agents,Foundations,ReAct (reasoning and acting),method,2,SURVEY
+A210,D_Agents,Foundations,Function calling and tool use,technique,2,SURVEY;HUYEN
+A211,D_Agents,Foundations,Toolformer and tool-learning,method,1,SURVEY
+A212,D_Agents,Foundations,Structured output and schemas,technique,1,HUYEN
+A213,D_Agents,Foundations,Agent frameworks and orchestration,skill,1,SURVEY;HUYEN
+A214,D_Agents,Planning,Task decomposition and planning,technique,2,SURVEY
+A215,D_Agents,Planning,Tree-of-thoughts and search-based planning,method,1,SURVEY
+A216,D_Agents,Planning,"Reflection and self-refinement (Reflexion, Self-Refine)",technique,2,SURVEY
+A217,D_Agents,Planning,Planning with PDDL and classical planners combined with LLMs,method,1,SURVEY
+A218,D_Agents,Memory and context,Short-term and long-term agent memory,concept,2,SURVEY
+A219,D_Agents,Memory and context,Vector stores as agent memory,technique,1,SURVEY;HUYEN
+A220,D_Agents,Memory and context,Context engineering and context management,skill,2,SURVEY
+A221,D_Agents,Memory and context,Memory compression and summarisation,technique,1,SURVEY
+A222,D_Agents,Protocols,Model Context Protocol (MCP),technique,2,SURVEY
+A223,D_Agents,Protocols,Agent-to-agent protocols (A2A),technique,1,SURVEY
+A224,D_Agents,Agent types,Coding agents and repository-level software engineering,method,2,SURVEY;ICLR
+A225,D_Agents,Agent types,Computer-use and GUI agents,method,2,SURVEY;ICLR
+A226,D_Agents,Agent types,Web navigation agents,method,1,SURVEY
+A227,D_Agents,Agent types,Deep research and search agents,method,1,SURVEY
+A228,D_Agents,Agent types,Training agents with reinforcement learning,method,1,SURVEY;CS285
+A229,D_Agents,Agent types,Embodied LLM agents,method,1,SURVEY
+A230,D_Agents,Multi-agent,LLM multi-agent collaboration,method,2,SURVEY
+A231,D_Agents,Multi-agent,Multi-agent debate,method,1,SURVEY
+A232,D_Agents,Multi-agent,Role specialisation and delegation,technique,1,SURVEY
+A233,D_Agents,Agent evaluation,"Agent benchmarks (SWE-bench, WebArena, tau-bench)",technique,2,SURVEY
+A234,D_Agents,Agent evaluation,Trajectory-level and outcome-level evaluation,technique,1,SURVEY
+A235,D_Agents,Agent evaluation,"Agent reliability, cost and latency trade-offs",problem,1,SURVEY;HUYEN
+A236,D_Agents,Agent evaluation,Sandboxing and permissioning of agents,skill,1,SURVEY
+A237,D_Agents,Agent evaluation,Human-in-the-loop agent design,skill,1,SURVEY
+A238,E_Safety_Interp_Gov,Interpretability,Probing classifiers,method,2,ACL;ICLR
+A239,E_Safety_Interp_Gov,Interpretability,"Feature attribution and saliency (Grad-CAM, integrated gradients)",method,2,CS231N;ICML
+A240,E_Safety_Interp_Gov,Interpretability,SHAP and LIME,method,2,ICML
+A241,E_Safety_Interp_Gov,Interpretability,Mechanistic interpretability and circuits,concept,2,ICLR;SURVEY
+A242,E_Safety_Interp_Gov,Interpretability,Sparse autoencoders for features,method,2,ICLR;SURVEY
+A243,E_Safety_Interp_Gov,Interpretability,Superposition,concept,1,ICLR;SURVEY
+A244,E_Safety_Interp_Gov,Interpretability,Activation patching and causal interventions,method,1,ICLR;SURVEY
+A245,E_Safety_Interp_Gov,Interpretability,Logit lens and residual stream analysis,method,1,SURVEY
+A246,E_Safety_Interp_Gov,Interpretability,Steering vectors and representation engineering,method,1,ICLR;SURVEY
+A247,E_Safety_Interp_Gov,Interpretability,Chain-of-thought faithfulness,problem,1,SURVEY
+A248,E_Safety_Interp_Gov,Interpretability,Concept bottleneck models,method,1,ICML
+A249,E_Safety_Interp_Gov,Interpretability,Feature visualisation,method,1,CS231N
+A250,E_Safety_Interp_Gov,Alignment,The alignment problem and value specification,concept,2,SURVEY
+A251,E_Safety_Interp_Gov,Alignment,Reward hacking and specification gaming,problem,2,SURVEY
+A252,E_Safety_Interp_Gov,Alignment,Goal misgeneralisation,problem,1,SURVEY
+A253,E_Safety_Interp_Gov,Alignment,Scalable oversight and debate,method,1,SURVEY
+A254,E_Safety_Interp_Gov,Alignment,Deceptive alignment and scheming,problem,1,SURVEY
+A255,E_Safety_Interp_Gov,Alignment,Sycophancy,problem,1,SURVEY
+A256,E_Safety_Interp_Gov,Alignment,AI control,concept,1,SURVEY
+A257,E_Safety_Interp_Gov,Alignment,Limitations of RLHF,problem,1,SURVEY
+A258,E_Safety_Interp_Gov,Alignment,Dangerous-capability evaluations,technique,2,SURVEY
+A259,E_Safety_Interp_Gov,Robustness and security,"Adversarial examples and attacks (FGSM, PGD)",method,2,UDL;CS231N;ICML
+A260,E_Safety_Interp_Gov,Robustness and security,Adversarial training,method,2,ICML
+A261,E_Safety_Interp_Gov,Robustness and security,Distribution shift and out-of-distribution generalisation,problem,2,UDL;ICML;PML2
+A262,E_Safety_Interp_Gov,Robustness and security,Out-of-distribution detection,method,1,ICML
+A263,E_Safety_Interp_Gov,Robustness and security,Uncertainty quantification and calibration,concept,2,PML2;UDL
+A264,E_Safety_Interp_Gov,Robustness and security,Conformal prediction,method,1,PML2;ICML
+A265,E_Safety_Interp_Gov,Robustness and security,Jailbreaks,problem,2,SURVEY;ACL
+A266,E_Safety_Interp_Gov,Robustness and security,Prompt injection,problem,2,SURVEY
+A267,E_Safety_Interp_Gov,Robustness and security,Red teaming,skill,2,SURVEY;HUYEN
+A268,E_Safety_Interp_Gov,Robustness and security,Data poisoning and backdoors,problem,1,ICML;SURVEY
+A269,E_Safety_Interp_Gov,Robustness and security,Model extraction and stealing,problem,1,ICML
+A270,E_Safety_Interp_Gov,Robustness and security,Membership inference,problem,1,ICML
+A271,E_Safety_Interp_Gov,Robustness and security,Watermarking and detection of generated content,method,1,ACL;ICLR
+A272,E_Safety_Interp_Gov,Fairness and privacy,"Group fairness criteria (demographic parity, equalised odds)",concept,2,FAIRML
+A273,E_Safety_Interp_Gov,Fairness and privacy,Sources of bias in data and models,concept,2,FAIRML;HUYEN
+A274,E_Safety_Interp_Gov,Fairness and privacy,Fairness impossibility results,math,1,FAIRML
+A275,E_Safety_Interp_Gov,Fairness and privacy,"Bias mitigation (pre-, in-, post-processing)",technique,1,FAIRML
+A276,E_Safety_Interp_Gov,Fairness and privacy,Causal and counterfactual fairness,concept,1,FAIRML
+A277,E_Safety_Interp_Gov,Fairness and privacy,Differential privacy,math,2,ICML;SURVEY
+A278,E_Safety_Interp_Gov,Fairness and privacy,DP-SGD,method,1,ICML
+A279,E_Safety_Interp_Gov,Fairness and privacy,Training data memorisation and extraction,problem,1,SURVEY;ICML
+A280,E_Safety_Interp_Gov,Fairness and privacy,Federated learning and FedAvg,method,2,ICML;HUYEN
+A281,E_Safety_Interp_Gov,Fairness and privacy,Secure aggregation and secure multiparty computation,method,1,ICML
+A282,E_Safety_Interp_Gov,Governance,EU AI Act and risk-tier regulation,concept,2,SURVEY
+A283,E_Safety_Interp_Gov,Governance,NIST AI Risk Management Framework,concept,1,SURVEY
+A284,E_Safety_Interp_Gov,Governance,Model cards and documentation,skill,1,HUYEN;FAIRML
+A285,E_Safety_Interp_Gov,Governance,Frontier safety frameworks and responsible scaling,concept,1,SURVEY
+A286,E_Safety_Interp_Gov,Governance,Copyright and training-data licensing,problem,1,SURVEY
+A287,E_Safety_Interp_Gov,Governance,AI auditing and incident reporting,skill,1,SURVEY
+A288,E_Safety_Interp_Gov,Governance,Environmental cost of AI,problem,1,SURVEY;NEURIPS
+A289,E_Safety_Interp_Gov,Governance,Societal impact and broader-impact assessment,skill,1,NEURIPS;ICML
+A290,F_Systems,Training fundamentals,Automatic differentiation and backpropagation,math,3,UDL;CS231N;CS336
+A291,F_Systems,Training fundamentals,Stochastic gradient descent and minibatching,method,3,UDL;CS231N
+A292,F_Systems,Training fundamentals,Adam and AdamW,method,3,UDL;CS336
+A293,F_Systems,Training fundamentals,Learning-rate schedules and warmup,technique,2,UDL;CS336
+A294,F_Systems,Training fundamentals,Weight initialisation,technique,2,UDL;CS231N
+A295,F_Systems,Training fundamentals,"Regularisation (dropout, weight decay)",technique,3,UDL;CS231N
+A296,F_Systems,Training fundamentals,Loss functions and maximum likelihood,math,3,UDL;PML2
+A297,F_Systems,Training fundamentals,Hyperparameter tuning,skill,2,CS231N;HUYEN
+A298,F_Systems,Training fundamentals,Debugging training runs,skill,2,CS231N;CS336
+A299,F_Systems,Hardware and parallelism,GPU and TPU architecture and memory hierarchy,concept,2,CS336
+A300,F_Systems,Hardware and parallelism,Roofline model and arithmetic intensity,concept,1,CS336
+A301,F_Systems,Hardware and parallelism,"Mixed-precision training (FP16, BF16, FP8)",technique,2,CS336
+A302,F_Systems,Hardware and parallelism,"Custom kernels and compilers (CUDA, Triton, XLA)",skill,1,CS336
+A303,F_Systems,Hardware and parallelism,Data parallelism,method,2,CS336
+A304,F_Systems,Hardware and parallelism,Tensor and pipeline parallelism,method,1,CS336
+A305,F_Systems,Hardware and parallelism,ZeRO and FSDP,method,2,CS336
+A306,F_Systems,Hardware and parallelism,Activation checkpointing,technique,1,CS336
+A307,F_Systems,Hardware and parallelism,FlashAttention,method,2,CS336;ICML
+A308,F_Systems,Hardware and parallelism,"Training compute accounting (FLOPs, MFU)",skill,1,CS336
+A309,F_Systems,Efficiency and inference,Post-training quantisation,method,2,CS336;HUYEN
+A310,F_Systems,Efficiency and inference,Quantisation-aware training,method,1,ICML;ICLR
+A311,F_Systems,Efficiency and inference,"Weight-only quantisation (GPTQ, AWQ)",method,1,CS336;ICLR
+A312,F_Systems,Efficiency and inference,Pruning and sparsity,method,1,UDL;ICML
+A313,F_Systems,Efficiency and inference,Knowledge distillation,method,2,UDL;CS336;HUYEN
+A314,F_Systems,Efficiency and inference,KV cache,concept,2,CS336
+A315,F_Systems,Efficiency and inference,Speculative decoding,method,2,CS336;ICML
+A316,F_Systems,Efficiency and inference,Continuous batching and PagedAttention,method,1,CS336;HUYEN
+A317,F_Systems,Efficiency and inference,"Inference serving: latency, throughput, cost",skill,2,HUYEN
+A318,F_Systems,Efficiency and inference,Edge and on-device inference,technique,1,HUYEN
+A319,F_Systems,Data and MLOps,Data pipelines and ETL,skill,2,HUYEN
+A320,F_Systems,Data and MLOps,Data labelling and weak supervision,technique,1,HUYEN
+A321,F_Systems,Data and MLOps,Data versioning and quality validation,skill,1,HUYEN
+A322,F_Systems,Data and MLOps,Feature stores and feature engineering,concept,1,HUYEN
+A323,F_Systems,Data and MLOps,Experiment tracking,skill,1,HUYEN
+A324,F_Systems,Data and MLOps,CI/CD for ML and model registries,skill,2,HUYEN
+A325,F_Systems,Data and MLOps,Batch vs online deployment,concept,2,HUYEN
+A326,F_Systems,Data and MLOps,Monitoring and drift detection,skill,2,HUYEN
+A327,F_Systems,Data and MLOps,Continual deployment and A/B testing of models,skill,1,HUYEN
+A328,F_Systems,Data and MLOps,Cost and system trade-offs in AI applications,skill,1,HUYEN
+A329,G_Applications,Recommender systems,Collaborative filtering and matrix factorisation,method,2,ICML;HUYEN
+A330,G_Applications,Recommender systems,Two-tower retrieval and candidate generation,method,1,HUYEN
+A331,G_Applications,Recommender systems,Learning to rank,method,1,HUYEN
+A332,G_Applications,Recommender systems,Cold start problem,problem,1,HUYEN
+A333,G_Applications,Recommender systems,Offline evaluation and counterfactual estimation for recommenders,technique,1,ICML
+A334,G_Applications,Recommender systems,Feedback loops and filter bubbles,problem,1,FAIRML
+A335,G_Applications,Time series,ARIMA and exponential smoothing,method,2,PML2
+A336,G_Applications,Time series,State-space models and Kalman filtering,method,1,PML2
+A337,G_Applications,Time series,Deep forecasting models,method,1,ICML;ICLR
+A338,G_Applications,Time series,Time-series foundation models,method,1,ICLR
+A339,G_Applications,Time series,Anomaly detection,problem,1,HUYEN;ICML
+A340,G_Applications,Time series,Backtesting and forecast evaluation,technique,1,PML2
+A341,G_Applications,Information retrieval,TF-IDF and BM25,method,2,SLP3
+A342,G_Applications,Information retrieval,Inverted index,concept,1,SLP3
+A343,G_Applications,Information retrieval,"Retrieval metrics (precision, recall, MRR, nDCG)",technique,2,SLP3
+A344,G_Applications,Information retrieval,"Approximate nearest-neighbour search (HNSW, IVF)",method,2,HUYEN
+A345,G_Applications,Information retrieval,Vector databases,concept,1,HUYEN
+A346,G_Applications,AI for science and structured data,Graph neural networks,method,2,UDL;ICML;PML2
+A347,G_Applications,AI for science and structured data,Protein structure prediction (AlphaFold),method,2,ICML;NEURIPS
+A348,G_Applications,AI for science and structured data,Molecular and materials machine learning,problem,1,ICML;NEURIPS
+A349,G_Applications,AI for science and structured data,Physics-informed networks and neural operators,method,1,ICML;NEURIPS
+A350,G_Applications,AI for science and structured data,Machine-learning weather and climate models,problem,1,NEURIPS;ICML
+A351,G_Applications,AI for science and structured data,Automated scientific discovery and AI scientists,concept,1,ICLR;SURVEY
+A352,G_Applications,AI for science and structured data,Gradient-boosted trees for tabular data,method,2,HUYEN;ICML
+A353,G_Applications,AI for science and structured data,Deep learning on tabular data,problem,1,ICML
+A354,G_Applications,Robotics learning,Sim-to-real transfer and domain randomisation,technique,1,CS285;ICLR
+A355,G_Applications,Robotics learning,Diffusion policy and imitation for manipulation,method,1,CS285;ICLR
+A356,G_Applications,Robotics learning,Vision-language-action models,method,1,ICLR;CS231N
+A357,G_Applications,Robotics learning,Robot foundation models and large-scale robot datasets,concept,1,ICLR
+A358,G_Applications,Robotics learning,Motion planning and control basics,concept,1,CS285
+A359,G_Applications,Causality in ML,Causal graphs and structural causal models,math,2,PML2;FAIRML
+A360,G_Applications,Causality in ML,Interventions and do-calculus,math,2,PML2;FAIRML
+A361,G_Applications,Causality in ML,Potential outcomes and confounding,math,2,PML2;FAIRML
+A362,G_Applications,Causality in ML,Causal discovery,method,1,PML2;ICML
+A363,G_Applications,Causality in ML,Heterogeneous treatment effect estimation,method,1,PML2;ICML
+A364,G_Applications,Causality in ML,Invariant and causal representation learning,method,1,ICML;ICLR
+A365,G_Applications,Causality in ML,Counterfactual reasoning,concept,1,PML2
+A366,H_Methodology,Experimental design,Train/validation/test splits,skill,3,UDL;CS231N;HUYEN
+A367,H_Methodology,Experimental design,Cross-validation,technique,3,UDL;PML2
+A368,H_Methodology,Experimental design,Baselines and fair comparison,skill,3,NEURIPS;ICML
+A369,H_Methodology,Experimental design,Ablation study,skill,3,NEURIPS;ICML
+A370,H_Methodology,Experimental design,Hyperparameter-tuning budget parity,skill,2,NEURIPS;ICML
+A371,H_Methodology,Experimental design,Error analysis,skill,2,CS224N;CS231N
+A372,H_Methodology,Experimental design,Random seeds and variance across runs,skill,2,NEURIPS;ICML
+A373,H_Methodology,Experimental design,Overfitting and the generalisation gap,concept,3,UDL;PML2
+A374,H_Methodology,Experimental design,Bias-variance trade-off,math,3,UDL;PML2
+A375,H_Methodology,Statistics for ML,Confidence intervals and the bootstrap,math,2,PML2
+A376,H_Methodology,Statistics for ML,Hypothesis testing and significance for model comparison,math,2,PML2;ACL
+A377,H_Methodology,Statistics for ML,Multiple-comparison correction,math,1,PML2
+A378,H_Methodology,Statistics for ML,Bayesian inference,math,2,PML2;UDL
+A379,H_Methodology,Statistics for ML,Variational inference,math,2,PML2;UDL
+A380,H_Methodology,Statistics for ML,Markov chain Monte Carlo,method,1,PML2
+A381,H_Methodology,Statistics for ML,Gaussian processes,method,1,PML2
+A382,H_Methodology,Statistics for ML,"Statistical learning theory (PAC, VC, generalisation bounds)",math,1,UDL;ICML
+A383,H_Methodology,Statistics for ML,"Evaluation metrics (accuracy, precision, recall, F1, ROC-AUC)",technique,3,UDL;HUYEN
+A384,H_Methodology,Statistics for ML,A/B testing and online experiments,skill,2,HUYEN
+A385,H_Methodology,Benchmarking,Benchmark design and construction,skill,2,NEURIPS;ICLR
+A386,H_Methodology,Benchmarking,Benchmark saturation and Goodhart effects,problem,2,NEURIPS;ICLR
+A387,H_Methodology,Benchmarking,Data leakage,problem,2,HUYEN;ACL
+A388,H_Methodology,Benchmarking,Dataset documentation (datasheets),skill,1,NEURIPS;FAIRML
+A389,H_Methodology,Reproducibility and papers,"Code, data and checkpoint release",skill,2,NEURIPS;ICML;ICLR
+A390,H_Methodology,Reproducibility and papers,Reproducibility checklists,skill,1,NEURIPS;ACL
+A391,H_Methodology,Reproducibility and papers,Reporting compute and environmental cost,skill,1,NEURIPS;ACL
+A392,H_Methodology,Reproducibility and papers,Literature search and survey reading,skill,3,NEURIPS;ICML
+A393,H_Methodology,Reproducibility and papers,Reading a research paper critically,skill,3,NEURIPS;ICML
+A394,H_Methodology,Reproducibility and papers,Writing a research paper,skill,3,NEURIPS;ICML;ACL
+A395,H_Methodology,Reproducibility and papers,Scientific figures and tables,skill,2,NEURIPS;ICML
+A396,H_Methodology,Reproducibility and papers,Peer review and rebuttal,skill,2,NEURIPS;ICML;ICLR;ACL
+A397,H_Methodology,Reproducibility and papers,Research ethics and limitations statements,skill,2,NEURIPS;ACL
+A398,H_Methodology,Reproducibility and papers,Version control and experiment management,skill,2,HUYEN

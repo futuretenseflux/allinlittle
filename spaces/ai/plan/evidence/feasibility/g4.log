@@ -1,0 +1,8 @@
+baseline=False seed=0 solved_at=507 episodes_run=507 last20_mean=195.1 [ep100:14 ep200:37 ep300:87 ep500:180] 5.2s
+baseline=False seed=1 solved_at=None episodes_run=1000 last20_mean=9.1 [ep100:10 ep200:9 ep300:9 ep500:9 ep1000:9] 1.9s
+baseline=False seed=2 solved_at=865 episodes_run=865 last20_mean=196.2 [ep100:9 ep200:10 ep300:29 ep500:74] 5.2s
+baseline=True  seed=0 solved_at=124 episodes_run=124 last20_mean=196.7 [ep100:169] 1.3s
+baseline=True  seed=1 solved_at=278 episodes_run=278 last20_mean=195.8 [ep100:10 ep200:110] 2.4s
+baseline=True  seed=2 solved_at=174 episodes_run=174 last20_mean=195.1 [ep100:60] 1.3s
+total 17.3s
+wall 19.135210786

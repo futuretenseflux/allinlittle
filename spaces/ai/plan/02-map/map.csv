@@ -1,0 +1,1030 @@
+item_id,area,subarea,item,kind,weight,sources,status,where,depth,note
+F001,A,Prerequisites,"Fractions, ratios and percentages",skill,2,MML,trunk,U01,derive,
+F002,A,Prerequisites,"Exponents, roots and logarithms",math,3,MML;MACKAY,trunk,U08;U01,derive,
+F003,A,Prerequisites,Algebraic manipulation and solving equations,skill,3,MML,trunk,U01;U05;U03,derive,
+F004,A,Prerequisites,"Functions, inverses and composition",math,3,MML;CS2023,trunk,U06;U01;U08,derive,composition in U06; inverse as log of power in U08
+F005,A,Prerequisites,Polynomials and their roots,math,2,MML,trunk,U05;U09,build,polynomials as made-up features; finding polynomial roots is not taught
+F006,A,Prerequisites,Summation and product notation,skill,3,MML;CLRS,trunk,U07;U02;U14,derive,
+F007,A,Prerequisites,Complex numbers,math,2,MML,excluded,,,superseded: the plan works with rotations and Fourier components in real form (U27 angle addition; A01 RoPE as 2-D rotation) so complex arithmetic is not needed
+F008,A,Prerequisites,Trigonometric functions,math,2,MML,trunk,U27;U04,derive,
+F009,A,Prerequisites,Exponential and logistic (sigmoid) functions,math,3,MML;MACKAY,trunk,U08,derive,
+F010,A,Linear algebra,Systems of linear equations,concept,3,MML,trunk,U05,derive,
+F011,A,Linear algebra,Matrix operations and matrix multiplication,skill,3,MML,trunk,U05,derive,
+F012,A,Linear algebra,Gaussian elimination and row-reduced echelon form,method,2,MML,trunk,U05,derive,elimination on small systems; row-reduced echelon form not named
+F013,A,Linear algebra,Matrix inverse and transpose,concept,3,MML;BV,trunk,U05,derive,
+F014,A,Linear algebra,Vector spaces and subspaces,concept,2,MML,trunk,U17;U42;U27,use,subspaces used for projection (U17) and removing directions (U42); vector-space axioms not taught
+F015,A,Linear algebra,"Linear independence, basis and dimension",concept,3,MML,trunk,U05,use,"Gap found by the coverage audit; added to U05 at this depth. linear independence and basis are never defined; needed to reason about rank, span, low-rank adapters and superposition (more directions than dimensions)"
+F016,A,Linear algebra,"Rank, image and kernel (null space)",concept,3,MML,trunk,U05,use,Gap found by the coverage audit; added to U05 at this depth. rank appears only operationally as low rank (U17 U26) and image/null space never appear; needed for underdetermined systems (U27 minimum-norm) and low-rank arguments
+F017,A,Linear algebra,Linear mappings and change of basis,concept,2,MML,trunk,U05;U17,derive,change of basis only implicitly via principal axes
+F018,A,Linear algebra,Affine spaces and affine mappings,concept,1,MML;BV,trunk,U05,derive,h = Wx + b as an affine map
+F019,A,Linear algebra,Vector and matrix norms,concept,3,MML;BV,trunk,U04;U32;U42,derive,vector length (L2) derived; max-norm and L1 used; matrix norms not taught
+F020,A,Linear algebra,"Inner products, angles and orthogonality",concept,3,MML,trunk,U04,derive,
+F021,A,Linear algebra,Orthogonal projections,concept,2,MML,trunk,U17;U42,build,
+F022,A,Linear algebra,Gram-Schmidt orthogonalisation and QR decomposition,method,2,MML;BV,excluded,,,outside: numerical linear algebra; the plan teaches orthogonality (U04) and eigen/SVD (U17) and solves with library routines
+F023,A,Linear algebra,Determinant and trace,concept,3,MML,trunk,U29;U17,derive,determinant as volume factor; trace not taught explicitly
+F024,A,Linear algebra,Eigenvalues and eigenvectors,concept,3,MML,trunk,U17,derive,
+F025,A,Linear algebra,Eigendecomposition and diagonalisation,method,3,MML,trunk,U17,derive,for symmetric covariance matrices
+F026,A,Linear algebra,Symmetric positive (semi)definite matrices,concept,3,MML;BV,trunk,U17;U21,derive,via covariance and variance along a direction; PSD named only implicitly
+F027,A,Linear algebra,Spectral theorem,math,2,MML,trunk,U17,use,eigenvectors of a symmetric matrix as orthogonal directions; theorem not stated by name
+F028,A,Linear algebra,Cholesky decomposition,method,2,MML;BV,ascent,A10,,
+F029,A,Linear algebra,Singular value decomposition,method,3,MML,trunk,U17,build,
+F030,A,Linear algebra,Low-rank matrix approximation (Eckart-Young),method,2,MML,trunk,U17,use,
+F031,A,Linear algebra,Moore-Penrose pseudo-inverse and least squares,method,2,MML;BV,trunk,U05;U27,derive,
+F032,A,Linear algebra,Schur complement and block matrix inversion,math,1,BV;MML,ascent,A10,,
+F033,A,Linear algebra,Principal component analysis as eigen/SVD problem,method,3,MML,trunk,U17,derive,
+F034,A,Calculus,"Limits, continuity and differentiability",concept,2,MML,trunk,U03,derive,limit of the difference quotient; continuity not treated
+F035,A,Calculus,Derivatives of univariate functions and differentiation rules,skill,3,MML,trunk,U03;U06;U08,derive,
+F036,A,Calculus,Taylor series and polynomial approximation,math,2,MML,trunk,U21,derive,second-order Taylor approximation
+F037,A,Calculus,Partial derivatives and gradients,concept,3,MML,trunk,U03;U04,derive,
+F038,A,Calculus,Chain rule (univariate and multivariate),concept,3,MML,trunk,U06;U20,derive,
+F039,A,Calculus,Jacobian matrix,concept,3,MML,trunk,U29;U20,derive,
+F040,A,Calculus,Hessian matrix and second-order derivatives,concept,2,MML;BV,trunk,U21;U19,derive,curvature derived; Hessian matrix named
+F041,A,Calculus,Gradients of matrices and common matrix-calculus identities,skill,2,MML,trunk,U20;U05,derive,
+F042,A,Calculus,Backpropagation as reverse-mode chain rule,method,3,MML,trunk,U06;U11;U20,derive,
+F043,A,Calculus,Definite integrals and the fundamental theorem of calculus,concept,2,MML,trunk,U07,derive,integral as area under a density; fundamental theorem not stated
+F044,A,Calculus,Multiple integrals and change of variables,math,2,MML,trunk,U29;U07,derive,change of variables for densities
+F045,A,Calculus,Gaussian integral,math,1,MML;MACKAY,excluded,,,specialist: the Gaussian normalising constant is shown in U07 and U17; evaluating it by hand matters only for derivations
+F046,A,Probability,"Probability axioms, sample spaces and events",concept,3,MML;AIMA,trunk,U07,derive,
+F047,A,Probability,"Sum rule, product rule and law of total probability",concept,3,MML;AIMA,trunk,U07;U14,derive,
+F048,A,Probability,Conditional probability and Bayes' theorem,concept,3,MML;AIMA;MACKAY,trunk,U07,derive,
+F049,A,Probability,Independence and conditional independence,concept,3,MML;AIMA;PGM,trunk,U07;U14,derive,
+F050,A,Probability,"Discrete and continuous random variables (PMF, PDF, CDF)",concept,3,MML,trunk,U07,derive,CDF not named
+F051,A,Probability,"Expectation, variance and covariance",concept,3,MML,trunk,U07;U17,derive,
+F052,A,Probability,"Bernoulli, binomial and Poisson distributions",concept,3,MML;MACKAY,trunk,U07;U18;U08,derive,coin (Bernoulli/binomial) throughout; Poisson not taught
+F053,A,Probability,Gaussian distribution,concept,3,MML;MACKAY,trunk,U07;U08;U17,derive,
+F054,A,Probability,"Multivariate Gaussian: marginals, conditionals and products",math,3,MML,trunk,U18;U17;U30,build,multivariate Gaussian used and Gaussian posteriors built; general conditioning formula derived only in A10 B2
+F055,A,Probability,Beta and Dirichlet distributions and conjugacy,concept,2,MML;MACKAY,trunk,U18,derive,Beta-coin conjugacy; Dirichlet not taught
+F056,A,Probability,Exponential family,concept,2,MML,excluded,,,variant: the common form behind the Gaussian Bernoulli and softmax models of U07-U08; one paragraph
+F057,A,Probability,Transformation of random variables (change of variables),math,2,MML,trunk,U29,derive,
+F058,A,Probability,Law of large numbers and central limit theorem,math,3,MML;MACKAY,trunk,U07,use,by experiment
+F059,A,Probability,"Markov, Chebyshev and Hoeffding/Chernoff inequalities",math,2,MACKAY;CLRS,trunk,U31;U19,use,Hoeffding stated and used; union bound in U19; Markov and Chebyshev not taught
+F060,A,Probability,Markov chains and stationary distributions,concept,2,MACKAY;AIMA,trunk,U14;U18,build,
+F061,A,Probability,Monte Carlo estimation and importance sampling,method,2,MACKAY;AIMA,trunk,U07;U14,build,importance weighting appears as likelihood weighting (U14) and policy ratios (U34)
+F062,A,Probability,Rejection sampling,method,2,MACKAY,ascent,A13,,classical rejection sampling only in speculative decoding (A13 B3); U38's rejection sampling is output filtering
+F063,A,Probability,Metropolis-Hastings and MCMC,method,2,MACKAY;PGM,trunk,U18,build,
+F064,A,Probability,Gibbs sampling,method,2,MACKAY;PGM;AIMA,trunk,U14,build,
+F065,A,Statistics,Maximum likelihood estimation,method,3,MML;MACKAY,trunk,U08,derive,
+F066,A,Statistics,Maximum a posteriori estimation,method,3,MML;MACKAY,trunk,U09,derive,
+F067,A,Statistics,Bayesian inference and posterior predictive distribution,concept,3,MML;MACKAY,trunk,U18,derive,
+F068,A,Statistics,"Bias, variance and the bias-variance trade-off",concept,3,MML,trunk,U09,derive,
+F069,A,Statistics,Confidence intervals and hypothesis testing,method,2,MML,trunk,U18,build,
+F070,A,Statistics,Bootstrap and resampling,method,2,MML,trunk,U18;U16,build,
+F071,A,Statistics,Linear regression and normal equations,method,3,MML,trunk,U05,derive,
+F072,A,Statistics,Cross-validation and model selection,technique,3,MML;MACKAY,trunk,U09;U18,derive,
+F073,A,Statistics,Bayesian model comparison and Occam factor,concept,1,MACKAY;MML,trunk,U18,derive,
+F074,A,Statistics,Laplace approximation,method,1,MACKAY;MML,trunk,U18,use,
+F075,A,Statistics,Expectation-maximisation algorithm,method,2,MML;MACKAY;PGM,trunk,U17,derive,
+F076,A,Statistics,Fisher information and Cramer-Rao bound,math,1,MML;MACKAY,ascent,A16,,Fisher information only as EWC's Laplace prior; Cramer-Rao absent
+F077,A,Statistics,Sufficient statistics,concept,1,MML;MACKAY,excluded,,,specialist: classical statistics; U18's pseudo-counts show the idea without the name
+F078,A,Optimisation,Gradient descent,method,3,MML;BV,trunk,U03;U04,derive,
+F079,A,Optimisation,Step-size selection and line search,technique,2,BV;MML,trunk,U03;U21,derive,learning-rate threshold and schedules; line search not taught
+F080,A,Optimisation,Momentum and accelerated gradient methods,technique,2,MML;BV,trunk,U21,build,Nesterov acceleration not named
+F081,A,Optimisation,Stochastic gradient descent,method,3,MML,trunk,U21,derive,
+F082,A,Optimisation,Newton's method,method,2,BV;MML,trunk,U21,derive,
+F083,A,Optimisation,Quasi-Newton methods (BFGS),method,1,BV,excluded,,,variant: approximates the Newton step of U21 from past slopes; one paragraph
+F084,A,Optimisation,Conjugate gradient method,method,1,BV,excluded,,,specialist: numerical optimisation for large linear systems
+F085,A,Optimisation,Convex sets,concept,3,BV;MML,trunk,U19,derive,
+F086,A,Optimisation,Convex functions and first/second-order conditions,concept,3,BV;MML,trunk,U19,derive,
+F087,A,Optimisation,Operations that preserve convexity,concept,2,BV,excluded,,,variant: rules for composing convex functions; a paragraph on top of U19's convexity tests
+F088,A,Optimisation,Convex optimisation problem in standard form,concept,2,BV,excluded,,,variant: the general statement of U19's constrained margin problem; a paragraph
+F089,A,Optimisation,"Local versus global minima, saddle points",concept,3,MML;BV,trunk,U03;U19,derive,saddle points not named
+F090,A,Optimisation,Lagrange multipliers (equality constraints),method,3,MML;BV,trunk,U19,derive,
+F091,A,Optimisation,Lagrangian duality and strong duality (Slater),math,2,BV;MML,trunk,U19,derive,Slater's condition not stated
+F092,A,Optimisation,KKT conditions,math,2,BV;MML,trunk,U19,use,complementary slackness stated; support vectors as nonzero multipliers
+F093,A,Optimisation,Linear programming,problem,2,BV;MML,ascent,A11,,only as MIP/constraint programming met in A11 B1
+F094,A,Optimisation,Quadratic programming,problem,2,BV;MML,trunk,U19;U15,use,margin classifier and its dual are quadratic programs; the term is not used
+F095,A,Optimisation,Semidefinite and second-order cone programming,problem,1,BV,excluded,,,specialist: convex optimisation research
+F096,A,Optimisation,Interior-point (barrier) methods,method,1,BV,excluded,,,specialist: solver internals
+F097,A,Optimisation,Subgradients and non-smooth optimisation,math,1,BV,excluded,,,specialist: hinge loss ReLU and L1 penalties are used without the subgradient formalism
+F098,A,Optimisation,Convex conjugate (Legendre-Fenchel transform),math,1,MML;BV,excluded,,,specialist: convex analysis
+F099,A,Optimisation,L1 and L2 regularisation as constrained/penalised problems,technique,3,MML;BV,trunk,U09;U42;U19,derive,
+F100,A,Information theory,Shannon entropy,concept,3,MACKAY;MML,trunk,U08,derive,
+F101,A,Information theory,"Joint and conditional entropy, chain rule",concept,2,MACKAY,trunk,U16;U08,build,conditional entropy appears as information gain; chain rule of entropy not stated
+F102,A,Information theory,Mutual information,concept,3,MACKAY,trunk,U08,use,Gap found by the coverage audit; added to U08 at this depth. computed in U16 as information gain but never defined or named; needed for InfoNCE and contrastive bounds (U26) and much representation-learning and interpretability work
+F103,A,Information theory,KL divergence and Gibbs' inequality,concept,3,MACKAY;MML,trunk,U08,derive,
+F104,A,Information theory,Cross-entropy,concept,3,MACKAY,trunk,U08,derive,
+F105,A,Information theory,Jensen's inequality,math,2,MACKAY;BV,trunk,U17,derive,
+F106,A,Information theory,Data processing inequality,math,1,MACKAY,excluded,,,specialist: information theory
+F107,A,Information theory,Differential entropy,concept,2,MACKAY,excluded,,,variant: entropy of a density from U08's entropy and U07's integral; one paragraph
+F108,A,Information theory,Maximum entropy principle,concept,2,MACKAY,ascent,A05,,only as the maximum-entropy RL objective in A05 B1
+F109,A,Information theory,Source coding theorem and data compression,math,2,MACKAY,trunk,U25;U08,derive,
+F110,A,Information theory,Huffman and arithmetic coding,method,1,MACKAY,excluded,,,specialist: U25's summed surprise as ideal code length covers what AI needs
+F111,A,Information theory,Noisy-channel coding theorem and channel capacity,math,1,MACKAY,excluded,,,outside: communication theory
+F112,A,Information theory,"Error-correcting codes (Hamming, LDPC)",method,1,MACKAY,excluded,,,outside: communication theory
+F113,A,Information theory,Minimum description length,concept,1,MACKAY,ascent,A09,,compression bounds in A09 B3
+F114,A,Information theory,Kolmogorov complexity,concept,1,MACKAY,excluded,,,specialist: theoretical computer science
+F115,A,Discrete mathematics and logic,"Sets, relations and functions",concept,3,CS2023;CLRS,trunk,U01;U13,build,functions and sets used; relations not treated formally
+F116,A,Discrete mathematics and logic,Propositional logic connectives and truth tables,concept,3,CS2023;AIMA,trunk,U13,derive,
+F117,A,Discrete mathematics and logic,"Proof techniques (induction, contradiction)",skill,2,CS2023;CLRS,trunk,U13;U10,derive,
+F118,A,Discrete mathematics and logic,"Counting, permutations and combinations",math,2,CS2023;CLRS,trunk,U10;U19,derive,
+F119,A,Discrete mathematics and logic,Recurrence relations,math,2,CLRS;CS2023,trunk,U11,build,DP recurrences; solving running-time recurrences not taught
+F120,A,Discrete mathematics and logic,"Graphs, trees and paths",concept,3,CS2023;CLRS,trunk,U10;U11;U22,build,
+F121,A,Discrete mathematics and logic,Directed acyclic graphs and topological ordering,concept,3,CLRS;PGM,trunk,U06;U11;U14,derive,
+F122,A,Discrete mathematics and logic,Finite automata and formal languages,concept,1,CS2023,trunk,U39,build,
+F123,A,Discrete mathematics and logic,Boolean algebra,concept,2,CS2023,trunk,U13,derive,
+F124,A,Algorithms and complexity,Asymptotic notation (big-O),concept,3,CLRS;CS2023;AIMA,trunk,U11,derive,
+F125,A,Algorithms and complexity,Divide-and-conquer and the master theorem,technique,2,CLRS,excluded,,,outside: classic algorithm design in the CS curriculum; not needed for any method the plan teaches
+F126,A,Algorithms and complexity,Dynamic programming,technique,3,CLRS,trunk,U11,derive,
+F127,A,Algorithms and complexity,Greedy algorithms,technique,2,CLRS,trunk,U16;U25;U11,build,greedy as used in trees and decoding; exchange-argument design technique not taught
+F128,A,Algorithms and complexity,Heaps and priority queues,concept,2,CLRS;AIMA,trunk,U10,build,
+F129,A,Algorithms and complexity,Hash tables,concept,2,CLRS,trunk,U10,build,used as Python dictionaries; hashing itself not explained
+F130,A,Algorithms and complexity,Graph representations and breadth/depth-first traversal,method,3,CLRS;AIMA,trunk,U10,build,
+F131,A,Algorithms and complexity,"Shortest paths (Dijkstra, Bellman-Ford)",method,3,CLRS;AIMA,trunk,U10;U11,derive,uniform-cost search is Dijkstra; repeated sweeps are Bellman-Ford; algorithms not named
+F132,A,Algorithms and complexity,"Minimum spanning trees (Prim, Kruskal)",method,2,CLRS,excluded,,,outside: classic graph algorithms with no role in the plan's AI methods
+F133,A,Algorithms and complexity,Maximum flow and minimum cut,problem,2,CLRS,excluded,,,outside: classic graph algorithms with no role in the plan's AI methods
+F134,A,Algorithms and complexity,Amortised analysis,technique,1,CLRS,excluded,,,specialist: algorithm analysis
+F135,A,Algorithms and complexity,Randomised algorithms,technique,2,CLRS,trunk,U10;U07;U12,build,
+F136,A,Algorithms and complexity,NP-completeness and polynomial-time reductions,concept,3,CLRS;AIMA,trunk,U13,derive,informal
+F137,A,Algorithms and complexity,Approximation algorithms,technique,1,CLRS,excluded,,,specialist: algorithm design
+F138,A,Algorithms and complexity,Disjoint-set (union-find) data structure,concept,1,CLRS,excluded,,,specialist: data structures
+F139,A,Numerical computing,Floating-point representation and rounding error,concept,3,MML;BV,trunk,U37;U01,use,
+F140,A,Numerical computing,Numerical stability and condition number,concept,2,BV;MML,trunk,U19;U21;U08,derive,
+F141,A,Numerical computing,Log-sum-exp and overflow/underflow handling,technique,3,MACKAY;MML,trunk,U08;U14;U37,derive,
+F142,A,Numerical computing,"Numerical solution of linear systems (LU, Cholesky)",method,2,BV,trunk,U05,derive,elimination on small systems; LU not named and Cholesky only in A10
+F143,A,Numerical computing,Sparse matrices and structured linear algebra,technique,1,BV,excluded,,,specialist: numerical computing
+F144,A,Numerical computing,Iterative solvers for linear systems,method,1,BV,trunk,U32,build,policy evaluation by sweeps against a linear solve
+F145,A,Numerical computing,Finite differences and gradient checking,technique,2,MML,trunk,U03;U06,build,
+F146,A,Numerical computing,Automatic differentiation (forward and reverse mode),method,3,MML,trunk,U06;U20,derive,reverse mode only; forward mode not taught
+F147,A,Numerical computing,Pseudo-random number generation,concept,2,MACKAY,trunk,U07,build,
+F148,A,Numerical computing,Vectorisation and broadcasting,skill,3,CS2023,trunk,U04;U05,build,
+F149,A,Programming and tooling for ML,Python programming,skill,3,CS2023,trunk,U01,build,
+F150,A,Programming and tooling for ML,Array programming with NumPy,skill,3,CS2023,trunk,U04,build,
+F151,A,Programming and tooling for ML,Data wrangling with tabular libraries,skill,2,CS2023,excluded,,,practice: tabular data handling (pandas) is tooling picked up on the job; U16 works a tabular dataset with a library
+F152,A,Programming and tooling for ML,"Deep learning frameworks (PyTorch, JAX, TensorFlow)",skill,3,CS2023,trunk,U20,build,PyTorch only
+F153,A,Programming and tooling for ML,Version control with Git,skill,2,CS2023,excluded,,,practice: software engineering tooling
+F154,A,Programming and tooling for ML,Notebooks and plotting/visualisation libraries,skill,2,CS2023,trunk,U01;U02,build,
+F155,A,Programming and tooling for ML,"Reproducibility (seeds, environments, experiment tracking)",skill,2,CS2023,trunk,U09;U44,build,seeds and design; environments and experiment tracking not taught
+F156,A,Programming and tooling for ML,Debugging and unit testing of numerical code,skill,2,CS2023,trunk,U21;U06;U01,build,
+F157,A,Programming and tooling for ML,GPU computing and parallelism basics,skill,2,CS2023,trunk,U37,build,
+F158,A,Programming and tooling for ML,"Declarative/logic programming languages (Prolog, Lisp)",skill,1,AIMA;CS2023,excluded,,,specialist: symbolic programming languages
+F159,B,Intelligent agents,Rational agents and performance measures,concept,3,AIMA;CS2023,trunk,U14,meet,Gap found by the coverage audit; added to U14 at this depth. the rational-agent definition (act to maximise expected performance) is never stated; the Five Questions replace it but readers meet this framing throughout the literature
+F160,B,Intelligent agents,Task environments (PEAS) and environment properties,concept,3,AIMA;CS2023,trunk,U32,meet,Gap found by the coverage audit; added to U32 at this depth. the taxonomy of task environments (observable deterministic episodic static discrete single-agent) is never laid out; its pieces are scattered across U14 U32 U34 U36
+F161,B,Intelligent agents,"Agent types: simple reflex, model-based, goal-based, utility-based",concept,3,AIMA;CS2023,trunk,U35;U31,use,reaction-versus-deliberation spectrum; AIMA's agent taxonomy not named
+F162,B,Intelligent agents,Learning agents and agent components,concept,2,AIMA,excluded,,,superseded: the Five Questions (P0) and K-LOOP (U31) describe a learning agent's parts
+F163,B,Search,"Problem formulation: states, actions, transition model, goal test",concept,3,AIMA;CS2023,trunk,U10,build,
+F164,B,Search,Breadth-first search,method,3,AIMA;CS2023,trunk,U10,build,
+F165,B,Search,Depth-first search and depth-limited search,method,3,AIMA;CS2023,trunk,U10;U12,build,depth limit in U12
+F166,B,Search,Uniform-cost search,method,3,AIMA;CS2023,trunk,U10,build,
+F167,B,Search,Iterative deepening search,method,2,AIMA,excluded,,,variant: repeated depth-limited depth-first search from U10; one paragraph
+F168,B,Search,Bidirectional search,method,1,AIMA,excluded,,,specialist: search variant
+F169,B,Search,Greedy best-first search,method,2,AIMA,excluded,,,variant: A* of U10 with path cost dropped
+F170,B,Search,A* search,method,3,AIMA;CS2023,trunk,U10,derive,
+F171,B,Search,Admissible and consistent heuristics,concept,3,AIMA;CS2023,trunk,U10,derive,consistency not taught
+F172,B,Search,Heuristic design: relaxed problems and pattern databases,technique,2,AIMA,ascent,A11,,delete relaxation in A11 B2; pattern databases absent
+F173,B,Search,"Memory-bounded search (IDA*, RBFS, SMA*)",method,1,AIMA,excluded,,,specialist: search variants
+F174,B,Search,Hill climbing,method,3,AIMA;CS2023,trunk,U10,build,
+F175,B,Search,Simulated annealing,method,3,AIMA;CS2023,trunk,U10,build,
+F176,B,Search,Local beam search,method,1,AIMA,excluded,,,variant: U25's beam search applied to U10's local search
+F177,B,Search,Genetic and evolutionary algorithms,method,2,AIMA;AAAI;IJCAI,trunk,U10,meet,deepened in A05 B3 and A12 B3
+F178,B,Search,Local search in continuous spaces,method,2,AIMA,trunk,U03;U21,derive,gradient descent and Newton's step
+F179,B,Search,Search with nondeterministic actions (AND-OR search),method,1,AIMA,excluded,,,specialist: search under nondeterminism
+F180,B,Search,Search in partially observable environments (belief states),concept,2,AIMA,trunk,U14;U32,build,belief tracking built in U14 localisation; belief states met in U32
+F181,B,Search,Online search and LRTA*,method,1,AIMA,excluded,,,specialist: search variants
+F182,B,Search,Minimax search for two-player games,method,3,AIMA;CS2023,trunk,U12,build,
+F183,B,Search,Alpha-beta pruning,method,3,AIMA;CS2023,trunk,U12,derive,
+F184,B,Search,Evaluation functions and transposition tables,technique,2,AIMA,trunk,U12,use,transposition tables not taught
+F185,B,Search,Monte Carlo tree search,method,3,AIMA;AAAI,trunk,U12;U35,build,
+F186,B,Search,Stochastic games and expectiminimax,method,2,AIMA,excluded,,,variant: U12's minimax with chance nodes averaged; one paragraph
+F187,B,Search,Partially observable games,concept,1,AIMA,ascent,A05,,
+F188,B,Constraint satisfaction,"CSP formulation: variables, domains and constraints",concept,3,AIMA;CS2023;AAAI;IJCAI,trunk,U13,build,
+F189,B,Constraint satisfaction,Constraint graphs and global constraints,concept,2,AIMA,ascent,A11,,cardinality constraints and constraint programming in A11 B1
+F190,B,Constraint satisfaction,Backtracking search for CSPs,method,3,AIMA,trunk,U13,build,
+F191,B,Constraint satisfaction,"Variable and value ordering heuristics (MRV, LCV)",technique,2,AIMA,trunk,U13,build,most-constrained variable; least-constraining value not named
+F192,B,Constraint satisfaction,Arc consistency (AC-3) and constraint propagation,method,2,AIMA,trunk,U13,build,
+F193,B,Constraint satisfaction,Path consistency and k-consistency,concept,1,AIMA,excluded,,,specialist: CSP theory
+F194,B,Constraint satisfaction,Forward checking and conflict-directed backjumping,technique,1,AIMA,ascent,A11,,non-chronological backjumping in A11 B1
+F195,B,Constraint satisfaction,Min-conflicts local search for CSPs,method,2,AIMA,excluded,,,variant: U10's hill climbing applied to U13's CSPs
+F196,B,Constraint satisfaction,"Exploiting problem structure (tree CSPs, cutset conditioning)",technique,1,AIMA,excluded,,,specialist: CSP theory
+F197,B,Logic and inference,Knowledge-based agents and the wumpus world,concept,2,AIMA,trunk,U13,build,the Maze with pits and breezes is the wumpus world
+F198,B,Logic and inference,Propositional logic syntax and semantics,concept,3,AIMA;CS2023,trunk,U13,derive,
+F199,B,Logic and inference,"Entailment, models and model checking",concept,3,AIMA,trunk,U13,build,
+F200,B,Logic and inference,"Soundness, completeness and inference rules (modus ponens)",concept,3,AIMA,trunk,U13,derive,
+F201,B,Logic and inference,Conjunctive normal form conversion,technique,2,AIMA,trunk,U13,derive,
+F202,B,Logic and inference,Propositional resolution,method,3,AIMA;CS2023,trunk,U13,derive,
+F203,B,Logic and inference,"Horn clauses, forward and backward chaining",method,2,AIMA,trunk,U13,build,definite rules and forward chaining; backward chaining not taught
+F204,B,Logic and inference,DPLL algorithm for SAT,method,2,AIMA;IJCAI,trunk,U13,build,backtracking with unit propagation; deepened to CDCL in A11
+F205,B,Logic and inference,Local search for SAT (WalkSAT) and SAT phase transitions,method,1,AIMA;IJCAI,ascent,A11,,random 3-SAT near the hard ratio in A11 B1
+F206,B,Logic and inference,Agents based on propositional logic,technique,1,AIMA,trunk,U13,build,
+F207,B,Logic and inference,First-order logic syntax and semantics,concept,3,AIMA;CS2023,trunk,U13,use,
+F208,B,Logic and inference,Representing knowledge in first-order logic,skill,2,AIMA,trunk,U13,use,
+F209,B,Logic and inference,Skolemisation and propositionalisation,technique,1,AIMA,excluded,,,specialist: theorem proving
+F210,B,Logic and inference,Unification and lifting,method,2,AIMA,trunk,U13,use,
+F211,B,Logic and inference,First-order forward chaining and Datalog,method,2,AIMA,trunk,U13,build,
+F212,B,Logic and inference,First-order backward chaining and logic programming (Prolog),method,2,AIMA,excluded,,,variant: U13's forward chaining run backward from the goal; one paragraph
+F213,B,Logic and inference,First-order resolution and theorem proving,method,2,AIMA,ascent,A11,,propositional resolution in U13; theorem proving in A11 B3
+F214,B,Logic and inference,Godel completeness and incompleteness theorems,math,2,AIMA,excluded,,,outside: mathematical logic
+F215,B,Logic and inference,Equality reasoning and automated theorem provers,concept,1,AIMA;IJCAI,ascent,A11,,
+F216,B,Knowledge representation,Ontological engineering and upper ontologies,concept,2,AIMA;IJCAI,ascent,A11,,
+F217,B,Knowledge representation,"Categories, objects and semantic networks",concept,2,AIMA,ascent,A11,,
+F218,B,Knowledge representation,"Events, situation calculus and event calculus",concept,2,AIMA;IJCAI,ascent,A11,,ladder rung 1 only
+F219,B,Knowledge representation,Reasoning about time and intervals (Allen),concept,1,AIMA,excluded,,,specialist: knowledge representation
+F220,B,Knowledge representation,Mental objects and modal logic,concept,1,AIMA;IJCAI,excluded,,,specialist: knowledge representation
+F221,B,Knowledge representation,Description logics and OWL,concept,2,AIMA;IJCAI;AAAI,ascent,A11,,
+F222,B,Knowledge representation,Non-monotonic and default reasoning,concept,2,AIMA;IJCAI,excluded,,,superseded: degrees of belief (U14) replace defaults; U13 item 11 tells this history
+F223,B,Knowledge representation,Truth maintenance systems,method,1,AIMA,excluded,,,specialist: knowledge representation
+F224,B,Knowledge representation,Answer set programming,method,1,IJCAI;AAAI,excluded,,,specialist: knowledge representation
+F225,B,Knowledge representation,Belief revision,concept,1,IJCAI;AAAI,excluded,,,specialist: knowledge representation
+F226,B,Knowledge representation,Knowledge graphs,concept,2,AAAI;IJCAI,ascent,A11,,
+F227,B,Knowledge representation,Commonsense reasoning,concept,2,AAAI;AIMA,excluded,,,superseded: hand-encoded commonsense replaced by pretraining (U26 U38); the knowledge-acquisition bottleneck is told in U13
+F228,B,Knowledge representation,Abductive reasoning,concept,1,IJCAI,excluded,,,specialist: knowledge representation
+F229,B,Automated planning,Classical planning and PDDL/STRIPS representation,concept,3,AIMA;CS2023;AAAI;IJCAI,trunk,U13,use,action schemas with preconditions and add/delete lists; PDDL built in A11 B2
+F230,B,Automated planning,Forward and backward state-space planning,method,2,AIMA,trunk,U13,use,forward search only
+F231,B,Automated planning,"Planning heuristics (delete relaxation, ignore preconditions)",technique,2,AIMA,ascent,A11,,
+F232,B,Automated planning,Planning graphs and GraphPlan,method,1,AIMA,excluded,,,specialist: classical planning
+F233,B,Automated planning,Planning as satisfiability,method,1,AIMA,ascent,A11,,
+F234,B,Automated planning,Partial-order planning,method,1,AIMA,excluded,,,superseded: by heuristic state-space planning (U13 A11)
+F235,B,Automated planning,Hierarchical task network planning,method,2,AIMA;IJCAI,excluded,,,variant: decomposing tasks into subtasks; a paragraph after U13's planning and U40's plan files
+F236,B,Automated planning,"Planning with time, resources and scheduling",problem,2,AIMA;AAAI;IJCAI,ascent,A11,,constraint programming and MIP met in A11 B1 only
+F237,B,Automated planning,"Contingent, conformant and nondeterministic planning",concept,1,AIMA,excluded,,,specialist: classical planning
+F238,B,Automated planning,Multiagent planning,concept,1,AIMA;IJCAI,excluded,,,specialist: classical planning
+F239,B,Automated planning,Plan execution monitoring and replanning,technique,1,AIMA,excluded,,,specialist: classical planning
+F240,B,Probabilistic reasoning,Naive Bayes model,method,3,AIMA;PGM,trunk,U14,build,
+F241,B,Probabilistic reasoning,Bayesian network syntax and semantics,concept,3,AIMA;PGM;CS2023,trunk,U14,build,
+F242,B,Probabilistic reasoning,D-separation and conditional independence in graphs,concept,3,AIMA;PGM;PEARL,trunk,U14,use,Gap found by the coverage audit; added to U14 at this depth. d-separation appears only in A15; readers of any graphical or causal model need to read independences off a graph
+F243,B,Probabilistic reasoning,Markov blanket,concept,2,AIMA;PGM,trunk,U14,build,implicit in Gibbs sampling; not named
+F244,B,Probabilistic reasoning,Exact inference by enumeration,method,2,AIMA,trunk,U14,build,
+F245,B,Probabilistic reasoning,Variable elimination,method,3,AIMA;PGM,trunk,U14,build,
+F246,B,Probabilistic reasoning,Clique trees and the junction tree algorithm,method,2,PGM;AIMA,excluded,,,variant: U14's variable elimination organised to reuse work across queries
+F247,B,Probabilistic reasoning,Belief propagation (sum-product message passing),method,2,PGM;MACKAY;AIMA,trunk,U11;U14,build,sum-product as the (+ x) fold and forward algorithm; tree belief propagation not named
+F248,B,Probabilistic reasoning,Approximate inference by rejection sampling and likelihood weighting,method,2,AIMA;PGM,trunk,U14,build,likelihood weighting
+F249,B,Probabilistic reasoning,Loopy belief propagation,method,1,PGM;MACKAY,excluded,,,specialist: graphical models
+F250,B,Probabilistic reasoning,Variational inference in graphical models,method,1,PGM;MACKAY,trunk,U18;U17,derive,
+F251,B,Probabilistic reasoning,Parameter learning in Bayesian networks,method,2,PGM;AIMA,trunk,U14;U17,build,
+F252,B,Probabilistic reasoning,Structure learning in Bayesian networks,problem,1,PGM;AIMA,ascent,A15,,
+F253,B,Probabilistic reasoning,Markov random fields and conditional random fields,concept,2,PGM,excluded,,,superseded: undirected structured models replaced by neural sequence models (U23-U25); energy-based models in U29 carry the undirected idea
+F254,B,Probabilistic reasoning,Factor graphs,concept,1,PGM;MACKAY,excluded,,,specialist: graphical models; factors appear in U14's variable elimination
+F255,B,Probabilistic reasoning,Relational and first-order probability models (Markov logic),concept,1,AIMA;PGM;AAAI,excluded,,,specialist: statistical relational learning
+F256,B,Probabilistic reasoning,Hidden Markov models,concept,3,AIMA;PGM,trunk,U14,build,
+F257,B,Probabilistic reasoning,"Filtering, prediction, smoothing and Viterbi decoding",method,2,AIMA,trunk,U14,build,filtering and Viterbi; smoothing not taught
+F258,B,Probabilistic reasoning,Kalman filters,method,2,AIMA;PGM,trunk,U14,meet,Gap found by the coverage audit; added to U14 at this depth. the Gaussian form of the forward algorithm; basis of tracking and robot state estimation and of linear state-space sequence models
+F259,B,Probabilistic reasoning,Dynamic Bayesian networks,concept,2,AIMA;PGM,excluded,,,variant: U14's HMM with a factored state
+F260,B,Probabilistic reasoning,Particle filtering,method,2,AIMA,excluded,,,variant: U14's forward algorithm with the belief held as weighted samples as in its likelihood weighting
+F261,B,Probabilistic reasoning,Fuzzy logic and Dempster-Shafer theory,concept,1,AIMA;AAAI,excluded,,,specialist: alternative uncertainty calculi
+F262,B,Probabilistic reasoning,Structural causal models,concept,2,PEARL;AIMA,trunk,U14,derive,intervention as cutting arrows; full SCM in A15 B1
+F263,B,Probabilistic reasoning,Interventions and the do-operator,concept,2,PEARL;PGM,trunk,U14;U43,derive,
+F264,B,Probabilistic reasoning,Backdoor criterion and do-calculus,method,1,PEARL,ascent,A15,,
+F265,B,Probabilistic reasoning,Counterfactuals,concept,1,PEARL,ascent,A15,,
+F266,B,Probabilistic reasoning,Causal discovery from data,problem,1,PEARL;PGM;AAAI,ascent,A15,,
+F267,B,Decision theory,Utility theory and axioms of rational preference,concept,3,AIMA,trunk,U14,derive,utility and expected utility; the axioms of rational preference not stated
+F268,B,Decision theory,Expected utility maximisation,concept,3,AIMA;CS2023,trunk,U14,derive,
+F269,B,Decision theory,Utility of money and risk aversion,concept,1,AIMA,excluded,,,specialist: decision theory
+F270,B,Decision theory,Multiattribute utility and dominance,concept,1,AIMA,excluded,,,specialist: decision theory
+F271,B,Decision theory,Decision networks (influence diagrams),concept,2,AIMA;PGM,excluded,,,variant: a U14 Bayesian network with decision and utility nodes
+F272,B,Decision theory,Value of information,concept,2,AIMA;PGM,trunk,U14,derive,
+F273,B,Decision theory,Markov decision processes and the Bellman equation,concept,3,AIMA;CS2023,trunk,U32,derive,
+F274,B,Decision theory,Value iteration,method,3,AIMA,trunk,U32,derive,
+F275,B,Decision theory,Policy iteration,method,2,AIMA,trunk,U32,build,
+F276,B,Decision theory,Partially observable MDPs,concept,2,AIMA;AAAI,trunk,U32,meet,
+F277,B,Decision theory,"Behavioural paradoxes in decision making (Allais, Ellsberg)",concept,1,AIMA,excluded,,,outside: behavioural economics
+F278,B,Game theory and multi-agent,Normal-form games and dominant strategies,concept,2,AIMA;IJCAI,trunk,U12,derive,rock-paper-scissors as a matrix game; dominant strategies not named
+F279,B,Game theory and multi-agent,Nash equilibrium,concept,3,AIMA;IJCAI;AAAI,trunk,U12;U36,derive,
+F280,B,Game theory and multi-agent,Zero-sum games and the minimax theorem,math,2,AIMA,trunk,U12,derive,minimax theorem not named
+F281,B,Game theory and multi-agent,Mixed strategies,concept,2,AIMA,trunk,U12,derive,
+F282,B,Game theory and multi-agent,Prisoner's dilemma and social dilemmas,concept,2,AIMA,trunk,U36,use,coordination game; prisoner's dilemma not named
+F283,B,Game theory and multi-agent,Repeated and extensive-form games,concept,1,AIMA;IJCAI,trunk,U12,build,perfect-information game trees; repeated games not taught
+F284,B,Game theory and multi-agent,Mechanism design,concept,2,AIMA;IJCAI;AAAI,excluded,,,outside: economics and computation
+F285,B,Game theory and multi-agent,Auctions,concept,2,AIMA;IJCAI,excluded,,,outside: economics and computation
+F286,B,Game theory and multi-agent,Cooperative games and Shapley value,concept,1,AIMA;IJCAI,excluded,,,specialist: cooperative game theory; SHAP-style attribution not in U42
+F287,B,Game theory and multi-agent,Social choice and voting,concept,1,IJCAI;AAAI,excluded,,,specialist: computational social choice
+F288,B,Game theory and multi-agent,Multiagent coordination and communication,concept,2,AIMA;AAAI;IJCAI,trunk,U36;U40,use,
+F289,B,Game theory and multi-agent,Fair division and matching,problem,1,IJCAI;AAAI,excluded,,,outside: economics and computation
+F290,B,Robotics and perception,Robot hardware: sensors and effectors,concept,2,AIMA,ascent,A08,,
+F291,B,Robotics and perception,Robot localisation and mapping (SLAM),problem,2,AIMA;AAAI,trunk,U14,build,localisation only; mapping not taught
+F292,B,Robotics and perception,Monte Carlo localisation,method,1,AIMA,excluded,,,variant: U14's localisation with particles in place of a table
+F293,B,Robotics and perception,Configuration space and motion planning,concept,2,AIMA;AAAI,excluded,,,outside: classical robotics motion planning
+F294,B,Robotics and perception,"Sampling-based planning (PRM, RRT)",method,2,AIMA,excluded,,,outside: classical robotics motion planning
+F295,B,Robotics and perception,Forward and inverse kinematics,concept,1,AIMA,ascent,A08,,
+F296,B,Robotics and perception,PID control and trajectory tracking,method,1,AIMA,ascent,A08,,
+F297,B,Robotics and perception,Image formation and camera models,concept,1,AIMA,ascent,A07,,
+F298,B,Robotics and perception,"Classical feature detection (edges, SIFT)",method,1,AIMA,excluded,,,superseded: hand-designed features replaced by learned convolutional features (U22)
+F299,B,Robotics and perception,Stereo vision and 3D reconstruction,concept,1,AIMA,ascent,A07,,
+F300,B,History and philosophy,"Four approaches to AI (thinking/acting, humanly/rationally)",concept,3,AIMA;CS2023,trunk,U13,meet,Gap found by the coverage audit; added to U13 at this depth. the standard framing of what AI is (thinking/acting humanly/rationally) is absent; readers meet it in every survey and definition debate
+F301,B,History and philosophy,Turing test,concept,3,AIMA;CS2023,trunk,U13,meet,Gap found by the coverage audit; added to U13 at this depth. the founding test of machine intelligence is never mentioned; still referenced in evaluation debates about language models
+F302,B,History and philosophy,"History of AI (Dartmouth 1956, AI winters, expert systems)",concept,3,AIMA;CS2023,trunk,U13;U37,use,expert systems and the bitter lesson; Dartmouth and the AI winters not named
+F303,B,History and philosophy,Symbolic versus connectionist AI,concept,2,AIMA;CS2023,trunk,U37;U13,use,
+F304,B,History and philosophy,Weak AI versus strong AI,concept,2,AIMA,excluded,,,outside: philosophy of mind
+F305,B,History and philosophy,Chinese room argument,concept,2,AIMA,excluded,,,outside: philosophy of mind
+F306,B,History and philosophy,Mind-body problem and consciousness,concept,1,AIMA,excluded,,,outside: philosophy of mind
+F307,B,History and philosophy,Artificial general intelligence and the singularity,concept,2,AIMA;AAAI,trunk,U43,meet,Gap found by the coverage audit; added to U43 at this depth. AGI and its definitions and timelines frame current safety and policy debates the reader will meet
+F308,B,Ethics,Fairness and bias in AI systems,concept,3,AIMA;CS2023;AAAI;IJCAI,trunk,U43,derive,deepened in A14
+F309,B,Ethics,Privacy and surveillance,concept,2,AIMA;CS2023;AAAI,trunk,U43,derive,
+F310,B,Ethics,Transparency and explainability,concept,3,AIMA;CS2023;AAAI;IJCAI,trunk,U42;U24,build,
+F311,B,Ethics,"Safety, robustness and verification",concept,2,AIMA;AAAI;IJCAI,trunk,U43;U27,build,
+F312,B,Ethics,Value alignment and the value-alignment problem,concept,2,AIMA;AAAI,trunk,U43;U34;U38,build,
+F313,B,Ethics,Lethal autonomous weapons,concept,1,AIMA,excluded,,,outside: AI policy and ethics
+F314,B,Ethics,Employment and economic impact of AI,concept,1,AIMA;CS2023,excluded,,,outside: economics of AI
+F315,B,Ethics,"AI governance, regulation and accountability",concept,2,AIMA;CS2023;AAAI,trunk,U43,meet,
+F316,B,Ethics,Misuse: deepfakes and disinformation,concept,2,AIMA;CS2023,ascent,A14,,watermarks for provenance in A14 B2
+F317,B,Ethics,Existential risk and robot rights,concept,1,AIMA,excluded,,,outside: philosophy and policy; the technical side (dangerous-capability evaluation and control) is in U43 and A04
+F318,B,Ethics,Environmental cost of AI,concept,1,CS2023;AAAI,excluded,,,variant: energy follows from the compute counted in U37 (C about 6PS); one paragraph
+L001,A,Linear models,Linear regression (least squares),method,3,PRML;PML1;ESL;UML;GBC;BISHOP24,trunk,U05;U04;U09,derive,
+L002,A,Linear models,Ridge regression (L2 regularisation),method,3,PRML;PML1;ESL;UML,trunk,U09;U18,derive,
+L003,A,Linear models,"Lasso (L1 regularisation, sparsity)",method,3,PML1;ESL;UML,trunk,U09,use,"Gap found by the coverage audit; added to U09 at this depth. L1 penalty appears only in U42 as an SAE sparsity term; the L1-vs-L2 contrast for knobs (sparsity, feature selection) is never taught in U09"
+L004,A,Linear models,Elastic net,method,2,ESL;PML1,excluded,,,variant: L1 plus L2 penalty; a paragraph once ridge (U09) and lasso are known
+L005,A,Linear models,Bias-variance decomposition,concept,3,PRML;ESL;PML1;UML;GBC;BISHOP24,trunk,U09,derive,
+L006,A,Linear models,Logistic regression,method,3,PRML;PML1;ESL;UML;GBC;BISHOP24,trunk,U08,derive,
+L007,A,Linear models,Softmax (multinomial logistic) regression,method,3,PRML;PML1;ESL;D2L,trunk,U08,build,
+L008,A,Linear models,Generalised linear models,concept,2,PRML;PML1,excluded,,,variant: logistic and softmax regression (U08) and least squares as Gaussian surprise (U08) are the instances; the exponential-family generalisation is a paragraph
+L009,A,Linear models,Linear discriminant analysis,method,2,PRML;ESL;PML1,excluded,,,variant: a generative classifier like naive Bayes (U14) using the multivariate Gaussian of U17; a paragraph
+L010,A,Linear models,Quadratic and regularised discriminant analysis,method,1,ESL;PML1,excluded,,,variant: Gaussian class-conditional classifier with per-class covariance (U17 multivariate Gaussian); specialist weight 1
+L011,A,Linear models,Naive Bayes classifier,method,2,PML1;UML;ESL,trunk,U14,build,
+L012,A,Linear models,Perceptron algorithm,method,2,PRML;UML;ESL;BISHOP24,trunk,U20,meet,Gap found by the coverage audit; added to U20 at this depth. the historical first learning machine and its XOR limitation are standard AI literacy; neither the perceptron rule nor its history appears (U13 tells symbolic history only)
+L013,A,Linear models,Basis function expansions,technique,2,PRML;ESL;PML1,trunk,U05;U15;U20,build,
+L014,A,Linear models,Regression and smoothing splines,method,1,ESL;PML1,excluded,,,specialist: statistical smoothing; made-up features (U05) and kernels (U15) cover the idea
+L015,A,Linear models,Generalised additive models,method,1,ESL;PML1,excluded,,,specialist: statistical modelling
+L016,A,Linear models,Subset selection and stepwise regression,method,1,ESL,excluded,,,superseded: penalised fitting (U09) replaced combinatorial subset search
+L017,A,Linear models,Least angle regression and the lasso path,method,1,ESL,excluded,,,specialist: statistics of sparse linear models
+L018,A,Linear models,Principal components regression and partial least squares,method,1,ESL,excluded,,,variant: PCA (U17) followed by least squares (U05)
+L019,A,Linear models,Coordinate descent for sparse models,technique,1,ESL;PML1,excluded,,,specialist: optimisation for sparse linear models
+L020,A,Linear models,Compressed sensing and sparse recovery,concept,1,UML;ESL,excluded,,,outside: signal processing and applied mathematics
+L021,A,Linear models,"Feature selection (filter, wrapper, embedded)",technique,2,UML;ESL;PML1,excluded,,,"superseded: learned features and penalties (U09, U20) replaced hand selection; feature importance is taught in U16"
+L022,A,Nonparametric and instance-based,k-nearest neighbours,method,3,PRML;ESL;PML1;UML,trunk,U15,build,
+L023,A,Nonparametric and instance-based,Curse of dimensionality,concept,3,PRML;ESL;PML1;UML;BISHOP24,trunk,U15,derive,
+L024,A,Nonparametric and instance-based,Local regression and kernel smoothing,method,1,ESL;PML1,trunk,U15,build,kernel regression with bandwidth is Nadaraya-Watson smoothing
+L025,A,Kernel methods,Support vector machines (maximum margin),method,3,PRML;ESL;PML1;UML,trunk,U15;U19,derive,
+L026,A,Kernel methods,Soft margin and hinge loss,concept,2,PRML;ESL;UML;PML1,trunk,U15,use,
+L027,A,Kernel methods,Kernel trick,concept,2,PRML;ESL;PML1;UML,trunk,U15,derive,
+L028,A,Kernel methods,Positive-definite kernels and RKHS,math,2,PRML;ESL;PML1;UML;PML2,excluded,,,"variant: formal backing of the kernel trick (U15, kernel as dot product of implicit features); which functions qualify is a paragraph"
+L029,A,Kernel methods,Representer theorem,math,2,ESL;UML;PML1,excluded,,,variant: seen concretely in U19's dual (solution as weighted sum of training points); the general theorem is a paragraph
+L030,A,Kernel methods,"Common kernels (RBF, polynomial, string)",concept,2,PRML;PML1;UML,trunk,U15,build,quadratic and Gaussian kernels; string kernels not taught
+L031,A,Kernel methods,Kernel ridge regression,method,2,PRML;ESL;UML;PML1,trunk,U18;U15,use,GP posterior mean is kernel ridge regression
+L032,A,Kernel methods,Kernel PCA,method,2,PRML;ESL;PML1,excluded,,,variant: PCA (U17) with the kernel trick (U15)
+L033,A,Kernel methods,Support vector regression,method,1,PRML;ESL;PML1,excluded,,,variant: margin machinery of U15 applied to regression
+L034,A,Kernel methods,Relevance vector machine and sparse Bayesian learning,method,1,PRML;PML1,excluded,,,"specialist: sparse Bayesian kernel method, now rarely used"
+L035,A,Kernel methods,Random Fourier features and Nystrom approximation,technique,1,PML1;PML2;ICML,excluded,,,specialist: kernel approximation; random features appear in U27 only as a double-descent device
+L036,A,Trees and ensembles,Decision trees (CART),method,3,PRML;ESL;PML1;UML,trunk,U16,build,
+L037,A,Trees and ensembles,Tree pruning and cost-complexity,technique,2,ESL;PML1;PRML,excluded,,,variant: controlling overfitting of a deep tree (U16) by cutting it back; a paragraph
+L038,A,Trees and ensembles,Bagging,method,3,ESL;PML1;PRML,trunk,U16,build,
+L039,A,Trees and ensembles,Random forests,method,3,ESL;PML1,trunk,U16,build,
+L040,A,Trees and ensembles,Out-of-bag error,technique,1,ESL,trunk,U16,build,
+L041,A,Trees and ensembles,AdaBoost,method,3,ESL;PRML;UML;PML1,trunk,U16,meet,"Gap found by the coverage audit; added to U16 at this depth. U16 teaches boosting only as gradient boosting; the canonical reweighting algorithm (AdaBoost, exponential loss) is never named or built"
+L042,A,Trees and ensembles,Gradient boosting,method,3,ESL;PML1,trunk,U16,derive,
+L043,A,Trees and ensembles,"Modern gradient-boosted trees (XGBoost, LightGBM)",method,2,PML1,trunk,U16,use,histogram gradient boosting used through a library in U16-E3; A16 deepens
+L044,A,Trees and ensembles,Stacking and model averaging,technique,2,ESL;PML1;PRML,excluded,,,variant: averaging committees as in bagging (U16); stacking a learned combiner is a paragraph
+L045,A,Trees and ensembles,Mixture of experts,method,2,PRML;PML1;ESL;BISHOP24,trunk,U38,meet,A01 B1 builds top-k routing
+L046,A,Trees and ensembles,Variable importance and partial dependence,technique,2,ESL;PML1,trunk,U16,use,feature importance shown and qualified; partial dependence not taught
+L047,A,Trees and ensembles,"Multiclass reductions (one-vs-rest, one-vs-one)",technique,1,UML;PML1;ESL,excluded,,,superseded: softmax over classes (U08) handles multiclass directly
+L048,A,Trees and ensembles,Learning to rank,problem,1,UML;PML1;NEURIPS,ascent,A16,,
+L049,A,Trees and ensembles,Class imbalance and cost-sensitive learning,problem,2,PML1;ESL,trunk,U16,build,threshold chosen by costs; precision and recall
+L050,A,Trees and ensembles,Semi-supervised learning,problem,2,PML1;PML2;ESL;ICML,excluded,,,superseded: self-supervised pretraining then adaptation with few labels (U26) and self-generated data (U38) are the current route
+L051,A,Trees and ensembles,Active learning,problem,1,PML2;ICML,ascent,A12,,
+L052,A,Clustering,k-means clustering,method,3,PRML;ESL;PML1;UML,trunk,U17,build,
+L053,A,Clustering,Gaussian mixture models,method,3,PRML;PML1;ESL,trunk,U17,derive,
+L054,A,Clustering,Hierarchical (agglomerative) clustering,method,2,ESL;PML1;UML,excluded,,,"variant: clustering by distance (U15, U17); agglomerative merging is a paragraph"
+L055,A,Clustering,Spectral clustering,method,2,ESL;PML1;UML,excluded,,,variant: eigenvectors (U17) of a similarity graph followed by k-means (U17)
+L056,A,Clustering,Density-based clustering (DBSCAN),method,2,PML1,excluded,,,variant: neighbour counting (U15) used to define clusters; a paragraph
+L057,A,Clustering,k-medoids and vector quantisation,method,1,ESL;PRML,trunk,U28;U17,use,vector quantisation in U28; k-medoids is a k-means variant
+L058,A,Clustering,Self-organising maps,method,1,ESL,excluded,,,"superseded: by learned embeddings and nonlinear maps (U17, U23)"
+L059,A,Clustering,Affinity propagation,method,1,PML1,excluded,,,specialist: clustering algorithm
+L060,A,Clustering,"Cluster validity measures (silhouette, Rand index)",technique,2,PML1;ESL,excluded,,,practice: cluster-quality scores for data analysis
+L061,A,Clustering,Association rules and market-basket analysis,method,1,ESL,excluded,,,outside: data mining
+L062,A,Dimensionality reduction,Principal component analysis,method,3,PRML;ESL;PML1;GBC;BISHOP24,trunk,U17,derive,
+L063,A,Dimensionality reduction,Probabilistic PCA,method,2,PRML;PML1,excluded,,,variant: PCA (U17) recast as a Gaussian latent-variable model fitted by EM (U17); a paragraph
+L064,A,Dimensionality reduction,Factor analysis,method,2,PRML;PML1;ESL,excluded,,,"variant: Gaussian latent-variable model like probabilistic PCA, fitted by EM (U17)"
+L065,A,Dimensionality reduction,Independent component analysis,method,2,PRML;ESL;PML1,ascent,A15,,
+L066,A,Dimensionality reduction,Singular value decomposition,math,3,PML1;GBC;ESL;D2L,trunk,U17,build,
+L067,A,Dimensionality reduction,Non-negative matrix factorisation,method,2,ESL;PML1,excluded,,,variant: low-rank factorisation by descent (U17) with a non-negativity constraint
+L068,A,Dimensionality reduction,Multidimensional scaling,method,1,ESL;PML1,excluded,,,specialist: classical embedding method
+L069,A,Dimensionality reduction,Isomap and locally linear embedding,method,2,PRML;ESL;PML1,excluded,,,superseded: nonlinear maps such as t-SNE (U17)
+L070,A,Dimensionality reduction,Laplacian eigenmaps,method,1,ESL;PML1,excluded,,,specialist: spectral embedding
+L071,A,Dimensionality reduction,t-SNE,method,2,PML1;ICML,trunk,U17,use,
+L072,A,Dimensionality reduction,UMAP,method,2,PML1;ICML,trunk,U17,use,covered by the must-teach item on nonlinear maps for looking at data; t-SNE is the named example
+L073,A,Dimensionality reduction,Random projections and Johnson-Lindenstrauss lemma,concept,1,PML1;UML,excluded,,,specialist: random-projection theory; U42 touches near-orthogonality only
+L074,A,Dimensionality reduction,Manifold hypothesis and principal curves,concept,1,ESL;GBC;PRML,trunk,U15,use,real data lie on thinner sets
+L075,A,Density estimation and latent variable models,Kernel density estimation (Parzen windows),method,2,PRML;ESL;PML1,excluded,,,variant: Gaussian kernel with a bandwidth as in kernel regression (U15)
+L076,A,Density estimation and latent variable models,Maximum likelihood estimation,concept,3,PRML;PML1;GBC;UML;BISHOP24,trunk,U08,derive,
+L077,A,Density estimation and latent variable models,Maximum a posteriori estimation,concept,3,PRML;PML1;GBC,trunk,U09,derive,
+L078,A,Density estimation and latent variable models,Exponential family distributions,math,2,PRML;PML1;PML2;BISHOP24,excluded,,,"variant: Gaussian, Bernoulli, categorical and Beta are met (U07, U08, U18); the common exponential form is a paragraph"
+L079,A,Density estimation and latent variable models,Conjugate priors,concept,2,PRML;PML1,trunk,U18,derive,
+L080,A,Density estimation and latent variable models,Latent variable models,concept,2,PRML;PML1;PML2;BISHOP24,trunk,U17;U28,derive,
+L081,A,Density estimation and latent variable models,Topic models (latent Dirichlet allocation),method,2,PML1;PML2;ICML,excluded,,,"superseded: by embeddings and language models (U23, U25)"
+L082,A,Density estimation and latent variable models,Hidden Markov models,method,2,PRML;PML1;ESL,trunk,U14,build,
+L083,A,Density estimation and latent variable models,Linear dynamical systems and Kalman filter,method,2,PRML;PML1;PML2,excluded,,,variant: HMM forward filtering (U14) with Gaussian states (U17 multivariate Gaussian); a paragraph
+L084,A,Density estimation and latent variable models,Anomaly and novelty detection,problem,2,PML1;ICML;NEURIPS,excluded,,,"variant: low density under a model (U17, U29) or large distance (U15) as the score; a paragraph"
+L085,A,Model selection and evaluation,Overfitting and underfitting,concept,3,PRML;ESL;PML1;UML;GBC;D2L;UDL,trunk,U09,build,
+L086,A,Model selection and evaluation,"Train, validation and test splits",skill,3,PML1;ESL;GBC;D2L;UDL,trunk,U09,build,
+L087,A,Model selection and evaluation,Cross-validation,technique,3,PRML;ESL;PML1;UML;GBC;D2L,trunk,U09,build,
+L088,A,Model selection and evaluation,Bootstrap and resampling,technique,2,ESL;PML1,trunk,U18;U16,build,
+L089,A,Model selection and evaluation,"Information criteria (AIC, BIC)",technique,2,PRML;ESL;PML1,excluded,,,variant: crude approximations to model evidence (U18)
+L090,A,Model selection and evaluation,Bayesian model comparison and marginal likelihood,concept,2,PRML;PML1;PML2,trunk,U18,derive,
+L091,A,Model selection and evaluation,Empirical Bayes and evidence approximation,technique,1,PRML;PML1,trunk,U18,use,evidence used to choose model settings; A10 B2 fits hyperparameters this way
+L092,A,Model selection and evaluation,"Hyperparameter search (grid, random, Bayesian optimisation)",technique,2,PML1;PML2;GBC;D2L;ICML,trunk,U21;U09,use,grid and random search; Bayesian optimisation in A10
+L093,A,Model selection and evaluation,"Precision, recall and F-score",concept,3,PML1;D2L;ESL,trunk,U16,build,F-score not named
+L094,A,Model selection and evaluation,ROC curves and AUC,concept,3,PML1;ESL,trunk,U16,build,
+L095,A,Model selection and evaluation,Probabilistic calibration,concept,2,PML1;PML2;ICML,trunk,U16;U18,build,
+L096,A,Model selection and evaluation,Statistical tests for model comparison,technique,1,PML1;ESL,trunk,U18;U44,build,
+L097,A,Model selection and evaluation,Loss functions and decision theory,concept,2,PRML;PML1;ESL,trunk,U14;U16,derive,
+L098,A,Model selection and evaluation,"Entropy, KL divergence and mutual information",math,3,PRML;PML1;GBC;BISHOP24,trunk,U08,derive,mutual information is never named; add one line in U08
+L099,A,Model selection and evaluation,Conformal prediction,method,2,PML2;ICML;NEURIPS,ascent,A10;A14,,
+L100,A,Model selection and evaluation,Dataset shift and covariate shift,problem,2,PML2;PML1;ICML;NEURIPS,trunk,U27;U36;U43,use,
+L101,A,Model selection and evaluation,Missing data and imputation,problem,1,PML1;ESL;PRML,excluded,,,specialist: statistical treatment of missing values
+L102,A,Learning theory,PAC learning framework,concept,2,UML,trunk,U19,derive,
+L103,A,Learning theory,Empirical risk minimisation,concept,3,UML;GBC;ESL;PML1,trunk,U19;U09,derive,minimising average training loss throughout; the name ERM should be given in U19
+L104,A,Learning theory,Uniform convergence,math,2,UML,trunk,U19,derive,union bound over a finite class
+L105,A,Learning theory,VC dimension,concept,2,UML;ESL;GBC,trunk,U19,use,
+L106,A,Learning theory,Rademacher complexity,math,2,UML;PML2;ICML,excluded,,,variant: another capacity measure in place of VC dimension (U19)
+L107,A,Learning theory,No free lunch theorem,concept,2,UML;GBC,trunk,U19,derive,
+L108,A,Learning theory,Sample complexity,concept,2,UML;ICML,trunk,U19,derive,
+L109,A,Learning theory,Structural risk minimisation,concept,1,UML;ESL,excluded,,,variant: penalised fitting (U09) justified by capacity bounds (U19)
+L110,A,Learning theory,Generalisation bounds via stability,math,1,UML,excluded,,,specialist: learning theory
+L111,A,Learning theory,PAC-Bayes bounds,math,1,PML2;ICML;NEURIPS,ascent,A09,,
+L112,A,Learning theory,Convex learning problems and surrogate losses,math,2,UML;ESL,trunk,U19,derive,which losses are convex; surrogacy for 0-1 loss not stated
+L113,A,Learning theory,Weak learnability and boosting theory,math,1,UML,excluded,,,specialist: learning theory
+L114,A,Learning theory,Online learning and regret minimisation,concept,2,UML;PML2;ICML;NEURIPS,trunk,U31;U19,derive,
+L115,A,Learning theory,Multi-armed bandits,problem,2,PML2;UML;ICML;NEURIPS,trunk,U31,derive,
+L116,A,Learning theory,Compression bounds and computational complexity of learning,math,1,UML,ascent,A09,,
+L117,A,Bayesian methods,Bayesian inference and posterior distributions,concept,3,PRML;PML1;PML2;BISHOP24,trunk,U18,derive,
+L118,A,Bayesian methods,Bayesian linear regression,method,2,PRML;PML1;BISHOP24,trunk,U18,build,
+L119,A,Bayesian methods,Bayesian logistic regression,method,2,PRML;PML1,excluded,,,variant: Laplace approximation (U18) applied to logistic regression (U08)
+L120,A,Bayesian methods,Posterior predictive distribution,concept,2,PRML;PML1,trunk,U18,derive,
+L121,A,Bayesian methods,Hierarchical Bayesian models,concept,2,PML1;PML2,ascent,A10,,
+L122,A,Bayesian methods,Non-informative and improper priors,concept,1,PML1;PRML,excluded,,,specialist: Bayesian statistics
+L123,A,Bayesian methods,Bayesian nonparametrics (Dirichlet process),method,1,PML2;ICML,excluded,,,specialist: Bayesian nonparametrics
+L124,A,Bayesian methods,Bayesian neural networks,method,2,PRML;PML2;BISHOP24;ICML;NEURIPS,ascent,A10,,
+L125,A,Bayesian methods,Simulation-based (likelihood-free) inference,method,1,PML2;NEURIPS;ICML,ascent,A10,,
+L126,A,Gaussian processes,Gaussian process regression,method,2,PRML;PML1;PML2;ESL,trunk,U18,use,derived in A10 B2
+L127,A,Gaussian processes,Covariance functions and kernel design for GPs,concept,2,PRML;PML1;PML2,trunk,U18;U15,use,
+L128,A,Gaussian processes,Gaussian process classification,method,1,PRML;PML1,excluded,,,variant: GP (U18) with a logistic likelihood and Laplace approximation (U18)
+L129,A,Gaussian processes,GP hyperparameter learning via marginal likelihood,technique,1,PRML;PML1;PML2,ascent,A10,,
+L130,A,Gaussian processes,Sparse and inducing-point Gaussian processes,method,1,PML1;PML2,ascent,A10,,
+L131,A,Gaussian processes,Bayesian optimisation,method,2,PML2;ICML;NEURIPS,ascent,A10,,
+L132,A,Gaussian processes,Neural network and GP correspondence (infinite width),concept,1,PML2;PRML;ICML,trunk,U27,meet,wide networks as kernel machines; A09 deepens
+L133,A,Approximate inference,Expectation-maximisation algorithm,method,2,PRML;PML1;ESL;BISHOP24,trunk,U17,derive,
+L134,A,Approximate inference,Evidence lower bound (ELBO),math,3,PRML;PML1;PML2;BISHOP24;UDL,trunk,U17;U28,derive,
+L135,A,Approximate inference,Variational inference (mean-field),method,2,PRML;PML1;PML2;BISHOP24,trunk,U18;U28,derive,
+L136,A,Approximate inference,Stochastic and black-box variational inference,method,2,PML2;ICML;NEURIPS,trunk,U28,derive,VAE training with reparameterisation and score-function gradients is stochastic VI
+L137,A,Approximate inference,Laplace approximation,method,2,PRML;PML1;PML2,trunk,U18,use,
+L138,A,Approximate inference,Expectation propagation,method,1,PRML;PML2,excluded,,,specialist: approximate inference
+L139,A,Approximate inference,Monte Carlo estimation,concept,2,PRML;PML1;BISHOP24,trunk,U07,build,
+L140,A,Approximate inference,Importance sampling,method,2,PRML;PML1;PML2,trunk,U14,use,"Gap found by the coverage audit; added to U14 at this depth. only special cases appear (likelihood weighting U14, policy ratios U34); the general reweighting of proposal samples underlies off-policy RL, PPO and many estimators"
+L141,A,Approximate inference,Rejection sampling,method,1,PRML;PML1;BISHOP24,ascent,A13,,"speculative decoding proof; U38's rejection sampling is a filtering step, not the sampler"
+L142,A,Approximate inference,Markov chain Monte Carlo basics,concept,2,PRML;PML1;PML2;BISHOP24,trunk,U18;U14,build,
+L143,A,Approximate inference,Metropolis-Hastings algorithm,method,2,PRML;PML1;PML2,trunk,U18,build,
+L144,A,Approximate inference,Gibbs sampling,method,2,PRML;PML1;PML2,trunk,U14,build,
+L145,A,Approximate inference,Hamiltonian Monte Carlo,method,2,PRML;PML2;ICML,ascent,A10,,
+L146,A,Approximate inference,Langevin dynamics and stochastic gradient MCMC,method,2,PML2;ICML;BISHOP24,trunk,U29,build,Langevin sampling; stochastic-gradient MCMC not taught
+L147,A,Approximate inference,Sequential Monte Carlo and particle filters,method,1,PML2;PML1,ascent,A10,,
+L148,A,Approximate inference,MCMC convergence diagnostics,technique,1,PML1;PML2,ascent,A10,,
+L149,A,Approximate inference,Annealed importance sampling,method,1,PML2;PRML,excluded,,,specialist: Monte Carlo methods
+L150,A,Approximate inference,Message passing and belief propagation,method,2,PRML;PML1;PML2,trunk,U14;U11,build,"exact message passing on chains and the (+,x) fold; loopy belief propagation not taught"
+L151,A,Graphical models,Bayesian networks (directed graphical models),concept,2,PRML;PML1;ESL;BISHOP24,trunk,U14,build,
+L152,A,Graphical models,Conditional independence and d-separation,concept,2,PRML;PML1,trunk,U14,derive,d-separation itself only in A15
+L153,A,Graphical models,Markov random fields (undirected models),concept,2,PRML;PML1;ESL,excluded,,,variant: graph factorisation (U14) with undirected factors read as energies (U29)
+L154,A,Graphical models,Factor graphs and sum-product algorithm,method,1,PRML;PML1,trunk,U11;U14,build,
+L155,A,Graphical models,Exact inference and junction tree,method,1,PRML;PML1;PML2,excluded,,,specialist: exact inference
+L156,A,Graphical models,Conditional random fields,method,1,PML1;PML2,excluded,,,"specialist: structured prediction, largely superseded by neural sequence models"
+L157,A,Graphical models,Parameter learning in graphical models,method,1,PRML;PML1;PML2,trunk,U14;U17,build,
+L158,A,Graphical models,Structure learning of graphical models,method,1,PML1;PML2;ESL;NEURIPS,ascent,A15,,
+L159,A,Graphical models,Gaussian graphical models and graphical lasso,method,1,ESL;PML1,excluded,,,specialist: sparse covariance estimation
+L160,A,Graphical models,Causal discovery and causal graphical models,concept,1,PML2;ICML;NEURIPS,trunk,U14,derive,intervention as cutting arrows; causal discovery only in A15
+L161,B,Neural network fundamentals,Artificial neuron and perceptron unit,concept,3,GBC;D2L;BISHOP24;UDL,trunk,U20;U08,build,
+L162,B,Neural network fundamentals,Multilayer perceptron,method,3,GBC;D2L;BISHOP24;UDL;PRML,trunk,U20,build,
+L163,B,Neural network fundamentals,Universal approximation theorem,math,2,GBC;BISHOP24;UDL,trunk,U20,derive,
+L164,B,Neural network fundamentals,"Activation functions (sigmoid, tanh, ReLU, GELU)",concept,3,GBC;D2L;BISHOP24;UDL,trunk,U20;U08;U23,build,"ReLU, sigmoid, tanh in gates; GELU only via cards and A01"
+L165,B,Neural network fundamentals,"Loss functions as maximum likelihood (cross-entropy, MSE)",concept,3,GBC;UDL;BISHOP24;D2L,trunk,U08,derive,
+L166,B,Neural network fundamentals,Output units and softmax,concept,3,GBC;D2L;UDL,trunk,U08,derive,
+L167,B,Neural network fundamentals,Depth versus width and expressivity,concept,2,GBC;UDL;BISHOP24,trunk,U20;U21,build,width sweep and stacking; depth-efficiency results not taught
+L168,B,Neural network fundamentals,"Weight initialisation (Xavier, He)",technique,2,GBC;D2L;UDL,trunk,U21,derive,
+L169,B,Backpropagation and autodiff,Backpropagation,method,3,GBC;D2L;BISHOP24;UDL;PRML,trunk,U06;U20;U11,derive,
+L170,B,Backpropagation and autodiff,Computational graphs,concept,2,GBC;D2L;BISHOP24,trunk,U06,derive,
+L171,B,Backpropagation and autodiff,Automatic differentiation (forward and reverse mode),method,3,BISHOP24;GBC;D2L;PML1;ICML,trunk,U06,build,reverse mode only; forward mode never taught
+L172,B,Backpropagation and autodiff,"Jacobian, Hessian and Hessian-vector products",math,2,BISHOP24;GBC;PRML,trunk,U21;U29,derive,"Hessian named in U21, Jacobian determinant in U29; Hessian-vector products in A09"
+L173,B,Backpropagation and autodiff,Gradient checking,skill,1,GBC;D2L,trunk,U06,build,
+L174,B,Backpropagation and autodiff,Differentiable programming and implicit differentiation,technique,1,PML2;ICML;NEURIPS,excluded,,,specialist: implicit differentiation and differentiable programming
+L175,B,Optimisation and training,Gradient descent,method,3,GBC;D2L;BISHOP24;UDL,trunk,U03;U04,derive,
+L176,B,Optimisation and training,Stochastic and mini-batch gradient descent,method,3,GBC;D2L;BISHOP24;UDL,trunk,U21,derive,
+L177,B,Optimisation and training,Momentum and Nesterov acceleration,technique,3,GBC;D2L;BISHOP24;UDL,trunk,U21,build,Nesterov not named
+L178,B,Optimisation and training,"Adaptive learning rates (AdaGrad, RMSProp)",technique,2,GBC;D2L;BISHOP24,trunk,U21,build,per-knob step sizes; RMSProp implemented in U21-E2
+L179,B,Optimisation and training,Adam and AdamW,method,3,GBC;D2L;BISHOP24;UDL,trunk,U21,build,
+L180,B,Optimisation and training,Learning rate schedules and warmup,technique,2,D2L;UDL;BISHOP24,trunk,U21,use,
+L181,B,Optimisation and training,Gradient clipping,technique,2,GBC;D2L;UDL,trunk,U21,use,
+L182,B,Optimisation and training,Vanishing and exploding gradients,problem,3,GBC;D2L;BISHOP24;UDL,trunk,U21;U23,derive,
+L183,B,Optimisation and training,Non-convex loss surfaces and saddle points,concept,2,GBC;UDL;BISHOP24,trunk,U19;U03;U21,derive,convexity and many valleys; saddle points not named
+L184,B,Optimisation and training,Second-order and natural gradient methods,method,1,GBC;PML2;BISHOP24,trunk,U21,derive,Newton's step; natural gradient not taught
+L185,B,Optimisation and training,Quasi-Newton methods (L-BFGS),method,1,GBC;PML1,excluded,,,variant: approximating Newton's step (U21)
+L186,B,Optimisation and training,Large-batch training and learning-rate scaling,technique,2,D2L;UDL;ICML,excluded,,,variant: follows from U21's minibatch-noise derivation; batch-size scaling rules are a paragraph
+L187,B,Optimisation and training,Mixed-precision and low-precision training,technique,2,D2L;ICML;NEURIPS,trunk,U37,use,
+L188,B,Optimisation and training,Data and model parallel training,technique,2,D2L;ICML;NEURIPS,trunk,U37,meet,A13 derives
+L189,B,Optimisation and training,Gradient checkpointing and memory efficiency,technique,1,D2L;ICML,excluded,,,practice: memory engineering for training
+L190,B,Optimisation and training,Batch normalisation,technique,3,GBC;D2L;UDL;BISHOP24,trunk,U21,build,
+L191,B,Optimisation and training,Layer normalisation,technique,2,D2L;UDL;BISHOP24,trunk,U21;U24,build,
+L192,B,Optimisation and training,"Group, instance and RMS normalisation",technique,1,UDL;D2L;ICML,ascent,A01,,
+L193,B,Optimisation and training,Residual connections,technique,3,GBC;D2L;UDL;BISHOP24,trunk,U21;U24,build,
+L194,B,Regularisation,Weight decay (L2 penalty),technique,3,GBC;D2L;UDL;BISHOP24,trunk,U09;U21;U27,derive,
+L195,B,Regularisation,Dropout,technique,3,GBC;D2L;UDL;BISHOP24,trunk,U21,use,
+L196,B,Regularisation,Early stopping,technique,3,GBC;D2L;UDL;BISHOP24,trunk,U21,use,
+L197,B,Regularisation,Data augmentation,technique,3,GBC;D2L;UDL;BISHOP24,trunk,U22,use,
+L198,B,Regularisation,Label smoothing,technique,2,UDL;D2L,excluded,,,variant: softened targets as in distillation (U26)
+L199,B,Regularisation,Mixup and CutMix,technique,1,UDL;D2L,excluded,,,variant: data augmentation (U22) by blending examples
+L200,B,Regularisation,Noise injection,technique,1,GBC;UDL,excluded,,,"variant: data augmentation (U22), dropout (U21) and denoising (U28)"
+L201,B,Regularisation,Parameter sharing and tying,concept,1,GBC;BISHOP24,trunk,U22,build,
+L202,B,Regularisation,Model ensembles and deep ensembles,technique,2,GBC;UDL;BISHOP24;PML2,trunk,U16,build,deep ensembles in A10
+L203,B,Regularisation,Adversarial training,technique,2,GBC;UDL;ICLR,ascent,A14,,
+L204,B,Regularisation,Network pruning and sparsity,technique,1,D2L;GBC;ICLR,trunk,U27,meet,
+L205,B,Convolutional networks,Convolution and cross-correlation operation,concept,3,GBC;D2L;UDL;BISHOP24;GDL,trunk,U22,derive,
+L206,B,Convolutional networks,Pooling,technique,2,GBC;D2L;UDL,trunk,U22,build,
+L207,B,Convolutional networks,"Padding, stride and receptive field",concept,2,D2L;UDL;GBC,trunk,U22,derive,
+L208,B,Convolutional networks,"Early CNN classifiers (LeNet, AlexNet, VGG)",method,2,D2L;UDL;GBC,excluded,,,superseded: by residual networks (U22); history not needed to use them
+L209,B,Convolutional networks,ResNet,method,3,D2L;UDL;BISHOP24;GBC,trunk,U21;U22,build,
+L210,B,Convolutional networks,Inception and DenseNet,method,1,D2L;UDL,excluded,,,superseded: by residual networks and transformers
+L211,B,Convolutional networks,Depthwise separable convolutions and efficient CNNs,method,1,D2L;UDL;ICLR,excluded,,,specialist: efficient vision architectures
+L212,B,Convolutional networks,Transposed convolution and upsampling,technique,1,D2L;UDL,excluded,,,specialist: dense-prediction architecture detail
+L213,B,Convolutional networks,U-Net,method,2,UDL;BISHOP24;D2L,ascent,A06;A07,,
+L214,B,Convolutional networks,Object detection and semantic segmentation,problem,1,D2L;UDL;GBC;ICLR,trunk,U22,meet,
+L215,B,Recurrent networks and sequence models,Recurrent neural networks and BPTT,method,2,GBC;D2L;UDL;BISHOP24,trunk,U23,build,
+L216,B,Recurrent networks and sequence models,Long short-term memory,method,2,GBC;D2L;BISHOP24,trunk,U23,use,
+L217,B,Recurrent networks and sequence models,Gated recurrent unit,method,2,GBC;D2L,trunk,U23,use,
+L218,B,Recurrent networks and sequence models,Sequence-to-sequence encoder-decoder,method,2,GBC;D2L;BISHOP24,trunk,U23,use,
+L219,B,Recurrent networks and sequence models,Bidirectional and deep recurrent networks,method,1,GBC;D2L,excluded,,,variant: recurrent networks (U23) run both ways or stacked
+L220,B,Recurrent networks and sequence models,"Word embeddings (word2vec, GloVe)",method,2,GBC;D2L;BISHOP24;UDL,trunk,U23,build,
+L221,B,Recurrent networks and sequence models,Beam search and sequence decoding,technique,1,D2L;GBC;BISHOP24,trunk,U25,build,
+L222,B,Recurrent networks and sequence models,Echo state networks and reservoir computing,method,1,GBC,excluded,,,specialist: reservoir computing
+L223,B,Recurrent networks and sequence models,"State space sequence models (S4, Mamba)",method,1,ICLR;ICML;NEURIPS,ascent,A01,,
+L224,B,Attention and transformers,Attention mechanism,concept,3,D2L;UDL;BISHOP24;GBC,trunk,U24,derive,
+L225,B,Attention and transformers,Self-attention and multi-head attention,method,3,D2L;UDL;BISHOP24,trunk,U24,derive,
+L226,B,Attention and transformers,Transformer architecture,method,3,D2L;UDL;BISHOP24;ICLR,trunk,U24,build,
+L227,B,Attention and transformers,"Positional encodings (sinusoidal, rotary)",technique,2,D2L;UDL;BISHOP24,trunk,U24,build,
+L228,B,Attention and transformers,"Encoder-only and decoder-only transformers (BERT, GPT)",method,2,D2L;UDL;BISHOP24,trunk,U24;U26,build,
+L229,B,Attention and transformers,Vision transformers,method,2,D2L;UDL;BISHOP24;ICLR,trunk,U26,build,
+L230,B,Attention and transformers,Subword tokenisation (BPE),technique,2,D2L;UDL;BISHOP24,trunk,U25,build,
+L231,B,Attention and transformers,"Efficient attention (sparse, linear, FlashAttention)",method,1,ICML;ICLR;NEURIPS,ascent,A13;A01,,
+L232,B,Attention and transformers,Language modelling and large language model pretraining,concept,2,BISHOP24;UDL;D2L;ICLR,trunk,U25;U38,build,
+L233,B,Attention and transformers,Neural scaling laws,concept,2,BISHOP24;UDL;ICML;ICLR,trunk,U37,derive,
+L234,B,Attention and transformers,Sparse mixture-of-experts layers,method,1,ICML;ICLR;NEURIPS,trunk,U38,meet,
+L235,B,Attention and transformers,In-context learning,concept,1,BISHOP24;ICLR;ICML,trunk,U39;U25,use,
+L236,B,Graph and geometric networks,Message passing neural networks,method,2,GDL;BISHOP24;ICML;NEURIPS,trunk,U22,build,
+L237,B,Graph and geometric networks,Graph convolutional networks,method,2,GDL;BISHOP24;D2L;UDL,trunk,U22,build,instance of the message passing built in U22; GCN named in A16
+L238,B,Graph and geometric networks,Graph attention networks,method,1,GDL;BISHOP24;UDL,excluded,,,variant: attention (U24) as the aggregator in message passing (U22)
+L239,B,Graph and geometric networks,Graph pooling and readout,technique,1,GDL;UDL,trunk,U22,build,
+L240,B,Graph and geometric networks,Expressive power of GNNs (Weisfeiler-Leman),math,1,GDL;ICLR;ICML,ascent,A16,,
+L241,B,Graph and geometric networks,Over-smoothing and oversquashing in GNNs,problem,1,GDL;ICLR,ascent,A16,,
+L242,B,Graph and geometric networks,Permutation invariance and equivariance (Deep Sets),concept,2,GDL;BISHOP24,trunk,U22;U24,derive,
+L243,B,Graph and geometric networks,Group equivariant convolutional networks,method,1,GDL;BISHOP24;ICML,ascent,A12,,
+L244,B,Graph and geometric networks,"Equivariant networks for 3D geometry (E(3), SE(3))",method,1,GDL;ICML;NEURIPS,ascent,A12,,
+L245,B,Graph and geometric networks,"Geometric deep learning blueprint (symmetry, scale separation)",concept,1,GDL,trunk,U22,meet,
+L246,B,Graph and geometric networks,Graph transformers,method,1,GDL;ICLR,ascent,A16,,
+L247,B,Graph and geometric networks,Neural ordinary differential equations,method,1,BISHOP24;ICML;NEURIPS;ICLR,excluded,,,specialist: continuous-depth networks
+L248,B,Representation and self-supervised learning,"Autoencoders (undercomplete, denoising, sparse)",method,2,GBC;BISHOP24;D2L;PML2,trunk,U28;U42,build,
+L249,B,Representation and self-supervised learning,Distributed representations and embeddings,concept,2,GBC;BISHOP24;UDL,trunk,U23;U26,build,
+L250,B,Representation and self-supervised learning,"Contrastive learning (InfoNCE, SimCLR)",method,2,PML2;BISHOP24;ICLR;ICML;NEURIPS,trunk,U26,derive,
+L251,B,Representation and self-supervised learning,"Masked prediction (BERT, masked autoencoders)",method,2,BISHOP24;UDL;ICLR,trunk,U26,build,
+L252,B,Representation and self-supervised learning,"Non-contrastive self-supervision (BYOL, DINO)",method,1,PML2;ICLR;ICML,ascent,A07,,
+L253,B,Representation and self-supervised learning,Multimodal learning (CLIP),method,2,BISHOP24;ICLR;ICML;NEURIPS,trunk,U26;U41,use,
+L254,B,Representation and self-supervised learning,Metric learning (triplet loss),method,1,PML2;ICLR,excluded,,,variant: contrastive loss (U26)
+L255,B,Representation and self-supervised learning,Disentangled representations,concept,1,PML2;GBC;ICLR;ICML,ascent,A15,,
+L256,B,Representation and self-supervised learning,Next-token (autoregressive) pretraining objective,concept,2,BISHOP24;UDL;ICLR,trunk,U25;U23,build,
+L257,B,Transfer learning,Transfer learning and fine-tuning,technique,3,GBC;D2L;BISHOP24;UDL;PML2,trunk,U26,build,
+L258,B,Transfer learning,"Parameter-efficient fine-tuning (adapters, LoRA)",technique,2,ICLR;ICML;NEURIPS,trunk,U26,build,
+L259,B,Transfer learning,Domain adaptation,problem,1,GBC;PML2;ICML;NEURIPS,excluded,,,specialist: adaptation under shift; fine-tuning (U26) and shift (U27) carry the idea
+L260,B,Transfer learning,Multitask learning,technique,2,GBC;BISHOP24;ICLR,excluded,,,variant: one body with several heads (U22) and shared pretraining (U26)
+L261,B,Transfer learning,Meta-learning and few-shot learning,problem,1,PML2;ICLR;ICML,ascent,A16,,
+L262,B,Transfer learning,Knowledge distillation,technique,2,ICLR;ICML;D2L;PML2,trunk,U26,build,
+L263,B,Transfer learning,Continual learning and catastrophic forgetting,problem,1,PML2;ICLR;ICML;NEURIPS,ascent,A16,,
+L264,B,Transfer learning,Foundation models and pretrained model reuse,concept,2,BISHOP24;ICLR;ICML;NEURIPS,trunk,U26;U38,build,
+L265,B,Generative models,"Autoregressive generative models (PixelCNN, GPT)",method,2,GBC;UDL;BISHOP24;PML2,trunk,U25,build,
+L266,B,Generative models,Variational autoencoders,method,3,GBC;UDL;BISHOP24;PML2,trunk,U28,derive,
+L267,B,Generative models,Reparameterisation trick,technique,3,BISHOP24;UDL;PML2;GBC,trunk,U28,derive,
+L268,B,Generative models,Posterior collapse and beta-VAE,problem,1,PML2;UDL;ICLR,trunk,U28,use,
+L269,B,Generative models,Generative adversarial networks,method,3,GBC;UDL;BISHOP24;D2L;PML2,trunk,U29,build,
+L270,B,Generative models,GAN training instability and mode collapse,problem,2,GBC;UDL;PML2,trunk,U29,use,
+L271,B,Generative models,Wasserstein GAN and gradient penalty,method,1,UDL;PML2;ICLR,excluded,,,variant: a different critic distance in the GAN game (U29)
+L272,B,Generative models,Conditional and style-based GANs,method,1,UDL;PML2;D2L,excluded,,,superseded: by guided diffusion (U30)
+L273,B,Generative models,Change of variables and normalising flows,method,2,UDL;BISHOP24;PML2;GBC,trunk,U29,derive,
+L274,B,Generative models,"Coupling layers and autoregressive flows (RealNVP, MAF)",method,1,UDL;PML2,trunk,U29,build,
+L275,B,Generative models,Continuous normalising flows,method,1,BISHOP24;PML2;ICML;ICLR,trunk,U30,build,flow matching trains a continuous flow; the CNF name is not given
+L276,B,Generative models,Energy-based models,method,2,GBC;BISHOP24;PML2;UDL,trunk,U29,derive,
+L277,B,Generative models,Restricted Boltzmann machines and contrastive divergence,method,1,GBC;PML2;PML1,excluded,,,"superseded: by score-based and diffusion models (U29, U30)"
+L278,B,Generative models,Deep belief networks and deep Boltzmann machines,method,1,GBC;PML2,excluded,,,superseded: historical deep generative models
+L279,B,Generative models,Score matching and denoising score matching,method,2,BISHOP24;PML2;ICLR,trunk,U30;U29,derive,
+L280,B,Generative models,Denoising diffusion probabilistic models,method,3,BISHOP24;UDL;PML2;ICLR;ICML,trunk,U30,derive,
+L281,B,Generative models,Score-based SDE view of diffusion,math,2,BISHOP24;PML2;ICLR,trunk,U30,derive,
+L282,B,Generative models,Classifier-free guidance,technique,2,BISHOP24;UDL;ICLR,trunk,U30,build,
+L283,B,Generative models,Latent diffusion models,method,2,BISHOP24;UDL;ICLR,trunk,U30,use,
+L284,B,Generative models,"Fast samplers (DDIM, consistency models)",technique,1,BISHOP24;ICLR;ICML,trunk,U30,build,
+L285,B,Generative models,Flow matching and rectified flow,method,2,PML2;ICLR;ICML;NEURIPS,trunk,U30,build,
+L286,B,Generative models,"Evaluation of generative models (FID, likelihood)",technique,2,UDL;PML2;ICLR,trunk,U29,use,
+L287,B,Deep learning theory and phenomena,Double descent,concept,2,UDL;BISHOP24;ICML;NEURIPS,trunk,U27,build,
+L288,B,Deep learning theory and phenomena,Implicit bias of gradient descent,concept,2,UDL;ICML;NEURIPS;ICLR,trunk,U27,derive,
+L289,B,Deep learning theory and phenomena,Neural tangent kernel,math,2,UDL;ICML;NEURIPS;ICLR,trunk,U27,meet,A09 derives
+L290,B,Deep learning theory and phenomena,Infinite-width limits and mean-field theory,math,1,PML2;ICML;NEURIPS,ascent,A09,,
+L291,B,Deep learning theory and phenomena,Feature learning versus lazy training,concept,1,ICML;NEURIPS;ICLR,trunk,U27,meet,
+L292,B,Deep learning theory and phenomena,Generalisation puzzle (fitting random labels),concept,2,UDL;GBC;ICML,ascent,A09,,
+L293,B,Deep learning theory and phenomena,Benign overfitting and interpolation,concept,1,ICML;NEURIPS,trunk,U27,build,
+L294,B,Deep learning theory and phenomena,Flat minima and sharpness,concept,1,UDL;GBC;ICLR,trunk,U27,use,
+L295,B,Deep learning theory and phenomena,Edge of stability,concept,1,ICLR;ICML,ascent,A09,,
+L296,B,Deep learning theory and phenomena,Loss landscape and mode connectivity,concept,1,UDL;ICLR;NEURIPS,excluded,,,specialist: loss-landscape geometry
+L297,B,Deep learning theory and phenomena,Lottery ticket hypothesis,concept,1,UDL;ICLR,trunk,U27,meet,
+L298,B,Deep learning theory and phenomena,Depth separation results,math,1,ICML;NEURIPS,excluded,,,specialist: approximation theory
+L299,B,Deep learning theory and phenomena,Neural collapse,concept,1,ICML;ICLR;NEURIPS,excluded,,,specialist: late-training geometry
+L300,B,Deep learning theory and phenomena,Grokking,concept,1,ICLR;ICML,trunk,U27,build,
+L301,B,Deep learning theory and phenomena,Adversarial examples and robustness,problem,2,GBC;UDL;ICLR;ICML;NEURIPS,trunk,U27;U43,build,
+L302,B,Practical methodology,"Building and training a model in an autodiff framework (PyTorch, JAX)",skill,3,D2L;UDL;ICLR,trunk,U20,build,
+L303,B,Practical methodology,Diagnosing training with learning curves,skill,2,GBC;D2L;UDL,trunk,U21,build,
+L304,B,Practical methodology,Choosing baselines and performance metrics,skill,2,GBC,trunk,U09;U44,build,
+L305,B,Practical methodology,Debugging neural network training,skill,2,GBC,trunk,U21,build,
+L306,B,Practical methodology,Deep learning hyperparameter tuning,skill,2,GBC;D2L;ICML,trunk,U21,use,
+L307,B,Practical methodology,"Dataset construction, labelling and curation",skill,2,D2L;ICLR;NEURIPS,trunk,U38,use,labelling not covered
+L308,B,Practical methodology,Reproducibility and random seeds,skill,1,ICLR;NEURIPS;ICML,trunk,U09;U44,build,
+L309,B,Practical methodology,GPU computing and efficiency,skill,1,D2L;GBC;ICML,trunk,U37,build,
+L310,B,Practical methodology,Model compression and quantisation,technique,2,D2L;ICLR;ICML;NEURIPS,trunk,U37,build,
+L311,B,Practical methodology,"Interpretability and attribution (saliency, probing)",technique,2,ICLR;ICML;NEURIPS;D2L,trunk,U42;U27,build,
+L312,B,Practical methodology,Uncertainty estimation and calibration in deep networks,technique,2,PML2;ICML;NEURIPS,ascent,A10;A14,,"overconfidence under shift shown in U27; methods (ensembles, temperature scaling) only in Ascents"
+L313,B,Practical methodology,Out-of-distribution detection,problem,1,PML2;ICLR;NEURIPS,excluded,,,specialist: robustness subfield
+A001,A_RL,Bandits,Multi-armed bandit problem,problem,2,SB;CS234,trunk,U31,build,
+A002,A_RL,Bandits,Epsilon-greedy action selection,method,2,SB;CS234,trunk,U31,build,
+A003,A_RL,Bandits,Upper confidence bound (UCB),method,2,SB;CS234,trunk,U31,derive,
+A004,A_RL,Bandits,Thompson sampling,method,2,CS234;PML2,trunk,U31,build,
+A005,A_RL,Bandits,Gradient bandit algorithms,method,1,SB,trunk,U34,derive,"U34-E1 derives the policy-gradient theorem on a bandit, which is the gradient bandit"
+A006,A_RL,Bandits,Regret,concept,2,CS234,trunk,U31;U19,derive,
+A007,A_RL,MDPs,Markov decision process formalism,math,3,SB;CS234;CS285,trunk,U32,build,
+A008,A_RL,MDPs,Return and discounting,concept,3,SB;CS234,trunk,U32,derive,
+A009,A_RL,MDPs,Value functions (state and action values),concept,3,SB;CS234;CS285,trunk,U32,build,
+A010,A_RL,MDPs,Bellman equations,math,3,SB;CS234,trunk,U32,derive,
+A011,A_RL,MDPs,Bellman optimality equation,math,3,SB;CS234,trunk,U32,derive,
+A012,A_RL,MDPs,Partially observable MDP (POMDP),concept,2,CS285;PML2,trunk,U32;U14,meet,
+A013,A_RL,MDPs,Markov games / stochastic games,concept,1,PML2,ascent,A05,,
+A014,A_RL,Dynamic programming,Iterative policy evaluation,method,2,SB;CS234,trunk,U32,build,
+A015,A_RL,Dynamic programming,Policy iteration,method,2,SB;CS234,trunk,U32,build,
+A016,A_RL,Dynamic programming,Value iteration,method,2,SB;CS234,trunk,U32,build,
+A017,A_RL,Dynamic programming,Generalised policy iteration,concept,2,SB,excluded,,,variant: the pattern shared by policy iteration and value iteration (U32) and SARSA/Q-learning (U33); one paragraph names it
+A018,A_RL,Monte Carlo and TD,Monte Carlo prediction and control,method,2,SB;CS234,trunk,U33,build,
+A019,A_RL,Monte Carlo and TD,Off-policy learning with importance sampling,technique,2,SB;CS234,excluded,,,"variant: reweighting by a probability ratio, taught as likelihood weighting (U14) and the policy ratio (U34), applied to off-policy returns"
+A020,A_RL,Monte Carlo and TD,TD(0) prediction,method,3,SB;CS234,trunk,U33,build,
+A021,A_RL,Monte Carlo and TD,SARSA,method,2,SB;CS234,trunk,U33,build,
+A022,A_RL,Monte Carlo and TD,Q-learning,method,3,SB;CS234;CS285,trunk,U33,build,
+A023,A_RL,Monte Carlo and TD,Expected SARSA,method,1,SB,excluded,,,variant: SARSA with an expectation over the next action in place of a sample (U33)
+A024,A_RL,Monte Carlo and TD,Double Q-learning and maximisation bias,problem,1,SB,trunk,U33,use,
+A025,A_RL,Monte Carlo and TD,n-step bootstrapping,method,1,SB,trunk,U33,use,
+A026,A_RL,Monte Carlo and TD,Eligibility traces and TD(lambda),method,2,SB,excluded,,,"variant: a weighted average of U33's n-step returns, the same lambda-mixing as GAE in U34"
+A027,A_RL,Monte Carlo and TD,Bootstrapping vs sampling trade-off,concept,2,SB,trunk,U33,build,
+A028,A_RL,Function approximation,Linear value function approximation and tile coding,method,1,SB,excluded,,,specialist: linear features and tile coding matter only inside classical RL; U33 goes straight to a network
+A029,A_RL,Function approximation,Semi-gradient TD methods,method,2,SB;CS234,trunk,U33,build,
+A030,A_RL,Function approximation,The deadly triad,problem,2,SB;CS234,trunk,U33,use,
+A031,A_RL,Function approximation,Deep Q-network (DQN),method,3,CS234;CS285,trunk,U33,build,
+A032,A_RL,Function approximation,Experience replay and target networks,technique,2,CS234;CS285,trunk,U33,build,
+A033,A_RL,Function approximation,"DQN extensions (double, dueling, prioritised replay, Rainbow)",method,1,CS234;CS285,ascent,A05,,
+A034,A_RL,Function approximation,"Distributional RL (C51, QR-DQN)",method,1,CS285;PML2,ascent,A05,,
+A035,A_RL,Policy gradients,Policy gradient theorem,math,3,SB;CS234;CS285,trunk,U34,derive,
+A036,A_RL,Policy gradients,REINFORCE,method,3,SB;CS285,trunk,U34,build,
+A037,A_RL,Policy gradients,Baselines and advantage functions,concept,2,SB;CS285,trunk,U34,derive,
+A038,A_RL,Policy gradients,Actor-critic methods,method,3,SB;CS234;CS285,trunk,U34,build,
+A039,A_RL,Policy gradients,Generalised advantage estimation (GAE),technique,2,CS285,trunk,U34,build,
+A040,A_RL,Policy gradients,Natural policy gradient,method,1,CS285,ascent,A05,,
+A041,A_RL,Policy gradients,Trust region policy optimisation (TRPO),method,2,CS234;CS285,trunk,U34,use,
+A042,A_RL,Policy gradients,Proximal policy optimisation (PPO),method,3,CS234;CS285,trunk,U34,use,
+A043,A_RL,Policy gradients,Deterministic policy gradient / DDPG / TD3,method,2,CS285,ascent,A05,,
+A044,A_RL,Policy gradients,Soft actor-critic and maximum-entropy RL,method,2,CS285;PML2,ascent,A05,,
+A045,A_RL,Policy gradients,Asynchronous advantage actor-critic (A3C/A2C),method,1,CS285,excluded,,,variant: U34's actor-critic run with parallel workers
+A046,A_RL,Model-based RL,Planning with learned models (Dyna),method,2,SB;CS285,trunk,U35,build,
+A047,A_RL,Model-based RL,Model predictive control,method,2,CS285,ascent,A08;A05,,
+A048,A_RL,Model-based RL,Monte Carlo tree search,method,2,SB;CS234;CS285,trunk,U12;U35,build,
+A049,A_RL,Model-based RL,AlphaGo / AlphaZero,method,2,SB;CS234;CS285,trunk,U35,build,
+A050,A_RL,Model-based RL,Latent world models (Dreamer),method,2,CS285;PML2,trunk,U35,meet,
+A051,A_RL,Model-based RL,MuZero,method,1,CS285,trunk,U35,meet,
+A052,A_RL,Model-based RL,Model-based policy optimisation and model error compounding,problem,1,CS285,ascent,A05,,
+A053,A_RL,Model-based RL,"Trajectory optimisation (LQR, iLQR)",method,1,CS285,excluded,,,outside: optimal control theory; A08 uses PD control instead
+A054,A_RL,Exploration,Intrinsic motivation and curiosity,concept,2,CS285;SB,trunk,U33,meet,
+A055,A_RL,Exploration,Count-based exploration and RND,method,1,CS285,excluded,,,"variant: a novelty bonus, as U33's exploration bonus card"
+A056,A_RL,Exploration,Posterior sampling for RL,method,1,CS234;PML2,excluded,,,variant: Thompson sampling (U31) applied to whole MDPs
+A057,A_RL,Exploration,Exploration-exploitation trade-off,concept,3,SB;CS234,trunk,U31,build,
+A058,A_RL,Exploration,Reward shaping,technique,1,SB;CS234,excluded,,,"specialist: weight 1, classical RL engineering"
+A059,A_RL,Exploration,Sparse reward and hindsight experience replay,technique,1,CS285,excluded,,,"specialist: weight 1, goal-conditioned robotics RL"
+A060,A_RL,Offline RL,Offline RL and distribution shift,problem,2,CS285,trunk,U36,use,
+A061,A_RL,Offline RL,Conservative Q-learning (CQL),method,1,CS285,ascent,A05,,
+A062,A_RL,Offline RL,Implicit Q-learning (IQL),method,1,CS285,ascent,A05,,
+A063,A_RL,Offline RL,Off-policy evaluation,technique,1,CS234;CS285,ascent,A05,,
+A064,A_RL,Offline RL,"Batch-constrained / policy-constraint methods (BCQ, AWAC)",method,1,CS285,ascent,A05,,
+A065,A_RL,Imitation learning,Behavioural cloning,method,2,CS285,trunk,U36,build,
+A066,A_RL,Imitation learning,DAgger and compounding error,method,2,CS285,trunk,U36,derive,
+A067,A_RL,Imitation learning,Inverse reinforcement learning,method,2,CS285;CS234,trunk,U36,meet,
+A068,A_RL,Imitation learning,Generative adversarial imitation learning (GAIL),method,1,CS285,ascent,A05,,
+A069,A_RL,Multi-agent and other,Self-play,technique,2,CS234;CS285,trunk,U35,build,
+A070,A_RL,Multi-agent and other,Nash equilibrium and game-theoretic RL,concept,1,PML2,trunk,U12;U36,derive,
+A071,A_RL,Multi-agent and other,"Cooperative multi-agent RL (QMIX, CTDE)",method,1,PML2,ascent,A05,,
+A072,A_RL,Multi-agent and other,Hierarchical RL and options,method,1,SB;CS234,excluded,,,specialist: hierarchical RL and options matter only inside RL research
+A073,A_RL,Multi-agent and other,Meta-RL and goal-conditioned RL,method,1,CS285,excluded,,,specialist: meta-RL and goal-conditioned RL are narrow RL subfields
+A074,A_RL,Multi-agent and other,Safe and constrained RL,problem,1,CS234;PML2,excluded,,,specialist: constrained RL is a narrow RL subfield
+A075,A_RL,Multi-agent and other,RL and psychology/neuroscience,concept,1,SB,excluded,,,outside: belongs to psychology and neuroscience
+A076,A_RL,Multi-agent and other,Evolutionary and black-box policy search,method,1,CS285,excluded,,,variant: U10's evolutionary search applied to policy parameters
+A077,B_NLP_LLM,Classical NLP,Text normalisation and regular expressions,skill,2,SLP3,excluded,,,practice: regex is a programming tool; U39 teaches regular grammars as finite automata
+A078,B_NLP_LLM,Classical NLP,N-gram language models and smoothing,method,2,SLP3,trunk,U23,build,
+A079,B_NLP_LLM,Classical NLP,Perplexity,concept,3,SLP3;CS224N,trunk,U23,derive,
+A080,B_NLP_LLM,Classical NLP,Naive Bayes text classification,method,2,SLP3,trunk,U14,build,
+A081,B_NLP_LLM,Classical NLP,Logistic regression for text classification,method,2,SLP3,trunk,U08,build,logistic regression is built in U08; text features need no new idea
+A082,B_NLP_LLM,Classical NLP,Part-of-speech tagging and HMMs,method,1,SLP3,trunk,U14;U11,build,HMMs and Viterbi are built; POS tagging as a task is not named
+A083,B_NLP_LLM,Classical NLP,Conditional random fields for sequence labelling,method,1,SLP3,excluded,,,"specialist: weight 1, structured prediction for sequence labelling"
+A084,B_NLP_LLM,Classical NLP,Named entity recognition,problem,2,SLP3;ACL,excluded,,,"superseded: task-specific taggers replaced by fine-tuned and prompted models (U26, U39); the task itself is a paragraph"
+A085,B_NLP_LLM,Classical NLP,Constituency and dependency parsing,problem,1,SLP3;CS224N;ACL,excluded,,,"specialist: weight 1, linguistic parsing"
+A086,B_NLP_LLM,Classical NLP,Coreference resolution,problem,1,SLP3,excluded,,,"specialist: weight 1, NLP task"
+A087,B_NLP_LLM,Classical NLP,Word senses and semantic lexicons,concept,1,SLP3,excluded,,,"specialist: weight 1, lexical semantics"
+A088,B_NLP_LLM,Classical NLP,Machine translation (statistical and neural),problem,2,SLP3;CS224N;ACL,trunk,U23;U24,use,seq2seq (U23) and encoder-decoder (U24) are taught; statistical MT is superseded
+A089,B_NLP_LLM,Classical NLP,Information extraction and relation extraction,problem,1,SLP3;ACL,excluded,,,"specialist: weight 1, NLP task"
+A090,B_NLP_LLM,Classical NLP,Question answering,problem,2,SLP3;CS224N;ACL,trunk,U39,build,open-book question answering over the Page
+A091,B_NLP_LLM,Classical NLP,Summarisation,problem,1,ACL,excluded,,,"specialist: weight 1, NLP task"
+A092,B_NLP_LLM,Classical NLP,Dialogue systems,problem,1,SLP3;ACL,trunk,U38,build,dialogue fine-tuning with a chat template; classical slot-filling systems are superseded
+A093,B_NLP_LLM,Classical NLP,Multilingual and low-resource NLP,problem,1,ACL;CS224N,excluded,,,specialist: weight 1
+A094,B_NLP_LLM,Classical NLP,Sentiment analysis,problem,1,SLP3,excluded,,,"specialist: weight 1, NLP task"
+A095,B_NLP_LLM,Embeddings and sequence models,"Word2vec (skip-gram, CBOW, negative sampling)",method,3,SLP3;CS224N;UDL,trunk,U23,build,
+A096,B_NLP_LLM,Embeddings and sequence models,GloVe and count-based embeddings,method,2,SLP3;CS224N,trunk,U23;U17,build,U23 item 4 links word vectors to factorising a co-occurrence table
+A097,B_NLP_LLM,Embeddings and sequence models,Contextual embeddings (ELMo),method,1,SLP3;CS224N,excluded,,,"superseded: replaced by transformer encoders (U24, U26)"
+A098,B_NLP_LLM,Embeddings and sequence models,Sentence embeddings and contrastive text encoders,method,2,SLP3;ACL,trunk,U26;U39,build,
+A099,B_NLP_LLM,Embeddings and sequence models,Recurrent neural networks and LSTM,method,3,SLP3;CS224N;UDL,trunk,U23,build,
+A100,B_NLP_LLM,Embeddings and sequence models,Sequence-to-sequence with attention,method,2,SLP3;CS224N,trunk,U23;U24,use,
+A101,B_NLP_LLM,Transformers,Self-attention,method,3,SLP3;CS224N;UDL,trunk,U24,derive,
+A102,B_NLP_LLM,Transformers,Multi-head attention,method,3,SLP3;CS224N;UDL,trunk,U24,build,
+A103,B_NLP_LLM,Transformers,"Positional encodings (sinusoidal, RoPE, ALiBi)",technique,2,SLP3;CS224N;CS336,trunk,U24,build,learned positions built; sinusoidal and rotary meet; RoPE derived in A01
+A104,B_NLP_LLM,Transformers,Residual connections and layer normalisation in transformers,technique,2,UDL;CS336,trunk,U21;U24,build,
+A105,B_NLP_LLM,Transformers,"Encoder-only, encoder-decoder and decoder-only architectures",concept,3,SLP3;CS224N;UDL,trunk,U24,build,
+A106,B_NLP_LLM,Transformers,BERT and masked language modelling,method,3,SLP3;CS224N,trunk,U26;U24,build,masked prediction built in U26; encoder-only layout met in U24
+A107,B_NLP_LLM,Transformers,GPT-style autoregressive language modelling,method,3,SLP3;CS224N;CS336,trunk,U25,build,
+A108,B_NLP_LLM,Transformers,Mixture-of-experts,method,2,CS336;ICML,trunk,U38,meet,
+A109,B_NLP_LLM,Transformers,State-space models (Mamba) and linear attention,method,2,ICML;ICLR;CS336,trunk,U38,meet,Gap found by the coverage audit; added to U38 at this depth. state-space models and linear attention are the main alternative to attention in current hybrids; only in A01 B1
+A110,B_NLP_LLM,Transformers,Long-context methods,technique,1,ICLR;ACL,trunk,U37;U39,use,
+A111,B_NLP_LLM,Transformers,Scaling laws,concept,3,CS336;UDL,trunk,U37,derive,
+A112,B_NLP_LLM,Pretraining and tokenisation,"Pretraining data collection, filtering and deduplication",technique,2,CS336;SLP3,trunk,U38,use,
+A113,B_NLP_LLM,Pretraining and tokenisation,Data mixtures and curriculum,technique,1,CS336,trunk,U38,use,
+A114,B_NLP_LLM,Pretraining and tokenisation,Byte-pair encoding,method,3,SLP3;CS224N;CS336,trunk,U25,build,
+A115,B_NLP_LLM,Pretraining and tokenisation,"WordPiece, unigram LM and SentencePiece",method,2,SLP3;CS336,excluded,,,variant: other subword vocabularies learned like byte-pair encoding (U25)
+A116,B_NLP_LLM,Pretraining and tokenisation,Byte-level and tokenizer-free models,method,1,ICLR;ACL,excluded,,,variant: the character end of U25's vocabulary-size against length trade
+A117,B_NLP_LLM,Pretraining and tokenisation,Multi-token prediction and alternative pretraining objectives,method,1,ICLR,excluded,,,"specialist: weight 1, pretraining objective research"
+A118,B_NLP_LLM,Decoding,Greedy and beam search decoding,method,2,SLP3;CS224N,trunk,U25,build,
+A119,B_NLP_LLM,Decoding,"Temperature, top-k and nucleus sampling",technique,3,SLP3;CS224N;CS336,trunk,U25,build,
+A120,B_NLP_LLM,Decoding,Constrained and structured decoding,technique,1,ACL;ICLR,trunk,U39,build,
+A121,B_NLP_LLM,Fine-tuning and alignment,Full fine-tuning and transfer learning,technique,3,SLP3;CS224N,trunk,U26,build,
+A122,B_NLP_LLM,Fine-tuning and alignment,Low-rank adaptation (LoRA),method,3,CS224N;CS336,trunk,U26,build,
+A123,B_NLP_LLM,Fine-tuning and alignment,QLoRA,method,2,CS336;HUYEN,excluded,,,variant: LoRA (U26) over weights quantised to 4 bits (U37)
+A124,B_NLP_LLM,Fine-tuning and alignment,"Adapters, prefix tuning and prompt tuning",method,2,CS224N;ACL,excluded,,,"variant: other parameter-efficient adaptation, like LoRA (U26)"
+A125,B_NLP_LLM,Fine-tuning and alignment,Instruction tuning,method,3,SLP3;CS224N;CS336,trunk,U38,build,
+A126,B_NLP_LLM,Fine-tuning and alignment,Reward modelling from human preferences,method,2,SLP3;CS336;HUYEN,trunk,U36;U38,build,
+A127,B_NLP_LLM,Fine-tuning and alignment,RLHF,method,3,SLP3;CS224N;CS336,trunk,U38,derive,
+A128,B_NLP_LLM,Fine-tuning and alignment,Direct preference optimisation (DPO),method,3,CS224N;CS336,trunk,U38,derive,
+A129,B_NLP_LLM,Fine-tuning and alignment,Group relative policy optimisation (GRPO),method,2,CS336,trunk,U38,use,
+A130,B_NLP_LLM,Fine-tuning and alignment,Constitutional AI and RL from AI feedback,method,2,SURVEY,excluded,,,variant: preference pairs labelled by a model judge (U38) instead of people
+A131,B_NLP_LLM,Fine-tuning and alignment,Synthetic data generation for training,technique,2,ACL;ICLR,trunk,U38,use,
+A132,B_NLP_LLM,Fine-tuning and alignment,Model merging,technique,1,ICLR;ACL,excluded,,,specialist: weight 1
+A133,B_NLP_LLM,Fine-tuning and alignment,Continual learning and catastrophic forgetting,problem,1,ICML;ICLR,ascent,A16,,
+A134,B_NLP_LLM,Fine-tuning and alignment,Knowledge editing,method,1,ACL;ICLR,excluded,,,specialist: weight 1
+A135,B_NLP_LLM,Prompting and ICL,In-context learning and few-shot prompting,concept,3,SLP3;CS224N,trunk,U39;U25,use,
+A136,B_NLP_LLM,Prompting and ICL,Chain-of-thought prompting,technique,3,SLP3;CS224N,trunk,U39,build,
+A137,B_NLP_LLM,Prompting and ICL,Self-consistency,technique,2,SLP3;SURVEY,trunk,U39,build,
+A138,B_NLP_LLM,Prompting and ICL,Prompt engineering,skill,2,HUYEN;SLP3,trunk,U39;U38,use,"few-shot prompts, written working, system prompts; no item called prompt engineering"
+A139,B_NLP_LLM,Retrieval,Retrieval-augmented generation,method,3,SLP3;HUYEN;CS224N,trunk,U39,build,
+A140,B_NLP_LLM,Retrieval,Dense retrieval and bi-encoders,method,2,SLP3;ACL,trunk,U39,build,
+A141,B_NLP_LLM,Retrieval,Chunking and indexing for RAG,technique,1,HUYEN,trunk,U39,build,
+A142,B_NLP_LLM,Retrieval,Reranking with cross-encoders,method,1,SLP3;HUYEN,trunk,U39,build,
+A143,B_NLP_LLM,Reasoning models,Reinforcement learning with verifiable rewards,method,2,CS336;SURVEY,trunk,U38,use,
+A144,B_NLP_LLM,Reasoning models,Test-time compute scaling,concept,2,CS336;ICLR,trunk,U39,build,
+A145,B_NLP_LLM,Reasoning models,Process reward models and verifiers,method,1,SURVEY;ICLR,trunk,U39,build,verifiers and checkers built; process rewards per step not named
+A146,B_NLP_LLM,Reasoning models,Best-of-n and search at inference,technique,1,SURVEY,trunk,U39,build,
+A147,B_NLP_LLM,Evaluation,"Reference-based metrics (BLEU, ROUGE, BERTScore)",technique,2,SLP3;ACL,excluded,,,"variant: n-gram overlap scoring, like U38's Jaccard overlap and U41's word error rate"
+A148,B_NLP_LLM,Evaluation,Knowledge and reasoning benchmarks (MMLU etc.),technique,2,HUYEN;CS336,trunk,U38;U44,use,
+A149,B_NLP_LLM,Evaluation,LLM-as-a-judge,technique,2,HUYEN;ACL,trunk,U38,use,
+A150,B_NLP_LLM,Evaluation,Human preference evaluation and arenas,technique,2,HUYEN,trunk,U38,use,
+A151,B_NLP_LLM,Evaluation,Benchmark contamination,problem,2,ACL;ICLR,trunk,U38;U44,use,
+A152,B_NLP_LLM,Evaluation,Hallucination and factuality,problem,2,ACL;SURVEY,trunk,U43,use,through overconfidence (item 5) and beat 7's frontier slot
+A153,B_NLP_LLM,Evaluation,Code language models and code evaluation (pass@k),technique,2,ICLR;CS336,trunk,U38;U40,use,
+A154,C_Vision_Speech_MM,Classical vision,Image formation and camera models,math,1,SZELISKI,ascent,A07,,
+A155,C_Vision_Speech_MM,Classical vision,Image filtering and convolution,math,2,SZELISKI;CS231N,trunk,U22,build,
+A156,C_Vision_Speech_MM,Classical vision,"Edge and feature detection (SIFT, Harris)",method,1,SZELISKI,excluded,,,superseded: hand-designed features replaced by learned filters (U22)
+A157,C_Vision_Speech_MM,Classical vision,Image pyramids and Fourier analysis of images,math,1,SZELISKI,excluded,,,"specialist: weight 1, classical image processing"
+A158,C_Vision_Speech_MM,Classical vision,Optical flow and motion estimation,method,1,SZELISKI,excluded,,,specialist: weight 1
+A159,C_Vision_Speech_MM,Classical vision,Stereo and structure from motion,method,1,SZELISKI,ascent,A07,,
+A160,C_Vision_Speech_MM,Classical vision,Camera calibration and multi-view geometry,math,1,SZELISKI,ascent,A07,,
+A161,C_Vision_Speech_MM,Classical vision,SLAM and visual odometry,method,1,SZELISKI;CS231N,excluded,,,"specialist: weight 1, robotics vision"
+A162,C_Vision_Speech_MM,Classical vision,Image stitching and computational photography,method,1,SZELISKI,excluded,,,specialist: weight 1
+A163,C_Vision_Speech_MM,Deep vision,Convolutional neural networks,method,3,CS231N;UDL,trunk,U22,build,
+A164,C_Vision_Speech_MM,Deep vision,ResNet and skip connections,method,3,CS231N;UDL,trunk,U21;U22,build,
+A165,C_Vision_Speech_MM,Deep vision,Batch normalisation,technique,2,CS231N;UDL,trunk,U21,build,
+A166,C_Vision_Speech_MM,Deep vision,Image data augmentation,technique,2,CS231N;UDL,trunk,U22,use,
+A167,C_Vision_Speech_MM,Deep vision,Image classification and ImageNet,problem,3,CS231N;SZELISKI,trunk,U22,build,classification is built on the Digits; ImageNet's history is not named
+A168,C_Vision_Speech_MM,Deep vision,"Object detection (R-CNN family, YOLO, DETR)",method,2,CS231N;SZELISKI,trunk,U22,meet,
+A169,C_Vision_Speech_MM,Deep vision,"Semantic segmentation (FCN, U-Net)",method,2,CS231N;SZELISKI,trunk,U22,meet,
+A170,C_Vision_Speech_MM,Deep vision,Instance and panoptic segmentation,method,1,CS231N;SZELISKI,ascent,A07,,
+A171,C_Vision_Speech_MM,Deep vision,Promptable segmentation (SAM),method,1,CS231N,ascent,A07,,
+A172,C_Vision_Speech_MM,Deep vision,Vision transformers (ViT),method,3,CS231N;UDL,trunk,U26,build,
+A173,C_Vision_Speech_MM,Deep vision,Pose estimation and tracking,problem,1,SZELISKI;CS231N,excluded,,,specialist: weight 1
+A174,C_Vision_Speech_MM,Deep vision,Video understanding,problem,1,CS231N,excluded,,,specialist: weight 1
+A175,C_Vision_Speech_MM,Deep vision,Face recognition,problem,1,SZELISKI,excluded,,,specialist: weight 1
+A176,C_Vision_Speech_MM,Deep vision,Monocular depth estimation,problem,1,SZELISKI;CS231N,ascent,A07,,
+A177,C_Vision_Speech_MM,Self-supervised and 3D,"Contrastive self-supervised learning (SimCLR, MoCo)",method,2,CS231N;UDL,trunk,U26,build,
+A178,C_Vision_Speech_MM,Self-supervised and 3D,Masked autoencoders for vision,method,2,CS231N,trunk,U26,build,
+A179,C_Vision_Speech_MM,Self-supervised and 3D,DINO and self-distillation,method,1,CS231N,ascent,A07,,
+A180,C_Vision_Speech_MM,Self-supervised and 3D,Neural radiance fields (NeRF),method,2,CS231N;SZELISKI,ascent,A07,,
+A181,C_Vision_Speech_MM,Self-supervised and 3D,3D Gaussian splatting,method,1,CS231N;ICLR,ascent,A07,,
+A182,C_Vision_Speech_MM,Self-supervised and 3D,Point cloud and 3D deep learning,method,1,CS231N;SZELISKI,ascent,A07;A12,,
+A183,C_Vision_Speech_MM,Generative models,Variational autoencoders,method,3,UDL;PML2;CS231N,trunk,U28,derive,
+A184,C_Vision_Speech_MM,Generative models,Generative adversarial networks,method,3,UDL;CS231N,trunk,U29,build,
+A185,C_Vision_Speech_MM,Generative models,Denoising diffusion models,method,3,UDL;PML2;CS231N,trunk,U30,derive,
+A186,C_Vision_Speech_MM,Generative models,Score matching and SDE view of diffusion,math,2,PML2;UDL,trunk,U30;U29,derive,
+A187,C_Vision_Speech_MM,Generative models,Classifier-free guidance,technique,2,PML2;CS231N,trunk,U30,build,
+A188,C_Vision_Speech_MM,Generative models,Latent diffusion,method,2,CS231N,trunk,U30,use,
+A189,C_Vision_Speech_MM,Generative models,Flow matching and rectified flows,method,2,PML2;ICLR,trunk,U30,build,
+A190,C_Vision_Speech_MM,Generative models,Normalising flows,method,1,UDL;PML2,trunk,U29,build,
+A191,C_Vision_Speech_MM,Generative models,Autoregressive image generation,method,1,PML2;ICLR,ascent,A06,,
+A192,C_Vision_Speech_MM,Generative models,Video generation models,method,1,ICLR;CS231N,trunk,U41,meet,
+A193,C_Vision_Speech_MM,Speech and audio,Spectrograms and MFCC features,concept,2,SLP3,trunk,U41,use,
+A194,C_Vision_Speech_MM,Speech and audio,Automatic speech recognition,problem,2,SLP3,trunk,U41,use,
+A195,C_Vision_Speech_MM,Speech and audio,Connectionist temporal classification (CTC),method,2,SLP3,ascent,A06,,
+A196,C_Vision_Speech_MM,Speech and audio,Attention encoder-decoder ASR (Whisper),method,2,SLP3,trunk,U41;U24,use,
+A197,C_Vision_Speech_MM,Speech and audio,Text-to-speech synthesis,problem,2,SLP3,trunk,U41,meet,
+A198,C_Vision_Speech_MM,Speech and audio,Neural audio codecs,method,1,ICLR,ascent,A06,,
+A199,C_Vision_Speech_MM,Speech and audio,Self-supervised speech representations (wav2vec),method,1,SLP3,ascent,A06,,
+A200,C_Vision_Speech_MM,Speech and audio,Speaker recognition and diarisation,problem,1,SLP3,excluded,,,"specialist: weight 1, speech subfield"
+A201,C_Vision_Speech_MM,Speech and audio,Music and audio generation,problem,1,ICLR;ICML,ascent,A06,,
+A202,C_Vision_Speech_MM,Multimodal,Contrastive image-text pretraining (CLIP),method,3,CS231N;UDL,trunk,U26,build,
+A203,C_Vision_Speech_MM,Multimodal,Image captioning and visual question answering,problem,2,CS231N,trunk,U41,build,
+A204,C_Vision_Speech_MM,Multimodal,Vision-language models (LLaVA-style),method,2,CS231N;CS224N,trunk,U41,build,
+A205,C_Vision_Speech_MM,Multimodal,Text-to-image generation,problem,2,CS231N,trunk,U30;U41,build,
+A206,C_Vision_Speech_MM,Multimodal,Audio-language and omni-modal models,method,1,ICLR;ACL,excluded,,,"variant: more modalities as tokens into a language model, as U41"
+A207,C_Vision_Speech_MM,Multimodal,Video-language models,method,1,CS231N;ICLR,excluded,,,variant: U41's vision-language model with frames as tokens
+A208,D_Agents,Foundations,LLM agent loop (perceive-plan-act),concept,2,SURVEY;HUYEN,trunk,U40,build,
+A209,D_Agents,Foundations,ReAct (reasoning and acting),method,2,SURVEY,trunk,U40,build,
+A210,D_Agents,Foundations,Function calling and tool use,technique,2,SURVEY;HUYEN,trunk,U40,build,
+A211,D_Agents,Foundations,Toolformer and tool-learning,method,1,SURVEY,ascent,A02,,
+A212,D_Agents,Foundations,Structured output and schemas,technique,1,HUYEN,trunk,U39;U40,build,
+A213,D_Agents,Foundations,Agent frameworks and orchestration,skill,1,SURVEY;HUYEN,excluded,,,practice: framework software is engineering practice; U40 builds the loop by hand
+A214,D_Agents,Planning,Task decomposition and planning,technique,2,SURVEY,trunk,U40;U13,build,
+A215,D_Agents,Planning,Tree-of-thoughts and search-based planning,method,1,SURVEY,trunk,U39,use,
+A216,D_Agents,Planning,"Reflection and self-refinement (Reflexion, Self-Refine)",technique,2,SURVEY,trunk,U40;U39,derive,retry with checking (U40 item 9) and generate-then-check (U39); self-critique without a checker is not named
+A217,D_Agents,Planning,Planning with PDDL and classical planners combined with LLMs,method,1,SURVEY,ascent,A11,,
+A218,D_Agents,Memory and context,Short-term and long-term agent memory,concept,2,SURVEY,trunk,U40,build,
+A219,D_Agents,Memory and context,Vector stores as agent memory,technique,1,SURVEY;HUYEN,trunk,U40;U39,build,
+A220,D_Agents,Memory and context,Context engineering and context management,skill,2,SURVEY,trunk,U39;U40,build,
+A221,D_Agents,Memory and context,Memory compression and summarisation,technique,1,SURVEY,trunk,U39,use,
+A222,D_Agents,Protocols,Model Context Protocol (MCP),technique,2,SURVEY,trunk,U40,meet,
+A223,D_Agents,Protocols,Agent-to-agent protocols (A2A),technique,1,SURVEY,excluded,,,"variant: a protocol between agents, like U40's tool protocols"
+A224,D_Agents,Agent types,Coding agents and repository-level software engineering,method,2,SURVEY;ICLR,trunk,U40,build,
+A225,D_Agents,Agent types,Computer-use and GUI agents,method,2,SURVEY;ICLR,trunk,U40,meet,
+A226,D_Agents,Agent types,Web navigation agents,method,1,SURVEY,trunk,U40,meet,
+A227,D_Agents,Agent types,Deep research and search agents,method,1,SURVEY,ascent,A02,,
+A228,D_Agents,Agent types,Training agents with reinforcement learning,method,1,SURVEY;CS285,ascent,A02;A05,,
+A229,D_Agents,Agent types,Embodied LLM agents,method,1,SURVEY,ascent,A08,,
+A230,D_Agents,Multi-agent,LLM multi-agent collaboration,method,2,SURVEY,trunk,U40,use,
+A231,D_Agents,Multi-agent,Multi-agent debate,method,1,SURVEY,ascent,A04,,
+A232,D_Agents,Multi-agent,Role specialisation and delegation,technique,1,SURVEY,trunk,U40,use,
+A233,D_Agents,Agent evaluation,"Agent benchmarks (SWE-bench, WebArena, tau-bench)",technique,2,SURVEY,trunk,U40,use,
+A234,D_Agents,Agent evaluation,Trajectory-level and outcome-level evaluation,technique,1,SURVEY,trunk,U40,use,
+A235,D_Agents,Agent evaluation,"Agent reliability, cost and latency trade-offs",problem,1,SURVEY;HUYEN,trunk,U40,derive,
+A236,D_Agents,Agent evaluation,Sandboxing and permissioning of agents,skill,1,SURVEY,trunk,U40,build,
+A237,D_Agents,Agent evaluation,Human-in-the-loop agent design,skill,1,SURVEY,ascent,A02,,
+A238,E_Safety_Interp_Gov,Interpretability,Probing classifiers,method,2,ACL;ICLR,trunk,U27;U42,build,
+A239,E_Safety_Interp_Gov,Interpretability,"Feature attribution and saliency (Grad-CAM, integrated gradients)",method,2,CS231N;ICML,trunk,U42,use,
+A240,E_Safety_Interp_Gov,Interpretability,SHAP and LIME,method,2,ICML,trunk,U42,meet,"Gap found by the coverage audit; added to U42 at this depth. model-agnostic attribution (Shapley values, local surrogates) is the standard explanation tool in applied and tabular ML and is absent everywhere"
+A241,E_Safety_Interp_Gov,Interpretability,Mechanistic interpretability and circuits,concept,2,ICLR;SURVEY,trunk,U42,build,
+A242,E_Safety_Interp_Gov,Interpretability,Sparse autoencoders for features,method,2,ICLR;SURVEY,trunk,U42,build,
+A243,E_Safety_Interp_Gov,Interpretability,Superposition,concept,1,ICLR;SURVEY,trunk,U42,build,
+A244,E_Safety_Interp_Gov,Interpretability,Activation patching and causal interventions,method,1,ICLR;SURVEY,trunk,U42,build,
+A245,E_Safety_Interp_Gov,Interpretability,Logit lens and residual stream analysis,method,1,SURVEY,trunk,U42;U24,use,
+A246,E_Safety_Interp_Gov,Interpretability,Steering vectors and representation engineering,method,1,ICLR;SURVEY,trunk,U42,build,
+A247,E_Safety_Interp_Gov,Interpretability,Chain-of-thought faithfulness,problem,1,SURVEY,trunk,U39;U42,use,
+A248,E_Safety_Interp_Gov,Interpretability,Concept bottleneck models,method,1,ICML,excluded,,,specialist: weight 1
+A249,E_Safety_Interp_Gov,Interpretability,Feature visualisation,method,1,CS231N,excluded,,,specialist: weight 1; U42 uses top-activating examples instead
+A250,E_Safety_Interp_Gov,Alignment,The alignment problem and value specification,concept,2,SURVEY,trunk,U34;U43,build,
+A251,E_Safety_Interp_Gov,Alignment,Reward hacking and specification gaming,problem,2,SURVEY,trunk,U34;U43;U38,build,
+A252,E_Safety_Interp_Gov,Alignment,Goal misgeneralisation,problem,1,SURVEY,trunk,U43,use,
+A253,E_Safety_Interp_Gov,Alignment,Scalable oversight and debate,method,1,SURVEY,ascent,A04,,
+A254,E_Safety_Interp_Gov,Alignment,Deceptive alignment and scheming,problem,1,SURVEY,ascent,A04,,
+A255,E_Safety_Interp_Gov,Alignment,Sycophancy,problem,1,SURVEY,excluded,,,"variant: a case of specification gaming of a preference reward (U43, U38)"
+A256,E_Safety_Interp_Gov,Alignment,AI control,concept,1,SURVEY,trunk,U43,meet,
+A257,E_Safety_Interp_Gov,Alignment,Limitations of RLHF,problem,1,SURVEY,trunk,U38;U43,use,
+A258,E_Safety_Interp_Gov,Alignment,Dangerous-capability evaluations,technique,2,SURVEY,trunk,U43,meet,
+A259,E_Safety_Interp_Gov,Robustness and security,"Adversarial examples and attacks (FGSM, PGD)",method,2,UDL;CS231N;ICML,trunk,U27,build,FGSM built; PGD in A14
+A260,E_Safety_Interp_Gov,Robustness and security,Adversarial training,method,2,ICML,ascent,A14,,
+A261,E_Safety_Interp_Gov,Robustness and security,Distribution shift and out-of-distribution generalisation,problem,2,UDL;ICML;PML2,trunk,U27;U36;U43,derive,
+A262,E_Safety_Interp_Gov,Robustness and security,Out-of-distribution detection,method,1,ICML,ascent,A14,,
+A263,E_Safety_Interp_Gov,Robustness and security,Uncertainty quantification and calibration,concept,2,PML2;UDL,trunk,U16;U18,build,
+A264,E_Safety_Interp_Gov,Robustness and security,Conformal prediction,method,1,PML2;ICML,ascent,A10;A14,,
+A265,E_Safety_Interp_Gov,Robustness and security,Jailbreaks,problem,2,SURVEY;ACL,trunk,U43,build,attacks through the prompt under an adaptive attacker
+A266,E_Safety_Interp_Gov,Robustness and security,Prompt injection,problem,2,SURVEY,trunk,U40;U43,build,
+A267,E_Safety_Interp_Gov,Robustness and security,Red teaming,skill,2,SURVEY;HUYEN,trunk,U43,build,
+A268,E_Safety_Interp_Gov,Robustness and security,Data poisoning and backdoors,problem,1,ICML;SURVEY,trunk,U43,use,
+A269,E_Safety_Interp_Gov,Robustness and security,Model extraction and stealing,problem,1,ICML,excluded,,,"specialist: weight 1, security subfield"
+A270,E_Safety_Interp_Gov,Robustness and security,Membership inference,problem,1,ICML,trunk,U43,use,
+A271,E_Safety_Interp_Gov,Robustness and security,Watermarking and detection of generated content,method,1,ACL;ICLR,ascent,A14,,
+A272,E_Safety_Interp_Gov,Fairness and privacy,"Group fairness criteria (demographic parity, equalised odds)",concept,2,FAIRML,trunk,U43,derive,
+A273,E_Safety_Interp_Gov,Fairness and privacy,Sources of bias in data and models,concept,2,FAIRML;HUYEN,trunk,U43,use,biased data is named in U43's Given failures; no Must-teach item on bias sources beyond base rates
+A274,E_Safety_Interp_Gov,Fairness and privacy,Fairness impossibility results,math,1,FAIRML,trunk,U43,derive,
+A275,E_Safety_Interp_Gov,Fairness and privacy,"Bias mitigation (pre-, in-, post-processing)",technique,1,FAIRML,ascent,A14,,
+A276,E_Safety_Interp_Gov,Fairness and privacy,Causal and counterfactual fairness,concept,1,FAIRML,ascent,A15;A14,,
+A277,E_Safety_Interp_Gov,Fairness and privacy,Differential privacy,math,2,ICML;SURVEY,trunk,U43,derive,
+A278,E_Safety_Interp_Gov,Fairness and privacy,DP-SGD,method,1,ICML,trunk,U43,meet,
+A279,E_Safety_Interp_Gov,Fairness and privacy,Training data memorisation and extraction,problem,1,SURVEY;ICML,trunk,U43,use,
+A280,E_Safety_Interp_Gov,Fairness and privacy,Federated learning and FedAvg,method,2,ICML;HUYEN,ascent,A14,,
+A281,E_Safety_Interp_Gov,Fairness and privacy,Secure aggregation and secure multiparty computation,method,1,ICML,excluded,,,outside: cryptography
+A282,E_Safety_Interp_Gov,Governance,EU AI Act and risk-tier regulation,concept,2,SURVEY,trunk,U43,meet,
+A283,E_Safety_Interp_Gov,Governance,NIST AI Risk Management Framework,concept,1,SURVEY,excluded,,,practice: compliance framework
+A284,E_Safety_Interp_Gov,Governance,Model cards and documentation,skill,1,HUYEN;FAIRML,excluded,,,practice: documentation practice
+A285,E_Safety_Interp_Gov,Governance,Frontier safety frameworks and responsible scaling,concept,1,SURVEY,trunk,U43,meet,
+A286,E_Safety_Interp_Gov,Governance,Copyright and training-data licensing,problem,1,SURVEY,excluded,,,outside: law
+A287,E_Safety_Interp_Gov,Governance,AI auditing and incident reporting,skill,1,SURVEY,excluded,,,practice: governance practice
+A288,E_Safety_Interp_Gov,Governance,Environmental cost of AI,problem,1,SURVEY;NEURIPS,excluded,,,variant: energy follows from U37's compute accounting
+A289,E_Safety_Interp_Gov,Governance,Societal impact and broader-impact assessment,skill,1,NEURIPS;ICML,excluded,,,practice: professional practice
+A290,F_Systems,Training fundamentals,Automatic differentiation and backpropagation,math,3,UDL;CS231N;CS336,trunk,U06;U20;U11,derive,
+A291,F_Systems,Training fundamentals,Stochastic gradient descent and minibatching,method,3,UDL;CS231N,trunk,U21,derive,
+A292,F_Systems,Training fundamentals,Adam and AdamW,method,3,UDL;CS336,trunk,U21,build,
+A293,F_Systems,Training fundamentals,Learning-rate schedules and warmup,technique,2,UDL;CS336,trunk,U21,use,
+A294,F_Systems,Training fundamentals,Weight initialisation,technique,2,UDL;CS231N,trunk,U21,derive,
+A295,F_Systems,Training fundamentals,"Regularisation (dropout, weight decay)",technique,3,UDL;CS231N,trunk,U09;U21,derive,
+A296,F_Systems,Training fundamentals,Loss functions and maximum likelihood,math,3,UDL;PML2,trunk,U08,derive,
+A297,F_Systems,Training fundamentals,Hyperparameter tuning,skill,2,CS231N;HUYEN,trunk,U21;U09,use,
+A298,F_Systems,Training fundamentals,Debugging training runs,skill,2,CS231N;CS336,trunk,U21,build,
+A299,F_Systems,Hardware and parallelism,GPU and TPU architecture and memory hierarchy,concept,2,CS336,trunk,U37,use,
+A300,F_Systems,Hardware and parallelism,Roofline model and arithmetic intensity,concept,1,CS336,trunk,U37,use,
+A301,F_Systems,Hardware and parallelism,"Mixed-precision training (FP16, BF16, FP8)",technique,2,CS336,trunk,U37,use,
+A302,F_Systems,Hardware and parallelism,"Custom kernels and compilers (CUDA, Triton, XLA)",skill,1,CS336,ascent,A13,,
+A303,F_Systems,Hardware and parallelism,Data parallelism,method,2,CS336,trunk,U37,meet,
+A304,F_Systems,Hardware and parallelism,Tensor and pipeline parallelism,method,1,CS336,trunk,U37,meet,
+A305,F_Systems,Hardware and parallelism,ZeRO and FSDP,method,2,CS336,trunk,U37,meet,
+A306,F_Systems,Hardware and parallelism,Activation checkpointing,technique,1,CS336,ascent,A13,,
+A307,F_Systems,Hardware and parallelism,FlashAttention,method,2,CS336;ICML,ascent,A13,,
+A308,F_Systems,Hardware and parallelism,"Training compute accounting (FLOPs, MFU)",skill,1,CS336,trunk,U37,derive,
+A309,F_Systems,Efficiency and inference,Post-training quantisation,method,2,CS336;HUYEN,trunk,U37,build,
+A310,F_Systems,Efficiency and inference,Quantisation-aware training,method,1,ICML;ICLR,ascent,A13,,
+A311,F_Systems,Efficiency and inference,"Weight-only quantisation (GPTQ, AWQ)",method,1,CS336;ICLR,ascent,A13,,
+A312,F_Systems,Efficiency and inference,Pruning and sparsity,method,1,UDL;ICML,trunk,U27,meet,
+A313,F_Systems,Efficiency and inference,Knowledge distillation,method,2,UDL;CS336;HUYEN,trunk,U26,build,
+A314,F_Systems,Efficiency and inference,KV cache,concept,2,CS336,trunk,U25;U37,build,
+A315,F_Systems,Efficiency and inference,Speculative decoding,method,2,CS336;ICML,ascent,A13,,
+A316,F_Systems,Efficiency and inference,Continuous batching and PagedAttention,method,1,CS336;HUYEN,ascent,A13,,
+A317,F_Systems,Efficiency and inference,"Inference serving: latency, throughput, cost",skill,2,HUYEN,trunk,U37,use,
+A318,F_Systems,Efficiency and inference,Edge and on-device inference,technique,1,HUYEN,excluded,,,variant: U37's quantisation and distilled students applied to small devices
+A319,F_Systems,Data and MLOps,Data pipelines and ETL,skill,2,HUYEN,excluded,,,practice: data engineering
+A320,F_Systems,Data and MLOps,Data labelling and weak supervision,technique,1,HUYEN,excluded,,,practice: annotation operations
+A321,F_Systems,Data and MLOps,Data versioning and quality validation,skill,1,HUYEN,excluded,,,practice: MLOps
+A322,F_Systems,Data and MLOps,Feature stores and feature engineering,concept,1,HUYEN,trunk,U05;U16,build,made-up features built in U05; feature stores are practice
+A323,F_Systems,Data and MLOps,Experiment tracking,skill,1,HUYEN,excluded,,,practice: MLOps tooling
+A324,F_Systems,Data and MLOps,CI/CD for ML and model registries,skill,2,HUYEN,excluded,,,practice: MLOps
+A325,F_Systems,Data and MLOps,Batch vs online deployment,concept,2,HUYEN,excluded,,,practice: deployment engineering
+A326,F_Systems,Data and MLOps,Monitoring and drift detection,skill,2,HUYEN,excluded,,,practice: production MLOps; the idea of shift is taught in U27 and U43
+A327,F_Systems,Data and MLOps,Continual deployment and A/B testing of models,skill,1,HUYEN,excluded,,,practice: product engineering
+A328,F_Systems,Data and MLOps,Cost and system trade-offs in AI applications,skill,1,HUYEN,trunk,U37;U40,use,
+A329,G_Applications,Recommender systems,Collaborative filtering and matrix factorisation,method,2,ICML;HUYEN,trunk,U17,build,
+A330,G_Applications,Recommender systems,Two-tower retrieval and candidate generation,method,1,HUYEN,ascent,A16,,
+A331,G_Applications,Recommender systems,Learning to rank,method,1,HUYEN,ascent,A16,,
+A332,G_Applications,Recommender systems,Cold start problem,problem,1,HUYEN,excluded,,,"specialist: weight 1, recommender systems"
+A333,G_Applications,Recommender systems,Offline evaluation and counterfactual estimation for recommenders,technique,1,ICML,ascent,A16;A15,,
+A334,G_Applications,Recommender systems,Feedback loops and filter bubbles,problem,1,FAIRML,excluded,,,specialist: weight 1
+A335,G_Applications,Time series,ARIMA and exponential smoothing,method,2,PML2,ascent,A16,,
+A336,G_Applications,Time series,State-space models and Kalman filtering,method,1,PML2,excluded,,,variant: U14's forward algorithm with Gaussian states
+A337,G_Applications,Time series,Deep forecasting models,method,1,ICML;ICLR,ascent,A16,,
+A338,G_Applications,Time series,Time-series foundation models,method,1,ICLR,ascent,A16,,
+A339,G_Applications,Time series,Anomaly detection,problem,1,HUYEN;ICML,excluded,,,specialist: weight 1
+A340,G_Applications,Time series,Backtesting and forecast evaluation,technique,1,PML2,ascent,A16,,
+A341,G_Applications,Information retrieval,TF-IDF and BM25,method,2,SLP3,trunk,U39,build,TF-IDF built in U39-E3; BM25 in A02
+A342,G_Applications,Information retrieval,Inverted index,concept,1,SLP3,excluded,,,"specialist: weight 1, search engineering"
+A343,G_Applications,Information retrieval,"Retrieval metrics (precision, recall, MRR, nDCG)",technique,2,SLP3,trunk,U39;U16,build,"precision, recall and recall@k taught; MRR and nDCG not named"
+A344,G_Applications,Information retrieval,"Approximate nearest-neighbour search (HNSW, IVF)",method,2,HUYEN,trunk,U15,meet,
+A345,G_Applications,Information retrieval,Vector databases,concept,1,HUYEN,trunk,U15;U39,meet,
+A346,G_Applications,AI for science and structured data,Graph neural networks,method,2,UDL;ICML;PML2,trunk,U22,build,
+A347,G_Applications,AI for science and structured data,Protein structure prediction (AlphaFold),method,2,ICML;NEURIPS,trunk,U41,meet,
+A348,G_Applications,AI for science and structured data,Molecular and materials machine learning,problem,1,ICML;NEURIPS,trunk,U41,meet,
+A349,G_Applications,AI for science and structured data,Physics-informed networks and neural operators,method,1,ICML;NEURIPS,ascent,A12,,
+A350,G_Applications,AI for science and structured data,Machine-learning weather and climate models,problem,1,NEURIPS;ICML,trunk,U41,meet,
+A351,G_Applications,AI for science and structured data,Automated scientific discovery and AI scientists,concept,1,ICLR;SURVEY,ascent,A12,,
+A352,G_Applications,AI for science and structured data,Gradient-boosted trees for tabular data,method,2,HUYEN;ICML,trunk,U16,derive,
+A353,G_Applications,AI for science and structured data,Deep learning on tabular data,problem,1,ICML,ascent,A16,,
+A354,G_Applications,Robotics learning,Sim-to-real transfer and domain randomisation,technique,1,CS285;ICLR,trunk,U41,meet,
+A355,G_Applications,Robotics learning,Diffusion policy and imitation for manipulation,method,1,CS285;ICLR,ascent,A08,,
+A356,G_Applications,Robotics learning,Vision-language-action models,method,1,ICLR;CS231N,trunk,U41,meet,
+A357,G_Applications,Robotics learning,Robot foundation models and large-scale robot datasets,concept,1,ICLR,trunk,U41,meet,
+A358,G_Applications,Robotics learning,Motion planning and control basics,concept,1,CS285,ascent,A08,,
+A359,G_Applications,Causality in ML,Causal graphs and structural causal models,math,2,PML2;FAIRML,trunk,U14,derive,
+A360,G_Applications,Causality in ML,Interventions and do-calculus,math,2,PML2;FAIRML,trunk,U14,derive,intervention derived; do-calculus only in A15
+A361,G_Applications,Causality in ML,Potential outcomes and confounding,math,2,PML2;FAIRML,trunk,U14,derive,confounding derived; potential outcomes notation only in A15
+A362,G_Applications,Causality in ML,Causal discovery,method,1,PML2;ICML,ascent,A15,,
+A363,G_Applications,Causality in ML,Heterogeneous treatment effect estimation,method,1,PML2;ICML,ascent,A15,,
+A364,G_Applications,Causality in ML,Invariant and causal representation learning,method,1,ICML;ICLR,ascent,A15,,
+A365,G_Applications,Causality in ML,Counterfactual reasoning,concept,1,PML2,ascent,A15,,
+A366,H_Methodology,Experimental design,Train/validation/test splits,skill,3,UDL;CS231N;HUYEN,trunk,U09,build,
+A367,H_Methodology,Experimental design,Cross-validation,technique,3,UDL;PML2,trunk,U09,build,
+A368,H_Methodology,Experimental design,Baselines and fair comparison,skill,3,NEURIPS;ICML,trunk,U09;U44,build,
+A369,H_Methodology,Experimental design,Ablation study,skill,3,NEURIPS;ICML,trunk,U44;U24,build,
+A370,H_Methodology,Experimental design,Hyperparameter-tuning budget parity,skill,2,NEURIPS;ICML,trunk,U44,build,
+A371,H_Methodology,Experimental design,Error analysis,skill,2,CS224N;CS231N,trunk,U40;U21,build,failure census in U40-E1; reading learning curves and planted bugs in U21
+A372,H_Methodology,Experimental design,Random seeds and variance across runs,skill,2,NEURIPS;ICML,trunk,U09,build,
+A373,H_Methodology,Experimental design,Overfitting and the generalisation gap,concept,3,UDL;PML2,trunk,U09,build,
+A374,H_Methodology,Experimental design,Bias-variance trade-off,math,3,UDL;PML2,trunk,U09,derive,
+A375,H_Methodology,Statistics for ML,Confidence intervals and the bootstrap,math,2,PML2,trunk,U18,build,
+A376,H_Methodology,Statistics for ML,Hypothesis testing and significance for model comparison,math,2,PML2;ACL,trunk,U18,build,
+A377,H_Methodology,Statistics for ML,Multiple-comparison correction,math,1,PML2,trunk,U18,build,
+A378,H_Methodology,Statistics for ML,Bayesian inference,math,2,PML2;UDL,trunk,U18,derive,
+A379,H_Methodology,Statistics for ML,Variational inference,math,2,PML2;UDL,trunk,U18;U28,derive,
+A380,H_Methodology,Statistics for ML,Markov chain Monte Carlo,method,1,PML2,trunk,U18;U14,build,
+A381,H_Methodology,Statistics for ML,Gaussian processes,method,1,PML2,trunk,U18,use,
+A382,H_Methodology,Statistics for ML,"Statistical learning theory (PAC, VC, generalisation bounds)",math,1,UDL;ICML,trunk,U19,derive,
+A383,H_Methodology,Statistics for ML,"Evaluation metrics (accuracy, precision, recall, F1, ROC-AUC)",technique,3,UDL;HUYEN,trunk,U16;U08,build,
+A384,H_Methodology,Statistics for ML,A/B testing and online experiments,skill,2,HUYEN,excluded,,,variant: U18's two-sample tests applied to live traffic
+A385,H_Methodology,Benchmarking,Benchmark design and construction,skill,2,NEURIPS;ICLR,trunk,U44,use,
+A386,H_Methodology,Benchmarking,Benchmark saturation and Goodhart effects,problem,2,NEURIPS;ICLR,trunk,U44,use,
+A387,H_Methodology,Benchmarking,Data leakage,problem,2,HUYEN;ACL,trunk,U09;U44,build,
+A388,H_Methodology,Benchmarking,Dataset documentation (datasheets),skill,1,NEURIPS;FAIRML,excluded,,,practice: documentation practice
+A389,H_Methodology,Reproducibility and papers,"Code, data and checkpoint release",skill,2,NEURIPS;ICML;ICLR,excluded,,,practice: release practice
+A390,H_Methodology,Reproducibility and papers,Reproducibility checklists,skill,1,NEURIPS;ACL,excluded,,,practice: venue checklists; their substance is U44's critique checklist
+A391,H_Methodology,Reproducibility and papers,Reporting compute and environmental cost,skill,1,NEURIPS;ACL,excluded,,,practice: reporting practice; the counting is U37
+A392,H_Methodology,Reproducibility and papers,Literature search and survey reading,skill,3,NEURIPS;ICML,trunk,U44,use,Gap found by the coverage audit; added to U44 at this depth. finding the relevant prior work and surveys is not taught: Ascent ladders are handed over and A00's literature search is a builder procedure
+A393,H_Methodology,Reproducibility and papers,Reading a research paper critically,skill,3,NEURIPS;ICML,trunk,U44,build,
+A394,H_Methodology,Reproducibility and papers,Writing a research paper,skill,3,NEURIPS;ICML;ACL,trunk,U44,build,
+A395,H_Methodology,Reproducibility and papers,Scientific figures and tables,skill,2,NEURIPS;ICML,trunk,U44;U02,build,plotting built in U02; figures and tables are part of the four-page write-up
+A396,H_Methodology,Reproducibility and papers,Peer review and rebuttal,skill,2,NEURIPS;ICML;ICLR;ACL,excluded,,,practice: the venue review and rebuttal process; the substance of reviewing is U44's critique checklist
+A397,H_Methodology,Reproducibility and papers,Research ethics and limitations statements,skill,2,NEURIPS;ACL,trunk,U44,build,limitations as threats to validity in the write-up; research ethics review is not taught
+A398,H_Methodology,Reproducibility and papers,Version control and experiment management,skill,2,HUYEN,trunk,U21,use,Gap found by the coverage audit; added to U21 at this depth. version control and experiment management underpin every reproduction and release and are never taught

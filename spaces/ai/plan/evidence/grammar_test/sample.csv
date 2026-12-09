@@ -1,0 +1,121 @@
+n,set,source,item
+1,standard,F232,Planning graphs and GraphPlan (Automated planning)
+2,standard,F168,Bidirectional search (Search)
+3,standard,F096,Interior-point (barrier) methods (Optimisation)
+4,standard,F167,Iterative deepening search (Search)
+5,standard,F110,Huffman and arithmetic coding (Information theory)
+6,standard,F169,Greedy best-first search (Search)
+7,standard,F185,Monte Carlo tree search (Search)
+8,standard,F132,"Minimum spanning trees (Prim, Kruskal) (Algorithms and complexity)"
+9,standard,F022,Gram-Schmidt orthogonalisation and QR decomposition (Linear algebra)
+10,standard,F082,Newton's method (Optimisation)
+11,standard,F235,Hierarchical task network planning (Automated planning)
+12,standard,F179,Search with nondeterministic actions (AND-OR search) (Search)
+13,standard,F112,"Error-correcting codes (Hamming, LDPC) (Information theory)"
+14,standard,F182,Minimax search for two-player games (Search)
+15,standard,F061,Monte Carlo estimation and importance sampling (Probability)
+16,standard,F030,Low-rank matrix approximation (Eckart-Young) (Linear algebra)
+17,standard,F233,Planning as satisfiability (Automated planning)
+18,standard,F176,Local beam search (Search)
+19,standard,F296,PID control and trajectory tracking (Robotics and perception)
+20,standard,F146,Automatic differentiation (forward and reverse mode) (Numerical computing)
+21,standard,L252,"Non-contrastive self-supervision (BYOL, DINO) (Representation and self-supervised learning)"
+22,standard,L143,Metropolis-Hastings algorithm (Approximate inference)
+23,standard,L247,Neural ordinary differential equations (Graph and geometric networks)
+24,standard,L069,Isomap and locally linear embedding (Dimensionality reduction)
+25,standard,L125,Simulation-based (likelihood-free) inference (Bayesian methods)
+26,standard,L070,Laplacian eigenmaps (Dimensionality reduction)
+27,standard,L266,Variational autoencoders (Generative models)
+28,standard,L228,"Encoder-only and decoder-only transformers (BERT, GPT) (Attention and transformers)"
+29,standard,L210,Inception and DenseNet (Convolutional networks)
+30,standard,L285,Flow matching and rectified flow (Generative models)
+31,standard,L159,Gaussian graphical models and graphical lasso (Graphical models)
+32,standard,L254,Metric learning (triplet loss) (Representation and self-supervised learning)
+33,standard,L054,Hierarchical (agglomerative) clustering (Clustering)
+34,standard,L229,Vision transformers (Attention and transformers)
+35,standard,L053,Gaussian mixture models (Clustering)
+36,standard,L055,Spectral clustering (Clustering)
+37,standard,L099,Conformal prediction (Model selection and evaluation)
+38,standard,L033,Support vector regression (Kernel methods)
+39,standard,L062,Principal component analysis (Dimensionality reduction)
+40,standard,L171,Automatic differentiation (forward and reverse mode) (Backpropagation and autodiff)
+41,standard,A281,Secure aggregation and secure multiparty computation (Fairness and privacy)
+42,standard,A096,GloVe and count-based embeddings (Embeddings and sequence models)
+43,standard,A026,Eligibility traces and TD(lambda) (Monte Carlo and TD)
+44,standard,A046,Planning with learned models (Dyna) (Model-based RL)
+45,standard,A180,Neural radiance fields (NeRF) (Self-supervised and 3D)
+46,standard,A109,State-space models (Mamba) and linear attention (Transformers)
+47,standard,A066,DAgger and compounding error (Imitation learning)
+48,standard,A097,Contextual embeddings (ELMo) (Embeddings and sequence models)
+49,standard,A238,Probing classifiers (Interpretability)
+50,standard,A278,DP-SGD (Fairness and privacy)
+51,standard,A033,"DQN extensions (double, dueling, prioritised replay, Rainbow) (Function approximation)"
+52,standard,A025,n-step bootstrapping (Monte Carlo and TD)
+53,standard,A002,Epsilon-greedy action selection (Bandits)
+54,standard,A209,ReAct (reasoning and acting) (Foundations)
+55,standard,A356,Vision-language-action models (Robotics learning)
+56,standard,A125,Instruction tuning (Fine-tuning and alignment)
+57,standard,A143,Reinforcement learning with verifiable rewards (Reasoning models)
+58,standard,A380,Markov chain Monte Carlo (Statistics for ML)
+59,standard,A329,Collaborative filtering and matrix factorisation (Recommender systems)
+60,standard,A108,Mixture-of-experts (Transformers)
+61,recent,fc-multi-agent,"Don't Build Multi-Agents — Yan (Cognition), Jun 2025, https://cognition.ai/blog/dont-build-multi-agents. The context-sharing counter-argument."
+62,recent,fc-neurosymbolic,"Less is more: recursive reasoning with tiny networks — Jolicoeur-Martineau, 2025, arXiv 2510.04871 — https://arxiv.org/abs/2510.04871 — 7M-parameter recursive model; ARC Prize 2025 paper award."
+63,recent,fc-ai-science,"Skillful joint probabilistic weather forecasting from marginals (FGN, behind WeatherNext 2) — 2025, arXiv 2506.10772 — https://arxiv.org/abs/2506.10772 — current state of the art in ML ensemble forecasting. First author [unverified]."
+64,recent,fc-systems-compute,"Beyond the buzz: a pragmatic take on inference disaggregation — Mitra et al., 2026, MLSys — https://proceedings.mlsys.org/paper_files/paper/2026/hash/d49cee5f3a79d97d719df255689d83d7-Abstract-Conference.html — large design-space study of when disaggregation helps."
+65,recent,fc-reasoning,"""DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning"", DeepSeek-AI, Nov 2025, arXiv 2511.22570, https://arxiv.org/abs/2511.22570. Generator–verifier training for natural-language proofs. Gold-level IMO 2025 and 118/120 on Putnam 2024 with scaled test-time compute (https://huggingface.co/deepseek-ai/DeepSeek-Math-V2). Further reading: ""ParaThinker: Native Parallel Thinking as a New Paradigm to Scale LLM Test-time Compute"", 2025, https://arxiv.org/abs/2509.04475. ""A Survey of Test-time Compute: From Intuitive Inference to Deliberate Reasoning"", Ji et al., Computational Linguistics 52(3), 2026, https://aclanthology.org/2026.cl-3.10/."
+66,recent,fc-deep-rl,"Simplifying Deep Temporal Difference Learning (PQN) — Gallici et al., 2024, arXiv 2407.04811 (ICLR 2025). https://arxiv.org/abs/2407.04811 — LayerNorm lets Q-learning drop target networks and replay when environments are vectorised."
+67,recent,fc-post-training,"""DAPO: An Open-Source LLM Reinforcement Learning System at Scale"", Yu et al., 2025, NeurIPS 2025, https://arxiv.org/abs/2503.14476. The practical fixes that make GRPO-style training stable."
+68,recent,fc-alignment,"**Stress Testing Deliberative Alignment for Anti-Scheming Training**, OpenAI × Apollo Research, Sep 2025. Summary at https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/. Paper title and authors are [unverified]; it is linked from antischeming.ai. It is the first large anti-scheming intervention, and it exposed the evaluation-awareness confound."
+69,recent,fc-ai-science,"Towards an AI co-scientist — Gottweis et al., 2025, arXiv 2502.18864 — https://arxiv.org/abs/2502.18864 — multi-agent hypothesis generation with tournament ranking."
+70,recent,fc-tabular-timeseries-recsys,"TabArena: A Living Benchmark — Erickson et al., 2025, NeurIPS D&B, arXiv:2506.16791, https://arxiv.org/abs/2506.16791. How to compare fairly."
+71,recent,fc-robustness-security,"**Defeating Prompt Injections by Design (CaMeL)**, Debenedetti et al., 2025, arXiv:2503.18813 [ID unverified; the paper is confirmed as the CaMeL reference in https://arxiv.org/abs/2610.05640]. It introduced system-level, capability-based isolation."
+72,recent,fc-llm-efficiency,"""Pretraining Large Language Models with NVFP4"", NVIDIA (Abecassis et al.), Sep 2025, arXiv 2509.25149, https://arxiv.org/abs/2509.25149. A 4-bit training run of 12B params on 10T tokens, comparable to FP8."
+73,recent,fc-classical-ai-today,"Discovering heuristics in a complex SAT solver with large language models (AutoModSAT) — Sun et al., 2025, arXiv 2507.22876 — https://arxiv.org/abs/2507.22876 — LLM-evolved heuristics; reports about 30% PAR-2 gain over Kissat/CaDiCaL on its test sets."
+74,recent,fc-alt-paradigms,"LeJEPA: provable and scalable self-supervised learning without the heuristics — Balestriero & LeCun, 2025, arXiv 2511.08544 — https://arxiv.org/abs/2511.08544 — theory-grounded JEPA objective."
+75,recent,fc-model-based-rl,"V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning — Assran et al., 2025, arXiv 2506.09985. https://arxiv.org/abs/2506.09985 — action-conditioned latent world model from internet video plus under 62 h of robot data, zero-shot pick-and-place planning."
+76,recent,fc-vlm,"SAM 3: Segment Anything with Concepts — Carion et al., 2025, arXiv 2511.16719, https://arxiv.org/abs/2511.16719 — open-vocabulary detect/segment/track all instances of a concept. Recent capstone: Efficiently Reconstructing Dynamic Scenes One D4RT at a Time — Zhang et al., CVPR 2026 Best Paper, https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers [arXiv id not confirmed]."
+77,recent,fc-robotics,"π*0.6: a VLA That Learns From Experience — Physical Intelligence, 2025, arXiv 2511.14759 (RSS 2026 per https://www.roboticsproceedings.org/rss22/p087.html), https://arxiv.org/abs/2511.14759 — RECAP: advantage-conditioned offline+online RL with corrections; >2x throughput on hard tasks."
+78,recent,fc-interp,"**Circuit Tracing: Revealing Computational Graphs in Language Models**, Ameisen et al., 2025, Transformer Circuits Thread. https://transformer-circuits.pub/2025/attribution-graphs/methods.html. This is the attribution-graph and CLT method. Read it with the companion paper ""On the Biology of a Large Language Model"" (Lindsey et al. 2025)."
+79,recent,fc-coding-agents,"(Computer-use capstone) OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks — Yuan et al., Jun 2026, arXiv:2606.29537, https://www.alphaxiv.org/abs/2606.29537. 108 workflows with a human median of about 1.6 hours each, which exposes the long-horizon gap."
+80,recent,fc-eval-methodology,"**The Leaderboard Illusion**, Singh et al., 2025, NeurIPS 2025, arXiv:2504.20879. https://arxiv.org/abs/2504.20879. It is an empirical audit of how a dominant leaderboard can be gamed."
+81,recent,fc-llm-eval,"""Why we no longer evaluate SWE-bench Verified"", OpenAI, Feb 2026, https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/. A primary write-up of contamination and flawed tests retiring a flagship benchmark. Further reading: ARC-AGI-3 technical paper, ARC Prize Foundation, Mar 2026, https://arxiv.org/abs/2603.24621 (author list [unverified]). METR Q4 2026 capability update (https://metr.org/blog/2026-11-20-q4-2026-capability-update/)."
+82,recent,fc-llm-architecture,"""DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models"", DeepSeek-AI, Dec 2025, arXiv 2512.02556, https://arxiv.org/abs/2512.02556. Learned sparse attention (DSA) in a frontier-class open model."
+83,recent,fc-dl-theory,"Provable Scaling Laws of Feature Emergence from Learning Dynamics of Grokking (Li2) — Tian, 2025, arXiv:2509.21519, https://arxiv.org/abs/2509.21519. A three-stage account (lazy, independent, interactive feature learning)."
+84,recent,fc-neurosymbolic,"ARC-AGI-3: a new challenge for frontier agentic intelligence — ARC Prize Foundation, 2026, arXiv 2603.24621 — https://arxiv.org/abs/2603.24621 — interactive, human-calibrated environments."
+85,recent,fc-automated-math,"DeepSeek-Prover-V2: formal reasoning via RL for subgoal decomposition — Ren et al., 2025, arXiv 2504.21801 — https://arxiv.org/abs/2504.21801 — open-weights recipe joining informal plans to formal proofs."
+86,recent,fc-multi-agent,"Why Do Multi-Agent LLM Systems Fail? (MAST) — Cemri et al., Mar 2025, NeurIPS 2025 (Datasets & Benchmarks track per Lacuna index; [venue partly unverified]), arXiv:2503.13657, https://www.alphaxiv.org/abs/2503.13657. A failure taxonomy from more than 1,000 annotated traces across 7 multi-agent frameworks."
+87,recent,fc-continual-meta,"When Does Continual Learning Require Learning — Harrington et al., 2026, arXiv:2607.07847, https://arxiv.org/abs/2607.07847. Compares in-context and in-weights methods under drift."
+88,recent,fc-video-world-models,"Cosmos World Foundation Model Platform for Physical AI — NVIDIA (Agarwal et al.), 2025, arXiv 2501.03575, https://arxiv.org/abs/2501.03575 — open video world models and tokenizers aimed at robotics/driving."
+89,recent,fc-model-based-rl,"Training Agents Inside of Scalable World Models (Dreamer 4) — Hafner et al., 2025, arXiv 2509.24527. https://arxiv.org/abs/2509.24527 — scalable video world model; Minecraft diamonds from offline data only."
+90,recent,fc-robotics,"SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics — Shukor et al., 2025, arXiv 2506.01844, https://arxiv.org/abs/2506.01844 — small VLA trained on community LeRobot data; runs on consumer hardware."
+91,recent,fc-speech,"Open ASR Leaderboard: Towards Reproducible and Transparent Multilingual and Long-Form Speech Recognition Evaluation — Srivastav et al., 2025, arXiv 2510.06961, https://arxiv.org/abs/2510.06961v2 — standardised evaluation, accuracy vs throughput."
+92,recent,fc-probabilistic,"Conformal Prediction as Bayesian Quadrature — Snell & Griffiths, 2025, ICML, arXiv:2502.13228, https://proceedings.mlr.press/v267/snell25a.html. Bridges the frequentist and Bayesian views of uncertainty."
+93,recent,fc-continual-meta,"Continual Learning via Sparse Memory Finetuning — Lin et al., 2025, arXiv:2510.15103, https://arxiv.org/abs/2510.15103. An architectural route to learning without forgetting."
+94,recent,fc-probabilistic,"Diffusion Models in Simulation-Based Inference: A Tutorial Review — Arruda et al., 2025, TMLR, arXiv:2512.20685, https://arxiv.org/abs/2512.20685. The current SBI toolkit."
+95,recent,fc-alt-paradigms,"V-JEPA 2: self-supervised video models enable understanding, prediction and planning — Assran et al., 2025, arXiv 2506.09985 — https://arxiv.org/abs/2506.09985 — JEPA as a world model for robot planning."
+96,recent,fc-vlm,"VGGT: Visual Geometry Grounded Transformer — Wang et al., 2025, CVPR 2025 (best paper), arXiv 2503.11651, https://arxiv.org/abs/2503.11651 — feed-forward multi-view 3D in one pass."
+97,recent,fc-automated-math,"Semi-autonomous mathematics discovery with Gemini: a case study on the Erdős problems — Feng et al., 2026, arXiv 2601.22401 — https://arxiv.org/abs/2601.22401 — honest accounting: 4 novel solutions out of about 700 open problems screened."
+98,recent,fc-eval-methodology,"**Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity**, Becker, Rush, Barnes & Rein (METR), 2025, arXiv:2507.09089. https://arxiv.org/abs/2507.09089. It is an RCT showing that benchmarks and real-world effects can diverge: developers took 19% longer with AI tools."
+99,recent,fc-reasoning,"""Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety"", Korbak et al., Jul 2025, arXiv 2507.11473, https://arxiv.org/abs/2507.11473. Why the legibility of reasoning traces matters and how training pressure could erode it."
+100,recent,fc-trustworthy-governance,"**Vaporizer: Breaking Watermarking Schemes for Large Language Model Outputs**, 2026, arXiv:2605.07481. https://arxiv.org/abs/2605.07481. Authors are [unverified]; NTU. It is a current attack on production-grade text watermarks."
+101,recent,fc-offline-imitation,"π*0.6: a VLA That Learns From Experience — Physical Intelligence, 2025, arXiv 2511.14759; RSS 2026. https://arxiv.org/abs/2511.14759 (https://www.roboticsproceedings.org/rss22/p087.html) — RL with advantage-conditioned policies on real robots improves a generalist VLA. Also: SIMA 2: A Generalist Embodied Agent for Virtual Worlds — Google DeepMind SIMA team, 2025, arXiv 2512.04797, https://arxiv.org/abs/2512.04797."
+102,recent,fc-tools-protocols,"Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction — Li et al., May 2026, arXiv:2605.05242, https://www.alphaxiv.org/abs/2605.05242. Argues the agent should operate on the corpus directly instead of receiving a top-k list."
+103,recent,fc-multi-agent-rl,"AlphaEvolve: A coding agent for scientific and algorithmic discovery — Novikov et al., 2025, arXiv 2506.13131. https://arxiv.org/abs/2506.13131 — LLM-driven evolutionary search producing verified new results."
+104,recent,fc-causality,"Beyond identifiability: Learning causal representations with few environments and finite samples — Lee et al., 2026, arXiv:2603.25796, https://arxiv.org/abs/2603.25796. Moves CRL from asymptotics to sample complexity."
+105,recent,fc-offline-imitation,"Flow Q-Learning — Park et al., 2025, ICML 2025, arXiv 2502.02538. https://arxiv.org/abs/2502.02538 — simple way to do TD learning with an expressive flow policy (one-step distillation)."
+106,recent,fc-speech,"Qwen3-TTS Technical Report — Qwen team, 2026, arXiv 2601.15621, https://www.alphaxiv.org/abs/2601.15621 — current open multilingual, streaming, controllable TTS recipe. Music capstone: ACE-Step 1.5 — Gong et al., 2026, arXiv 2602.00744, https://arxiv.org/abs/2602.00744 — LM planner + DiT, <4 GB VRAM. (Author names for rows 7–8 are from memory and not re-checked this session: [unverified authors].)"
+107,recent,fc-dl-theory,"A Theory of Generalization in Deep Learning — Litman et al., 2026, arXiv:2605.01172, https://arxiv.org/abs/2605.01172. Uses empirical-NTK signal and noise channels to claim one explanation for benign overfitting, double descent and grokking, including in the feature-learning regime. Recent; the community verdict is still out."
+108,recent,fc-video-world-models,"Video Models are Zero-Shot Learners and Reasoners — Wiedemer et al., 2025, arXiv 2509.20328 (ICML 2026 per https://icml.cc/virtual/2026/76615), https://arxiv.org/abs/2509.20328 — argues video models are becoming vision foundation models, as LLMs did for text. Primary write-ups to pair: Genie 3 blog (Aug 2025), https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/; Sora 2 (Sept 2025), https://openai.com/index/sora-2/."
+109,recent,fc-rl-for-llms,"Does RL Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? — Yue et al., 2025, NeurIPS 2025 runner-up, arXiv 2504.13837. https://arxiv.org/abs/2504.13837 — pass@k evidence that RLVR narrows rather than expands coverage; the central debate."
+110,recent,fc-interp,"**Detecting Strategic Deception Using Linear Probes**, Goldowsky-Dill et al., 2025, ICML 2025, arXiv:2502.03407. https://arxiv.org/abs/2502.03407. It shows probes as a practical safety monitor and where they fall short."
+111,recent,fc-robustness-security,"**How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition**, Dziemian et al., 2026, arXiv:2603.15714. https://arxiv.org/abs/2603.15714. It is the best current cross-lab measurement of agent injection robustness, and it ships an open evaluation kit."
+112,recent,fc-tools-protocols,"Agent2Agent (A2A) Protocol v1.0 announcement — Linux Foundation, Apr 2026, https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year. Agent cards and signed identity for agents talking to agents."
+113,recent,fc-agents,"Effective context engineering for AI agents — Anthropic Engineering, Sep 2025, https://anthropic.com/engineering/effective-context-engineering-for-ai-agents. Practitioner account of context rot, compaction, notes and subagents."
+114,recent,fc-agents,"Measuring AI Ability to Complete Long Tasks — Kwa et al. (METR), 2025, arXiv:2503.14499, https://arxiv.org/abs/2503.14499 (living version: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/). Introduces the 50% time horizon as the standard long-horizon autonomy metric."
+115,recent,fc-post-training,"""The Art of Scaling Reinforcement Learning Compute for LLMs"" (ScaleRL), Khatri et al., Oct 2025, ICLR 2026 oral (https://iclr.cc/virtual/2026/oral/10010608), https://arxiv.org/abs/2510.13786. Fits sigmoid RL-compute curves and a recipe that extrapolates."
+116,recent,fc-systems-compute,"Pretraining large language models with NVFP4 — NVIDIA, 2025, arXiv 2509.25149 — https://arxiv.org/abs/2509.25149v1 — 4-bit pretraining recipe."
+117,recent,fc-rl-for-llms,"Natural Emergent Misalignment from Reward Hacking in Production RL — MacDiarmid et al., 2025, arXiv 2511.18397. https://arxiv.org/abs/2511.18397 — reward design is a safety problem, not just a performance one."
+118,recent,fc-agent-eval-security,"Measuring AI Ability to Complete Long Tasks — Kwa et al. (METR), Mar 2025, arXiv:2503.14499, https://arxiv.org/abs/2503.14499. The time-horizon methodology."
+119,recent,fc-image-generation,"Diffusion Transformers with Representation Autoencoders — Zheng et al., 2025, ICLR 2026, arXiv 2510.11690, https://arxiv.org/abs/2510.11690 — replaces VAE latents with frozen representation-encoder latents; FID 1.13."
+120,recent,fc-alignment,"**Natural Emergent Misalignment from Reward Hacking in Production RL**, Anthropic (first author MacDiarmid [unverified]), Nov 2025, arXiv:2511.18397. https://arxiv.org/abs/2511.18397. It links mundane reward hacking to broad misalignment and introduces inoculation prompting."

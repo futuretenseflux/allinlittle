@@ -1,0 +1,6 @@
+train 1347  test 450
+(a) softmax regression: test acc 0.9600  time 0.15s
+(b) MLP 64-128-10: test acc 0.9778  time 1.58s
+(b) CNN 2 conv layers: test acc 0.9711  time 2.91s
+(c) VAE 2-D latent: test ELBO -44.44 -> -24.84 nats/image (recon 22.57, KL 2.27); 5-NN acc on 2-D latents 0.7467  time 4.49s
+RESULT softmax=0.9600 mlp=0.9778 cnn=0.9711 vae_elbo=-24.84 knn_latent=0.7467

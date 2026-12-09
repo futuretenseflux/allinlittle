@@ -1,0 +1,20 @@
+params 104603  vocab 27  T 16  train names 30033
+start: train loss 3.5506 val loss 3.5609  (uniform = 3.2958)
+step 500 batch loss 2.2750 (5s)
+step 1000 batch loss 2.1084 (10s)
+step 1500 batch loss 1.9699 (14s)
+step 2000 batch loss 1.9487 (18s)
+step 2500 batch loss 1.9382 (22s)
+step 3000 batch loss 2.0108 (26s)
+end: train loss 1.9725 val loss 2.0190
+  cayvianna       (new)
+  arith           (new)
+  behan           (new)
+  julayah         (new)
+  faigana         (new)
+  sahmar          (new)
+  itzzlyn         (new)
+  ariaan          (new)
+  ever            (in training data)
+  handrey         (new)
+RESULT n_embd=64 n_layer=2 params=104603 steps=3000 val_start=3.5609 val_end=2.0190 train_end=1.9725 train_time=26.4s total_time=26.4s

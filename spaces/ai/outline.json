@@ -1,0 +1,244 @@
+{
+ "series": "All in Little",
+ "space": "Artificial Intelligence",
+ "title": "All Artificial Intelligence in Little",
+ "subtitle": "in eight books",
+ "books": [
+  {
+   "n": 0,
+   "title": "Prologue",
+   "question": "what is the whole subject, in one picture?",
+   "chapters": [
+    {
+     "id": "P0",
+     "title": "The whole in a nutshell"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Numbers that learn",
+   "question": "how does a machine improve itself by nudging numbers?",
+   "chapters": [
+    {
+     "id": "U01",
+     "title": "Numbers and names"
+    },
+    {
+     "id": "U02",
+     "title": "A machine with one knob"
+    },
+    {
+     "id": "U03",
+     "title": "Downhill"
+    },
+    {
+     "id": "U04",
+     "title": "Many knobs"
+    },
+    {
+     "id": "U05",
+     "title": "Tables that transform"
+    },
+    {
+     "id": "U06",
+     "title": "Chains"
+    },
+    {
+     "id": "U07",
+     "title": "Chance"
+    },
+    {
+     "id": "U08",
+     "title": "Surprise"
+    },
+    {
+     "id": "U09",
+     "title": "The bet"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Thinking by search and rule",
+   "question": "how does a machine find an answer it can recognise but cannot compute?",
+   "chapters": [
+    {
+     "id": "U10",
+     "title": "Finding a way"
+    },
+    {
+     "id": "U11",
+     "title": "Big from small"
+    },
+    {
+     "id": "U12",
+     "title": "Opponents"
+    },
+    {
+     "id": "U13",
+     "title": "Saying it exactly"
+    },
+    {
+     "id": "U14",
+     "title": "Reasoning with doubt"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Learning from data",
+   "question": "what can be learned from examples, and how do we know?",
+   "chapters": [
+    {
+     "id": "U15",
+     "title": "Neighbours"
+    },
+    {
+     "id": "U16",
+     "title": "Trees and committees"
+    },
+    {
+     "id": "U17",
+     "title": "Finding structure"
+    },
+    {
+     "id": "U18",
+     "title": "Believing in degrees"
+    },
+    {
+     "id": "U19",
+     "title": "What can be learned"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Deep learning",
+   "question": "what happens when learned pieces are stacked deep?",
+   "chapters": [
+    {
+     "id": "U20",
+     "title": "Layers"
+    },
+    {
+     "id": "U21",
+     "title": "Making it train"
+    },
+    {
+     "id": "U22",
+     "title": "Reuse what repeats"
+    },
+    {
+     "id": "U23",
+     "title": "Words as places"
+    },
+    {
+     "id": "U24",
+     "title": "Attention"
+    },
+    {
+     "id": "U25",
+     "title": "A model of the Page"
+    },
+    {
+     "id": "U26",
+     "title": "Learn first, adapt later"
+    },
+    {
+     "id": "U27",
+     "title": "What deep networks actually do"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Making",
+   "question": "how does a machine produce data, not just label it?",
+   "chapters": [
+    {
+     "id": "U28",
+     "title": "Hidden causes, deep"
+    },
+    {
+     "id": "U29",
+     "title": "Rivals and flows"
+    },
+    {
+     "id": "U30",
+     "title": "Noise as a ladder"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Acting",
+   "question": "how does a machine learn from the consequences of its own choices?",
+   "chapters": [
+    {
+     "id": "U31",
+     "title": "Choosing under ignorance"
+    },
+    {
+     "id": "U32",
+     "title": "Worlds with consequences"
+    },
+    {
+     "id": "U33",
+     "title": "Learning values by living"
+    },
+    {
+     "id": "U34",
+     "title": "Learning to act directly"
+    },
+    {
+     "id": "U35",
+     "title": "Imagining ahead"
+    },
+    {
+     "id": "U36",
+     "title": "Learning from others"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The present",
+   "question": "how are today's large models made, used, inspected and trusted?",
+   "chapters": [
+    {
+     "id": "U37",
+     "title": "Counting the cost"
+    },
+    {
+     "id": "U38",
+     "title": "How a language model is made"
+    },
+    {
+     "id": "U39",
+     "title": "Thinking at use time"
+    },
+    {
+     "id": "U40",
+     "title": "Agents"
+    },
+    {
+     "id": "U41",
+     "title": "Seeing, hearing, moving, discovering"
+    },
+    {
+     "id": "U42",
+     "title": "Opening the box"
+    },
+    {
+     "id": "U43",
+     "title": "When it goes wrong"
+    },
+    {
+     "id": "U44",
+     "title": "Doing research"
+    }
+   ]
+  }
+ ]
+}

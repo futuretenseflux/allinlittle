@@ -1,0 +1,11 @@
+forward: m = 2.0  a = 1.0  r = -1.0  L = 1.0
+backward: dL/dr = -2.0  dL/da = -2.0  dL/dm = -2.0  dL/dw = -8.0  dL/db = -2.0  dL/dx = -1.0  dL/dy = 2.0
+numeric_slope: dL/dw = -8.0  dL/db = -2.0
+forward: m = 9.0  L = 18.0
+backward: dL/dm = 2.0  routes into w: 6.0 6.0  dL/dw = 12.0
+numeric_slope: dL/dw = 12.0
+
+ expression              forward  backward  backward/forward  numerical runs (ops)
+ (w*x + b - y)**2              4        15              3.75  3 (12)
+ w*w*x                         2         8              4.00  2 (4)
+done-when passed; wall-clock 0.0001 s

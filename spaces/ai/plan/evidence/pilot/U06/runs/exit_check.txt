@@ -1,0 +1,3 @@
+Q1 slope: 288.0
+Q2 L: 9.0  dL/dw: 18.0  dL/db: 6.0
+Q3 w+w at 5, stored: 1.0 (added: 2)

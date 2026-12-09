@@ -1,0 +1,52 @@
+== Beat 2: u = 3w + 1, L = u**2 ==
+w = 1.0: u = 4.0, L = 16.0
+  h=0.1    change in u=0.300000  du/h=3.0000  change in L=2.490000  dL/du=8.3000  dL/h=24.9000
+  h=0.01   change in u=0.030000  du/h=3.0000  change in L=0.240900  dL/du=8.0300  dL/h=24.0900
+  h=0.001  change in u=0.003000  du/h=3.0000  change in L=0.024009  dL/du=8.0030  dL/h=24.0090
+w = 0.0: u = 1.0, L = 1.0
+  h=0.1    change in u=0.300000  du/h=3.0000  change in L=0.690000  dL/du=2.3000  dL/h=6.9000
+  h=0.01   change in u=0.030000  du/h=3.0000  change in L=0.060900  dL/du=2.0300  dL/h=6.0900
+  h=0.001  change in u=0.003000  du/h=3.0000  change in L=0.006009  dL/du=2.0030  dL/h=6.0090
+w = 2.0: u = 7.0, L = 49.0
+  h=0.1    change in u=0.300000  du/h=3.0000  change in L=4.290000  dL/du=14.3000  dL/h=42.9000
+  h=0.01   change in u=0.030000  du/h=3.0000  change in L=0.420900  dL/du=14.0300  dL/h=42.0900
+  h=0.001  change in u=0.003000  du/h=3.0000  change in L=0.042009  dL/du=14.0030  dL/h=42.0090
+
+== Beat 3: (w*x - y)**2 with x = 2, y = 3, at w = 1 ==
+r = -1.0  chain rule 2*r*x = -4.0
+expanded U03 form 2*w*x**2 - 2*x*y = -4.0
+numeric_slope = -4.0
+
+== Beat 5: L = (w*x + b - y)**2, w=1.5, b=0.5, x=2, y=4 ==
+  forward m = 3.0
+  forward a = 3.5
+  forward r = -0.5
+  forward L = 0.25
+  backward dL/dL = 1.0
+  backward dL/dr = -1.0
+  backward dL/da = -1.0
+  backward dL/dm = -1.0
+  backward dL/db = -1.0
+  backward dL/dw = -2.0
+  backward dL/dx = -1.5
+  backward dL/dy = 1.0
+  numeric dL/dw = -2.0  numeric dL/db = -1.0
+
+== Beat 6: w*w at w = 3 ==
+  local slopes handed back along the two routes: [3.0, 3.0]
+  engine slope of w*w: 6.0  numeric: 6.0
+  product rule: f = w+1, g = 2w-1 at w = 2
+  engine: 9.0  f'g + fg' = 9.0  numeric: 9.0
+
+== Beat 7: stamps and order for L = (w*x + b - y)**2 ==
+  backward order: [('L', 7), ('r', 6), ('a', 5), ('m', 4), ('y', 3), ('x', 2), ('b', 1), ('w', 0)]
+
+== Beat 7: operation counts, model yhat = sum_j w_j*x_j, L = (yhat - y)**2, one example ==
+  knobs  forward  backward  numerical(one-sided: (knobs+1) runs)  ratio bwd/fwd
+      1        3        11           6  3.67
+      2        5        19          15  3.80
+     10       21        83         231  3.95
+    100      201       803       20301  4.00
+   1000     2001      8003     2003001  4.00
+
+wall-clock 0.018 s

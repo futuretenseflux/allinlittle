@@ -1,0 +1,9 @@
+[before training] vs perfect, 50 games: raw net {'draw': 7, 'win': 0, 'loss': 43} | net+MCTS(50) {'draw': 36, 'win': 0, 'loss': 14}
+iter 10: buffer 1952, policy CE 1.069, value MSE 0.147, 7s
+[after 10 iters] vs perfect, 50 games: raw net {'draw': 44, 'win': 0, 'loss': 6} | net+MCTS(50) {'draw': 48, 'win': 0, 'loss': 2}
+iter 20: buffer 4076, policy CE 0.946, value MSE 0.078, 14s
+[after 20 iters] vs perfect, 50 games: raw net {'draw': 44, 'win': 0, 'loss': 6} | net+MCTS(50) {'draw': 48, 'win': 0, 'loss': 2}
+iter 30: buffer 5000, policy CE 0.776, value MSE 0.045, 21s
+[after 30 iters] vs perfect, 50 games: raw net {'draw': 47, 'win': 0, 'loss': 3} | net+MCTS(50) {'draw': 49, 'win': 0, 'loss': 1}
+total 21.2s
+wall 22.834349251

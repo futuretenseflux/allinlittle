@@ -1,0 +1,43 @@
+FORWARD: values were filled as each node was made, in stamp order.
+after the forward pass
+   w          value      3   slope      0
+   b          value      1   slope      0
+   x          value      2   slope      0
+   m = w*w    value      9   slope      0
+   a = m + b  value     10   slope      0
+   L = a*x    value     20   slope      0
+backward starts: slope 1 at L
+   w          value      3   slope      0
+   b          value      1   slope      0
+   x          value      2   slope      0
+   m = w*w    value      9   slope      0
+   a = m + b  value     10   slope      0
+   L = a*x    value     20   slope      1
+   L = a*x hands 2 x 1 = 2 to a = m + b (0 -> 2)
+   L = a*x hands 10 x 1 = 10 to x (0 -> 10)
+after visiting L = a*x
+   w          value      3   slope      0
+   b          value      1   slope      0
+   x          value      2   slope     10
+   m = w*w    value      9   slope      0
+   a = m + b  value     10   slope      2
+   L = a*x    value     20   slope      1
+   a = m + b hands 1 x 2 = 2 to m = w*w (0 -> 2)
+   a = m + b hands 1 x 2 = 2 to b (0 -> 2)
+after visiting a = m + b
+   w          value      3   slope      0
+   b          value      1   slope      2
+   x          value      2   slope     10
+   m = w*w    value      9   slope      2
+   a = m + b  value     10   slope      2
+   L = a*x    value     20   slope      1
+   m = w*w hands 3 x 2 = 6 to w (0 -> 6)
+   m = w*w hands 3 x 2 = 6 to w (6 -> 12)
+after visiting m = w*w
+   w          value      3   slope     12
+   b          value      1   slope      2
+   x          value      2   slope     10
+   m = w*w    value      9   slope      2
+   a = m + b  value     10   slope      2
+   L = a*x    value     20   slope      1
+w received two shares, 6 and 6: its slope is 12 = 2*w*x.

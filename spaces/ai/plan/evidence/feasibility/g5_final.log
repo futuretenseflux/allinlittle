@@ -1,0 +1,8 @@
+target_net=True  seed=0 greedy return (10 eps) at steps 3k..30k: [10, 190, 178, 152, 183, 159, 144, 156, 173, 154] max Q(start states)=47.5  31.0s
+target_net=True  seed=1 greedy return (10 eps) at steps 3k..30k: [10, 148, 130, 113, 114, 101, 107, 121, 118, 143] max Q(start states)=47.3  30.4s
+target_net=True  seed=2 greedy return (10 eps) at steps 3k..30k: [28, 155, 191, 200, 196, 198, 200, 152, 154, 193] max Q(start states)=46.9  31.1s
+target_net=False seed=0 greedy return (10 eps) at steps 3k..30k: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9] max Q(start states)=96487.0  30.2s
+target_net=False seed=1 greedy return (10 eps) at steps 3k..30k: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9] max Q(start states)=103748.6  29.5s
+target_net=False seed=2 greedy return (10 eps) at steps 3k..30k: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10] max Q(start states)=94920.2  29.9s
+total 182.1s
+wall 183.743628215
