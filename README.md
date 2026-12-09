@@ -28,6 +28,6 @@ AUTHORING.md            how to write a page (voice, syntax)
 | Space | Plan | Pages written |
 |---|---|---|
 | `mathematics` | `spaces/mathematics/plan/README.md` | 3 of 127 chapters |
-| `ai` | `spaces/ai/plan/README.md` (45-unit trunk in eight books, 16 Ascents, 37 dated frontier cards) | none yet |
+| `ai` | `spaces/ai/plan/README.md` (45-unit trunk in eight books, 16 Ascents, 37 dated frontier cards) | 3 of 45 chapters (P0, U02, U03: demo, 6 pages each) |
 
 The AI plan's page conventions (the Five Questions, the Keys, the Bench) are in `spaces/ai/plan/06-builders-guide/`; its voice is in `voice-and-sample.md` there. `AUTHORING.md` covers the shared page syntax.
