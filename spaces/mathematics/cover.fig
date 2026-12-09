@@ -1,0 +1,1 @@
+return svg(420, 364, dots({x:30,y:30,rows:6,cols:7,gap:60,r:15,cls:(r,c)=>r===2&&c===4?'ink':r===2?'red':c===4?'blue':'ghost'}))

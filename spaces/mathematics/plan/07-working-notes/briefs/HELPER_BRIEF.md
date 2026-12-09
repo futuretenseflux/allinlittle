@@ -9,7 +9,7 @@ A PLAN (not the content) for a compressed, novel-like path through all of mathem
 - Other models (Claude Opus / Sonnet) will later BUILD the content unit by unit from our specs.
   So every unit spec must be self-contained and exact.
 
-Project root: `/home/claude/compressed-math-path/`
+Project root: `spaces/mathematics/plan/`
 
 ## Competency levels (used everywhere)
 - **L3 Reconstruct**: can prove or derive it, and solve qualifying-exam problems that use it.

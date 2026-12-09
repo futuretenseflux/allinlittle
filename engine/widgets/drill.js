@@ -1,5 +1,5 @@
 // Scales. :::widget drill set=T01.02 n=10 minutes=15   loads drills/T01.02.js, which exports an array of () => ({ q: 'TeX', a: 'answer' })
-import { check } from '../expr.js';
+import { check } from '../../expr.js';
 export default async function (stage, props, { H, word, say, tex, pick }) {
   const makers = (await import(`./drills/${props.set}.js`)).default, n = +(props.n ?? 10), limit = +(props.minutes ?? 15) * 60;
   const box = H('div', { class: 'drill' }); stage.append(box);

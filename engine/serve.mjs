@@ -3,11 +3,11 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-const root = import.meta.dirname, port = +process.env.PORT || 4321;
-const run = () => { const r = spawnSync(process.execPath, [path.join(root, 'build.mjs')], { encoding: 'utf8' }); console.log((r.stdout + r.stderr).trim()); };
+const here = import.meta.dirname, root = path.dirname(here), port = +process.env.PORT || 4321;
+const run = () => { const r = spawnSync(process.execPath, [path.join(here, 'build.mjs')], { encoding: 'utf8' }); console.log((r.stdout + r.stderr).trim()); };
 run();
 let timer;
-for (const d of ['content', 'src']) fs.watch(path.join(root, d), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(run, 200); });
+for (const d of ['spaces', 'engine/src', 'engine/widgets']) fs.watch(path.join(root, d), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(run, 200); });
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.svg': 'image/svg+xml' };
 http.createServer((q, s) => {
   let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';

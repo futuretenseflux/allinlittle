@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node serve.mjs",
-    "build": "node build.mjs",
-    "check": "node check.mjs"
+    "start": "node engine/serve.mjs",
+    "build": "node engine/build.mjs",
+    "check": "node engine/check.mjs"
   },
   "dependencies": {
     "@fontsource-variable/literata": "^5.3.1",

@@ -55,7 +55,7 @@ for (const p of $$('.try')) {
 }
 
 // ---- widgets ----
-const wake = async f => { try { await (await import(`./widgets/${f.dataset.widget}.js`)).default($('.stage', f), JSON.parse(f.dataset.props), kit); } catch (e) { console.error(e); $('.stage', f).textContent = 'This figure could not be drawn.'; } };
+const wake = async f => { try { await (await import(new URL(`widgets/${f.dataset.widget}.js`, document.baseURI))).default($('.stage', f), JSON.parse(f.dataset.props), kit); } catch (e) { console.error(e); $('.stage', f).textContent = 'This figure could not be drawn.'; } };
 const see = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { see.unobserve(e.target); wake(e.target); } }), { rootMargin: '400px' });
 $$('[data-widget]').forEach(f => see.observe(f));
 

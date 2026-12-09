@@ -6,8 +6,9 @@ import MarkdownIt from 'markdown-it';
 import katex from 'katex';
 import { draw } from './src/draw.mjs';
 
-const root = import.meta.dirname;
-const at = (...p) => path.join(root, ...p);
+const here = import.meta.dirname, root = path.dirname(here);
+const at = (...p) => path.join(root, ...p);      // from the project root
+const eng = (...p) => path.join(here, ...p);     // from engine/
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // the series name keeps its last words, "in Little", in italic wherever it is set
 const little = s => esc(s).replace(/in Little$/, '<em>in Little</em>');
@@ -118,7 +119,7 @@ function block(n, ctx) {
     }
     case 'widget': {
       const { _, ...props } = a; ctx.widgets.add(_[0]);
-      if (!fs.existsSync(at('src/widgets', _[0] + '.js'))) throw Error(`${ctx.file}:${n.line} no widget ${_[0]}`);
+      if (![at('spaces', ctx.space, 'widgets'), eng('widgets')].some(d => fs.existsSync(path.join(d, _[0] + '.js')))) throw Error(`${ctx.file}:${n.line} no widget ${_[0]}`);
       return `<figure class="widget" data-widget="${_[0]}" data-props="${esc(JSON.stringify(props))}"><div class="stage"></div><figcaption>${inner()}</figcaption></figure>`;
     }
     case 'python': case 'lean': {
@@ -134,18 +135,18 @@ function block(n, ctx) {
 const roman = n => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][n];
 const words = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen'];
 
-function load() {
-  const outline = JSON.parse(fs.readFileSync(at('content/outline.json'), 'utf8'));
+function load(space) {
+  const outline = JSON.parse(fs.readFileSync(at('spaces', space, 'outline.json'), 'utf8'));
   const pages = [];
   for (const book of outline.books) book.chapters.forEach((ch, i) => {
     ch.n = i + 1; ch.book = book; ch.pages = [];
-    const dir = at('content', ch.id);
+    const dir = at('spaces', space, 'content', ch.id);
     if (!fs.existsSync(dir)) return;
     for (const f of fs.readdirSync(dir).filter(f => /^\d+.*\.md$/.test(f)).sort()) {
       const text = fs.readFileSync(path.join(dir, f), 'utf8');
       const m = /^---\n([\s\S]*?)\n---\n/.exec(text);
       const meta = Object.fromEntries((m?.[1] ?? '').split('\n').filter(Boolean).map(l => { const j = l.indexOf(':'); return [l.slice(0, j).trim(), l.slice(j + 1).trim()]; }));
-      const page = { chapter: ch, title: meta.title, body: text.slice(m?.[0].length ?? 0), file: `content/${ch.id}/${f}`, n: ch.pages.length + 1 };
+      const page = { chapter: ch, title: meta.title, body: text.slice(m?.[0].length ?? 0), file: `spaces/${space}/content/${ch.id}/${f}`, n: ch.pages.length + 1 };
       page.url = `${ch.id}-${String(page.n).padStart(2, '0')}.html`;
       ch.pages.push(page); pages.push(page); page.folio = pages.length;
     }
@@ -171,21 +172,34 @@ ${head}${body}
 
 const lamp = '<button class="lamp" data-do="lamp" aria-label="Switch between paper and night"><svg viewBox="0 0 20 20" width="15" height="15"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>';
 
-export function build() {
-  const t0 = Date.now(), { outline, pages } = load(), dist = at('dist'), slug = outline.subject.toLowerCase(), out = path.join(dist, slug);
+const dist = at('dist');
+const spaceNames = () => fs.readdirSync(at('spaces')).filter(d => fs.existsSync(at('spaces', d, 'outline.json'))).sort();
+
+// Everything the spaces share: styles, reader, kit, fonts, math type.
+function assets() {
+  fs.mkdirSync(dist, { recursive: true });
+  const cp = (a, b) => fs.cpSync(a, path.join(dist, b), { recursive: true });
+  for (const f of ['style.css', 'reader.js', 'kit.js', 'expr.js']) cp(eng('src', f), f);
+  const nm = (...p) => at('node_modules', ...p);
+  fs.mkdirSync(path.join(dist, 'fonts'), { recursive: true }); for (const s of ['normal', 'italic']) for (const r of ['latin', 'latin-ext']) cp(nm(`@fontsource-variable/literata/files/literata-${r}-opsz-${s}.woff2`), `fonts/literata-${r}-opsz-${s}.woff2`);
+  fs.mkdirSync(path.join(dist, 'katex'), { recursive: true }); cp(nm('katex/dist/katex.min.css'), 'katex/katex.min.css'); cp(nm('katex/dist/katex.mjs'), 'katex/katex.mjs'); cp(nm('katex/dist/fonts'), 'katex/fonts');
+}
+
+// One space (one book) into dist/<space>/.  Returns what the shelf needs.
+function buildSpace(slug, errors) {
+  const { outline, pages } = load(slug), out = path.join(dist, slug);
   fs.mkdirSync(out, { recursive: true });
-  const errors = [];
-  const cp = (a, b) => fs.cpSync(at(a), path.join(dist, b), { recursive: true });
-  cp('src/style.css', 'style.css'); cp('src/reader.js', 'reader.js'); cp('src/kit.js', 'kit.js'); cp('src/expr.js', 'expr.js'); cp('src/widgets', 'widgets');
-  fs.mkdirSync(path.join(dist, 'fonts'), { recursive: true }); for (const s of ['normal', 'italic']) for (const r of ['latin', 'latin-ext']) cp(`node_modules/@fontsource-variable/literata/files/literata-${r}-opsz-${s}.woff2`, `fonts/literata-${r}-opsz-${s}.woff2`);
-  fs.mkdirSync(path.join(dist, 'katex'), { recursive: true }); cp('node_modules/katex/dist/katex.min.css', 'katex/katex.min.css'); cp('node_modules/katex/dist/katex.mjs', 'katex/katex.mjs'); cp('node_modules/katex/dist/fonts', 'katex/fonts');
+  // widgets: the engine's shared ones, then the space's own, side by side so they can import each other
+  fs.rmSync(path.join(out, 'widgets'), { recursive: true, force: true });
+  fs.cpSync(eng('widgets'), path.join(out, 'widgets'), { recursive: true });
+  if (fs.existsSync(at('spaces', slug, 'widgets'))) fs.cpSync(at('spaces', slug, 'widgets'), path.join(out, 'widgets'), { recursive: true });
 
   const chapters = outline.books.flatMap(b => b.chapters), total = chapters.length;
   const missing = chapters.find(c => !c.pages.length);
   const stack = (folio) => ({ read: folio, left: pages.length - folio, unwritten: chapters.filter(c => !c.pages.length).length });
 
   for (const p of pages) {
-    const ch = p.chapter, ctx = { unit: ch.id, file: p.file, tries: [], widgets: new Set() };
+    const ch = p.chapter, ctx = { unit: ch.id, space: slug, file: p.file, tries: [], widgets: new Set() };
     let html;
     try { html = render(tree(p.body, p.file), ctx); } catch (e) { errors.push(`${p.file}: ${e.message}`); html = `<pre class="no">${esc(e.message)}</pre>`; }
     const opener = p.n === 1 ? `<header class="opener"><p class="opener-n">Chapter ${words[ch.n] ?? ch.n}</p><h1>${md.renderInline(ch.title)}</h1></header>` : '';
@@ -206,7 +220,8 @@ export function build() {
       ? `<li id="${c.id}" class="written"><a href="${c.pages[0].url}"><span>${md.renderInline(c.title)}</span><i></i><span class="pp">${c.pages[0].folio}</span></a></li>`
       : `<li id="${c.id}"><span>${md.renderInline(c.title)}</span></li>`).join('')}</ol></details>`;
   }).join('');
-  const cover = draw(`return svg(420, 364, dots({x:30,y:30,rows:6,cols:7,gap:60,r:15,cls:(r,c)=>r===2&&c===4?'ink':r===2?'red':c===4?'blue':'ghost'}))`, 'cover');
+  const coverFile = at('spaces', slug, 'cover.fig');
+  const cover = fs.existsSync(coverFile) ? draw(fs.readFileSync(coverFile, 'utf8'), `${slug}/cover.fig`) : '';
   fs.writeFileSync(path.join(out, 'index.html'), shell({
     title: outline.title, cls: 'cover', ...stack(0), prev: '../index.html',
     head: `<header class="running"><a href="../index.html">${little(outline.series)}</a><span></span>${lamp}</header>`, next: pages[0]?.url,
@@ -215,21 +230,33 @@ export function build() {
   fs.writeFileSync(path.join(out, 'end.html'), shell({
     title: 'To be continued', cls: 'page end', prev: pages.at(-1)?.url, ...stack(pages.length),
     head: `<header class="running"><a href="index.html">Contents</a><span></span>${lamp}</header>`,
-    body: `<main><article><p class="center-mark">❧</p><p>The written pages stop here. ${missing ? `Next comes <em>${md.renderInline(missing.title)}</em>, chapter ${missing.n} of <em>${esc(missing.book.title)}</em>.` : ''}</p>${missing ? `<p>To have it written, say to Claude Code:</p><p class="ask"><code>write chapter ${missing.id}</code></p>` : ''}</article></main><nav class="folio"><a class="turn prev" href="${pages.at(-1)?.url}" rel="prev" aria-label="Previous page">←</a><span></span><span></span></nav>`,
-  }));
-  // the shelf: pointing at a book slips its subject into the name of the series
-  const [first, ...rest] = outline.series.split(' ');
-  fs.writeFileSync(path.join(dist, 'index.html'), shell({
-    title: outline.series, cls: 'home', up: '', next: `${slug}/index.html`,
-    head: `<header class="running"><span></span><span></span>${lamp}</header>`,
-    body: `<main><h1 aria-label="${esc(outline.series)}"><span>${esc(first)}</span><span class="slip" aria-hidden="true"><span>${esc(outline.subject)}</span></span><em>${esc(rest.join(' '))}</em></h1>
-<blockquote>Teaching all that read to know<br>The quintessence of every sprite<br>Heaven would in little show.<cite>As You Like It</cite></blockquote>
-<ul class="shelf"><li><a class="little" data-turn="open" href="${slug}/index.html" aria-label="${esc(outline.title)}"><b>${little(outline.title)}</b><span class="plate">${cover}</span></a><p><a data-turn="open" href="${slug}/index.html">${esc(outline.subject)}</a></p><p class="place"><a data-continue="${slug}/" data-turn="open" href="${slug}/${pages[0]?.url}">Begin</a></p></li><li><div class="little to-come">More coming soon</div></li></ul></main>`,
+    body: `<main><article><p class="center-mark">❧</p><p>The written pages stop here. ${missing ? `Next comes <em>${md.renderInline(missing.title)}</em>, chapter ${missing.n} of <em>${esc(missing.book.title)}</em>.` : ''}</p>${missing ? `<p>To have it written, say to Claude Code:</p><p class="ask"><code>write chapter ${missing.id} of ${slug}</code></p>` : ''}</article></main><nav class="folio"><a class="turn prev" href="${pages.at(-1)?.url}" rel="prev" aria-label="Previous page">←</a><span></span><span></span></nav>`,
   }));
   const keep = new Set([...pages.map(p => p.url), 'index.html', 'end.html']);
   for (const f of fs.readdirSync(out)) if (f.endsWith('.html') && !keep.has(f)) fs.rmSync(path.join(out, f), { force: true });
+  return { slug, outline, cover, first: pages[0]?.url, pages: pages.length, written: chapters.filter(c => c.pages.length).length, total };
+}
+
+export function build() {
+  const t0 = Date.now(), errors = [], names = spaceNames();
+  assets();
+  const spaces = names.map(n => buildSpace(n, errors));
+  for (const d of fs.readdirSync(dist, { withFileTypes: true })) if (d.isDirectory() && !['fonts', 'katex', ...names].includes(d.name)) fs.rmSync(path.join(dist, d.name), { recursive: true, force: true });
+
+  // the shelf: pointing at a book slips its space into the name of the series
+  const series = spaces[0].outline.series, [first, ...rest] = series.split(' ');
+  const slips = spaces.map(x => `<span class="slip" data-space="${x.slug}" aria-hidden="true"><span>${esc(x.outline.space)}</span></span>`).join('');
+  const shows = spaces.map(x => `.home:has(.shelf [data-space="${x.slug}"] a:is(:hover, :focus-visible)) .slip[data-space="${x.slug}"] { grid-template-columns: 1fr; margin-left: 0; opacity: 1 }`).join('\n');
+  const books = spaces.map(x => `<li data-space="${x.slug}"><a class="little" data-turn="open" href="${x.slug}/index.html" aria-label="${esc(x.outline.title)}"><b>${little(x.outline.title)}</b><span class="plate">${x.cover}</span></a><p><a data-turn="open" href="${x.slug}/index.html">${esc(x.outline.space)}</a></p><p class="place"><a data-continue="${x.slug}/" data-turn="open" href="${x.slug}/${x.first}">Begin</a></p></li>`).join('');
+  fs.writeFileSync(path.join(dist, 'index.html'), shell({
+    title: series, cls: 'home', up: '', next: `${spaces[0].slug}/index.html`,
+    head: `<header class="running"><span></span><span></span>${lamp}</header><style>@media (min-width: 70rem) {\n${shows}\n}</style>`,
+    body: `<main><h1 aria-label="${esc(series)}"><span>${esc(first)}</span>${slips}<em>${esc(rest.join(' '))}</em></h1>
+<blockquote>Teaching all that read to know<br>The quintessence of every sprite<br>Heaven would in little show.<cite>As You Like It</cite></blockquote>
+<ul class="shelf">${books}<li><div class="little to-come">More coming soon</div></li></ul></main>`,
+  }));
   for (const f of fs.readdirSync(dist)) if (f.endsWith('.html') && f !== 'index.html') fs.rmSync(path.join(dist, f), { force: true });
   for (const e of errors) { console.error('ERROR', e); process.exitCode = 1; }
-  return `${pages.length} pages, ${chapters.filter(c => c.pages.length).length} of ${total} chapters, ${Date.now() - t0} ms`;
+  return spaces.map(x => `${x.slug}: ${x.pages} pages, ${x.written} of ${x.total} chapters`).join('; ') + `, ${Date.now() - t0} ms`;
 }
 if (process.argv[1] === import.meta.filename) console.log(build());

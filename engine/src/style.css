@@ -117,7 +117,7 @@ svg .s-ink { stroke: var(--ink) } svg .s-red { stroke: var(--red) } svg .s-blue 
 .home .leaves { display: none } .home main { view-transition-name: none; max-width: none; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem 0 6vh }
 .home h1 { font-size: clamp(3rem, 1.8rem + 5vw, 5.2rem); letter-spacing: -.02em; margin: 0; display: flex; gap: .24em; white-space: nowrap }
 .slip { display: grid; grid-template-columns: 0fr; margin-left: -.24em; opacity: 0; transition: grid-template-columns .45s cubic-bezier(.3, 0, .1, 1), margin .45s cubic-bezier(.3, 0, .1, 1), opacity .3s } .slip > span { min-width: 0; overflow: clip; overflow-clip-margin: .1em; color: var(--red-t) }
-@media (min-width: 70rem) { .home:has(.shelf a:is(:hover, :focus-visible)) .slip { grid-template-columns: 1fr; margin-left: 0; opacity: 1 } }
+/* the rule that opens a slip on hover is written per space by engine/build.mjs */
 @media (prefers-reduced-motion: reduce) { .slip { transition: none } }
 .home blockquote { margin: 1.1rem 0 0; font-style: italic; font-size: .92rem; line-height: 1.5; color: var(--soft) } .home cite { display: block; font-style: normal; font-size: .8em; margin-top: .35em; text-align: right }
 .shelf { list-style: none; margin: clamp(2.2rem, 6vh, 3.6rem) 0 0; padding: 0; display: flex; gap: clamp(1.5rem, 5vw, 3rem); text-align: center } .shelf p { margin: .8em 0 0 } .shelf p + p { margin: 0; font-size: .82em; font-style: italic; color: var(--soft) } .shelf p a:hover { color: var(--red-t) }

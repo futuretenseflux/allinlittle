@@ -1,0 +1,23 @@
+# All in Little
+
+One web-app book per field. Each field is a *space*; the engine that builds them is shared.
+
+```
+engine/                 build, serve and check scripts; the reader, styles and widgets every space shares
+spaces/
+  mathematics/          All Mathematics in Little
+    outline.json        title, books, chapters
+    cover.fig           the cover drawing
+    content/<unit>/     the pages, NN-slug.md
+    widgets/            interactive pieces and drills of this space
+    plan/               the plan the chapters are written from
+AUTHORING.md            how to write a page (voice, syntax)
+```
+
+`npm start` builds and serves everything at http://localhost:4321 and rebuilds on change. `npm run build` writes `dist/` (the shelf at `/`, each book at `/<space>/`). `npm run check` needs the server running.
+
+## Adding a space
+
+1. Make `spaces/<name>/` with `outline.json` (copy the mathematics one: `series`, `space`, `title`, `subtitle`, `books`), a `plan/`, and an empty `content/`.
+2. Optionally add `cover.fig` (JavaScript returning `svg(...)`, see `engine/src/draw.mjs`) and `widgets/`.
+3. `npm run build`: the shelf picks it up. Chapters are written on request, as in `AUTHORING.md`.

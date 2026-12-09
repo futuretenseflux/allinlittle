@@ -2,7 +2,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 const [out, ...names] = process.argv.slice(2), base = process.env.BASE ?? 'http://localhost:4321/';
-const list = names.length ? names : fs.readdirSync(new URL('./dist', import.meta.url), { recursive: true }).filter(f => f.endsWith('.html'));
+const list = names.length ? names : fs.readdirSync(new URL('../dist', import.meta.url), { recursive: true }).filter(f => f.endsWith('.html'));
 const b = await chromium.launch();
 let bad = 0;
 for (const [tag, size, scheme] of [['wide', { width: 1360, height: 900 }, 'light'], ['phone', { width: 390, height: 844 }, 'light'], ['night', { width: 1360, height: 900 }, 'dark']]) {

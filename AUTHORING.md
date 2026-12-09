@@ -1,6 +1,6 @@
-# How to write a page of this book
+# How to write a page of a book
 
-The plan for every chapter is a spec in `../compressed-math-path/04-units/trunk/`. This file says how a spec becomes pages. `content/T01.01/01-eggs.md` is the model page: read it before writing anything.
+Each space (mathematics, later physics, AI) has its own book, written from its own plan. Paths below are given for mathematics; for another space, read `spaces/<space>/` instead. The plan for every chapter is a spec in `spaces/mathematics/plan/04-units/trunk/`. This file says how a spec becomes pages. `spaces/mathematics/content/T01.01/01-eggs.md` is the model page: read it before writing anything.
 
 ## What the reader asked for
 
@@ -23,11 +23,11 @@ A book that feels like a novel: lucid, continuous, alive. And **very dense**: th
 6. Moves are named in small capitals: `{sc: double-count}`. The first time, with a `:::move` card.
 7. **Never write:** clearly, obviously, trivially, simply, just, easy to see, of course, "let's", "imagine" as an opener, "welcome", "dive in", "journey", "powerful", "beautiful", "fascinating", exclamation marks, em dashes, rhetorical "It's not X, it's Y" contrasts, strings of three for rhythm, a quotable moral at the end of each paragraph, "Notice that" / "Note that" as a tic, sentences that praise the mathematics. A paragraph may end on a plain fact.
 8. Humor is allowed when dry and brief. History only when it explains why an idea was needed, and only if you are certain it is true.
-9. Multiplication is an array or a scaling, never "repeated addition". A fraction is the solution of an equation, never a slice of pie. The equals sign says two names name one thing. Other fixed forms: `../compressed-math-path/05-builders-guide/conventions.md` sections 3 and 4.
+9. Multiplication is an array or a scaling, never "repeated addition". A fraction is the solution of an equation, never a slice of pie. The equals sign says two names name one thing. Other fixed forms: `spaces/mathematics/plan/05-builders-guide/conventions.md` sections 3 and 4.
 
 ## Syntax (markdown plus `:::` blocks, closed by a line `:::`; blocks nest)
 
-File: `content/<unit>/NN-slug.md`, with front matter `title:`. Order is by file name. Page 1 shows the chapter's title by itself and gets a drop initial, so its first paragraph must open on a plain word, not math.
+File: `spaces/<space>/content/<unit>/NN-slug.md`, with front matter `title:`. Order is by file name. Page 1 shows the chapter's title by itself and gets a drop initial, so its first paragraph must open on a plain word, not math.
 
     $inline$   $$display$$   \red{..} \blue{..} \gold{..} inside math
     {red: words}  {blue: words}  {gold: words}   words colored to match a part of a figure
@@ -70,13 +70,13 @@ Vary the lead-in of problems (**Before you turn the page.** / **Try it now.** / 
 
 ## Figures
 
-A ` ```fig ` block is JavaScript run at build time, returning `svg(width, height, ...parts)`. Helpers are in `src/draw.mjs` (dots, grid, rect, line, path, poly, circle, text, brace, cubes, g). Keep width at most 560 and leave little empty margin: the viewBox is the figure's size. Colors follow Byrne's 1847 Euclid: flat `red`, `blue`, `gold`, `ink`, `ghost` (outline), strokes `s-ink` etc. **Color means something**: a red part of the figure is the red phrase in the text. Never decorate. Text on a filled shape takes `{cls:'on'}` on red or blue, plain ink on gold. Captions: one sentence or none.
+A ` ```fig ` block is JavaScript run at build time, returning `svg(width, height, ...parts)`. Helpers are in `engine/src/draw.mjs` (dots, grid, rect, line, path, poly, circle, text, brace, cubes, g). Keep width at most 560 and leave little empty margin: the viewBox is the figure's size. Colors follow Byrne's 1847 Euclid: flat `red`, `blue`, `gold`, `ink`, `ghost` (outline), strokes `s-ink` etc. **Color means something**: a red part of the figure is the red phrase in the text. Never decorate. Text on a filled shape takes `{cls:'on'}` on red or blue, plain ink on gold. Captions: one sentence or none.
 
 ## Widgets
 
-`src/widgets/NAME.js` exports `default (stage, props, kit)`. See `src/widgets/array.js` for the pattern and `src/kit.js` for the tools. House style: an SVG `board` redrawn by one `paint()` function from a few state variables; **controls live in a sentence** built with `say(...)`, with draggable numbers `scrub({...})` and pressable `word(...)`s. No buttons with boxes, no sliders, no panels, no hard-coded colors (use the classes above), no libraries. Must work by touch and keyboard, and in night mode. Ask the reader to predict something before they play. Use a widget only where dragging shows what a still figure cannot.
+`spaces/<space>/widgets/NAME.js` (or `engine/widgets/NAME.js` if every space can use it) exports `default (stage, props, kit)`. See `spaces/mathematics/widgets/array.js` for the pattern and `engine/src/kit.js` for the tools. House style: an SVG `board` redrawn by one `paint()` function from a few state variables; **controls live in a sentence** built with `say(...)`, with draggable numbers `scrub({...})` and pressable `word(...)`s. No buttons with boxes, no sliders, no panels, no hard-coded colors (use the classes above), no libraries. Must work by touch and keyboard, and in night mode. Ask the reader to predict something before they play. Use a widget only where dragging shows what a still figure cannot.
 
-Scales: `:::widget drill set=T01.02`, with generators in `src/widgets/drills/T01.02.js` (default export: an array of functions returning `{ q: 'TeX', a: 'answer' }`, plus `show` if the answer needs nicer printing).
+Scales: `:::widget drill set=T01.02`, with generators in `spaces/mathematics/widgets/drills/T01.02.js` (default export: an array of functions returning `{ q: 'TeX', a: 'answer' }`, plus `show` if the answer needs nicer printing).
 
 ## Checking
 
