@@ -1,0 +1,6 @@
+energy distance real vs real  : 0.0011
+energy distance noise vs real : 0.0653
+DDPM          : train 5000 steps 8.5s (last loss 0.472), sample 2000 pts 0.17s, energy distance vs real 0.0031
+flow matching : train 5000 steps 7.7s (last loss 1.318), sample 2000 pts 0.16s, energy distance vs real 0.0033
+wrote g7_samples.png
+wall 19.302472930

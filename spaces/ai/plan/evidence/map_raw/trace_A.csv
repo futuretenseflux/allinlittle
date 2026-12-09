@@ -1,0 +1,399 @@
+item_id,status,where,depth,note
+A001,trunk,U31,build,
+A002,trunk,U31,build,
+A003,trunk,U31,derive,
+A004,trunk,U31,build,
+A005,trunk,U34,derive,"U34-E1 derives the policy-gradient theorem on a bandit, which is the gradient bandit"
+A006,trunk,U31;U19,derive,
+A007,trunk,U32,build,
+A008,trunk,U32,derive,
+A009,trunk,U32,build,
+A010,trunk,U32,derive,
+A011,trunk,U32,derive,
+A012,trunk,U32;U14,meet,
+A013,ascent,A05,,
+A014,trunk,U32,build,
+A015,trunk,U32,build,
+A016,trunk,U32,build,
+A017,excluded,,,variant: the pattern shared by policy iteration and value iteration (U32) and SARSA/Q-learning (U33); one paragraph names it
+A018,trunk,U33,build,
+A019,excluded,,,"variant: reweighting by a probability ratio, taught as likelihood weighting (U14) and the policy ratio (U34), applied to off-policy returns"
+A020,trunk,U33,build,
+A021,trunk,U33,build,
+A022,trunk,U33,build,
+A023,excluded,,,variant: SARSA with an expectation over the next action in place of a sample (U33)
+A024,trunk,U33,use,
+A025,trunk,U33,use,
+A026,excluded,,,"variant: a weighted average of U33's n-step returns, the same lambda-mixing as GAE in U34"
+A027,trunk,U33,build,
+A028,excluded,,,specialist: linear features and tile coding matter only inside classical RL; U33 goes straight to a network
+A029,trunk,U33,build,
+A030,trunk,U33,use,
+A031,trunk,U33,build,
+A032,trunk,U33,build,
+A033,ascent,A05,,
+A034,ascent,A05,,
+A035,trunk,U34,derive,
+A036,trunk,U34,build,
+A037,trunk,U34,derive,
+A038,trunk,U34,build,
+A039,trunk,U34,build,
+A040,ascent,A05,,
+A041,trunk,U34,use,
+A042,trunk,U34,use,
+A043,ascent,A05,,
+A044,ascent,A05,,
+A045,excluded,,,variant: U34's actor-critic run with parallel workers
+A046,trunk,U35,build,
+A047,ascent,A08;A05,,
+A048,trunk,U12;U35,build,
+A049,trunk,U35,build,
+A050,trunk,U35,meet,
+A051,trunk,U35,meet,
+A052,ascent,A05,,
+A053,excluded,,,outside: optimal control theory; A08 uses PD control instead
+A054,trunk,U33,meet,
+A055,excluded,,,"variant: a novelty bonus, as U33's exploration bonus card"
+A056,excluded,,,variant: Thompson sampling (U31) applied to whole MDPs
+A057,trunk,U31,build,
+A058,excluded,,,"specialist: weight 1, classical RL engineering"
+A059,excluded,,,"specialist: weight 1, goal-conditioned robotics RL"
+A060,trunk,U36,use,
+A061,ascent,A05,,
+A062,ascent,A05,,
+A063,ascent,A05,,
+A064,ascent,A05,,
+A065,trunk,U36,build,
+A066,trunk,U36,derive,
+A067,trunk,U36,meet,
+A068,ascent,A05,,
+A069,trunk,U35,build,
+A070,trunk,U12;U36,derive,
+A071,ascent,A05,,
+A072,excluded,,,specialist: hierarchical RL and options matter only inside RL research
+A073,excluded,,,specialist: meta-RL and goal-conditioned RL are narrow RL subfields
+A074,excluded,,,specialist: constrained RL is a narrow RL subfield
+A075,excluded,,,outside: belongs to psychology and neuroscience
+A076,excluded,,,variant: U10's evolutionary search applied to policy parameters
+A077,excluded,,,practice: regex is a programming tool; U39 teaches regular grammars as finite automata
+A078,trunk,U23,build,
+A079,trunk,U23,derive,
+A080,trunk,U14,build,
+A081,trunk,U08,build,logistic regression is built in U08; text features need no new idea
+A082,trunk,U14;U11,build,HMMs and Viterbi are built; POS tagging as a task is not named
+A083,excluded,,,"specialist: weight 1, structured prediction for sequence labelling"
+A084,excluded,,,"superseded: task-specific taggers replaced by fine-tuned and prompted models (U26, U39); the task itself is a paragraph"
+A085,excluded,,,"specialist: weight 1, linguistic parsing"
+A086,excluded,,,"specialist: weight 1, NLP task"
+A087,excluded,,,"specialist: weight 1, lexical semantics"
+A088,trunk,U23;U24,use,seq2seq (U23) and encoder-decoder (U24) are taught; statistical MT is superseded
+A089,excluded,,,"specialist: weight 1, NLP task"
+A090,trunk,U39,build,open-book question answering over the Page
+A091,excluded,,,"specialist: weight 1, NLP task"
+A092,trunk,U38,build,dialogue fine-tuning with a chat template; classical slot-filling systems are superseded
+A093,excluded,,,specialist: weight 1
+A094,excluded,,,"specialist: weight 1, NLP task"
+A095,trunk,U23,build,
+A096,trunk,U23;U17,build,U23 item 4 links word vectors to factorising a co-occurrence table
+A097,excluded,,,"superseded: replaced by transformer encoders (U24, U26)"
+A098,trunk,U26;U39,build,
+A099,trunk,U23,build,
+A100,trunk,U23;U24,use,
+A101,trunk,U24,derive,
+A102,trunk,U24,build,
+A103,trunk,U24,build,learned positions built; sinusoidal and rotary meet; RoPE derived in A01
+A104,trunk,U21;U24,build,
+A105,trunk,U24,build,
+A106,trunk,U26;U24,build,masked prediction built in U26; encoder-only layout met in U24
+A107,trunk,U25,build,
+A108,trunk,U38,meet,
+A109,gap,U24,,state-space models and linear attention are the main alternative to attention in current hybrids; only in A01 B1
+A110,trunk,U37;U39,use,
+A111,trunk,U37,derive,
+A112,trunk,U38,use,
+A113,trunk,U38,use,
+A114,trunk,U25,build,
+A115,excluded,,,variant: other subword vocabularies learned like byte-pair encoding (U25)
+A116,excluded,,,variant: the character end of U25's vocabulary-size against length trade
+A117,excluded,,,"specialist: weight 1, pretraining objective research"
+A118,trunk,U25,build,
+A119,trunk,U25,build,
+A120,trunk,U39,build,
+A121,trunk,U26,build,
+A122,trunk,U26,build,
+A123,excluded,,,variant: LoRA (U26) over weights quantised to 4 bits (U37)
+A124,excluded,,,"variant: other parameter-efficient adaptation, like LoRA (U26)"
+A125,trunk,U38,build,
+A126,trunk,U36;U38,build,
+A127,trunk,U38,derive,
+A128,trunk,U38,derive,
+A129,trunk,U38,use,
+A130,excluded,,,variant: preference pairs labelled by a model judge (U38) instead of people
+A131,trunk,U38,use,
+A132,excluded,,,specialist: weight 1
+A133,ascent,A16,,
+A134,excluded,,,specialist: weight 1
+A135,trunk,U39;U25,use,
+A136,trunk,U39,build,
+A137,trunk,U39,build,
+A138,trunk,U39;U38,use,"few-shot prompts, written working, system prompts; no item called prompt engineering"
+A139,trunk,U39,build,
+A140,trunk,U39,build,
+A141,trunk,U39,build,
+A142,trunk,U39,build,
+A143,trunk,U38,use,
+A144,trunk,U39,build,
+A145,trunk,U39,build,verifiers and checkers built; process rewards per step not named
+A146,trunk,U39,build,
+A147,excluded,,,"variant: n-gram overlap scoring, like U38's Jaccard overlap and U41's word error rate"
+A148,trunk,U38;U44,use,
+A149,trunk,U38,use,
+A150,trunk,U38,use,
+A151,trunk,U38;U44,use,
+A152,trunk,U43,use,through overconfidence (item 5) and beat 7's frontier slot
+A153,trunk,U38;U40,use,
+A154,ascent,A07,,
+A155,trunk,U22,build,
+A156,excluded,,,superseded: hand-designed features replaced by learned filters (U22)
+A157,excluded,,,"specialist: weight 1, classical image processing"
+A158,excluded,,,specialist: weight 1
+A159,ascent,A07,,
+A160,ascent,A07,,
+A161,excluded,,,"specialist: weight 1, robotics vision"
+A162,excluded,,,specialist: weight 1
+A163,trunk,U22,build,
+A164,trunk,U21;U22,build,
+A165,trunk,U21,build,
+A166,trunk,U22,use,
+A167,trunk,U22,build,classification is built on the Digits; ImageNet's history is not named
+A168,trunk,U22,meet,
+A169,trunk,U22,meet,
+A170,ascent,A07,,
+A171,ascent,A07,,
+A172,trunk,U26,build,
+A173,excluded,,,specialist: weight 1
+A174,excluded,,,specialist: weight 1
+A175,excluded,,,specialist: weight 1
+A176,ascent,A07,,
+A177,trunk,U26,build,
+A178,trunk,U26,build,
+A179,ascent,A07,,
+A180,ascent,A07,,
+A181,ascent,A07,,
+A182,ascent,A07;A12,,
+A183,trunk,U28,derive,
+A184,trunk,U29,build,
+A185,trunk,U30,derive,
+A186,trunk,U30;U29,derive,
+A187,trunk,U30,build,
+A188,trunk,U30,use,
+A189,trunk,U30,build,
+A190,trunk,U29,build,
+A191,ascent,A06,,
+A192,trunk,U41,meet,
+A193,trunk,U41,use,
+A194,trunk,U41,use,
+A195,ascent,A06,,
+A196,trunk,U41;U24,use,
+A197,trunk,U41,meet,
+A198,ascent,A06,,
+A199,ascent,A06,,
+A200,excluded,,,"specialist: weight 1, speech subfield"
+A201,ascent,A06,,
+A202,trunk,U26,build,
+A203,trunk,U41,build,
+A204,trunk,U41,build,
+A205,trunk,U30;U41,build,
+A206,excluded,,,"variant: more modalities as tokens into a language model, as U41"
+A207,excluded,,,variant: U41's vision-language model with frames as tokens
+A208,trunk,U40,build,
+A209,trunk,U40,build,
+A210,trunk,U40,build,
+A211,ascent,A02,,
+A212,trunk,U39;U40,build,
+A213,excluded,,,practice: framework software is engineering practice; U40 builds the loop by hand
+A214,trunk,U40;U13,build,
+A215,trunk,U39,use,
+A216,trunk,U40;U39,derive,retry with checking (U40 item 9) and generate-then-check (U39); self-critique without a checker is not named
+A217,ascent,A11,,
+A218,trunk,U40,build,
+A219,trunk,U40;U39,build,
+A220,trunk,U39;U40,build,
+A221,trunk,U39,use,
+A222,trunk,U40,meet,
+A223,excluded,,,"variant: a protocol between agents, like U40's tool protocols"
+A224,trunk,U40,build,
+A225,trunk,U40,meet,
+A226,trunk,U40,meet,
+A227,ascent,A02,,
+A228,ascent,A02;A05,,
+A229,ascent,A08,,
+A230,trunk,U40,use,
+A231,ascent,A04,,
+A232,trunk,U40,use,
+A233,trunk,U40,use,
+A234,trunk,U40,use,
+A235,trunk,U40,derive,
+A236,trunk,U40,build,
+A237,ascent,A02,,
+A238,trunk,U27;U42,build,
+A239,trunk,U42,use,
+A240,gap,U42,,"model-agnostic attribution (Shapley values, local surrogates) is the standard explanation tool in applied and tabular ML and is absent everywhere"
+A241,trunk,U42,build,
+A242,trunk,U42,build,
+A243,trunk,U42,build,
+A244,trunk,U42,build,
+A245,trunk,U42;U24,use,
+A246,trunk,U42,build,
+A247,trunk,U39;U42,use,
+A248,excluded,,,specialist: weight 1
+A249,excluded,,,specialist: weight 1; U42 uses top-activating examples instead
+A250,trunk,U34;U43,build,
+A251,trunk,U34;U43;U38,build,
+A252,trunk,U43,use,
+A253,ascent,A04,,
+A254,ascent,A04,,
+A255,excluded,,,"variant: a case of specification gaming of a preference reward (U43, U38)"
+A256,trunk,U43,meet,
+A257,trunk,U38;U43,use,
+A258,trunk,U43,meet,
+A259,trunk,U27,build,FGSM built; PGD in A14
+A260,ascent,A14,,
+A261,trunk,U27;U36;U43,derive,
+A262,ascent,A14,,
+A263,trunk,U16;U18,build,
+A264,ascent,A10;A14,,
+A265,trunk,U43,build,attacks through the prompt under an adaptive attacker
+A266,trunk,U40;U43,build,
+A267,trunk,U43,build,
+A268,trunk,U43,use,
+A269,excluded,,,"specialist: weight 1, security subfield"
+A270,trunk,U43,use,
+A271,ascent,A14,,
+A272,trunk,U43,derive,
+A273,trunk,U43,use,biased data is named in U43's Given failures; no Must-teach item on bias sources beyond base rates
+A274,trunk,U43,derive,
+A275,ascent,A14,,
+A276,ascent,A15;A14,,
+A277,trunk,U43,derive,
+A278,trunk,U43,meet,
+A279,trunk,U43,use,
+A280,ascent,A14,,
+A281,excluded,,,outside: cryptography
+A282,trunk,U43,meet,
+A283,excluded,,,practice: compliance framework
+A284,excluded,,,practice: documentation practice
+A285,trunk,U43,meet,
+A286,excluded,,,outside: law
+A287,excluded,,,practice: governance practice
+A288,excluded,,,variant: energy follows from U37's compute accounting
+A289,excluded,,,practice: professional practice
+A290,trunk,U06;U20;U11,derive,
+A291,trunk,U21,derive,
+A292,trunk,U21,build,
+A293,trunk,U21,use,
+A294,trunk,U21,derive,
+A295,trunk,U09;U21,derive,
+A296,trunk,U08,derive,
+A297,trunk,U21;U09,use,
+A298,trunk,U21,build,
+A299,trunk,U37,use,
+A300,trunk,U37,use,
+A301,trunk,U37,use,
+A302,ascent,A13,,
+A303,trunk,U37,meet,
+A304,trunk,U37,meet,
+A305,trunk,U37,meet,
+A306,ascent,A13,,
+A307,ascent,A13,,
+A308,trunk,U37,derive,
+A309,trunk,U37,build,
+A310,ascent,A13,,
+A311,ascent,A13,,
+A312,trunk,U27,meet,
+A313,trunk,U26,build,
+A314,trunk,U25;U37,build,
+A315,ascent,A13,,
+A316,ascent,A13,,
+A317,trunk,U37,use,
+A318,excluded,,,variant: U37's quantisation and distilled students applied to small devices
+A319,excluded,,,practice: data engineering
+A320,excluded,,,practice: annotation operations
+A321,excluded,,,practice: MLOps
+A322,trunk,U05;U16,build,made-up features built in U05; feature stores are practice
+A323,excluded,,,practice: MLOps tooling
+A324,excluded,,,practice: MLOps
+A325,excluded,,,practice: deployment engineering
+A326,excluded,,,practice: production MLOps; the idea of shift is taught in U27 and U43
+A327,excluded,,,practice: product engineering
+A328,trunk,U37;U40,use,
+A329,trunk,U17,build,
+A330,ascent,A16,,
+A331,ascent,A16,,
+A332,excluded,,,"specialist: weight 1, recommender systems"
+A333,ascent,A16;A15,,
+A334,excluded,,,specialist: weight 1
+A335,ascent,A16,,
+A336,excluded,,,variant: U14's forward algorithm with Gaussian states
+A337,ascent,A16,,
+A338,ascent,A16,,
+A339,excluded,,,specialist: weight 1
+A340,ascent,A16,,
+A341,trunk,U39,build,TF-IDF built in U39-E3; BM25 in A02
+A342,excluded,,,"specialist: weight 1, search engineering"
+A343,trunk,U39;U16,build,"precision, recall and recall@k taught; MRR and nDCG not named"
+A344,trunk,U15,meet,
+A345,trunk,U15;U39,meet,
+A346,trunk,U22,build,
+A347,trunk,U41,meet,
+A348,trunk,U41,meet,
+A349,ascent,A12,,
+A350,trunk,U41,meet,
+A351,ascent,A12,,
+A352,trunk,U16,derive,
+A353,ascent,A16,,
+A354,trunk,U41,meet,
+A355,ascent,A08,,
+A356,trunk,U41,meet,
+A357,trunk,U41,meet,
+A358,ascent,A08,,
+A359,trunk,U14,derive,
+A360,trunk,U14,derive,intervention derived; do-calculus only in A15
+A361,trunk,U14,derive,confounding derived; potential outcomes notation only in A15
+A362,ascent,A15,,
+A363,ascent,A15,,
+A364,ascent,A15,,
+A365,ascent,A15,,
+A366,trunk,U09,build,
+A367,trunk,U09,build,
+A368,trunk,U09;U44,build,
+A369,trunk,U44;U24,build,
+A370,trunk,U44,build,
+A371,trunk,U40;U21,build,failure census in U40-E1; reading learning curves and planted bugs in U21
+A372,trunk,U09,build,
+A373,trunk,U09,build,
+A374,trunk,U09,derive,
+A375,trunk,U18,build,
+A376,trunk,U18,build,
+A377,trunk,U18,build,
+A378,trunk,U18,derive,
+A379,trunk,U18;U28,derive,
+A380,trunk,U18;U14,build,
+A381,trunk,U18,use,
+A382,trunk,U19,derive,
+A383,trunk,U16;U08,build,
+A384,excluded,,,variant: U18's two-sample tests applied to live traffic
+A385,trunk,U44,use,
+A386,trunk,U44,use,
+A387,trunk,U09;U44,build,
+A388,excluded,,,practice: documentation practice
+A389,excluded,,,practice: release practice
+A390,excluded,,,practice: venue checklists; their substance is U44's critique checklist
+A391,excluded,,,practice: reporting practice; the counting is U37
+A392,gap,U44,,finding the relevant prior work and surveys is not taught: Ascent ladders are handed over and A00's literature search is a builder procedure
+A393,trunk,U44,build,
+A394,trunk,U44,build,
+A395,trunk,U44;U02,build,plotting built in U02; figures and tables are part of the four-page write-up
+A396,excluded,,,practice: the venue review and rebuttal process; the substance of reviewing is U44's critique checklist
+A397,trunk,U44,build,limitations as threats to validity in the write-up; research ethics review is not taught
+A398,gap,U44,,version control and experiment management underpin every reproduction and release and are never taught

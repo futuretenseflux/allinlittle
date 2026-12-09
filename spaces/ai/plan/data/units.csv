@@ -1,0 +1,46 @@
+id,title,book,hours,core,prereqs,keys_taught,keys_recognised,worlds,sum,n_exercises
+P0,The whole in a nutshell,0,3,durable,,,,Maze Scatter,True,3
+U01,Numbers and names,I,10,durable,P0,,,,True,4
+U02,A machine with one knob,I,6,durable,U01,,,Scatter,False,4
+U03,Downhill,I,9,durable,U02,K-DESCENT,,Scatter,False,4
+U04,Many knobs,I,8,durable,U03,K-VEC,K-DESCENT,Scatter Digits,True,4
+U05,Tables that transform,I,9,durable,U04,,K-VEC K-DESCENT,Scatter Digits,False,5
+U06,Chains,I,9,durable,U05,K-FOLD,K-DESCENT,Scatter,False,4
+U07,Chance,I,10,durable,U05,K-DICE,,Scatter,False,4
+U08,Surprise,I,10,durable,U07 U06,K-SURPRISE,K-DESCENT K-DICE,Digits Page,False,5
+U09,The bet,I,8,durable,U08,K-BET K-TEST,K-DICE K-SURPRISE K-DESCENT,Scatter Digits,False,4
+U10,Finding a way,II,7,durable,U01,K-SEARCH,,Maze,False,3
+U11,Big from small,II,6,durable,U10 U06,K-FOLD,K-SEARCH,Maze Page,False,3
+U12,Opponents,II,6,durable,U10 U07,K-RIVAL,K-SEARCH K-DICE,,False,4
+U13,Saying it exactly,II,9,durable,U10,K-EXACT,K-SEARCH,Maze,True,5
+U14,Reasoning with doubt,II,10,durable,U11 U08,K-HIDDEN,K-FOLD K-DICE K-SURPRISE K-EXACT,Page Maze,False,5
+U15,Neighbours,III,6,durable,U09,K-LOOKUP,K-VEC K-BET,Digits Scatter,False,4
+U16,Trees and committees,III,6,durable,U09,,K-SURPRISE K-BET K-DESCENT K-DICE,Scatter Digits,False,4
+U17,Finding structure,III,8,durable,U09 U05,K-HIDDEN,K-VEC K-FOLD,Digits Scatter,False,4
+U18,Believing in degrees,III,8,durable,U17 U14 U15,K-TEST,K-BET K-DICE K-HIDDEN K-LOOKUP,Scatter,False,4
+U19,What can be learned,III,7,durable,U15 U16 U18,,K-BET K-DESCENT,Scatter Digits,False,4
+U20,Layers,IV,8,durable,U09 U06,,K-DESCENT K-FOLD K-VEC K-BET,Scatter Digits,True,4
+U21,Making it train,IV,9,durable,U20,,K-DESCENT K-DICE K-BET K-TEST,Digits,False,4
+U22,Reuse what repeats,IV,8,durable,U21,K-SHARE,K-BET K-FOLD,Digits,False,3
+U23,Words as places,IV,8,durable,U21 U14 U22 U17,K-BLANK,K-SURPRISE K-VEC K-SHARE K-FOLD,Page,False,4
+U24,Attention,IV,9,durable,U23 U22 U15,,K-LOOKUP K-SHARE K-VEC K-DESCENT K-SCALE,Page,False,4
+U25,A model of the Page,IV,8,durable,U24 U10,,K-SURPRISE K-BLANK K-SEARCH K-DICE,Page,True,4
+U26,"Learn first, adapt later",IV,8,durable,U25 U17,K-CACHE,K-BLANK K-SURPRISE K-LOOKUP K-SHARE,Digits Page,False,5
+U27,What deep networks actually do,IV,9,durable,U25 U19,,K-BET K-TEST K-RIVAL K-DESCENT,Digits Scatter,True,5
+U28,"Hidden causes, deep",V,8,durable,U26 U18,,K-HIDDEN K-DICE K-SURPRISE K-BLANK K-CACHE,Digits Scatter,False,4
+U29,Rivals and flows,V,7,durable,U28 U12,,K-RIVAL K-SURPRISE K-DICE,Scatter Digits,False,4
+U30,Noise as a ladder,V,9,durable,U29,,K-HIDDEN K-SURPRISE K-DICE K-CACHE K-LOOKUP,Scatter Digits,False,5
+U31,Choosing under ignorance,VI,6,durable,U18 U12,K-LOOP,K-DICE K-BET,,False,4
+U32,Worlds with consequences,VI,7,durable,U31 U11,,K-FOLD K-LOOP,Maze,False,4
+U33,Learning values by living,VI,8,durable,U32 U21,,K-LOOP K-DICE K-FOLD K-DESCENT,Maze,False,4
+U34,Learning to act directly,VI,8,durable,U33 U28,,K-LOOP K-DICE K-DESCENT K-SURPRISE,Maze,False,4
+U35,Imagining ahead,VI,8,durable,U34 U12 U26,K-CACHE,K-SEARCH K-RIVAL K-LOOP K-FOLD K-EXACT,Maze,False,4
+U36,Learning from others,VI,7,durable,U35 U14 U24,,K-LOOP K-SURPRISE K-BLANK K-RIVAL K-BET,Maze,False,5
+U37,Counting the cost,VII,8,mixed,U26,K-SCALE,K-TEST K-CACHE,Page,False,4
+U38,How a language model is made,VII,9,mixed,U37 U36,,K-BLANK K-SURPRISE K-LOOP K-SCALE K-CACHE,Page,False,4
+U39,Thinking at use time,VII,8,mixed,U38 U13,,K-SEARCH K-EXACT K-LOOKUP K-CACHE K-BLANK K-SCALE,Page Maze,True,4
+U40,Agents,VII,9,mixed,U39,,K-LOOP K-SEARCH K-EXACT K-LOOKUP K-TEST K-SCALE,Maze,True,4
+U41,"Seeing, hearing, moving, discovering",VII,8,mixed,U38 U30,,K-VEC K-BLANK K-SHARE K-LOOP K-HIDDEN K-SCALE,Digits Maze,False,4
+U42,Opening the box,VII,8,mixed,U38 U27 U13,,K-VEC K-HIDDEN K-TEST K-EXACT,Page,True,4
+U43,When it goes wrong,VII,8,mixed,U40 U42,,K-RIVAL K-BET K-TEST K-LOOP K-EXACT,Page Digits Maze Scatter,False,5
+U44,Doing research,VII,10,mixed,U43 U41,,K-TEST,Maze Page Digits Scatter,False,4

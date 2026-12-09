@@ -1,0 +1,27 @@
+ test  reuse  correct engine   buggy engine   largest |engine - numeric|
+  e01  no     pass           pass           8.2e-11   knobs=[1.307, 1.015]
+  e02  no     pass           pass           1.7e-10   knobs=[1.054, 1.062]
+  e03  no     pass           pass           8.2e-11   knobs=[1.981, 1.449]
+  e04  no     pass           pass           8.5e-11   knobs=[1.511, 0.995]
+  e05  no     pass           pass           7.2e-10   knobs=[1.52]
+  e06  no     pass           pass           2.5e-11   knobs=[0.684]
+  e07  no     pass           pass           2.3e-10   knobs=[0.578, 1.775]
+  e08  no     pass           pass           5.3e-11   knobs=[0.513]
+  e09  no     pass           pass           3.8e-09   knobs=[1.968]
+  e10  no     pass           pass           1.6e-10   knobs=[1.741, 1.678, 0.572]
+  e11  yes    pass           FAIL (caught)  9.0e-11   knobs=[0.811]
+  e12  yes    pass           FAIL (caught)  1.6e-10   knobs=[1.775]
+  e13  yes    pass           FAIL (caught)  1.6e-10   knobs=[1.149]
+  e14  yes    pass           FAIL (caught)  3.5e-10   knobs=[1.441, 0.683]
+  e15  yes    pass           FAIL (caught)  1.1e-11   knobs=[0.78, 1.246]
+  e16  yes    pass           FAIL (caught)  1.0e-09   knobs=[1.639, 1.31]
+  e17  yes    pass           FAIL (caught)  2.1e-12   knobs=[0.66]
+  e18  yes    pass           FAIL (caught)  1.2e-10   knobs=[1.799, 0.709]
+  e19  yes    pass           FAIL (caught)  3.2e-10   knobs=[1.159, 1.38, 0.979]
+  e20  no     pass           pass           1.7e-10   knobs=[1.127, 1.83, 1.181]
+correct engine passes 20/20; buggy engine caught by 9/20
+caught: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+reuse : [11, 12, 13, 14, 15, 16, 17, 18, 19]
+buggy engine slope of w*w at 3: 3.0 (true 6)
+buggy engine slope of w+w at 3: 1.0 (true 2)
+done-when passed; wall-clock 0.0079 s

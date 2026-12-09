@@ -1,0 +1,186 @@
+unit,id,title,atoms,techniques,minutes,compute
+P0,P0-E1,The machine that tries,R4 X1,search by trying moves; the Maze,30,cpu-laptop
+P0,P0-E2,The machine with one knob,R4 X3,learning by nudging a knob; the Scatter,30,cpu-laptop
+P0,P0-E3,"Five questions, two machines, one sum",R3 C4,the Five Questions; card; Moved,30,cpu-laptop
+U01,U01-E1,The calculator that talks back,R4 G1 I1,values and names; arithmetic operators; negative numbers; fractions and decimals; powers; quotient and remainder; reading an error message,60,cpu-laptop
+U01,U01-E2,Machines and their pictures,I1 I2 R4 V1,functions; loops; lists; tables of values; graphs drawn by hand; straight lines,75,cpu-laptop
+U01,U01-E3,The number whose square is two,I1 R4 D4,square root; conditionals; while loop; halving an interval,45,cpu-laptop
+U01,U01-E4,The Sum by rule,I1 I5 G1 R4,carry procedure as a program; lists; strings; quotient and remainder; modules and import; testing against a trusted answer,120,cpu-laptop
+U02,U02-E1,Measuring the miss,R4 I2 G4,the guess ŷ = w·x; error; squared error; mean squared error; summation sign,45,cpu-laptop
+U02,U02-E2,Drawing the bowl,R4 I6 V1 X1,error curve; plotting with matplotlib; squared against absolute error,45,cpu-laptop
+U02,U02-E3,Trial and nudge,R4 I1 X3,trial and nudge; nudge size; counting evaluations,60,cpu-laptop
+U02,U02-E4,An offset and a first card,I5 R3 C4,offset b; two-knob trial and nudge; the Five Questions in full,30,cpu-laptop
+U03,U03-E1,The slope table,D1 R4,difference quotient; power rule,45,cpu-laptop
+U03,U03-E2,Descent replaces trial and nudge,I2 I5 G2 G1,gradient descent; numerical slope check; closed-form least squares in one knob,75,cpu-laptop
+U03,U03-E3,"Too timid, too bold",X3 X5 R4 D4,learning rate; divergence threshold,45,cpu-laptop
+U03,U03-E4,Two knobs and a map of the valley,D1 I2 V1,partial derivatives; descent in two dimensions; contour plot,60,cpu-laptop
+U04,U04-E1,"Arrows by hand, then in code",R4 D5 I1 G2,vector addition and scaling; length; distance; dot product; angle; perpendicular test,60,cpu-laptop
+U04,U04-E2,Descent on a vector of knobs,D1 I2 I5 G2,linear model; gradient as a vector; descent on the gradient,75,cpu-laptop
+U04,U04-E3,"The Sum, learned",R4 I5 X1,linear model; descent on the gradient; the Sum,45,cpu-laptop
+U04,U04-E4,"From loops to arrays, and the nearest digit",I4 S1 R4 V1,NumPy arrays; vectorisation; digit image as a vector; distance between images,60,cpu-laptop
+U05,U05-E1,Machines that bend the plane,R4 D5 V1,matrix as a machine; matrix–vector product; matrix–matrix product; order matters; transpose,60,cpu-laptop
+U05,U05-E2,A whole table in one product,I4 I5 D5 G1,matrix as a data table; batch predictions; batch gradient; h = Wx + b versus H = X @ W.T + b,60,cpu-laptop
+U05,U05-E3,Two roads to the bottom,D1 D4 I2 X1,identity and inverse; solving a linear system; normal equations; least squares by descent,75,cpu-laptop
+U05,U05-E4,Curves from straight-line machinery,I5 X3 R4,made-up features from powers of x; polynomial fitting,45,cpu-laptop
+U05,U05-E5,Count before you time,D6 S1 R4,counting multiplications; batch against loop timing,30,cpu-laptop
+U06,U06-E1,Rates multiply,R4 D1,chain rule; numerical slope of a composite,45,cpu-laptop
+U06,U06-E2,Backward by hand,D1 D6 R4,calculation graph; forward pass; backward pass; slopes along two routes add,45,cpu-laptop
+U06,U06-E3,The engine,I1 I2 G2 G1,Python classes and special methods; reverse-mode automatic differentiation; gradient check,100,cpu-laptop
+U06,U06-E4,Retrain everything,I5 X1 D6 R4,descent driven by the engine; cost of numerical slopes against backward pass,80,cpu-laptop
+U07,U07-E1,Your own dice,R4 I1 X4,random number generator; seed; frequencies settling to probabilities; histogram,50,cpu-laptop
+U07,U07-E2,"Average, spread and the bell",D4 R4 X3 V1,expectation; variance; variance of a sum; law of large numbers; bell curve from sums; area under a density,80,cpu-laptop
+U07,U07-E3,The test came back positive,D4 R4 X3,conditional probability; independence; Bayes' rule; base rates,60,cpu-laptop
+U07,U07-E4,Darts and a very long table,I2 I5 X4 X3 R4,Monte Carlo estimation; error shrinking as one over the square root of samples,100,cpu-laptop
+U08,U08-E1,"Powers, logs and the number e",R4 D1 I5 G2,exponent rules; logarithm; the number e; slopes of exp and log; new engine nodes,45,cpu-laptop
+U08,U08-E2,The best coin and the reason for squares,D2 D1 R4 I5,likelihood; maximum likelihood; surprise as a loss; squared error as Gaussian surprise,45,cpu-laptop
+U08,U08-E3,Surprise on the Page,R4 I1 D4 X1,letter frequency table; bigram table; entropy; cross-entropy; KL divergence; bits and code length,70,cpu-laptop
+U08,U08-E4,Three or eight,R4 D1 I2 G2,sigmoid; logistic regression,50,cpu-laptop
+U08,U08-E5,"Ten digits, two ways",R4 I5 I4 G2 X5,softmax; softmax regression with the engine; softmax regression in NumPy with a derived slope,90,cpu-laptop
+U09,U09-E1,Wiggle,R4 X3 I5 V1,polynomial fits of rising degree; training versus fresh-data error; fits with more knobs than points,50,cpu-laptop
+U09,U09-E2,Two hundred training sets,D4 X4 X3 R4,bias and variance by resampling; bias-variance decomposition,50,cpu-laptop
+U09,U09-E3,Penalty and prior,D3 I2 X3 I5,penalised least squares; penalty as a prior; k-fold cross-validation,50,cpu-laptop
+U09,U09-E4,An honest number,X1 X4 G4 C4 R4,train validation and test sets; trivial baseline; one change at a time; several seeds; standard error and rough interval; leakage,90,cpu-laptop
+U10,U10-E1,Three ways out of the Maze,R4 I1 X1 G1,search problem as states moves costs and goal; frontier and explored set; parent pointers; queue stack and priority queue; breadth-first search; depth-first search; uniform-cost search,75,cpu-laptop
+U10,U10-E2,A guess that never overestimates,D4 I5 X1 X4 R4 D6,A*; admissible heuristic; inflated heuristic; counting nodes expanded,60,cpu-laptop
+U10,U10-E3,The treasure tour,D6 I1 I5 X3 X4 R4,hill climbing; local optimum; random restarts; simulated annealing,75,cpu-laptop
+U11,U11-E1,Every cell at once,R4 I1 I5 D6 X1,memoisation; filling a table; cost-to-go sweep; repeated sweeps,55,cpu-laptop
+U11,U11-E2,Nearest names,D5 I2 D6 X6 R4,edit distance; backtrace and alignment; big-O counting,50,cpu-laptop
+U11,U11-E3,"One program, three answers",D4 I5 C1 G2 R3,"generic (⊕, ⊗) fold over a graph; Viterbi's shape; path counting; walker fractions; backpropagation as a fold",75,cpu-laptop
+U12,U12-E1,Solve noughts and crosses,R4 I1 D4 X1,game tree; minimax; alpha–beta pruning; move ordering,55,cpu-laptop
+U12,U12-E2,Too deep to finish,C1 X1 X4 R4,depth limit; evaluation function; horizon effect,45,cpu-laptop
+U12,U12-E3,Play-outs and a tree that grows,I2 I5 X3 X4 R4,play-out estimate; Monte Carlo tree search; upper-confidence rule; exploration constant,60,cpu-laptop
+U12,U12-E4,"Rock, paper, scissors",D4 X1 R4,mixed strategy; best response; equilibrium; exploitability,25,cpu-laptop
+U13,U13-E1,Is that cell safe?,R4 I1 D4,propositional formulas; truth tables; entailment by model checking; resolution proof; proof checking,50,cpu-laptop
+U13,U13-E2,A solver that backtracks,I1 X1 G1 D6 R4,CNF; backtracking satisfiability search; unit propagation; finding versus checking,70,cpu-laptop
+U13,U13-E3,Sudoku as constraints,I1 I5 X1 X2,constraint satisfaction; backtracking; constraint propagation; most-constrained variable; translating Sudoku to satisfiability,50,cpu-laptop
+U13,U13-E4,"Rules that fire, plans that search",I5 I6 R4 C1,forward chaining; rule-based expert system; first-order rules; unification; planning over sets of facts,50,cpu-laptop
+U13,U13-E5,An adder you can prove,D4 I1 I5 R3,binary numbers; logic gates; half adder; full adder; exhaustive check; ripple-carry composition; induction,50,cpu-laptop
+U14,U14-E1,From a billion rows to a few small tables,D6 I1 R4 X6,joint table size; factorisation; inference by enumeration; variable elimination,55,cpu-laptop
+U14,U14-E2,Whose name is it?,D2 I2 X1 R4,naive Bayes; counting as maximum likelihood; add-one counts; log-space scoring; class priors,50,cpu-laptop
+U14,U14-E3,Where am I?,I2 I5 D5 V1 X4,Markov chain; hidden Markov model; forward algorithm; Viterbi with probabilities,80,cpu-laptop
+U14,U14-E4,Answers by sampling,I1 X3 X4 R4,likelihood weighting; Gibbs sampling,50,cpu-laptop
+U14,U14-E5,"Look before you leap, see before you do",D4 D6 C3 X1,expected utility; value of information; confounding; intervention,35,cpu-laptop
+U15,U15-E1,The nearest stored digit,R4 I1 I4 X3,nearest-neighbour classification; choice of k by cross-validation,60,cpu-laptop
+U15,U15-E2,Where distance stops meaning anything,R4 D5 X3 X4,curse of dimensionality; shell-volume argument,40,cpu-laptop
+U15,U15-E3,Soft neighbours and a trick with dot products,R4 I2 I5 X3 V1,kernel regression; bandwidth as a bet; kernel trick,50,cpu-laptop
+U15,U15-E4,The widest street,R4 I6 X2 V1,maximum-margin classifier; hinge loss; support vectors; Gaussian kernel,30,cpu-laptop
+U16,U16-E1,Twenty questions on the moons,R4 I1 X3 V1,decision tree grown by entropy reduction; overfitting of a deep tree,60,cpu-laptop
+U16,U16-E2,A committee of unstable trees,R4 I5 X1 X4,bagging; random forest; out-of-bag error,45,cpu-laptop
+U16,U16-E3,The Digits as a table,D1 I6 X1 X5,gradient boosting read as descent; library workflow end to end,40,cpu-laptop
+U16,U16-E4,The cost of a missed 3,R4 I1 C2 G4,precision; recall; ROC curve; calibration; threshold chosen by costs,35,cpu-laptop
+U17,U17-E1,How many numbers is a digit?,R4 D5 I2 V1,principal components by eigenvectors; singular value decomposition; reconstruction from r components,70,cpu-laptop
+U17,U17-E2,Groups without labels,R4 D2 D3 I2 X4 G1,k-means; mixture of Gaussians; expectation–maximisation; the lower bound never decreasing,90,cpu-laptop
+U17,U17-E3,Filling the holes in a table,R4 I1 X1 X3 D6,low-rank factorisation by descent on observed entries; embedding table,55,cpu-laptop
+U17,U17-E4,Pictures that lie a little,R4 I6 X3 R2,nonlinear map for looking at data,25,cpu-laptop
+U18,U18-E1,"Many lines, not one",R4 D2 I2 V1,posterior over knobs; conjugate coin; Bayesian linear regression; widening error bars; sampling lines from the posterior,70,cpu-laptop
+U18,U18-E2,Which degree does the evidence choose?,R4 X1 X3 I6,model evidence; Gaussian process,35,cpu-laptop
+U18,U18-E3,A walker that finds the posterior,R4 I1 X3 X5 D3,Metropolis–Hastings; Laplace approximation; variational inference in one knob; calibration,65,cpu-laptop
+U18,U18-E4,Is the difference real?,R4 X4 X1 G4 C2,confidence interval; bootstrap; permutation test; multiple comparisons; paired comparison,70,cpu-laptop
+U19,U19-E1,No free lunch on three bits,R4 D4 I1,no-free-lunch theorem,35,cpu-laptop
+U19,U19-E2,How many examples are enough,R4 D4 X4 D6,PAC bound for a finite class; shattering; VC bound and when it becomes vacuous,65,cpu-laptop
+U19,U19-E3,Downhill with a guarantee,R4 D4 D1 X5,convexity; convergence rate on a quadratic; condition number,45,cpu-laptop
+U19,U19-E4,"The street, from the other side",D3 I5 I6 R3,Lagrange multipliers; dual of the margin classifier; support vectors as nonzero multipliers,65,cpu-laptop
+U20,U20-E1,"Two moons, one bend",R4 I1 I5 V1 X3,failed linear fit; layer followed by a bend; stacking; hidden layer as a new view of the data; width sweep,55,cpu-laptop
+U20,U20-E2,Bumps from bends,D5 I2 R4,universal approximation by construction in one dimension,35,cpu-laptop
+U20,U20-E3,"Backpropagation as matrices, then the library",D1 D5 I2 I4 G2 I6 X4,matrix backpropagation; gradient check against the scalar engine; PyTorch tensors and autograd; multilayer network on the Digits,100,cpu-laptop
+U20,U20-E4,The memorising adder,R4 I6 X4 R2,the Sum as modular addition; perfect training fit with chance-level held-out accuracy,50,cpu-laptop
+U21,U21-E1,Noisy slopes,D4 R4 X3 X4,stochastic gradient descent; minibatch slope as an unbiased estimate; noise against batch size; different seeds reaching different valleys,50,cpu-laptop
+U21,U21-E2,Write the optimisers,D3 I2 I5 G2 X1,curvature and step size; Newton's step; momentum; per-knob step sizes; Adam; decoupled weight decay; warm-up and cosine schedule,70,cpu-laptop
+U21,U21-E3,Fifty layers deep,D5 I1 X2 V1 X5,initialisation scale; batch normalisation; layer normalisation; residual connections,75,cpu-laptop
+U21,U21-E4,Five bugs and an honest search,G1 G3 G4 X5 X3,overfit one batch first; reading learning curves; dropout; early stopping; gradient clipping; random hyperparameter search,75,cpu-laptop
+U22,U22-E1,"A stamp, slid",R4 D5 I1 I4 G2,convolution; stride; padding; max pooling; unfolding into patches; translation equivariance,70,cpu-laptop
+U22,U22-E2,"Same knobs, fewer knobs",R4 X1 X2 X4 I6,convolutional network; equal-parameter comparison; robustness to shifts; data augmentation; deep residual convolutional network,90,cpu-laptop
+U22,U22-E3,Messages between neighbours,R4 C1 I1 I5 X1,message passing on a graph; permutation invariance; sum over a set; convolution as message passing on a grid,80,cpu-laptop
+U23,U23-E1,The table and its holes,R4 D2 I2 X3,bigram model; add-α smoothing chosen on validation data; perplexity; sampling names,40,cpu-laptop
+U23,U23-E2,Fill the blank,R4 I1 X1 V1,predicting a hidden word from its neighbours; word vectors; nearest neighbours by angle; a meaning direction; factorising a co-occurrence table,60,cpu-laptop
+U23,U23-E3,A few letters back,I2 I5 X1 X4 V1,embedding table; next-character network over a context window; comparison with the bigram model,55,cpu-laptop
+U23,U23-E4,Carrying a state,I2 G2 V1 X1 X4 X5,recurrent network; backpropagation through time; vanishing slopes; gated cell; sequence-to-sequence bottleneck,85,cpu-laptop
+U24,U24-E1,"Attention by hand, then in twelve lines",D5 I2 R4,scaled dot-product attention; permutation equivariance,60,cpu-laptop
+U24,U24-E2,"Build the block, build TinyGPT",I2 I5 I6 G2,causal mask; multi-head attention; transformer block; decoder-only transformer,120,cpu-laptop
+U24,U24-E3,Does each part earn its place?,X1 X2 X4 V1,ablation of positional information and residual connections; reading attention maps,90,cpu-laptop
+U24,U24-E4,"Count it, then card it",D6 R1 R3,parameter and operation counting; reading an architecture paper,45,cpu-laptop
+U25,U25-E1,Merge by merge,I1 D5 R4,byte-pair encoding; tokeniser round trip,45,cpu-laptop
+U25,U25-E2,Train on the book and let it write,I5 X3 D6 R4 R3,language-model training; greedy decoding; temperature; top-k; nucleus sampling; beam search; language model as compressor; in-context continuation,80,cpu-laptop
+U25,U25-E3,Remember the keys,I2 G2 S1,key–value cache,40,cpu-laptop
+U25,U25-E4,The Sum as text,X1 X4 R4 C4,length generalisation; exact-match evaluation; reversed answer digits,75,cpu-laptop
+U26,U26-E1,Digits as a sequence of patches,D5 I5 R4,patch embedding; vision transformer; masked patch prediction,60,cpu-laptop
+U26,U26-E2,Which two belong together,D3 I2 V1,contrastive learning; contrastive loss as surprise,55,cpu-laptop
+U26,U26-E3,Ten labels per class,X1 X4 I5 I6,linear probe; full fine-tuning; low-rank adapters,70,cpu-laptop
+U26,U26-E4,A small student of a slow teacher,I1 X2 D6,distillation; soft targets,40,cpu-laptop
+U26,U26-E5,Digits and their names in one space,I6 R4 R1,joint image–text space; zero-shot classification,30,cpu-laptop
+U27,U27-E1,Past the point of perfect fit,D3 X3 X6 R2,double descent; minimum-norm solution; implicit bias of descent,70,cpu-laptop
+U27,U27-E2,"The Sum, trained too long",X4 X5 V1 R4 C4 X7,delayed generalisation; weight decay; Fourier analysis of embeddings,80,cpu-laptop
+U27,U27-E3,What a probe can and cannot tell you,I1 G4 X1,linear probe on hidden activations; held-out scoring; control task; random-network baseline,40,cpu-laptop
+U27,U27-E4,The rival's nudge,D1 I2 X3 R4,fast gradient sign attack; random-noise control; distribution shift; overconfidence,50,cpu-laptop
+U27,U27-E5,Flat or sharp,X1 X4 R2,sharpness by random weight perturbation; batch size,30,cpu-laptop
+U28,U28-E1,Squeeze and rebuild,I1 X3 R4 V1,autoencoder; denoising autoencoder,45,cpu-laptop
+U28,U28-E2,"The bound, now with a network",D2 D3 I2 I5 G2,variational autoencoder; evidence lower bound; reparameterisation,80,cpu-laptop
+U28,U28-E3,Two slopes of one average,D1 D3 I2 X4,reparameterisation gradient; score-function gradient; estimator variance,55,cpu-laptop
+U28,U28-E4,"When the code goes unused, and codes as tokens",X2 X5 G3 I6,posterior collapse; KL warm-up; vector quantisation,60,cpu-laptop
+U29,U29-E1,The forger and the critic,I3 X4 X5 G3,generative adversarial network; mode collapse,60,cpu-laptop
+U29,U29-E2,A map you can run backwards,D4 D5 I2 G2,change of variables; coupling-layer flow; exact likelihood,60,cpu-laptop
+U29,U29-E3,Walking uphill with noise,D1 I2 X3 R4,energy; score; Langevin sampling,40,cpu-laptop
+U29,U29-E4,Judging the makers,C2 G4 R2 X1,likelihood; energy distance; Fréchet distance in classifier features; coverage; memorisation check,50,cpu-laptop
+U30,U30-E1,Noise as a ladder on two moons,D2 D3 I2 I3 R4,forward process; noise prediction; ancestral sampler; objective as bound and as score matching,80,cpu-laptop
+U30,U30-E2,Two ways down,I2 X3 D6,deterministic sampler with Euler steps; step count against quality,40,cpu-laptop
+U30,U30-E3,Straight paths,I2 I5 X1,flow matching,45,cpu-laptop
+U30,U30-E4,Digits on demand,I5 X3 R4 I6,diffusion on the Digits; classifier-free guidance; latent diffusion; cross-attention conditioning,75,cpu-laptop
+U30,U30-E5,Fewer steps,X2 I6 R3,few-step distillation of a sampler,30,cpu-laptop
+U31,U31-E1,Ten machines and a greedy player,R4 I1 X3 X5,bandit environment; greedy choice; ε-greedy; decaying ε; optimistic initial estimates; regret curve,50,cpu-laptop
+U31,U31-E2,Optimism against belief,I2 I5 X1 X4 R4,UCB; Thompson sampling; effect of the prior,70,cpu-laptop
+U31,U31-E3,How fast must regret grow?,D4 D6 X6,regret bound for UCB in outline; logarithmic growth,35,cpu-laptop
+U31,U31-E4,"Which corridor, given the floor?",I6 X1 R3,contextual bandit,30,cpu-laptop
+U32,U32-E1,The slippery Maze as a table,R4 I1 I5 D5 D3,MDP as transition and reward tables; return and discounting,50,cpu-laptop
+U32,U32-E2,"Evaluate, improve, repeat",I2 I5 X1 R4,policy evaluation by sweeps and by a linear solve; policy improvement; policy iteration,60,cpu-laptop
+U32,U32-E3,Value iteration and why it stops,D4 X3 R4 V1,value iteration; contraction argument; effect of discount,60,cpu-laptop
+U32,U32-E4,The perfect heuristic,R3 X1 I5,value function as exact cost-to-go; A* with the exact heuristic,35,cpu-laptop
+U33,U33-E1,Two ways to learn a value from living,R4 I2 X1 X3 X4,Monte Carlo evaluation; TD(0); n-step returns; bootstrapping bias,60,cpu-laptop
+U33,U33-E2,Two learners on the cliff edge,R4 I2 I5 X1 X5,SARSA; Q-learning; on-policy versus off-policy; optimistic initial values,60,cpu-laptop
+U33,U33-E3,"Write the pole, then balance it",I1 I5 I6 X2 X4 X5,pole-balancing dynamics; Q-network; replay store; slowly updated copy; DQN,90,cpu-laptop
+U33,U33-E4,Two ways to go wrong,R4 G3 V1,divergence under the deadly triad; overestimation; double Q-learning,30,cpu-laptop
+U34,U34-E1,"The score trick, by hand and by count",D1 D3 G2 X4 R4,policy-gradient theorem on a bandit; score-function estimate; baseline; variance comparison,50,cpu-laptop
+U34,U34-E2,REINFORCE balances the pole,R4 I2 I5 X1 X4,REINFORCE; REINFORCE with a learned baseline; advantage,60,cpu-laptop
+U34,U34-E3,"Actor, critic, and steps kept small",I2 I5 X2 X3 X5,actor–critic; GAE; clipped objective; Gaussian policy; entropy bonus,80,cpu-laptop
+U34,U34-E4,Getting what you asked for,R4 C2 G4,reward misspecification,50,cpu-laptop
+U35,U35-E1,"Learn the Maze, then plan in it",R4 I1 I5 X1 X3,learned transition model; planning in a learned model; Dyna; a changed world,70,cpu-laptop
+U35,U35-E2,"Search teaches, network guides",I3 I5 I6 X5 R4,policy-value network; PUCT search; training on search targets; self-play,100,cpu-laptop
+U35,U35-E3,Where should the work go?,X1 X3 X4 C4,reaction versus deliberation; K-CACHE measured,40,cpu-laptop
+U35,U35-E4,The blind spot of playing yourself,G4 R2 V1,self-play failure modes; exploitability by exact best response,30,cpu-laptop
+U36,U36-E1,"Copy the pole, then drift",R4 D4 I1 X3,behavioural cloning; compounding error; distribution shift,50,cpu-laptop
+U36,U36-E2,Ask the expert where you are,I2 I5 X1 X4,DAgger,35,cpu-laptop
+U36,U36-E3,Learning from someone else's log,R4 I5 I6 X1,offline learning and its caution; return-conditioned sequence model,65,cpu-laptop
+U36,U36-E4,A reward from comparisons,D2 I2 X3 R4,Bradley–Terry reward model; planning against a learned reward,45,cpu-laptop
+U36,U36-E5,Two learners at once,R4 V1 X4,independent learners; non-stationarity; equilibrium; coordination,25,cpu-laptop
+U37,U37-E1,"Count it, then check it",D6 D5 R4 I5,parameter counting; operations per token; training compute 6PS; training memory with Adam; KV-cache memory,50,cpu-laptop
+U37,U37-E2,Move it to the GPU,S2 S1 X1 R4,running on a free cloud GPU; throughput against batch size; arithmetic intensity; mixed precision,55,colab-free
+U37,U37-E3,The line and the split,X6 X4 D1 X1 C4,scaling-law fit; compute frontier; compute-optimal split; hand-built counts against a learned model as compute grows,80,colab-free
+U37,U37-E4,Cheaper to run,I2 X1 S1 R4,weight quantisation to 8 and 4 bits; batched generation; KV-cache memory against context length; distilled student,60,cpu-laptop
+U38,U38-E1,Clean the Page,X1 X4 I1 R4,exact and near-duplicate removal; quality filtering by a small model's surprise,45,cpu-laptop
+U38,U38-E2,From continuer to assistant,I1 I5 I6 R4,chat template; loss mask; instruction tuning; system prompt,75,cpu-laptop
+U38,U38-E3,Two roads from preferences,D3 I2 X1 X4,reward model from response pairs; policy gradient with KL penalty; direct preference optimisation; the β trade-off,80,cpu-laptop
+U38,U38-E4,Answers a checker can mark,X3 R2 G4 R4,group-relative policy gradient with a checker reward; pass@k before and after; reward hacking of a loose checker; rejection sampling; distillation into a smaller model; evaluating each stage,70,cpu-laptop
+U39,U39-E1,"Generate, then check, on the Maze",R4 X3 X4 S3 S2,majority vote; best-of-N with an exact checker; tree search over partial solutions; thinking budget of a reasoning-trained model,75,colab-free
+U39,U39-E2,Only what the grammar allows,I1 I5 R4 D5,constrained decoding with a finite automaton,35,cpu-laptop
+U39,U39-E3,Look it up in the book,I1 I5 S3 X1 C2,chunking; TF-IDF and learned embeddings; index and fetch; rerank; retrieval-augmented answering; context position and budget,65,colab-free
+U39,U39-E4,The Sum at use time,R4 X1 X4 S4 C4,few-shot prompting; written working; majority vote; calculator tool call; tokeniser inspection,65,colab-free
+U40,U40-E1,The loop in 150 lines,I1 S4 S3 S2 X4 R4,language model as policy; tool schemas and validation; observe–think–act loop; step budget and stopping rule; trace logging; pass@k and pass^k; failure census,80,colab-free
+U40,U40-E2,"The Sum, when to reach for the calculator",R4 X1 X4 S3,the agent choosing when to call a tool; forced versus optional tool use; calibration of tool use,50,colab-free
+U40,U40-E3,"Long mazes, notes and code",D6 X3 X1 I5 S4,compounding error over horizon; notes file as memory outside the context; plan file; code-execution tool in a sandbox; orchestrator and subagents; time-horizon fit,90,colab-free
+U40,U40-E4,A sign in the Maze,S4 I5 X1 C2 R4,planted indirect prompt injection; prompt-level defence; least privilege; checkable output policy; quarantined model; attack success rate against task success,60,colab-free
+U41,U41-E1,Everything is tokens,D5 D6 R4 I5,image patches as tokens; audio frames and spectrogram; action tokens and bins; action chunks; token counts per modality,45,cpu-laptop
+U41,U41-E2,A digit reader that talks,I1 I5 X1 X2 X4 R4,vision–language model; projector; visual tokens; staged training; blanked-image control; language prior,100,cpu-laptop
+U41,U41-E3,How well does it hear,S3 I6 X3 R4,speech recognition with a pretrained model; word error rate; noise sweep,40,cpu-laptop
+U41,U41-E4,Four cards from the world outside,R1 R3 C2,structure prediction card; weather emulator card; materials card; vision–language–action card; time and similarity splits,50,cpu-laptop
+U42,U42-E1,Five features in two dimensions,I2 R4 X3 V1 X7,toy model of superposition; sparsity sweep; interference,55,cpu-laptop
+U42,U42-E2,Pulling the features apart,I2 I5 V1 G4 X1,sparse autoencoder; dead features; top-activating examples; random-network control,70,cpu-laptop
+U42,U42-E3,Find the heads that copy,V2 X2 X4 R4 I1,activation patching; ablation; attribution; direct logit attribution; induction circuit,75,cpu-laptop
+U42,U42-E4,"Push a direction, close the Sum",V2 X1 R2 C4,steering vector; difference-of-means direction; random-direction control; frequency ablation of the grokked network; patching a known circuit,50,cpu-laptop
+U43,U43-E1,"What the model kept, and a promise about it",D4 I2 X3 R4,canary exposure; memorisation; Laplace mechanism; epsilon-differential privacy; membership game,60,cpu-laptop
+U43,U43-E2,Weaknesses planted before and after training,X3 X4 G4 R4,backdoor poisoning; threat models; adversarial direction compared with poisoning,40,cpu-laptop
+U43,U43-E3,Defend the agent against an attacker who adapts,S4 S2 C2 X1 G4,adaptive attacker; layered containment; attack success against task success,75,colab-free
+U43,U43-E4,The goal it actually learned,R4 X1 X2 V1,specification gaming; goal misgeneralisation,45,cpu-laptop
+U43,U43-E5,"Fair by which measure, and caused by what",D4 X1 R2 C2,fairness impossibility; group error rates; causal reasoning about evaluation claims; analysing reported evaluation awareness,50,cpu-laptop
+U44,U44-E1,"Three papers, three passes, three cards",R1 R3 R2,three-pass reading; claim–evidence table; card from a paper; placing a card in the Atlas,80,cpu-laptop
+U44,U44-E2,Seven flaws in four pages,G4 R2 X1 X4,critique checklist; equal tuning budget; leakage; contamination of a test set; paired comparison with bootstrap interval,60,cpu-laptop
+U44,U44-E3,"Design it, run it, write it",C2 C3 D6 X4 C4,design document; seeds needed; experimental stopping rule; analysis plan; four-page write-up,100,cpu-laptop
+U44,U44-E4,"Reproduce small, then plan the climb",X7 I3 S2 S3,scaled-down reproduction; clustered standard error; evaluation harness sensitivity; choosing a research problem; Ascent plan,70,colab-free

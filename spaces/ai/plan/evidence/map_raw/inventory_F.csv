@@ -1,0 +1,319 @@
+item_id,area,subarea,item,kind,weight,sources
+F001,A,Prerequisites,"Fractions, ratios and percentages",skill,2,MML
+F002,A,Prerequisites,"Exponents, roots and logarithms",math,3,MML;MACKAY
+F003,A,Prerequisites,Algebraic manipulation and solving equations,skill,3,MML
+F004,A,Prerequisites,"Functions, inverses and composition",math,3,MML;CS2023
+F005,A,Prerequisites,Polynomials and their roots,math,2,MML
+F006,A,Prerequisites,Summation and product notation,skill,3,MML;CLRS
+F007,A,Prerequisites,Complex numbers,math,2,MML
+F008,A,Prerequisites,Trigonometric functions,math,2,MML
+F009,A,Prerequisites,Exponential and logistic (sigmoid) functions,math,3,MML;MACKAY
+F010,A,Linear algebra,Systems of linear equations,concept,3,MML
+F011,A,Linear algebra,Matrix operations and matrix multiplication,skill,3,MML
+F012,A,Linear algebra,Gaussian elimination and row-reduced echelon form,method,2,MML
+F013,A,Linear algebra,Matrix inverse and transpose,concept,3,MML;BV
+F014,A,Linear algebra,Vector spaces and subspaces,concept,2,MML
+F015,A,Linear algebra,"Linear independence, basis and dimension",concept,3,MML
+F016,A,Linear algebra,"Rank, image and kernel (null space)",concept,3,MML
+F017,A,Linear algebra,Linear mappings and change of basis,concept,2,MML
+F018,A,Linear algebra,Affine spaces and affine mappings,concept,1,MML;BV
+F019,A,Linear algebra,Vector and matrix norms,concept,3,MML;BV
+F020,A,Linear algebra,"Inner products, angles and orthogonality",concept,3,MML
+F021,A,Linear algebra,Orthogonal projections,concept,2,MML
+F022,A,Linear algebra,Gram-Schmidt orthogonalisation and QR decomposition,method,2,MML;BV
+F023,A,Linear algebra,Determinant and trace,concept,3,MML
+F024,A,Linear algebra,Eigenvalues and eigenvectors,concept,3,MML
+F025,A,Linear algebra,Eigendecomposition and diagonalisation,method,3,MML
+F026,A,Linear algebra,Symmetric positive (semi)definite matrices,concept,3,MML;BV
+F027,A,Linear algebra,Spectral theorem,math,2,MML
+F028,A,Linear algebra,Cholesky decomposition,method,2,MML;BV
+F029,A,Linear algebra,Singular value decomposition,method,3,MML
+F030,A,Linear algebra,Low-rank matrix approximation (Eckart-Young),method,2,MML
+F031,A,Linear algebra,Moore-Penrose pseudo-inverse and least squares,method,2,MML;BV
+F032,A,Linear algebra,Schur complement and block matrix inversion,math,1,BV;MML
+F033,A,Linear algebra,Principal component analysis as eigen/SVD problem,method,3,MML
+F034,A,Calculus,"Limits, continuity and differentiability",concept,2,MML
+F035,A,Calculus,Derivatives of univariate functions and differentiation rules,skill,3,MML
+F036,A,Calculus,Taylor series and polynomial approximation,math,2,MML
+F037,A,Calculus,Partial derivatives and gradients,concept,3,MML
+F038,A,Calculus,Chain rule (univariate and multivariate),concept,3,MML
+F039,A,Calculus,Jacobian matrix,concept,3,MML
+F040,A,Calculus,Hessian matrix and second-order derivatives,concept,2,MML;BV
+F041,A,Calculus,Gradients of matrices and common matrix-calculus identities,skill,2,MML
+F042,A,Calculus,Backpropagation as reverse-mode chain rule,method,3,MML
+F043,A,Calculus,Definite integrals and the fundamental theorem of calculus,concept,2,MML
+F044,A,Calculus,Multiple integrals and change of variables,math,2,MML
+F045,A,Calculus,Gaussian integral,math,1,MML;MACKAY
+F046,A,Probability,"Probability axioms, sample spaces and events",concept,3,MML;AIMA
+F047,A,Probability,"Sum rule, product rule and law of total probability",concept,3,MML;AIMA
+F048,A,Probability,Conditional probability and Bayes' theorem,concept,3,MML;AIMA;MACKAY
+F049,A,Probability,Independence and conditional independence,concept,3,MML;AIMA;PGM
+F050,A,Probability,"Discrete and continuous random variables (PMF, PDF, CDF)",concept,3,MML
+F051,A,Probability,"Expectation, variance and covariance",concept,3,MML
+F052,A,Probability,"Bernoulli, binomial and Poisson distributions",concept,3,MML;MACKAY
+F053,A,Probability,Gaussian distribution,concept,3,MML;MACKAY
+F054,A,Probability,"Multivariate Gaussian: marginals, conditionals and products",math,3,MML
+F055,A,Probability,Beta and Dirichlet distributions and conjugacy,concept,2,MML;MACKAY
+F056,A,Probability,Exponential family,concept,2,MML
+F057,A,Probability,Transformation of random variables (change of variables),math,2,MML
+F058,A,Probability,Law of large numbers and central limit theorem,math,3,MML;MACKAY
+F059,A,Probability,"Markov, Chebyshev and Hoeffding/Chernoff inequalities",math,2,MACKAY;CLRS
+F060,A,Probability,Markov chains and stationary distributions,concept,2,MACKAY;AIMA
+F061,A,Probability,Monte Carlo estimation and importance sampling,method,2,MACKAY;AIMA
+F062,A,Probability,Rejection sampling,method,2,MACKAY
+F063,A,Probability,Metropolis-Hastings and MCMC,method,2,MACKAY;PGM
+F064,A,Probability,Gibbs sampling,method,2,MACKAY;PGM;AIMA
+F065,A,Statistics,Maximum likelihood estimation,method,3,MML;MACKAY
+F066,A,Statistics,Maximum a posteriori estimation,method,3,MML;MACKAY
+F067,A,Statistics,Bayesian inference and posterior predictive distribution,concept,3,MML;MACKAY
+F068,A,Statistics,"Bias, variance and the bias-variance trade-off",concept,3,MML
+F069,A,Statistics,Confidence intervals and hypothesis testing,method,2,MML
+F070,A,Statistics,Bootstrap and resampling,method,2,MML
+F071,A,Statistics,Linear regression and normal equations,method,3,MML
+F072,A,Statistics,Cross-validation and model selection,technique,3,MML;MACKAY
+F073,A,Statistics,Bayesian model comparison and Occam factor,concept,1,MACKAY;MML
+F074,A,Statistics,Laplace approximation,method,1,MACKAY;MML
+F075,A,Statistics,Expectation-maximisation algorithm,method,2,MML;MACKAY;PGM
+F076,A,Statistics,Fisher information and Cramer-Rao bound,math,1,MML;MACKAY
+F077,A,Statistics,Sufficient statistics,concept,1,MML;MACKAY
+F078,A,Optimisation,Gradient descent,method,3,MML;BV
+F079,A,Optimisation,Step-size selection and line search,technique,2,BV;MML
+F080,A,Optimisation,Momentum and accelerated gradient methods,technique,2,MML;BV
+F081,A,Optimisation,Stochastic gradient descent,method,3,MML
+F082,A,Optimisation,Newton's method,method,2,BV;MML
+F083,A,Optimisation,Quasi-Newton methods (BFGS),method,1,BV
+F084,A,Optimisation,Conjugate gradient method,method,1,BV
+F085,A,Optimisation,Convex sets,concept,3,BV;MML
+F086,A,Optimisation,Convex functions and first/second-order conditions,concept,3,BV;MML
+F087,A,Optimisation,Operations that preserve convexity,concept,2,BV
+F088,A,Optimisation,Convex optimisation problem in standard form,concept,2,BV
+F089,A,Optimisation,"Local versus global minima, saddle points",concept,3,MML;BV
+F090,A,Optimisation,Lagrange multipliers (equality constraints),method,3,MML;BV
+F091,A,Optimisation,Lagrangian duality and strong duality (Slater),math,2,BV;MML
+F092,A,Optimisation,KKT conditions,math,2,BV;MML
+F093,A,Optimisation,Linear programming,problem,2,BV;MML
+F094,A,Optimisation,Quadratic programming,problem,2,BV;MML
+F095,A,Optimisation,Semidefinite and second-order cone programming,problem,1,BV
+F096,A,Optimisation,Interior-point (barrier) methods,method,1,BV
+F097,A,Optimisation,Subgradients and non-smooth optimisation,math,1,BV
+F098,A,Optimisation,Convex conjugate (Legendre-Fenchel transform),math,1,MML;BV
+F099,A,Optimisation,L1 and L2 regularisation as constrained/penalised problems,technique,3,MML;BV
+F100,A,Information theory,Shannon entropy,concept,3,MACKAY;MML
+F101,A,Information theory,"Joint and conditional entropy, chain rule",concept,2,MACKAY
+F102,A,Information theory,Mutual information,concept,3,MACKAY
+F103,A,Information theory,KL divergence and Gibbs' inequality,concept,3,MACKAY;MML
+F104,A,Information theory,Cross-entropy,concept,3,MACKAY
+F105,A,Information theory,Jensen's inequality,math,2,MACKAY;BV
+F106,A,Information theory,Data processing inequality,math,1,MACKAY
+F107,A,Information theory,Differential entropy,concept,2,MACKAY
+F108,A,Information theory,Maximum entropy principle,concept,2,MACKAY
+F109,A,Information theory,Source coding theorem and data compression,math,2,MACKAY
+F110,A,Information theory,Huffman and arithmetic coding,method,1,MACKAY
+F111,A,Information theory,Noisy-channel coding theorem and channel capacity,math,1,MACKAY
+F112,A,Information theory,"Error-correcting codes (Hamming, LDPC)",method,1,MACKAY
+F113,A,Information theory,Minimum description length,concept,1,MACKAY
+F114,A,Information theory,Kolmogorov complexity,concept,1,MACKAY
+F115,A,Discrete mathematics and logic,"Sets, relations and functions",concept,3,CS2023;CLRS
+F116,A,Discrete mathematics and logic,Propositional logic connectives and truth tables,concept,3,CS2023;AIMA
+F117,A,Discrete mathematics and logic,"Proof techniques (induction, contradiction)",skill,2,CS2023;CLRS
+F118,A,Discrete mathematics and logic,"Counting, permutations and combinations",math,2,CS2023;CLRS
+F119,A,Discrete mathematics and logic,Recurrence relations,math,2,CLRS;CS2023
+F120,A,Discrete mathematics and logic,"Graphs, trees and paths",concept,3,CS2023;CLRS
+F121,A,Discrete mathematics and logic,Directed acyclic graphs and topological ordering,concept,3,CLRS;PGM
+F122,A,Discrete mathematics and logic,Finite automata and formal languages,concept,1,CS2023
+F123,A,Discrete mathematics and logic,Boolean algebra,concept,2,CS2023
+F124,A,Algorithms and complexity,Asymptotic notation (big-O),concept,3,CLRS;CS2023;AIMA
+F125,A,Algorithms and complexity,Divide-and-conquer and the master theorem,technique,2,CLRS
+F126,A,Algorithms and complexity,Dynamic programming,technique,3,CLRS
+F127,A,Algorithms and complexity,Greedy algorithms,technique,2,CLRS
+F128,A,Algorithms and complexity,Heaps and priority queues,concept,2,CLRS;AIMA
+F129,A,Algorithms and complexity,Hash tables,concept,2,CLRS
+F130,A,Algorithms and complexity,Graph representations and breadth/depth-first traversal,method,3,CLRS;AIMA
+F131,A,Algorithms and complexity,"Shortest paths (Dijkstra, Bellman-Ford)",method,3,CLRS;AIMA
+F132,A,Algorithms and complexity,"Minimum spanning trees (Prim, Kruskal)",method,2,CLRS
+F133,A,Algorithms and complexity,Maximum flow and minimum cut,problem,2,CLRS
+F134,A,Algorithms and complexity,Amortised analysis,technique,1,CLRS
+F135,A,Algorithms and complexity,Randomised algorithms,technique,2,CLRS
+F136,A,Algorithms and complexity,NP-completeness and polynomial-time reductions,concept,3,CLRS;AIMA
+F137,A,Algorithms and complexity,Approximation algorithms,technique,1,CLRS
+F138,A,Algorithms and complexity,Disjoint-set (union-find) data structure,concept,1,CLRS
+F139,A,Numerical computing,Floating-point representation and rounding error,concept,3,MML;BV
+F140,A,Numerical computing,Numerical stability and condition number,concept,2,BV;MML
+F141,A,Numerical computing,Log-sum-exp and overflow/underflow handling,technique,3,MACKAY;MML
+F142,A,Numerical computing,"Numerical solution of linear systems (LU, Cholesky)",method,2,BV
+F143,A,Numerical computing,Sparse matrices and structured linear algebra,technique,1,BV
+F144,A,Numerical computing,Iterative solvers for linear systems,method,1,BV
+F145,A,Numerical computing,Finite differences and gradient checking,technique,2,MML
+F146,A,Numerical computing,Automatic differentiation (forward and reverse mode),method,3,MML
+F147,A,Numerical computing,Pseudo-random number generation,concept,2,MACKAY
+F148,A,Numerical computing,Vectorisation and broadcasting,skill,3,CS2023
+F149,A,Programming and tooling for ML,Python programming,skill,3,CS2023
+F150,A,Programming and tooling for ML,Array programming with NumPy,skill,3,CS2023
+F151,A,Programming and tooling for ML,Data wrangling with tabular libraries,skill,2,CS2023
+F152,A,Programming and tooling for ML,"Deep learning frameworks (PyTorch, JAX, TensorFlow)",skill,3,CS2023
+F153,A,Programming and tooling for ML,Version control with Git,skill,2,CS2023
+F154,A,Programming and tooling for ML,Notebooks and plotting/visualisation libraries,skill,2,CS2023
+F155,A,Programming and tooling for ML,"Reproducibility (seeds, environments, experiment tracking)",skill,2,CS2023
+F156,A,Programming and tooling for ML,Debugging and unit testing of numerical code,skill,2,CS2023
+F157,A,Programming and tooling for ML,GPU computing and parallelism basics,skill,2,CS2023
+F158,A,Programming and tooling for ML,"Declarative/logic programming languages (Prolog, Lisp)",skill,1,AIMA;CS2023
+F159,B,Intelligent agents,Rational agents and performance measures,concept,3,AIMA;CS2023
+F160,B,Intelligent agents,Task environments (PEAS) and environment properties,concept,3,AIMA;CS2023
+F161,B,Intelligent agents,"Agent types: simple reflex, model-based, goal-based, utility-based",concept,3,AIMA;CS2023
+F162,B,Intelligent agents,Learning agents and agent components,concept,2,AIMA
+F163,B,Search,"Problem formulation: states, actions, transition model, goal test",concept,3,AIMA;CS2023
+F164,B,Search,Breadth-first search,method,3,AIMA;CS2023
+F165,B,Search,Depth-first search and depth-limited search,method,3,AIMA;CS2023
+F166,B,Search,Uniform-cost search,method,3,AIMA;CS2023
+F167,B,Search,Iterative deepening search,method,2,AIMA
+F168,B,Search,Bidirectional search,method,1,AIMA
+F169,B,Search,Greedy best-first search,method,2,AIMA
+F170,B,Search,A* search,method,3,AIMA;CS2023
+F171,B,Search,Admissible and consistent heuristics,concept,3,AIMA;CS2023
+F172,B,Search,Heuristic design: relaxed problems and pattern databases,technique,2,AIMA
+F173,B,Search,"Memory-bounded search (IDA*, RBFS, SMA*)",method,1,AIMA
+F174,B,Search,Hill climbing,method,3,AIMA;CS2023
+F175,B,Search,Simulated annealing,method,3,AIMA;CS2023
+F176,B,Search,Local beam search,method,1,AIMA
+F177,B,Search,Genetic and evolutionary algorithms,method,2,AIMA;AAAI;IJCAI
+F178,B,Search,Local search in continuous spaces,method,2,AIMA
+F179,B,Search,Search with nondeterministic actions (AND-OR search),method,1,AIMA
+F180,B,Search,Search in partially observable environments (belief states),concept,2,AIMA
+F181,B,Search,Online search and LRTA*,method,1,AIMA
+F182,B,Search,Minimax search for two-player games,method,3,AIMA;CS2023
+F183,B,Search,Alpha-beta pruning,method,3,AIMA;CS2023
+F184,B,Search,Evaluation functions and transposition tables,technique,2,AIMA
+F185,B,Search,Monte Carlo tree search,method,3,AIMA;AAAI
+F186,B,Search,Stochastic games and expectiminimax,method,2,AIMA
+F187,B,Search,Partially observable games,concept,1,AIMA
+F188,B,Constraint satisfaction,"CSP formulation: variables, domains and constraints",concept,3,AIMA;CS2023;AAAI;IJCAI
+F189,B,Constraint satisfaction,Constraint graphs and global constraints,concept,2,AIMA
+F190,B,Constraint satisfaction,Backtracking search for CSPs,method,3,AIMA
+F191,B,Constraint satisfaction,"Variable and value ordering heuristics (MRV, LCV)",technique,2,AIMA
+F192,B,Constraint satisfaction,Arc consistency (AC-3) and constraint propagation,method,2,AIMA
+F193,B,Constraint satisfaction,Path consistency and k-consistency,concept,1,AIMA
+F194,B,Constraint satisfaction,Forward checking and conflict-directed backjumping,technique,1,AIMA
+F195,B,Constraint satisfaction,Min-conflicts local search for CSPs,method,2,AIMA
+F196,B,Constraint satisfaction,"Exploiting problem structure (tree CSPs, cutset conditioning)",technique,1,AIMA
+F197,B,Logic and inference,Knowledge-based agents and the wumpus world,concept,2,AIMA
+F198,B,Logic and inference,Propositional logic syntax and semantics,concept,3,AIMA;CS2023
+F199,B,Logic and inference,"Entailment, models and model checking",concept,3,AIMA
+F200,B,Logic and inference,"Soundness, completeness and inference rules (modus ponens)",concept,3,AIMA
+F201,B,Logic and inference,Conjunctive normal form conversion,technique,2,AIMA
+F202,B,Logic and inference,Propositional resolution,method,3,AIMA;CS2023
+F203,B,Logic and inference,"Horn clauses, forward and backward chaining",method,2,AIMA
+F204,B,Logic and inference,DPLL algorithm for SAT,method,2,AIMA;IJCAI
+F205,B,Logic and inference,Local search for SAT (WalkSAT) and SAT phase transitions,method,1,AIMA;IJCAI
+F206,B,Logic and inference,Agents based on propositional logic,technique,1,AIMA
+F207,B,Logic and inference,First-order logic syntax and semantics,concept,3,AIMA;CS2023
+F208,B,Logic and inference,Representing knowledge in first-order logic,skill,2,AIMA
+F209,B,Logic and inference,Skolemisation and propositionalisation,technique,1,AIMA
+F210,B,Logic and inference,Unification and lifting,method,2,AIMA
+F211,B,Logic and inference,First-order forward chaining and Datalog,method,2,AIMA
+F212,B,Logic and inference,First-order backward chaining and logic programming (Prolog),method,2,AIMA
+F213,B,Logic and inference,First-order resolution and theorem proving,method,2,AIMA
+F214,B,Logic and inference,Godel completeness and incompleteness theorems,math,2,AIMA
+F215,B,Logic and inference,Equality reasoning and automated theorem provers,concept,1,AIMA;IJCAI
+F216,B,Knowledge representation,Ontological engineering and upper ontologies,concept,2,AIMA;IJCAI
+F217,B,Knowledge representation,"Categories, objects and semantic networks",concept,2,AIMA
+F218,B,Knowledge representation,"Events, situation calculus and event calculus",concept,2,AIMA;IJCAI
+F219,B,Knowledge representation,Reasoning about time and intervals (Allen),concept,1,AIMA
+F220,B,Knowledge representation,Mental objects and modal logic,concept,1,AIMA;IJCAI
+F221,B,Knowledge representation,Description logics and OWL,concept,2,AIMA;IJCAI;AAAI
+F222,B,Knowledge representation,Non-monotonic and default reasoning,concept,2,AIMA;IJCAI
+F223,B,Knowledge representation,Truth maintenance systems,method,1,AIMA
+F224,B,Knowledge representation,Answer set programming,method,1,IJCAI;AAAI
+F225,B,Knowledge representation,Belief revision,concept,1,IJCAI;AAAI
+F226,B,Knowledge representation,Knowledge graphs,concept,2,AAAI;IJCAI
+F227,B,Knowledge representation,Commonsense reasoning,concept,2,AAAI;AIMA
+F228,B,Knowledge representation,Abductive reasoning,concept,1,IJCAI
+F229,B,Automated planning,Classical planning and PDDL/STRIPS representation,concept,3,AIMA;CS2023;AAAI;IJCAI
+F230,B,Automated planning,Forward and backward state-space planning,method,2,AIMA
+F231,B,Automated planning,"Planning heuristics (delete relaxation, ignore preconditions)",technique,2,AIMA
+F232,B,Automated planning,Planning graphs and GraphPlan,method,1,AIMA
+F233,B,Automated planning,Planning as satisfiability,method,1,AIMA
+F234,B,Automated planning,Partial-order planning,method,1,AIMA
+F235,B,Automated planning,Hierarchical task network planning,method,2,AIMA;IJCAI
+F236,B,Automated planning,"Planning with time, resources and scheduling",problem,2,AIMA;AAAI;IJCAI
+F237,B,Automated planning,"Contingent, conformant and nondeterministic planning",concept,1,AIMA
+F238,B,Automated planning,Multiagent planning,concept,1,AIMA;IJCAI
+F239,B,Automated planning,Plan execution monitoring and replanning,technique,1,AIMA
+F240,B,Probabilistic reasoning,Naive Bayes model,method,3,AIMA;PGM
+F241,B,Probabilistic reasoning,Bayesian network syntax and semantics,concept,3,AIMA;PGM;CS2023
+F242,B,Probabilistic reasoning,D-separation and conditional independence in graphs,concept,3,AIMA;PGM;PEARL
+F243,B,Probabilistic reasoning,Markov blanket,concept,2,AIMA;PGM
+F244,B,Probabilistic reasoning,Exact inference by enumeration,method,2,AIMA
+F245,B,Probabilistic reasoning,Variable elimination,method,3,AIMA;PGM
+F246,B,Probabilistic reasoning,Clique trees and the junction tree algorithm,method,2,PGM;AIMA
+F247,B,Probabilistic reasoning,Belief propagation (sum-product message passing),method,2,PGM;MACKAY;AIMA
+F248,B,Probabilistic reasoning,Approximate inference by rejection sampling and likelihood weighting,method,2,AIMA;PGM
+F249,B,Probabilistic reasoning,Loopy belief propagation,method,1,PGM;MACKAY
+F250,B,Probabilistic reasoning,Variational inference in graphical models,method,1,PGM;MACKAY
+F251,B,Probabilistic reasoning,Parameter learning in Bayesian networks,method,2,PGM;AIMA
+F252,B,Probabilistic reasoning,Structure learning in Bayesian networks,problem,1,PGM;AIMA
+F253,B,Probabilistic reasoning,Markov random fields and conditional random fields,concept,2,PGM
+F254,B,Probabilistic reasoning,Factor graphs,concept,1,PGM;MACKAY
+F255,B,Probabilistic reasoning,Relational and first-order probability models (Markov logic),concept,1,AIMA;PGM;AAAI
+F256,B,Probabilistic reasoning,Hidden Markov models,concept,3,AIMA;PGM
+F257,B,Probabilistic reasoning,"Filtering, prediction, smoothing and Viterbi decoding",method,2,AIMA
+F258,B,Probabilistic reasoning,Kalman filters,method,2,AIMA;PGM
+F259,B,Probabilistic reasoning,Dynamic Bayesian networks,concept,2,AIMA;PGM
+F260,B,Probabilistic reasoning,Particle filtering,method,2,AIMA
+F261,B,Probabilistic reasoning,Fuzzy logic and Dempster-Shafer theory,concept,1,AIMA;AAAI
+F262,B,Probabilistic reasoning,Structural causal models,concept,2,PEARL;AIMA
+F263,B,Probabilistic reasoning,Interventions and the do-operator,concept,2,PEARL;PGM
+F264,B,Probabilistic reasoning,Backdoor criterion and do-calculus,method,1,PEARL
+F265,B,Probabilistic reasoning,Counterfactuals,concept,1,PEARL
+F266,B,Probabilistic reasoning,Causal discovery from data,problem,1,PEARL;PGM;AAAI
+F267,B,Decision theory,Utility theory and axioms of rational preference,concept,3,AIMA
+F268,B,Decision theory,Expected utility maximisation,concept,3,AIMA;CS2023
+F269,B,Decision theory,Utility of money and risk aversion,concept,1,AIMA
+F270,B,Decision theory,Multiattribute utility and dominance,concept,1,AIMA
+F271,B,Decision theory,Decision networks (influence diagrams),concept,2,AIMA;PGM
+F272,B,Decision theory,Value of information,concept,2,AIMA;PGM
+F273,B,Decision theory,Markov decision processes and the Bellman equation,concept,3,AIMA;CS2023
+F274,B,Decision theory,Value iteration,method,3,AIMA
+F275,B,Decision theory,Policy iteration,method,2,AIMA
+F276,B,Decision theory,Partially observable MDPs,concept,2,AIMA;AAAI
+F277,B,Decision theory,"Behavioural paradoxes in decision making (Allais, Ellsberg)",concept,1,AIMA
+F278,B,Game theory and multi-agent,Normal-form games and dominant strategies,concept,2,AIMA;IJCAI
+F279,B,Game theory and multi-agent,Nash equilibrium,concept,3,AIMA;IJCAI;AAAI
+F280,B,Game theory and multi-agent,Zero-sum games and the minimax theorem,math,2,AIMA
+F281,B,Game theory and multi-agent,Mixed strategies,concept,2,AIMA
+F282,B,Game theory and multi-agent,Prisoner's dilemma and social dilemmas,concept,2,AIMA
+F283,B,Game theory and multi-agent,Repeated and extensive-form games,concept,1,AIMA;IJCAI
+F284,B,Game theory and multi-agent,Mechanism design,concept,2,AIMA;IJCAI;AAAI
+F285,B,Game theory and multi-agent,Auctions,concept,2,AIMA;IJCAI
+F286,B,Game theory and multi-agent,Cooperative games and Shapley value,concept,1,AIMA;IJCAI
+F287,B,Game theory and multi-agent,Social choice and voting,concept,1,IJCAI;AAAI
+F288,B,Game theory and multi-agent,Multiagent coordination and communication,concept,2,AIMA;AAAI;IJCAI
+F289,B,Game theory and multi-agent,Fair division and matching,problem,1,IJCAI;AAAI
+F290,B,Robotics and perception,Robot hardware: sensors and effectors,concept,2,AIMA
+F291,B,Robotics and perception,Robot localisation and mapping (SLAM),problem,2,AIMA;AAAI
+F292,B,Robotics and perception,Monte Carlo localisation,method,1,AIMA
+F293,B,Robotics and perception,Configuration space and motion planning,concept,2,AIMA;AAAI
+F294,B,Robotics and perception,"Sampling-based planning (PRM, RRT)",method,2,AIMA
+F295,B,Robotics and perception,Forward and inverse kinematics,concept,1,AIMA
+F296,B,Robotics and perception,PID control and trajectory tracking,method,1,AIMA
+F297,B,Robotics and perception,Image formation and camera models,concept,1,AIMA
+F298,B,Robotics and perception,"Classical feature detection (edges, SIFT)",method,1,AIMA
+F299,B,Robotics and perception,Stereo vision and 3D reconstruction,concept,1,AIMA
+F300,B,History and philosophy,"Four approaches to AI (thinking/acting, humanly/rationally)",concept,3,AIMA;CS2023
+F301,B,History and philosophy,Turing test,concept,3,AIMA;CS2023
+F302,B,History and philosophy,"History of AI (Dartmouth 1956, AI winters, expert systems)",concept,3,AIMA;CS2023
+F303,B,History and philosophy,Symbolic versus connectionist AI,concept,2,AIMA;CS2023
+F304,B,History and philosophy,Weak AI versus strong AI,concept,2,AIMA
+F305,B,History and philosophy,Chinese room argument,concept,2,AIMA
+F306,B,History and philosophy,Mind-body problem and consciousness,concept,1,AIMA
+F307,B,History and philosophy,Artificial general intelligence and the singularity,concept,2,AIMA;AAAI
+F308,B,Ethics,Fairness and bias in AI systems,concept,3,AIMA;CS2023;AAAI;IJCAI
+F309,B,Ethics,Privacy and surveillance,concept,2,AIMA;CS2023;AAAI
+F310,B,Ethics,Transparency and explainability,concept,3,AIMA;CS2023;AAAI;IJCAI
+F311,B,Ethics,"Safety, robustness and verification",concept,2,AIMA;AAAI;IJCAI
+F312,B,Ethics,Value alignment and the value-alignment problem,concept,2,AIMA;AAAI
+F313,B,Ethics,Lethal autonomous weapons,concept,1,AIMA
+F314,B,Ethics,Employment and economic impact of AI,concept,1,AIMA;CS2023
+F315,B,Ethics,"AI governance, regulation and accountability",concept,2,AIMA;CS2023;AAAI
+F316,B,Ethics,Misuse: deepfakes and disinformation,concept,2,AIMA;CS2023
+F317,B,Ethics,Existential risk and robot rights,concept,1,AIMA
+F318,B,Ethics,Environmental cost of AI,concept,1,CS2023;AAAI

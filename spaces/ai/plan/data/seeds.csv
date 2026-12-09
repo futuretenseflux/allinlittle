@@ -1,0 +1,56 @@
+seed,planted_in,harvested_in
+adder-circuit,U13,U42
+adversarial-direction,U27,U43
+average-from-a-subset,U07,U21
+base-rates,U07,U14
+batch-cost,U05,U37
+bellman-backup,U32,U33
+bits-and-codes,U08,U25
+bootstrapping-bias,U33,U34
+carry-procedure,U01,U13
+compounding-error,U36,U40
+contrastive-pairs,U26,U41
+cost-of-slopes,U03,U06
+cost-to-go-table,U11,U32
+curve-fitting-wiggle,U05,U09
+distil,U26,U30 U35
+em-bound,U17,U28
+embedding-table,U17,U23
+error-curve,U02,U03
+features-as-directions,U23,U42
+find-vs-check,U13,U39
+forward-messages,U14,U23
+fourier-features,U27,U42
+graph-order,U06,U11
+heuristic-as-guess,U10,U32 U35
+in-context,U24 U25,U39
+injection,U40,U43
+interpolation-puzzle,U09 U19,U27
+kv-cache,U24,U37
+length-failure,U25,U39
+low-rank,U17,U26
+many-valleys,U03,U21
+maze-tries,P0,U10
+memorised-sum,U20,U27
+message-passing,U22,U24
+nearness-of-images,U04,U15
+next-letter-table,U08,U23
+next-token,U23,U25
+nudge-rule,P0,U02 U03
+optimism,U31,U33
+optimism-under-uncertainty,U12,U31
+patches,U22,U26
+posterior-sampling,U18,U31
+preferences,U36,U38
+prior-as-penalty,U09,U18
+reparam,U28,U30 U34
+residual-path,U21,U24
+reward-misspec,U34,U43
+rollout,U12,U33 U35
+scaling-line,U37,U38
+score,U29,U30
+search-as-teacher,U35,U39
+seeing-vs-doing,U14,U36 U43
+soft-lookup,U15,U24
+tool-call,U39,U40
+verifiable-reward,U38,U39

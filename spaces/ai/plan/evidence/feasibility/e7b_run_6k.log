@@ -1,0 +1,10 @@
+width   16  params     7739  val loss 2.1206  train time 22.7s
+width   32  params    27739  val loss 2.0227  train time 30.2s
+width   64  params   104603  val loss 1.9777  train time 47.3s
+width  128  params   405787  val loss 1.9497  train time 111.4s
+log-log fit: log L = 0.927 + -0.0207 log N   R^2 = 0.9224
+  width 16: measured 2.1206  fit 2.1002
+  width 32: measured 2.0227  fit 2.0454
+  width 64: measured 1.9777  fit 1.9899
+  width 128: measured 1.9497  fit 1.9348
+total time 222.7s

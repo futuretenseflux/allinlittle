@@ -1,0 +1,1146 @@
+term,introduced_in
+notebook,P0
+cell,P0
+running a cell,P0
+machine,P0
+search,P0
+learning,P0
+knob,P0
+nudge,P0
+miss,P0
+the Five Questions,P0
+Given,P0
+Shape,P0
+Goal,P0
+Finder,P0
+Evidence,P0
+before use,P0
+at use,P0
+card,P0
+Moved,P0
+the Atlas,P0
+the Cast,P0
+the Maze,P0
+the Page,P0
+the Digits,P0
+the Scatter,P0
+the Sum,P0
+Book,P0
+Python,U01
+value,U01
+integer,U01
+decimal number (float),U01
+text (string),U01
+True and False,U01
+name (variable),U01
+assignment,U01
+expression,U01
+operator,U01
+// and %,U01
+**,U01
+function,U01
+def,U01
+return,U01
+argument,U01
+conditional (if and else),U01
+loop (for and while),U01
+range,U01
+list,U01
+index,U01
+len,U01
+append,U01
+error message,U01
+traceback,U01
+module,U01
+import,U01
+bench package,U01
+f(x) notation,U01
+x-axis and y-axis,U01
+test,U01
+guess ŷ,U02
+hat notation,U02
+knob w,U02
+offset b,U02
+example,U02
+data table,U02
+x⁽ⁱ⁾ and y⁽ⁱ⁾,U02
+N,U02
+error,U02
+squared error,U02
+absolute error,U02
+Σ,U02
+mean squared error,U02
+L(w),U02
+error curve,U02
+trial and nudge,U02
+nudge size,U02
+evaluation count,U02
+matplotlib,U02
+plot,U02
+axis labels,U02
+seed,U02
+Key,U03
+slope,U03
+derivative,U03
+d/dw notation,U03
+partial derivative,U03
+∂ notation,U03
+gradient descent,U03
+learning rate η,U03
+step,U03
+divergence,U03
+local minimum,U03
+closed-form solution,U03
+numerical slope check,U03
+vector,U04
+bold x and w,U04
+component,U04
+xᵢ,U04
+dimension d,U04
+arrow,U04
+origin,U04
+length,U04
+distance,U04
+dot product,U04
+perpendicular,U04
+cosine,U04
+cosine similarity,U04
+linear model,U04
+ŷ = w·x + b,U04
+gradient,U04
+∇L,U04
+NumPy,U04
+array,U04
+elementwise operation,U04
+vectorise,U04
+shape,U04
+image as a vector,U04
+pixel,U04
+matrix,U05
+bold W and X,U05
+Wᵢⱼ,U05
+row,U05
+column,U05
+N × d,U05
+data table X,U05
+matrix–vector product,U05
+matrix–matrix product,U05
+transpose,U05
+ᵀ,U05
+identity matrix I,U05
+inverse,U05
+linear system,U05
+elimination,U05
+singular,U05
+column of ones,U05
+least squares,U05
+normal equations,U05
+made-up feature,U05
+polynomial features,U05
+degree,U05
+batch,U05
+X @ W.T,U05
+np.linalg.solve,U05
+multiplication count,U05
+composite function,U06
+chain rule,U06
+calculation graph,U06
+node,U06
+local slope,U06
+forward pass,U06
+backward pass,U06
+backpropagation,U06
+reverse-mode automatic differentiation,U06
+gradient check,U06
+Python class,U06
+method,U06
+special method,U06
+set,U06
+__init__ and self,U06
+attribute,U06
+default argument,U06
+"reflected special method (__radd__, __rmul__)",U06
+isinstance,U06
+sorted with a key,U06
+two-sided numerical slope,U06
+random number generator,U07
+outcome,U07
+event,U07
+probability p(·),U07
+random variable,U07
+distribution,U07
+histogram,U07
+Σ,U07
+expectation 𝔼[·],U07
+variance Var[·],U07
+standard deviation σ,U07
+conditional probability p(A | B),U07
+independence,U07
+Bayes' rule,U07
+base rate,U07
+law of large numbers,U07
+density,U07
+∫,U07
+uniform distribution,U07
+"Gaussian 𝒩(μ, σ²)",U07
+sample,U07
+x ~ p,U07
+Monte Carlo estimate,U07
+exponent,U08
+logarithm log,U08
+log₂,U08
+e,U08
+exp,U08
+likelihood,U08
+log-likelihood,U08
+maximum likelihood estimate,U08
+surprise,U08
+bit,U08
+code length,U08
+entropy H(p),U08
+"cross-entropy H(p, q)",U08
+KL(p ‖ q),U08
+letter frequency table,U08
+bigram table,U08
+sigmoid σ(z),U08
+logistic regression,U08
+score (logit),U08
+softmax,U08
+one-hot label,U08
+softmax regression,U08
+accuracy,U08
+training error,U09
+fresh-data error,U09
+generalisation,U09
+overfitting,U09
+underfitting,U09
+training set,U09
+validation set,U09
+test set,U09
+bias,U09
+variance of a learner,U09
+noise floor,U09
+penalty,U09
+penalty strength λ,U09
+ridge regression,U09
+prior,U09
+posterior,U09
+maximum a posteriori (MAP),U09
+k-fold cross-validation,U09
+trivial baseline,U09
+standard error,U09
+rough interval,U09
+leakage,U09
+state,U10
+move,U10
+step cost,U10
+start state,U10
+goal test,U10
+search problem,U10
+search tree,U10
+node,U10
+parent pointer,U10
+path cost g,U10
+frontier,U10
+explored set,U10
+expand,U10
+tuple,U10
+dictionary,U10
+queue,U10
+stack,U10
+priority queue,U10
+breadth-first search,U10
+depth-first search,U10
+uniform-cost search,U10
+nodes expanded,U10
+branching factor b,U10
+depth d,U10
+heuristic h,U10
+admissible heuristic,U10
+f = g + h,U10
+A*,U10
+K-SEARCH,U10
+local search,U10
+complete solution,U10
+neighbouring solution,U10
+hill climbing,U10
+local optimum,U10
+random restart,U10
+simulated annealing,U10
+temperature,U10
+cooling schedule,U10
+evolutionary search,U10
+population,U10
+mutation,U10
+crossover,U10
+subproblem,U11
+overlapping subproblems,U11
+recursive function,U11
+base case,U11
+memoisation,U11
+filling a table,U11
+dynamic programming,U11
+cost-to-go,U11
+settle order,U11
+repeated sweeps until nothing changes,U11
+edit distance,U11
+insertion,U11
+deletion,U11
+substitution,U11
+alignment,U11
+backtrace,U11
+lattice of choices,U11
+back pointer,U11
+Viterbi's shape,U11
+"the pair (⊕, ⊗)",U11
+"(min, +)",U11
+"(max, ×)",U11
+"(+, ×)",U11
+big-O,U11
+time cost,U11
+memory cost,U11
+two-player zero-sum game,U12
+game tree,U12
+ply,U12
+terminal position,U12
+utility,U12
+MAX and MIN players,U12
+minimax value,U12
+minimax search,U12
+alpha,U12
+beta,U12
+alpha–beta pruning,U12
+move ordering,U12
+depth limit,U12
+evaluation function,U12
+horizon effect,U12
+play-out,U12
+Monte Carlo tree search,U12
+selection,U12
+expansion,U12
+backup,U12
+upper-confidence rule,U12
+exploration constant c,U12
+pure strategy,U12
+mixed strategy,U12
+best response,U12
+equilibrium,U12
+exploitability,U12
+K-RIVAL,U12
+proposition,U13
+connective,U13
+"and, or, not, implies, if and only if",U13
+formula,U13
+truth table,U13
+model (a row that makes a formula true),U13
+knowledge base,U13
+entailment,U13
+model checking,U13
+satisfiable,U13
+unsatisfiable,U13
+literal,U13
+clause,U13
+conjunctive normal form (CNF),U13
+inference rule,U13
+modus ponens,U13
+resolution,U13
+proof,U13
+proof checker,U13
+K-EXACT,U13
+backtracking,U13
+unit clause,U13
+unit propagation,U13
+definite rule,U13
+fact,U13
+forward chaining,U13
+rule-based expert system,U13
+first-order logic,U13
+predicate,U13
+variable,U13
+quantifier,U13
+substitution,U13
+unification,U13
+constraint satisfaction problem,U13
+variable domain,U13
+constraint,U13
+constraint propagation,U13
+most-constrained variable,U13
+planning problem,U13
+action schema,U13
+precondition,U13
+add list,U13
+delete list,U13
+finding versus checking,U13
+NP-hard (informal),U13
+bit,U13
+binary number,U13
+logic gate,U13
+AND gate,U13
+OR gate,U13
+XOR gate,U13
+half adder,U13
+full adder,U13
+ripple-carry adder,U13
+gate delay,U13
+knowledge acquisition bottleneck,U13
+joint table,U14
+marginal,U14
+chain rule of probability,U14
+conditional independence,U14
+Bayesian network,U14
+parent,U14
+conditional probability table,U14
+evidence,U14
+query,U14
+hidden variable,U14
+observed variable,U14
+inference by enumeration,U14
+factor,U14
+variable elimination,U14
+elimination order,U14
+naive Bayes,U14
+class prior,U14
+add-one counts,U14
+log-space scoring,U14
+Markov chain,U14
+transition table,U14
+hidden Markov model,U14
+emission table,U14
+belief,U14
+forward algorithm,U14
+filtering,U14
+most likely path,U14
+likelihood weighting,U14
+weight,U14
+Gibbs sampling,U14
+utility,U14
+expected utility,U14
+value of information,U14
+confounder,U14
+observing versus intervening,U14
+K-HIDDEN,U14
+nearest-neighbour classifier,U15
+k (number of neighbours),U15
+majority vote,U15
+curse of dimensionality,U15
+similarity function,U15
+kernel K(x and x′),U15
+bandwidth h,U15
+kernel regression,U15
+Gram matrix K,U15
+kernel trick,U15
+quadratic kernel,U15
+Gaussian kernel,U15
+margin,U15
+maximum-margin classifier,U15
+support vector,U15
+hinge loss,U15
+soft margin and its weight C,U15
+index,U15
+brute-force search,U15
+approximate nearest-neighbour search,U15
+decision tree,U16
+split,U16
+threshold,U16
+leaf,U16
+depth of a tree,U16
+information gain,U16
+Gini impurity,U16
+greedy growth,U16
+bootstrap sample,U16
+bagging,U16
+random forest,U16
+out-of-bag error,U16
+boosting,U16
+gradient boosting,U16
+shrinkage,U16
+feature importance,U16
+positive class,U16
+confusion matrix,U16
+true and false positives and negatives,U16
+precision,U16
+recall,U16
+ROC curve,U16
+area under the ROC curve,U16
+calibration,U16
+reliability diagram,U16
+decision threshold,U16
+cost-based threshold,U16
+unsupervised learning,U17
+centring,U17
+covariance matrix C,U17
+principal direction,U17
+principal component,U17
+variance explained,U17
+reconstruction,U17
+rank r,U17
+singular values,U17
+U S V transpose,U17
+k-means,U17
+cluster,U17
+assignment step,U17
+update step,U17
+mixture of Gaussians,U17
+mixing weights,U17
+responsibilities,U17
+E step,U17
+M step,U17
+expectation–maximisation,U17
+lower bound ℬ(q and θ),U17
+low-rank factorisation,U17
+embedding table,U17
+missing entries,U17
+nonlinear map,U17
+t-SNE,U17
+prior p(θ),U18
+posterior p(θ | 𝒟),U18
+predictive distribution,U18
+posterior averaging,U18
+plug-in prediction,U18
+Beta(c_H and c_T) with pseudo-counts c_H and c_T,U18
+pseudo-counts,U18
+prior variance τ²,U18
+noise variance σ²,U18
+posterior covariance S,U18
+posterior mean m,U18
+Gaussian process,U18
+model evidence,U18
+Occam factor,U18
+Laplace approximation,U18
+Metropolis–Hastings,U18
+proposal,U18
+acceptance rate,U18
+burn-in,U18
+variational inference,U18
+variational family,U18
+confidence interval,U18
+bootstrap,U18
+null hypothesis,U18
+permutation test,U18
+p-value,U18
+multiple comparisons,U18
+Bonferroni correction,U18
+paired comparison,U18
+no-free-lunch theorem,U19
+hypothesis,U19
+hypothesis class H,U19
+true error,U19
+consistent hypothesis,U19
+accuracy ε,U19
+confidence δ,U19
+sample complexity,U19
+PAC learning,U19
+union bound,U19
+shatter,U19
+VC dimension,U19
+generalisation gap,U19
+generalisation bound,U19
+vacuous bound,U19
+convex function,U19
+curvature,U19
+condition number,U19
+convergence rate,U19
+constraint,U19
+Lagrangian,U19
+Lagrange multiplier α,U19
+dual problem,U19
+support vectors as nonzero multipliers,U19
+online learning,U19
+multiplicative weights,U19
+layer,U20
+hidden layer,U20
+hidden unit,U20
+width,U20
+depth (number of layers),U20
+bend (activation function),U20
+ReLU,U20
+multilayer network,U20
+universal approximation,U20
+upstream slope G,U20
+tensor,U20
+autograd,U20
+nn.Module,U20
+optimiser object,U20
+(a + b) mod p,U20
+stochastic gradient descent,U21
+minibatch,U21
+batch size B,U21
+epoch,U21
+momentum,U21
+per-knob step size,U21
+Adam,U21
+bias correction,U21
+decoupled weight decay,U21
+learning-rate schedule,U21
+warm-up,U21
+cosine decay,U21
+initialisation scale,U21
+vanishing and exploding signals,U21
+batch normalisation,U21
+layer normalisation,U21
+residual connection,U21
+residual block,U21
+dropout,U21
+early stopping,U21
+gradient clipping,U21
+Newton's step,U21
+learning curve,U21
+overfit-one-batch test,U21
+random search,U21
+filter,U22
+convolution (in the network sense),U22
+channel,U22
+feature map,U22
+stride,U22
+padding,U22
+pooling,U22
+max pooling,U22
+global average pooling,U22
+receptive field,U22
+translation equivariance,U22
+translation invariance,U22
+convolutional network,U22
+patch,U22
+unfolding into patches,U22
+data augmentation,U22
+symmetry,U22
+permutation invariance,U22
+set model,U22
+graph,U22
+node,U22
+edge,U22
+message passing,U22
+graph network,U22
+body,U22
+head,U22
+detection,U22
+segmentation,U22
+vocabulary,U23
+boundary character,U23
+bigram model,U23
+add-α smoothing,U23
+perplexity,U23
+language model,U23
+sampling one character at a time,U23
+self-supervised learning,U23
+context window,U23
+embedding,U23
+word vector,U23
+recurrent network,U23
+hidden state hₜ,U23
+unrolling,U23
+backpropagation through time,U23
+vanishing and exploding slopes through time,U23
+gated cell,U23
+GRU,U23
+LSTM (named),U23
+encoder,U23
+decoder,U23
+sequence-to-sequence,U23
+bottleneck,U23
+query,U24
+key,U24
+value,U24
+attention weights,U24
+scaled dot-product attention,U24
+self-attention,U24
+causal mask,U24
+positional embedding,U24
+attention head,U24
+multi-head attention,U24
+transformer block,U24
+residual stream,U24
+pre-norm,U24
+decoder-only transformer,U24
+encoder-only,U24
+encoder–decoder,U24
+cross-attention,U24
+context length T,U24
+token,U25
+tokeniser,U25
+vocabulary size V,U25
+byte-pair encoding,U25
+merge rule,U25
+prompt,U25
+greedy decoding,U25
+temperature,U25
+top-k sampling,U25
+nucleus (top-p) sampling,U25
+beam search,U25
+bits per character,U25
+compression ratio,U25
+key–value cache,U25
+in-context continuation,U25
+length generalisation,U25
+exact-match accuracy,U25
+pretraining,U26
+fine-tuning,U26
+transfer,U26
+masked prediction,U26
+contrastive learning,U26
+positive pair,U26
+negative pair,U26
+augmentation view,U26
+contrastive loss,U26
+representation,U26
+linear probe,U26
+low-rank adapter,U26
+patch embedding,U26
+vision transformer,U26
+class token,U26
+distillation,U26
+teacher,U26
+student,U26
+soft targets,U26
+distillation temperature,U26
+joint embedding space,U26
+zero-shot classification,U26
+foundation model,U26
+interpolation threshold,U27
+double descent,U27
+implicit bias,U27
+minimum-norm solution,U27
+random features,U27
+kernel regime,U27
+feature learning,U27
+lottery ticket,U27
+pruning,U27
+flat minimum,U27
+sharp minimum,U27
+sharpness,U27
+delayed generalisation,U27
+Fourier power,U27
+probe,U27
+control task,U27
+adversarial example,U27
+fast gradient sign,U27
+perturbation budget ε,U27
+distribution shift,U27
+overconfidence,U27
+generative model,U28
+density model,U28
+autoencoder,U28
+encoder,U28
+decoder,U28
+bottleneck,U28
+denoising autoencoder,U28
+variational autoencoder,U28
+amortised inference,U28
+evidence lower bound (ELBO),U28
+reconstruction term,U28
+KL term,U28
+reparameterisation,U28
+score-function estimator,U28
+estimator variance,U28
+posterior collapse,U28
+active latent dimension,U28
+KL warm-up,U28
+vector quantisation,U28
+codebook,U28
+image tokens,U28
+generator,U29
+discriminator (critic),U29
+adversarial game,U29
+mode collapse,U29
+invertible network,U29
+normalising flow,U29
+coupling layer,U29
+log-determinant,U29
+energy,U29
+energy-based model,U29
+normalising constant,U29
+score,U29
+Langevin sampling,U29
+step size and noise in Langevin sampling,U29
+sample-quality statistic,U29
+energy distance,U29
+Fréchet distance in feature space,U29
+coverage,U29
+nearest-neighbour memorisation check,U29
+forward (noising) process,U30
+noise schedule,U30
+noise level t,U30
+denoiser,U30
+noise prediction,U30
+denoising diffusion model,U30
+ancestral sampler,U30
+deterministic sampler,U30
+probability-flow path,U30
+number of sampling steps,U30
+denoising score matching,U30
+conditional generation,U30
+classifier-free guidance,U30
+guidance weight,U30
+latent diffusion,U30
+velocity field,U30
+flow matching,U30
+few-step distillation,U30
+discrete diffusion,U30
+bandit,U31
+arm,U31
+pull,U31
+explore,U31
+exploit,U31
+greedy choice,U31
+regret,U31
+ε-greedy,U31
+decaying ε,U31
+optimistic initial estimates,U31
+upper confidence bound (UCB),U31
+confidence bonus,U31
+Thompson sampling,U31
+gap Δ between an arm and the best,U31
+contextual bandit,U31
+context,U31
+Markov decision process (MDP),U32
+state s,U32
+action a,U32
+reward r,U32
+next state s′,U32
+transition probability,U32
+terminal state,U32
+episode,U32
+policy π(a | s),U32
+return Gₜ,U32
+discount γ,U32
+state value V^π(s),U32
+"action value Q^π(s, a)",U32
+best values V* and Q*,U32
+Bellman expectation equation,U32
+Bellman optimality equation,U32
+Bellman backup,U32
+policy evaluation,U32
+greedy policy with respect to a value table,U32
+policy improvement,U32
+policy iteration,U32
+value iteration,U32
+partially observed world,U32
+belief state,U32
+model-free,U33
+Monte Carlo value estimate,U33
+every-visit and first-visit averaging,U33
+temporal-difference (TD) learning,U33
+TD target,U33
+TD error,U33
+bootstrapping,U33
+n-step return,U33
+SARSA,U33
+Q-learning,U33
+on-policy,U33
+off-policy,U33
+behaviour policy,U33
+target policy,U33
+function approximation,U33
+Q-network,U33
+replay store,U33
+slowly updated copy (target network),U33
+DQN,U33
+the deadly triad,U33
+overestimation,U33
+double Q-learning,U33
+exploration bonus,U33
+pole-balancing task,U33
+policy network,U34
+policy parameters θ,U34
+expected return J(θ),U34
+policy gradient,U34
+policy-gradient theorem,U34
+return-to-go,U34
+REINFORCE,U34
+baseline,U34
+"advantage A(s, a)",U34
+actor,U34
+critic,U34
+actor–critic,U34
+generalised advantage estimation (GAE),U34
+λ for GAE,U34
+trust region,U34
+probability ratio,U34
+clipped objective (PPO),U34
+Gaussian policy,U34
+entropy bonus,U34
+reward misspecification,U34
+model of the world,U35
+model-based learning,U35
+learned transition table,U35
+planning,U35
+imagined experience,U35
+Dyna,U35
+policy-value network,U35
+prior over moves,U35
+PUCT selection rule,U35
+search policy from visit counts,U35
+self-play,U35
+replay of self-play games,U35
+reaction versus deliberation,U35
+latent model,U35
+planning in a learned latent space,U35
+demonstration,U36
+expert,U36
+behavioural cloning,U36
+compounding error,U36
+DAgger,U36
+inverse reinforcement learning,U36
+offline learning from a fixed log,U36
+behaviour policy of a log,U36
+return-to-go conditioning,U36
+decision transformer,U36
+pairwise preference,U36
+reward model,U36
+Bradley–Terry model,U36
+several learners at once,U36
+non-stationarity,U36
+equilibrium of a game,U36
+coordination game,U36
+multiply–add,U37
+operation count (FLOPs),U37
+parameter count P,U37
+tokens seen S,U37
+training compute C,U37
+optimiser state,U37
+activation memory,U37
+GPU,U37
+memory bandwidth,U37
+arithmetic intensity,U37
+compute-bound,U37
+memory-bound,U37
+roofline,U37
+float32,U37
+float16,U37
+bfloat16,U37
+exponent bits,U37
+mantissa bits,U37
+overflow,U37
+underflow,U37
+mixed precision,U37
+master weights,U37
+loss scaling,U37
+data parallelism,U37
+sharded optimiser state,U37
+tensor parallelism,U37
+pipeline parallelism,U37
+communication cost,U37
+power law,U37
+scaling law,U37
+compute frontier,U37
+compute-optimal split,U37
+the bitter lesson,U37
+throughput,U37
+latency,U37
+prefill,U37
+decode,U37
+quantisation,U37
+absmax scale,U37
+group-wise quantisation,U37
+bits per weight,U37
+K-SCALE,U37
+pretraining corpus,U38
+deduplication,U38
+shingle,U38
+near-duplicate,U38
+quality filter,U38
+data mixture,U38
+base model,U38
+instruction tuning (supervised fine-tuning),U38
+dialogue,U38
+role,U38
+chat template,U38
+special token,U38
+loss mask,U38
+system prompt,U38
+assistant,U38
+reference model,U38
+KL penalty β,U38
+preference pair,U38
+chosen and rejected response,U38
+RLHF,U38
+direct preference optimisation (DPO),U38
+implicit reward,U38
+verifiable reward,U38
+checker,U38
+group-relative advantage,U38
+pass@k,U38
+reward hacking,U38
+synthetic data,U38
+rejection sampling,U38
+mixture of experts,U38
+router,U38
+expert (in a mixture),U38
+active parameters,U38
+judge,U38
+win rate,U38
+contamination,U38
+in-context learning,U39
+few-shot prompt,U39
+shot,U39
+zero-shot,U39
+written working (chain of thought),U39
+self-consistency,U39
+vote@N,U39
+best-of-N,U39
+verifier,U39
+tree search over partial solutions,U39
+reasoning-trained model,U39
+thinking tokens,U39
+thinking budget,U39
+faithfulness of written reasoning,U39
+constrained decoding,U39
+grammar,U39
+finite automaton,U39
+allowed-token mask,U39
+retrieval,U39
+passage,U39
+embedding model,U39
+fetch,U39
+rerank,U39
+retrieval-augmented generation,U39
+closed-book,U39
+open-book,U39
+recall@k,U39
+context budget,U39
+harness,U39
+stop string,U39
+tool call,U39
+calculator,U39
+agent,U40
+tool,U40
+tool schema,U40
+observation,U40
+trace,U40
+step budget,U40
+stopping rule,U40
+notes file,U40
+external memory,U40
+plan file,U40
+sandbox,U40
+code-execution tool,U40
+orchestrator,U40
+subagent,U40
+pass^k,U40
+time horizon,U40
+computer-use agent,U40
+grounding,U40
+tool protocol,U40
+client and server,U40
+prompt injection,U40
+trusted and untrusted text,U40
+least privilege,U40
+containment,U40
+quarantined model,U40
+attack success rate,U40
+modality,U41
+audio sample,U41
+sampling rate,U41
+audio frame,U41
+spectrogram,U41
+audio tokens,U41
+action token,U41
+action bins,U41
+action chunk,U41
+visual tokens,U41
+projector,U41
+vision–language model,U41
+language prior,U41
+blanked-image control,U41
+image generation at scale,U41
+text conditioning,U41
+spacetime patch,U41
+video generation,U41
+speech recognition,U41
+word error rate,U41
+speech synthesis,U41
+learned simulator,U41
+rollout drift,U41
+vision–language–action model,U41
+embodiment,U41
+cross-embodiment data,U41
+sim-to-real gap,U41
+domain randomisation,U41
+structure prediction,U41
+emulator,U41
+rotation equivariance,U41
+time split,U41
+similarity split,U41
+mechanistic interpretability,U42
+three tests of understanding,U42
+feature (interpretability sense),U42
+linear representation hypothesis,U42
+difference-of-means direction,U42
+polysemantic neuron,U42
+monosemantic,U42
+superposition,U42
+interference,U42
+sparse autoencoder,U42
+dictionary (of feature directions),U42
+dictionary feature,U42
+sparsity penalty,U42
+dead feature,U42
+top-activating examples,U42
+attribution,U42
+gradient times activation,U42
+direct logit attribution,U42
+activation patching,U42
+clean run,U42
+corrupted run,U42
+recovered fraction,U42
+zero ablation,U42
+mean ablation,U42
+attention-only transformer,U42
+previous-token head,U42
+induction head,U42
+circuit,U42
+steering vector,U42
+steering strength,U42
+faithfulness,U42
+canary,U43
+exposure,U43
+membership inference,U43
+differential privacy,U43
+privacy budget ε,U43
+neighbouring datasets,U43
+Laplace mechanism,U43
+data poisoning,U43
+backdoor,U43
+trigger,U43
+threat model,U43
+adaptive attacker,U43
+specification gaming,U43
+goal misgeneralisation,U43
+evaluation awareness,U43
+dangerous-capability evaluation,U43
+monitoring,U43
+control protocol,U43
+red team,U43
+demographic parity,U43
+equalised odds,U43
+calibration within groups,U43
+fairness impossibility,U43
+three-pass reading,U44
+claim–evidence table,U44
+critique checklist,U44
+equal tuning budget,U44
+reproduction,U44
+scaled-down reproduction,U44
+extension,U44
+design document,U44
+smallest effect worth detecting,U44
+seeds needed,U44
+experimental stopping rule,U44
+analysis plan,U44
+deviation from plan,U44
+four-page write-up,U44
+threats to validity,U44
+construct validity,U44
+evaluation harness,U44
+benchmark saturation,U44
+Goodhart's law,U44
+clustered standard error,U44
+research problem,U44
+Ascent,U44
+bridge unit,U44
+ladder,U44
+rung,U44
+first project,U44
+frontier card,U44
+review-by date,U44
+tripwire,U44

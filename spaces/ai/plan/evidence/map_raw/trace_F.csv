@@ -1,0 +1,319 @@
+item_id,status,where,depth,note
+F001,trunk,U01,derive,
+F002,trunk,U08;U01,derive,
+F003,trunk,U01;U05;U03,derive,
+F004,trunk,U06;U01;U08,derive,composition in U06; inverse as log of power in U08
+F005,trunk,U05;U09,build,polynomials as made-up features; finding polynomial roots is not taught
+F006,trunk,U07;U02;U14,derive,
+F007,excluded,,,superseded: the plan works with rotations and Fourier components in real form (U27 angle addition; A01 RoPE as 2-D rotation) so complex arithmetic is not needed
+F008,trunk,U27;U04,derive,
+F009,trunk,U08,derive,
+F010,trunk,U05,derive,
+F011,trunk,U05,derive,
+F012,trunk,U05,derive,elimination on small systems; row-reduced echelon form not named
+F013,trunk,U05,derive,
+F014,trunk,U17;U42;U27,use,subspaces used for projection (U17) and removing directions (U42); vector-space axioms not taught
+F015,gap,U05,,"linear independence and basis are never defined; needed to reason about rank, span, low-rank adapters and superposition (more directions than dimensions)"
+F016,gap,U05,,rank appears only operationally as low rank (U17 U26) and image/null space never appear; needed for underdetermined systems (U27 minimum-norm) and low-rank arguments
+F017,trunk,U05;U17,derive,change of basis only implicitly via principal axes
+F018,trunk,U05,derive,h = Wx + b as an affine map
+F019,trunk,U04;U32;U42,derive,vector length (L2) derived; max-norm and L1 used; matrix norms not taught
+F020,trunk,U04,derive,
+F021,trunk,U17;U42,build,
+F022,excluded,,,outside: numerical linear algebra; the plan teaches orthogonality (U04) and eigen/SVD (U17) and solves with library routines
+F023,trunk,U29;U17,derive,determinant as volume factor; trace not taught explicitly
+F024,trunk,U17,derive,
+F025,trunk,U17,derive,for symmetric covariance matrices
+F026,trunk,U17;U21,derive,via covariance and variance along a direction; PSD named only implicitly
+F027,trunk,U17,use,eigenvectors of a symmetric matrix as orthogonal directions; theorem not stated by name
+F028,ascent,A10,,
+F029,trunk,U17,build,
+F030,trunk,U17,use,
+F031,trunk,U05;U27,derive,
+F032,ascent,A10,,
+F033,trunk,U17,derive,
+F034,trunk,U03,derive,limit of the difference quotient; continuity not treated
+F035,trunk,U03;U06;U08,derive,
+F036,trunk,U21,derive,second-order Taylor approximation
+F037,trunk,U03;U04,derive,
+F038,trunk,U06;U20,derive,
+F039,trunk,U29;U20,derive,
+F040,trunk,U21;U19,derive,curvature derived; Hessian matrix named
+F041,trunk,U20;U05,derive,
+F042,trunk,U06;U11;U20,derive,
+F043,trunk,U07,derive,integral as area under a density; fundamental theorem not stated
+F044,trunk,U29;U07,derive,change of variables for densities
+F045,excluded,,,specialist: the Gaussian normalising constant is shown in U07 and U17; evaluating it by hand matters only for derivations
+F046,trunk,U07,derive,
+F047,trunk,U07;U14,derive,
+F048,trunk,U07,derive,
+F049,trunk,U07;U14,derive,
+F050,trunk,U07,derive,CDF not named
+F051,trunk,U07;U17,derive,
+F052,trunk,U07;U18;U08,derive,coin (Bernoulli/binomial) throughout; Poisson not taught
+F053,trunk,U07;U08;U17,derive,
+F054,trunk,U18;U17;U30,build,multivariate Gaussian used and Gaussian posteriors built; general conditioning formula derived only in A10 B2
+F055,trunk,U18,derive,Beta-coin conjugacy; Dirichlet not taught
+F056,excluded,,,variant: the common form behind the Gaussian Bernoulli and softmax models of U07-U08; one paragraph
+F057,trunk,U29,derive,
+F058,trunk,U07,use,by experiment
+F059,trunk,U31;U19,use,Hoeffding stated and used; union bound in U19; Markov and Chebyshev not taught
+F060,trunk,U14;U18,build,
+F061,trunk,U07;U14,build,importance weighting appears as likelihood weighting (U14) and policy ratios (U34)
+F062,ascent,A13,,classical rejection sampling only in speculative decoding (A13 B3); U38's rejection sampling is output filtering
+F063,trunk,U18,build,
+F064,trunk,U14,build,
+F065,trunk,U08,derive,
+F066,trunk,U09,derive,
+F067,trunk,U18,derive,
+F068,trunk,U09,derive,
+F069,trunk,U18,build,
+F070,trunk,U18;U16,build,
+F071,trunk,U05,derive,
+F072,trunk,U09;U18,derive,
+F073,trunk,U18,derive,
+F074,trunk,U18,use,
+F075,trunk,U17,derive,
+F076,ascent,A16,,Fisher information only as EWC's Laplace prior; Cramer-Rao absent
+F077,excluded,,,specialist: classical statistics; U18's pseudo-counts show the idea without the name
+F078,trunk,U03;U04,derive,
+F079,trunk,U03;U21,derive,learning-rate threshold and schedules; line search not taught
+F080,trunk,U21,build,Nesterov acceleration not named
+F081,trunk,U21,derive,
+F082,trunk,U21,derive,
+F083,excluded,,,variant: approximates the Newton step of U21 from past slopes; one paragraph
+F084,excluded,,,specialist: numerical optimisation for large linear systems
+F085,trunk,U19,derive,
+F086,trunk,U19,derive,
+F087,excluded,,,variant: rules for composing convex functions; a paragraph on top of U19's convexity tests
+F088,excluded,,,variant: the general statement of U19's constrained margin problem; a paragraph
+F089,trunk,U03;U19,derive,saddle points not named
+F090,trunk,U19,derive,
+F091,trunk,U19,derive,Slater's condition not stated
+F092,trunk,U19,use,complementary slackness stated; support vectors as nonzero multipliers
+F093,ascent,A11,,only as MIP/constraint programming met in A11 B1
+F094,trunk,U19;U15,use,margin classifier and its dual are quadratic programs; the term is not used
+F095,excluded,,,specialist: convex optimisation research
+F096,excluded,,,specialist: solver internals
+F097,excluded,,,specialist: hinge loss ReLU and L1 penalties are used without the subgradient formalism
+F098,excluded,,,specialist: convex analysis
+F099,trunk,U09;U42;U19,derive,
+F100,trunk,U08,derive,
+F101,trunk,U16;U08,build,conditional entropy appears as information gain; chain rule of entropy not stated
+F102,gap,U08,,computed in U16 as information gain but never defined or named; needed for InfoNCE and contrastive bounds (U26) and much representation-learning and interpretability work
+F103,trunk,U08,derive,
+F104,trunk,U08,derive,
+F105,trunk,U17,derive,
+F106,excluded,,,specialist: information theory
+F107,excluded,,,variant: entropy of a density from U08's entropy and U07's integral; one paragraph
+F108,ascent,A05,,only as the maximum-entropy RL objective in A05 B1
+F109,trunk,U25;U08,derive,
+F110,excluded,,,specialist: U25's summed surprise as ideal code length covers what AI needs
+F111,excluded,,,outside: communication theory
+F112,excluded,,,outside: communication theory
+F113,ascent,A09,,compression bounds in A09 B3
+F114,excluded,,,specialist: theoretical computer science
+F115,trunk,U01;U13,build,functions and sets used; relations not treated formally
+F116,trunk,U13,derive,
+F117,trunk,U13;U10,derive,
+F118,trunk,U10;U19,derive,
+F119,trunk,U11,build,DP recurrences; solving running-time recurrences not taught
+F120,trunk,U10;U11;U22,build,
+F121,trunk,U06;U11;U14,derive,
+F122,trunk,U39,build,
+F123,trunk,U13,derive,
+F124,trunk,U11,derive,
+F125,excluded,,,outside: classic algorithm design in the CS curriculum; not needed for any method the plan teaches
+F126,trunk,U11,derive,
+F127,trunk,U16;U25;U11,build,greedy as used in trees and decoding; exchange-argument design technique not taught
+F128,trunk,U10,build,
+F129,trunk,U10,build,used as Python dictionaries; hashing itself not explained
+F130,trunk,U10,build,
+F131,trunk,U10;U11,derive,uniform-cost search is Dijkstra; repeated sweeps are Bellman-Ford; algorithms not named
+F132,excluded,,,outside: classic graph algorithms with no role in the plan's AI methods
+F133,excluded,,,outside: classic graph algorithms with no role in the plan's AI methods
+F134,excluded,,,specialist: algorithm analysis
+F135,trunk,U10;U07;U12,build,
+F136,trunk,U13,derive,informal
+F137,excluded,,,specialist: algorithm design
+F138,excluded,,,specialist: data structures
+F139,trunk,U37;U01,use,
+F140,trunk,U19;U21;U08,derive,
+F141,trunk,U08;U14;U37,derive,
+F142,trunk,U05,derive,elimination on small systems; LU not named and Cholesky only in A10
+F143,excluded,,,specialist: numerical computing
+F144,trunk,U32,build,policy evaluation by sweeps against a linear solve
+F145,trunk,U03;U06,build,
+F146,trunk,U06;U20,derive,reverse mode only; forward mode not taught
+F147,trunk,U07,build,
+F148,trunk,U04;U05,build,
+F149,trunk,U01,build,
+F150,trunk,U04,build,
+F151,excluded,,,practice: tabular data handling (pandas) is tooling picked up on the job; U16 works a tabular dataset with a library
+F152,trunk,U20,build,PyTorch only
+F153,excluded,,,practice: software engineering tooling
+F154,trunk,U01;U02,build,
+F155,trunk,U09;U44,build,seeds and design; environments and experiment tracking not taught
+F156,trunk,U21;U06;U01,build,
+F157,trunk,U37,build,
+F158,excluded,,,specialist: symbolic programming languages
+F159,gap,U14,,the rational-agent definition (act to maximise expected performance) is never stated; the Five Questions replace it but readers meet this framing throughout the literature
+F160,gap,U32,,the taxonomy of task environments (observable deterministic episodic static discrete single-agent) is never laid out; its pieces are scattered across U14 U32 U34 U36
+F161,trunk,U35;U31,use,reaction-versus-deliberation spectrum; AIMA's agent taxonomy not named
+F162,excluded,,,superseded: the Five Questions (P0) and K-LOOP (U31) describe a learning agent's parts
+F163,trunk,U10,build,
+F164,trunk,U10,build,
+F165,trunk,U10;U12,build,depth limit in U12
+F166,trunk,U10,build,
+F167,excluded,,,variant: repeated depth-limited depth-first search from U10; one paragraph
+F168,excluded,,,specialist: search variant
+F169,excluded,,,variant: A* of U10 with path cost dropped
+F170,trunk,U10,derive,
+F171,trunk,U10,derive,consistency not taught
+F172,ascent,A11,,delete relaxation in A11 B2; pattern databases absent
+F173,excluded,,,specialist: search variants
+F174,trunk,U10,build,
+F175,trunk,U10,build,
+F176,excluded,,,variant: U25's beam search applied to U10's local search
+F177,trunk,U10,meet,deepened in A05 B3 and A12 B3
+F178,trunk,U03;U21,derive,gradient descent and Newton's step
+F179,excluded,,,specialist: search under nondeterminism
+F180,trunk,U14;U32,build,belief tracking built in U14 localisation; belief states met in U32
+F181,excluded,,,specialist: search variants
+F182,trunk,U12,build,
+F183,trunk,U12,derive,
+F184,trunk,U12,use,transposition tables not taught
+F185,trunk,U12;U35,build,
+F186,excluded,,,variant: U12's minimax with chance nodes averaged; one paragraph
+F187,ascent,A05,,
+F188,trunk,U13,build,
+F189,ascent,A11,,cardinality constraints and constraint programming in A11 B1
+F190,trunk,U13,build,
+F191,trunk,U13,build,most-constrained variable; least-constraining value not named
+F192,trunk,U13,build,
+F193,excluded,,,specialist: CSP theory
+F194,ascent,A11,,non-chronological backjumping in A11 B1
+F195,excluded,,,variant: U10's hill climbing applied to U13's CSPs
+F196,excluded,,,specialist: CSP theory
+F197,trunk,U13,build,the Maze with pits and breezes is the wumpus world
+F198,trunk,U13,derive,
+F199,trunk,U13,build,
+F200,trunk,U13,derive,
+F201,trunk,U13,derive,
+F202,trunk,U13,derive,
+F203,trunk,U13,build,definite rules and forward chaining; backward chaining not taught
+F204,trunk,U13,build,backtracking with unit propagation; deepened to CDCL in A11
+F205,ascent,A11,,random 3-SAT near the hard ratio in A11 B1
+F206,trunk,U13,build,
+F207,trunk,U13,use,
+F208,trunk,U13,use,
+F209,excluded,,,specialist: theorem proving
+F210,trunk,U13,use,
+F211,trunk,U13,build,
+F212,excluded,,,variant: U13's forward chaining run backward from the goal; one paragraph
+F213,ascent,A11,,propositional resolution in U13; theorem proving in A11 B3
+F214,excluded,,,outside: mathematical logic
+F215,ascent,A11,,
+F216,ascent,A11,,
+F217,ascent,A11,,
+F218,ascent,A11,,ladder rung 1 only
+F219,excluded,,,specialist: knowledge representation
+F220,excluded,,,specialist: knowledge representation
+F221,ascent,A11,,
+F222,excluded,,,superseded: degrees of belief (U14) replace defaults; U13 item 11 tells this history
+F223,excluded,,,specialist: knowledge representation
+F224,excluded,,,specialist: knowledge representation
+F225,excluded,,,specialist: knowledge representation
+F226,ascent,A11,,
+F227,excluded,,,superseded: hand-encoded commonsense replaced by pretraining (U26 U38); the knowledge-acquisition bottleneck is told in U13
+F228,excluded,,,specialist: knowledge representation
+F229,trunk,U13,use,action schemas with preconditions and add/delete lists; PDDL built in A11 B2
+F230,trunk,U13,use,forward search only
+F231,ascent,A11,,
+F232,excluded,,,specialist: classical planning
+F233,ascent,A11,,
+F234,excluded,,,superseded: by heuristic state-space planning (U13 A11)
+F235,excluded,,,variant: decomposing tasks into subtasks; a paragraph after U13's planning and U40's plan files
+F236,ascent,A11,,constraint programming and MIP met in A11 B1 only
+F237,excluded,,,specialist: classical planning
+F238,excluded,,,specialist: classical planning
+F239,excluded,,,specialist: classical planning
+F240,trunk,U14,build,
+F241,trunk,U14,build,
+F242,gap,U14,,d-separation appears only in A15; readers of any graphical or causal model need to read independences off a graph
+F243,trunk,U14,build,implicit in Gibbs sampling; not named
+F244,trunk,U14,build,
+F245,trunk,U14,build,
+F246,excluded,,,variant: U14's variable elimination organised to reuse work across queries
+F247,trunk,U11;U14,build,sum-product as the (+ x) fold and forward algorithm; tree belief propagation not named
+F248,trunk,U14,build,likelihood weighting
+F249,excluded,,,specialist: graphical models
+F250,trunk,U18;U17,derive,
+F251,trunk,U14;U17,build,
+F252,ascent,A15,,
+F253,excluded,,,superseded: undirected structured models replaced by neural sequence models (U23-U25); energy-based models in U29 carry the undirected idea
+F254,excluded,,,specialist: graphical models; factors appear in U14's variable elimination
+F255,excluded,,,specialist: statistical relational learning
+F256,trunk,U14,build,
+F257,trunk,U14,build,filtering and Viterbi; smoothing not taught
+F258,gap,U14,,the Gaussian form of the forward algorithm; basis of tracking and robot state estimation and of linear state-space sequence models
+F259,excluded,,,variant: U14's HMM with a factored state
+F260,excluded,,,variant: U14's forward algorithm with the belief held as weighted samples as in its likelihood weighting
+F261,excluded,,,specialist: alternative uncertainty calculi
+F262,trunk,U14,derive,intervention as cutting arrows; full SCM in A15 B1
+F263,trunk,U14;U43,derive,
+F264,ascent,A15,,
+F265,ascent,A15,,
+F266,ascent,A15,,
+F267,trunk,U14,derive,utility and expected utility; the axioms of rational preference not stated
+F268,trunk,U14,derive,
+F269,excluded,,,specialist: decision theory
+F270,excluded,,,specialist: decision theory
+F271,excluded,,,variant: a U14 Bayesian network with decision and utility nodes
+F272,trunk,U14,derive,
+F273,trunk,U32,derive,
+F274,trunk,U32,derive,
+F275,trunk,U32,build,
+F276,trunk,U32,meet,
+F277,excluded,,,outside: behavioural economics
+F278,trunk,U12,derive,rock-paper-scissors as a matrix game; dominant strategies not named
+F279,trunk,U12;U36,derive,
+F280,trunk,U12,derive,minimax theorem not named
+F281,trunk,U12,derive,
+F282,trunk,U36,use,coordination game; prisoner's dilemma not named
+F283,trunk,U12,build,perfect-information game trees; repeated games not taught
+F284,excluded,,,outside: economics and computation
+F285,excluded,,,outside: economics and computation
+F286,excluded,,,specialist: cooperative game theory; SHAP-style attribution not in U42
+F287,excluded,,,specialist: computational social choice
+F288,trunk,U36;U40,use,
+F289,excluded,,,outside: economics and computation
+F290,ascent,A08,,
+F291,trunk,U14,build,localisation only; mapping not taught
+F292,excluded,,,variant: U14's localisation with particles in place of a table
+F293,excluded,,,outside: classical robotics motion planning
+F294,excluded,,,outside: classical robotics motion planning
+F295,ascent,A08,,
+F296,ascent,A08,,
+F297,ascent,A07,,
+F298,excluded,,,superseded: hand-designed features replaced by learned convolutional features (U22)
+F299,ascent,A07,,
+F300,gap,P0,,the standard framing of what AI is (thinking/acting humanly/rationally) is absent; readers meet it in every survey and definition debate
+F301,gap,U13,,the founding test of machine intelligence is never mentioned; still referenced in evaluation debates about language models
+F302,trunk,U13;U37,use,expert systems and the bitter lesson; Dartmouth and the AI winters not named
+F303,trunk,U37;U13,use,
+F304,excluded,,,outside: philosophy of mind
+F305,excluded,,,outside: philosophy of mind
+F306,excluded,,,outside: philosophy of mind
+F307,gap,U43,,AGI and its definitions and timelines frame current safety and policy debates the reader will meet
+F308,trunk,U43,derive,deepened in A14
+F309,trunk,U43,derive,
+F310,trunk,U42;U24,build,
+F311,trunk,U43;U27,build,
+F312,trunk,U43;U34;U38,build,
+F313,excluded,,,outside: AI policy and ethics
+F314,excluded,,,outside: economics of AI
+F315,trunk,U43,meet,
+F316,ascent,A14,,watermarks for provenance in A14 B2
+F317,excluded,,,outside: philosophy and policy; the technical side (dangerous-capability evaluation and control) is in U43 and A04
+F318,excluded,,,variant: energy follows from the compute counted in U37 (C about 6PS); one paragraph

@@ -1,0 +1,8 @@
+target_net=True  seed=0 greedy return (10 eps) at steps 3k..30k: [192, 193, 200, 185, 106, 95, 97, 115, 124, 99]  32.5s
+target_net=True  seed=1 greedy return (10 eps) at steps 3k..30k: [160, 192, 99, 83, 99, 80, 144, 52, 94, 61]  30.8s
+target_net=True  seed=2 greedy return (10 eps) at steps 3k..30k: [95, 180, 74, 200, 167, 114, 70, 91, 92, 90]  32.8s
+target_net=False seed=0 greedy return (10 eps) at steps 3k..30k: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]  32.1s
+target_net=False seed=1 greedy return (10 eps) at steps 3k..30k: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]  31.8s
+target_net=False seed=2 greedy return (10 eps) at steps 3k..30k: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]  29.5s
+total 189.5s
+wall 191.277838585

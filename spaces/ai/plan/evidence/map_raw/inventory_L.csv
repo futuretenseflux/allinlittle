@@ -1,0 +1,314 @@
+item_id,area,subarea,item,kind,weight,sources
+L001,A,Linear models,Linear regression (least squares),method,3,PRML;PML1;ESL;UML;GBC;BISHOP24
+L002,A,Linear models,Ridge regression (L2 regularisation),method,3,PRML;PML1;ESL;UML
+L003,A,Linear models,"Lasso (L1 regularisation, sparsity)",method,3,PML1;ESL;UML
+L004,A,Linear models,Elastic net,method,2,ESL;PML1
+L005,A,Linear models,Bias-variance decomposition,concept,3,PRML;ESL;PML1;UML;GBC;BISHOP24
+L006,A,Linear models,Logistic regression,method,3,PRML;PML1;ESL;UML;GBC;BISHOP24
+L007,A,Linear models,Softmax (multinomial logistic) regression,method,3,PRML;PML1;ESL;D2L
+L008,A,Linear models,Generalised linear models,concept,2,PRML;PML1
+L009,A,Linear models,Linear discriminant analysis,method,2,PRML;ESL;PML1
+L010,A,Linear models,Quadratic and regularised discriminant analysis,method,1,ESL;PML1
+L011,A,Linear models,Naive Bayes classifier,method,2,PML1;UML;ESL
+L012,A,Linear models,Perceptron algorithm,method,2,PRML;UML;ESL;BISHOP24
+L013,A,Linear models,Basis function expansions,technique,2,PRML;ESL;PML1
+L014,A,Linear models,Regression and smoothing splines,method,1,ESL;PML1
+L015,A,Linear models,Generalised additive models,method,1,ESL;PML1
+L016,A,Linear models,Subset selection and stepwise regression,method,1,ESL
+L017,A,Linear models,Least angle regression and the lasso path,method,1,ESL
+L018,A,Linear models,Principal components regression and partial least squares,method,1,ESL
+L019,A,Linear models,Coordinate descent for sparse models,technique,1,ESL;PML1
+L020,A,Linear models,Compressed sensing and sparse recovery,concept,1,UML;ESL
+L021,A,Linear models,"Feature selection (filter, wrapper, embedded)",technique,2,UML;ESL;PML1
+L022,A,Nonparametric and instance-based,k-nearest neighbours,method,3,PRML;ESL;PML1;UML
+L023,A,Nonparametric and instance-based,Curse of dimensionality,concept,3,PRML;ESL;PML1;UML;BISHOP24
+L024,A,Nonparametric and instance-based,Local regression and kernel smoothing,method,1,ESL;PML1
+L025,A,Kernel methods,Support vector machines (maximum margin),method,3,PRML;ESL;PML1;UML
+L026,A,Kernel methods,Soft margin and hinge loss,concept,2,PRML;ESL;UML;PML1
+L027,A,Kernel methods,Kernel trick,concept,2,PRML;ESL;PML1;UML
+L028,A,Kernel methods,Positive-definite kernels and RKHS,math,2,PRML;ESL;PML1;UML;PML2
+L029,A,Kernel methods,Representer theorem,math,2,ESL;UML;PML1
+L030,A,Kernel methods,"Common kernels (RBF, polynomial, string)",concept,2,PRML;PML1;UML
+L031,A,Kernel methods,Kernel ridge regression,method,2,PRML;ESL;UML;PML1
+L032,A,Kernel methods,Kernel PCA,method,2,PRML;ESL;PML1
+L033,A,Kernel methods,Support vector regression,method,1,PRML;ESL;PML1
+L034,A,Kernel methods,Relevance vector machine and sparse Bayesian learning,method,1,PRML;PML1
+L035,A,Kernel methods,Random Fourier features and Nystrom approximation,technique,1,PML1;PML2;ICML
+L036,A,Trees and ensembles,Decision trees (CART),method,3,PRML;ESL;PML1;UML
+L037,A,Trees and ensembles,Tree pruning and cost-complexity,technique,2,ESL;PML1;PRML
+L038,A,Trees and ensembles,Bagging,method,3,ESL;PML1;PRML
+L039,A,Trees and ensembles,Random forests,method,3,ESL;PML1
+L040,A,Trees and ensembles,Out-of-bag error,technique,1,ESL
+L041,A,Trees and ensembles,AdaBoost,method,3,ESL;PRML;UML;PML1
+L042,A,Trees and ensembles,Gradient boosting,method,3,ESL;PML1
+L043,A,Trees and ensembles,"Modern gradient-boosted trees (XGBoost, LightGBM)",method,2,PML1
+L044,A,Trees and ensembles,Stacking and model averaging,technique,2,ESL;PML1;PRML
+L045,A,Trees and ensembles,Mixture of experts,method,2,PRML;PML1;ESL;BISHOP24
+L046,A,Trees and ensembles,Variable importance and partial dependence,technique,2,ESL;PML1
+L047,A,Trees and ensembles,"Multiclass reductions (one-vs-rest, one-vs-one)",technique,1,UML;PML1;ESL
+L048,A,Trees and ensembles,Learning to rank,problem,1,UML;PML1;NEURIPS
+L049,A,Trees and ensembles,Class imbalance and cost-sensitive learning,problem,2,PML1;ESL
+L050,A,Trees and ensembles,Semi-supervised learning,problem,2,PML1;PML2;ESL;ICML
+L051,A,Trees and ensembles,Active learning,problem,1,PML2;ICML
+L052,A,Clustering,k-means clustering,method,3,PRML;ESL;PML1;UML
+L053,A,Clustering,Gaussian mixture models,method,3,PRML;PML1;ESL
+L054,A,Clustering,Hierarchical (agglomerative) clustering,method,2,ESL;PML1;UML
+L055,A,Clustering,Spectral clustering,method,2,ESL;PML1;UML
+L056,A,Clustering,Density-based clustering (DBSCAN),method,2,PML1
+L057,A,Clustering,k-medoids and vector quantisation,method,1,ESL;PRML
+L058,A,Clustering,Self-organising maps,method,1,ESL
+L059,A,Clustering,Affinity propagation,method,1,PML1
+L060,A,Clustering,"Cluster validity measures (silhouette, Rand index)",technique,2,PML1;ESL
+L061,A,Clustering,Association rules and market-basket analysis,method,1,ESL
+L062,A,Dimensionality reduction,Principal component analysis,method,3,PRML;ESL;PML1;GBC;BISHOP24
+L063,A,Dimensionality reduction,Probabilistic PCA,method,2,PRML;PML1
+L064,A,Dimensionality reduction,Factor analysis,method,2,PRML;PML1;ESL
+L065,A,Dimensionality reduction,Independent component analysis,method,2,PRML;ESL;PML1
+L066,A,Dimensionality reduction,Singular value decomposition,math,3,PML1;GBC;ESL;D2L
+L067,A,Dimensionality reduction,Non-negative matrix factorisation,method,2,ESL;PML1
+L068,A,Dimensionality reduction,Multidimensional scaling,method,1,ESL;PML1
+L069,A,Dimensionality reduction,Isomap and locally linear embedding,method,2,PRML;ESL;PML1
+L070,A,Dimensionality reduction,Laplacian eigenmaps,method,1,ESL;PML1
+L071,A,Dimensionality reduction,t-SNE,method,2,PML1;ICML
+L072,A,Dimensionality reduction,UMAP,method,2,PML1;ICML
+L073,A,Dimensionality reduction,Random projections and Johnson-Lindenstrauss lemma,concept,1,PML1;UML
+L074,A,Dimensionality reduction,Manifold hypothesis and principal curves,concept,1,ESL;GBC;PRML
+L075,A,Density estimation and latent variable models,Kernel density estimation (Parzen windows),method,2,PRML;ESL;PML1
+L076,A,Density estimation and latent variable models,Maximum likelihood estimation,concept,3,PRML;PML1;GBC;UML;BISHOP24
+L077,A,Density estimation and latent variable models,Maximum a posteriori estimation,concept,3,PRML;PML1;GBC
+L078,A,Density estimation and latent variable models,Exponential family distributions,math,2,PRML;PML1;PML2;BISHOP24
+L079,A,Density estimation and latent variable models,Conjugate priors,concept,2,PRML;PML1
+L080,A,Density estimation and latent variable models,Latent variable models,concept,2,PRML;PML1;PML2;BISHOP24
+L081,A,Density estimation and latent variable models,Topic models (latent Dirichlet allocation),method,2,PML1;PML2;ICML
+L082,A,Density estimation and latent variable models,Hidden Markov models,method,2,PRML;PML1;ESL
+L083,A,Density estimation and latent variable models,Linear dynamical systems and Kalman filter,method,2,PRML;PML1;PML2
+L084,A,Density estimation and latent variable models,Anomaly and novelty detection,problem,2,PML1;ICML;NEURIPS
+L085,A,Model selection and evaluation,Overfitting and underfitting,concept,3,PRML;ESL;PML1;UML;GBC;D2L;UDL
+L086,A,Model selection and evaluation,"Train, validation and test splits",skill,3,PML1;ESL;GBC;D2L;UDL
+L087,A,Model selection and evaluation,Cross-validation,technique,3,PRML;ESL;PML1;UML;GBC;D2L
+L088,A,Model selection and evaluation,Bootstrap and resampling,technique,2,ESL;PML1
+L089,A,Model selection and evaluation,"Information criteria (AIC, BIC)",technique,2,PRML;ESL;PML1
+L090,A,Model selection and evaluation,Bayesian model comparison and marginal likelihood,concept,2,PRML;PML1;PML2
+L091,A,Model selection and evaluation,Empirical Bayes and evidence approximation,technique,1,PRML;PML1
+L092,A,Model selection and evaluation,"Hyperparameter search (grid, random, Bayesian optimisation)",technique,2,PML1;PML2;GBC;D2L;ICML
+L093,A,Model selection and evaluation,"Precision, recall and F-score",concept,3,PML1;D2L;ESL
+L094,A,Model selection and evaluation,ROC curves and AUC,concept,3,PML1;ESL
+L095,A,Model selection and evaluation,Probabilistic calibration,concept,2,PML1;PML2;ICML
+L096,A,Model selection and evaluation,Statistical tests for model comparison,technique,1,PML1;ESL
+L097,A,Model selection and evaluation,Loss functions and decision theory,concept,2,PRML;PML1;ESL
+L098,A,Model selection and evaluation,"Entropy, KL divergence and mutual information",math,3,PRML;PML1;GBC;BISHOP24
+L099,A,Model selection and evaluation,Conformal prediction,method,2,PML2;ICML;NEURIPS
+L100,A,Model selection and evaluation,Dataset shift and covariate shift,problem,2,PML2;PML1;ICML;NEURIPS
+L101,A,Model selection and evaluation,Missing data and imputation,problem,1,PML1;ESL;PRML
+L102,A,Learning theory,PAC learning framework,concept,2,UML
+L103,A,Learning theory,Empirical risk minimisation,concept,3,UML;GBC;ESL;PML1
+L104,A,Learning theory,Uniform convergence,math,2,UML
+L105,A,Learning theory,VC dimension,concept,2,UML;ESL;GBC
+L106,A,Learning theory,Rademacher complexity,math,2,UML;PML2;ICML
+L107,A,Learning theory,No free lunch theorem,concept,2,UML;GBC
+L108,A,Learning theory,Sample complexity,concept,2,UML;ICML
+L109,A,Learning theory,Structural risk minimisation,concept,1,UML;ESL
+L110,A,Learning theory,Generalisation bounds via stability,math,1,UML
+L111,A,Learning theory,PAC-Bayes bounds,math,1,PML2;ICML;NEURIPS
+L112,A,Learning theory,Convex learning problems and surrogate losses,math,2,UML;ESL
+L113,A,Learning theory,Weak learnability and boosting theory,math,1,UML
+L114,A,Learning theory,Online learning and regret minimisation,concept,2,UML;PML2;ICML;NEURIPS
+L115,A,Learning theory,Multi-armed bandits,problem,2,PML2;UML;ICML;NEURIPS
+L116,A,Learning theory,Compression bounds and computational complexity of learning,math,1,UML
+L117,A,Bayesian methods,Bayesian inference and posterior distributions,concept,3,PRML;PML1;PML2;BISHOP24
+L118,A,Bayesian methods,Bayesian linear regression,method,2,PRML;PML1;BISHOP24
+L119,A,Bayesian methods,Bayesian logistic regression,method,2,PRML;PML1
+L120,A,Bayesian methods,Posterior predictive distribution,concept,2,PRML;PML1
+L121,A,Bayesian methods,Hierarchical Bayesian models,concept,2,PML1;PML2
+L122,A,Bayesian methods,Non-informative and improper priors,concept,1,PML1;PRML
+L123,A,Bayesian methods,Bayesian nonparametrics (Dirichlet process),method,1,PML2;ICML
+L124,A,Bayesian methods,Bayesian neural networks,method,2,PRML;PML2;BISHOP24;ICML;NEURIPS
+L125,A,Bayesian methods,Simulation-based (likelihood-free) inference,method,1,PML2;NEURIPS;ICML
+L126,A,Gaussian processes,Gaussian process regression,method,2,PRML;PML1;PML2;ESL
+L127,A,Gaussian processes,Covariance functions and kernel design for GPs,concept,2,PRML;PML1;PML2
+L128,A,Gaussian processes,Gaussian process classification,method,1,PRML;PML1
+L129,A,Gaussian processes,GP hyperparameter learning via marginal likelihood,technique,1,PRML;PML1;PML2
+L130,A,Gaussian processes,Sparse and inducing-point Gaussian processes,method,1,PML1;PML2
+L131,A,Gaussian processes,Bayesian optimisation,method,2,PML2;ICML;NEURIPS
+L132,A,Gaussian processes,Neural network and GP correspondence (infinite width),concept,1,PML2;PRML;ICML
+L133,A,Approximate inference,Expectation-maximisation algorithm,method,2,PRML;PML1;ESL;BISHOP24
+L134,A,Approximate inference,Evidence lower bound (ELBO),math,3,PRML;PML1;PML2;BISHOP24;UDL
+L135,A,Approximate inference,Variational inference (mean-field),method,2,PRML;PML1;PML2;BISHOP24
+L136,A,Approximate inference,Stochastic and black-box variational inference,method,2,PML2;ICML;NEURIPS
+L137,A,Approximate inference,Laplace approximation,method,2,PRML;PML1;PML2
+L138,A,Approximate inference,Expectation propagation,method,1,PRML;PML2
+L139,A,Approximate inference,Monte Carlo estimation,concept,2,PRML;PML1;BISHOP24
+L140,A,Approximate inference,Importance sampling,method,2,PRML;PML1;PML2
+L141,A,Approximate inference,Rejection sampling,method,1,PRML;PML1;BISHOP24
+L142,A,Approximate inference,Markov chain Monte Carlo basics,concept,2,PRML;PML1;PML2;BISHOP24
+L143,A,Approximate inference,Metropolis-Hastings algorithm,method,2,PRML;PML1;PML2
+L144,A,Approximate inference,Gibbs sampling,method,2,PRML;PML1;PML2
+L145,A,Approximate inference,Hamiltonian Monte Carlo,method,2,PRML;PML2;ICML
+L146,A,Approximate inference,Langevin dynamics and stochastic gradient MCMC,method,2,PML2;ICML;BISHOP24
+L147,A,Approximate inference,Sequential Monte Carlo and particle filters,method,1,PML2;PML1
+L148,A,Approximate inference,MCMC convergence diagnostics,technique,1,PML1;PML2
+L149,A,Approximate inference,Annealed importance sampling,method,1,PML2;PRML
+L150,A,Approximate inference,Message passing and belief propagation,method,2,PRML;PML1;PML2
+L151,A,Graphical models,Bayesian networks (directed graphical models),concept,2,PRML;PML1;ESL;BISHOP24
+L152,A,Graphical models,Conditional independence and d-separation,concept,2,PRML;PML1
+L153,A,Graphical models,Markov random fields (undirected models),concept,2,PRML;PML1;ESL
+L154,A,Graphical models,Factor graphs and sum-product algorithm,method,1,PRML;PML1
+L155,A,Graphical models,Exact inference and junction tree,method,1,PRML;PML1;PML2
+L156,A,Graphical models,Conditional random fields,method,1,PML1;PML2
+L157,A,Graphical models,Parameter learning in graphical models,method,1,PRML;PML1;PML2
+L158,A,Graphical models,Structure learning of graphical models,method,1,PML1;PML2;ESL;NEURIPS
+L159,A,Graphical models,Gaussian graphical models and graphical lasso,method,1,ESL;PML1
+L160,A,Graphical models,Causal discovery and causal graphical models,concept,1,PML2;ICML;NEURIPS
+L161,B,Neural network fundamentals,Artificial neuron and perceptron unit,concept,3,GBC;D2L;BISHOP24;UDL
+L162,B,Neural network fundamentals,Multilayer perceptron,method,3,GBC;D2L;BISHOP24;UDL;PRML
+L163,B,Neural network fundamentals,Universal approximation theorem,math,2,GBC;BISHOP24;UDL
+L164,B,Neural network fundamentals,"Activation functions (sigmoid, tanh, ReLU, GELU)",concept,3,GBC;D2L;BISHOP24;UDL
+L165,B,Neural network fundamentals,"Loss functions as maximum likelihood (cross-entropy, MSE)",concept,3,GBC;UDL;BISHOP24;D2L
+L166,B,Neural network fundamentals,Output units and softmax,concept,3,GBC;D2L;UDL
+L167,B,Neural network fundamentals,Depth versus width and expressivity,concept,2,GBC;UDL;BISHOP24
+L168,B,Neural network fundamentals,"Weight initialisation (Xavier, He)",technique,2,GBC;D2L;UDL
+L169,B,Backpropagation and autodiff,Backpropagation,method,3,GBC;D2L;BISHOP24;UDL;PRML
+L170,B,Backpropagation and autodiff,Computational graphs,concept,2,GBC;D2L;BISHOP24
+L171,B,Backpropagation and autodiff,Automatic differentiation (forward and reverse mode),method,3,BISHOP24;GBC;D2L;PML1;ICML
+L172,B,Backpropagation and autodiff,"Jacobian, Hessian and Hessian-vector products",math,2,BISHOP24;GBC;PRML
+L173,B,Backpropagation and autodiff,Gradient checking,skill,1,GBC;D2L
+L174,B,Backpropagation and autodiff,Differentiable programming and implicit differentiation,technique,1,PML2;ICML;NEURIPS
+L175,B,Optimisation and training,Gradient descent,method,3,GBC;D2L;BISHOP24;UDL
+L176,B,Optimisation and training,Stochastic and mini-batch gradient descent,method,3,GBC;D2L;BISHOP24;UDL
+L177,B,Optimisation and training,Momentum and Nesterov acceleration,technique,3,GBC;D2L;BISHOP24;UDL
+L178,B,Optimisation and training,"Adaptive learning rates (AdaGrad, RMSProp)",technique,2,GBC;D2L;BISHOP24
+L179,B,Optimisation and training,Adam and AdamW,method,3,GBC;D2L;BISHOP24;UDL
+L180,B,Optimisation and training,Learning rate schedules and warmup,technique,2,D2L;UDL;BISHOP24
+L181,B,Optimisation and training,Gradient clipping,technique,2,GBC;D2L;UDL
+L182,B,Optimisation and training,Vanishing and exploding gradients,problem,3,GBC;D2L;BISHOP24;UDL
+L183,B,Optimisation and training,Non-convex loss surfaces and saddle points,concept,2,GBC;UDL;BISHOP24
+L184,B,Optimisation and training,Second-order and natural gradient methods,method,1,GBC;PML2;BISHOP24
+L185,B,Optimisation and training,Quasi-Newton methods (L-BFGS),method,1,GBC;PML1
+L186,B,Optimisation and training,Large-batch training and learning-rate scaling,technique,2,D2L;UDL;ICML
+L187,B,Optimisation and training,Mixed-precision and low-precision training,technique,2,D2L;ICML;NEURIPS
+L188,B,Optimisation and training,Data and model parallel training,technique,2,D2L;ICML;NEURIPS
+L189,B,Optimisation and training,Gradient checkpointing and memory efficiency,technique,1,D2L;ICML
+L190,B,Optimisation and training,Batch normalisation,technique,3,GBC;D2L;UDL;BISHOP24
+L191,B,Optimisation and training,Layer normalisation,technique,2,D2L;UDL;BISHOP24
+L192,B,Optimisation and training,"Group, instance and RMS normalisation",technique,1,UDL;D2L;ICML
+L193,B,Optimisation and training,Residual connections,technique,3,GBC;D2L;UDL;BISHOP24
+L194,B,Regularisation,Weight decay (L2 penalty),technique,3,GBC;D2L;UDL;BISHOP24
+L195,B,Regularisation,Dropout,technique,3,GBC;D2L;UDL;BISHOP24
+L196,B,Regularisation,Early stopping,technique,3,GBC;D2L;UDL;BISHOP24
+L197,B,Regularisation,Data augmentation,technique,3,GBC;D2L;UDL;BISHOP24
+L198,B,Regularisation,Label smoothing,technique,2,UDL;D2L
+L199,B,Regularisation,Mixup and CutMix,technique,1,UDL;D2L
+L200,B,Regularisation,Noise injection,technique,1,GBC;UDL
+L201,B,Regularisation,Parameter sharing and tying,concept,1,GBC;BISHOP24
+L202,B,Regularisation,Model ensembles and deep ensembles,technique,2,GBC;UDL;BISHOP24;PML2
+L203,B,Regularisation,Adversarial training,technique,2,GBC;UDL;ICLR
+L204,B,Regularisation,Network pruning and sparsity,technique,1,D2L;GBC;ICLR
+L205,B,Convolutional networks,Convolution and cross-correlation operation,concept,3,GBC;D2L;UDL;BISHOP24;GDL
+L206,B,Convolutional networks,Pooling,technique,2,GBC;D2L;UDL
+L207,B,Convolutional networks,"Padding, stride and receptive field",concept,2,D2L;UDL;GBC
+L208,B,Convolutional networks,"Early CNN classifiers (LeNet, AlexNet, VGG)",method,2,D2L;UDL;GBC
+L209,B,Convolutional networks,ResNet,method,3,D2L;UDL;BISHOP24;GBC
+L210,B,Convolutional networks,Inception and DenseNet,method,1,D2L;UDL
+L211,B,Convolutional networks,Depthwise separable convolutions and efficient CNNs,method,1,D2L;UDL;ICLR
+L212,B,Convolutional networks,Transposed convolution and upsampling,technique,1,D2L;UDL
+L213,B,Convolutional networks,U-Net,method,2,UDL;BISHOP24;D2L
+L214,B,Convolutional networks,Object detection and semantic segmentation,problem,1,D2L;UDL;GBC;ICLR
+L215,B,Recurrent networks and sequence models,Recurrent neural networks and BPTT,method,2,GBC;D2L;UDL;BISHOP24
+L216,B,Recurrent networks and sequence models,Long short-term memory,method,2,GBC;D2L;BISHOP24
+L217,B,Recurrent networks and sequence models,Gated recurrent unit,method,2,GBC;D2L
+L218,B,Recurrent networks and sequence models,Sequence-to-sequence encoder-decoder,method,2,GBC;D2L;BISHOP24
+L219,B,Recurrent networks and sequence models,Bidirectional and deep recurrent networks,method,1,GBC;D2L
+L220,B,Recurrent networks and sequence models,"Word embeddings (word2vec, GloVe)",method,2,GBC;D2L;BISHOP24;UDL
+L221,B,Recurrent networks and sequence models,Beam search and sequence decoding,technique,1,D2L;GBC;BISHOP24
+L222,B,Recurrent networks and sequence models,Echo state networks and reservoir computing,method,1,GBC
+L223,B,Recurrent networks and sequence models,"State space sequence models (S4, Mamba)",method,1,ICLR;ICML;NEURIPS
+L224,B,Attention and transformers,Attention mechanism,concept,3,D2L;UDL;BISHOP24;GBC
+L225,B,Attention and transformers,Self-attention and multi-head attention,method,3,D2L;UDL;BISHOP24
+L226,B,Attention and transformers,Transformer architecture,method,3,D2L;UDL;BISHOP24;ICLR
+L227,B,Attention and transformers,"Positional encodings (sinusoidal, rotary)",technique,2,D2L;UDL;BISHOP24
+L228,B,Attention and transformers,"Encoder-only and decoder-only transformers (BERT, GPT)",method,2,D2L;UDL;BISHOP24
+L229,B,Attention and transformers,Vision transformers,method,2,D2L;UDL;BISHOP24;ICLR
+L230,B,Attention and transformers,Subword tokenisation (BPE),technique,2,D2L;UDL;BISHOP24
+L231,B,Attention and transformers,"Efficient attention (sparse, linear, FlashAttention)",method,1,ICML;ICLR;NEURIPS
+L232,B,Attention and transformers,Language modelling and large language model pretraining,concept,2,BISHOP24;UDL;D2L;ICLR
+L233,B,Attention and transformers,Neural scaling laws,concept,2,BISHOP24;UDL;ICML;ICLR
+L234,B,Attention and transformers,Sparse mixture-of-experts layers,method,1,ICML;ICLR;NEURIPS
+L235,B,Attention and transformers,In-context learning,concept,1,BISHOP24;ICLR;ICML
+L236,B,Graph and geometric networks,Message passing neural networks,method,2,GDL;BISHOP24;ICML;NEURIPS
+L237,B,Graph and geometric networks,Graph convolutional networks,method,2,GDL;BISHOP24;D2L;UDL
+L238,B,Graph and geometric networks,Graph attention networks,method,1,GDL;BISHOP24;UDL
+L239,B,Graph and geometric networks,Graph pooling and readout,technique,1,GDL;UDL
+L240,B,Graph and geometric networks,Expressive power of GNNs (Weisfeiler-Leman),math,1,GDL;ICLR;ICML
+L241,B,Graph and geometric networks,Over-smoothing and oversquashing in GNNs,problem,1,GDL;ICLR
+L242,B,Graph and geometric networks,Permutation invariance and equivariance (Deep Sets),concept,2,GDL;BISHOP24
+L243,B,Graph and geometric networks,Group equivariant convolutional networks,method,1,GDL;BISHOP24;ICML
+L244,B,Graph and geometric networks,"Equivariant networks for 3D geometry (E(3), SE(3))",method,1,GDL;ICML;NEURIPS
+L245,B,Graph and geometric networks,"Geometric deep learning blueprint (symmetry, scale separation)",concept,1,GDL
+L246,B,Graph and geometric networks,Graph transformers,method,1,GDL;ICLR
+L247,B,Graph and geometric networks,Neural ordinary differential equations,method,1,BISHOP24;ICML;NEURIPS;ICLR
+L248,B,Representation and self-supervised learning,"Autoencoders (undercomplete, denoising, sparse)",method,2,GBC;BISHOP24;D2L;PML2
+L249,B,Representation and self-supervised learning,Distributed representations and embeddings,concept,2,GBC;BISHOP24;UDL
+L250,B,Representation and self-supervised learning,"Contrastive learning (InfoNCE, SimCLR)",method,2,PML2;BISHOP24;ICLR;ICML;NEURIPS
+L251,B,Representation and self-supervised learning,"Masked prediction (BERT, masked autoencoders)",method,2,BISHOP24;UDL;ICLR
+L252,B,Representation and self-supervised learning,"Non-contrastive self-supervision (BYOL, DINO)",method,1,PML2;ICLR;ICML
+L253,B,Representation and self-supervised learning,Multimodal learning (CLIP),method,2,BISHOP24;ICLR;ICML;NEURIPS
+L254,B,Representation and self-supervised learning,Metric learning (triplet loss),method,1,PML2;ICLR
+L255,B,Representation and self-supervised learning,Disentangled representations,concept,1,PML2;GBC;ICLR;ICML
+L256,B,Representation and self-supervised learning,Next-token (autoregressive) pretraining objective,concept,2,BISHOP24;UDL;ICLR
+L257,B,Transfer learning,Transfer learning and fine-tuning,technique,3,GBC;D2L;BISHOP24;UDL;PML2
+L258,B,Transfer learning,"Parameter-efficient fine-tuning (adapters, LoRA)",technique,2,ICLR;ICML;NEURIPS
+L259,B,Transfer learning,Domain adaptation,problem,1,GBC;PML2;ICML;NEURIPS
+L260,B,Transfer learning,Multitask learning,technique,2,GBC;BISHOP24;ICLR
+L261,B,Transfer learning,Meta-learning and few-shot learning,problem,1,PML2;ICLR;ICML
+L262,B,Transfer learning,Knowledge distillation,technique,2,ICLR;ICML;D2L;PML2
+L263,B,Transfer learning,Continual learning and catastrophic forgetting,problem,1,PML2;ICLR;ICML;NEURIPS
+L264,B,Transfer learning,Foundation models and pretrained model reuse,concept,2,BISHOP24;ICLR;ICML;NEURIPS
+L265,B,Generative models,"Autoregressive generative models (PixelCNN, GPT)",method,2,GBC;UDL;BISHOP24;PML2
+L266,B,Generative models,Variational autoencoders,method,3,GBC;UDL;BISHOP24;PML2
+L267,B,Generative models,Reparameterisation trick,technique,3,BISHOP24;UDL;PML2;GBC
+L268,B,Generative models,Posterior collapse and beta-VAE,problem,1,PML2;UDL;ICLR
+L269,B,Generative models,Generative adversarial networks,method,3,GBC;UDL;BISHOP24;D2L;PML2
+L270,B,Generative models,GAN training instability and mode collapse,problem,2,GBC;UDL;PML2
+L271,B,Generative models,Wasserstein GAN and gradient penalty,method,1,UDL;PML2;ICLR
+L272,B,Generative models,Conditional and style-based GANs,method,1,UDL;PML2;D2L
+L273,B,Generative models,Change of variables and normalising flows,method,2,UDL;BISHOP24;PML2;GBC
+L274,B,Generative models,"Coupling layers and autoregressive flows (RealNVP, MAF)",method,1,UDL;PML2
+L275,B,Generative models,Continuous normalising flows,method,1,BISHOP24;PML2;ICML;ICLR
+L276,B,Generative models,Energy-based models,method,2,GBC;BISHOP24;PML2;UDL
+L277,B,Generative models,Restricted Boltzmann machines and contrastive divergence,method,1,GBC;PML2;PML1
+L278,B,Generative models,Deep belief networks and deep Boltzmann machines,method,1,GBC;PML2
+L279,B,Generative models,Score matching and denoising score matching,method,2,BISHOP24;PML2;ICLR
+L280,B,Generative models,Denoising diffusion probabilistic models,method,3,BISHOP24;UDL;PML2;ICLR;ICML
+L281,B,Generative models,Score-based SDE view of diffusion,math,2,BISHOP24;PML2;ICLR
+L282,B,Generative models,Classifier-free guidance,technique,2,BISHOP24;UDL;ICLR
+L283,B,Generative models,Latent diffusion models,method,2,BISHOP24;UDL;ICLR
+L284,B,Generative models,"Fast samplers (DDIM, consistency models)",technique,1,BISHOP24;ICLR;ICML
+L285,B,Generative models,Flow matching and rectified flow,method,2,PML2;ICLR;ICML;NEURIPS
+L286,B,Generative models,"Evaluation of generative models (FID, likelihood)",technique,2,UDL;PML2;ICLR
+L287,B,Deep learning theory and phenomena,Double descent,concept,2,UDL;BISHOP24;ICML;NEURIPS
+L288,B,Deep learning theory and phenomena,Implicit bias of gradient descent,concept,2,UDL;ICML;NEURIPS;ICLR
+L289,B,Deep learning theory and phenomena,Neural tangent kernel,math,2,UDL;ICML;NEURIPS;ICLR
+L290,B,Deep learning theory and phenomena,Infinite-width limits and mean-field theory,math,1,PML2;ICML;NEURIPS
+L291,B,Deep learning theory and phenomena,Feature learning versus lazy training,concept,1,ICML;NEURIPS;ICLR
+L292,B,Deep learning theory and phenomena,Generalisation puzzle (fitting random labels),concept,2,UDL;GBC;ICML
+L293,B,Deep learning theory and phenomena,Benign overfitting and interpolation,concept,1,ICML;NEURIPS
+L294,B,Deep learning theory and phenomena,Flat minima and sharpness,concept,1,UDL;GBC;ICLR
+L295,B,Deep learning theory and phenomena,Edge of stability,concept,1,ICLR;ICML
+L296,B,Deep learning theory and phenomena,Loss landscape and mode connectivity,concept,1,UDL;ICLR;NEURIPS
+L297,B,Deep learning theory and phenomena,Lottery ticket hypothesis,concept,1,UDL;ICLR
+L298,B,Deep learning theory and phenomena,Depth separation results,math,1,ICML;NEURIPS
+L299,B,Deep learning theory and phenomena,Neural collapse,concept,1,ICML;ICLR;NEURIPS
+L300,B,Deep learning theory and phenomena,Grokking,concept,1,ICLR;ICML
+L301,B,Deep learning theory and phenomena,Adversarial examples and robustness,problem,2,GBC;UDL;ICLR;ICML;NEURIPS
+L302,B,Practical methodology,"Building and training a model in an autodiff framework (PyTorch, JAX)",skill,3,D2L;UDL;ICLR
+L303,B,Practical methodology,Diagnosing training with learning curves,skill,2,GBC;D2L;UDL
+L304,B,Practical methodology,Choosing baselines and performance metrics,skill,2,GBC
+L305,B,Practical methodology,Debugging neural network training,skill,2,GBC
+L306,B,Practical methodology,Deep learning hyperparameter tuning,skill,2,GBC;D2L;ICML
+L307,B,Practical methodology,"Dataset construction, labelling and curation",skill,2,D2L;ICLR;NEURIPS
+L308,B,Practical methodology,Reproducibility and random seeds,skill,1,ICLR;NEURIPS;ICML
+L309,B,Practical methodology,GPU computing and efficiency,skill,1,D2L;GBC;ICML
+L310,B,Practical methodology,Model compression and quantisation,technique,2,D2L;ICLR;ICML;NEURIPS
+L311,B,Practical methodology,"Interpretability and attribution (saliency, probing)",technique,2,ICLR;ICML;NEURIPS;D2L
+L312,B,Practical methodology,Uncertainty estimation and calibration in deep networks,technique,2,PML2;ICML;NEURIPS
+L313,B,Practical methodology,Out-of-distribution detection,problem,1,PML2;ICLR;NEURIPS

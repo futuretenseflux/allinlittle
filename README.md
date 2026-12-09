@@ -11,6 +11,7 @@ spaces/
     content/<unit>/     the pages, NN-slug.md
     widgets/            interactive pieces and drills of this space
     plan/               the plan the chapters are written from
+  ai/                   All Artificial Intelligence in Little (planned, no pages yet; same layout)
 AUTHORING.md            how to write a page (voice, syntax)
 ```
 
@@ -21,3 +22,12 @@ AUTHORING.md            how to write a page (voice, syntax)
 1. Make `spaces/<name>/` with `outline.json` (copy the mathematics one: `series`, `space`, `title`, `subtitle`, `books`), a `plan/`, and an empty `content/`.
 2. Optionally add `cover.fig` (JavaScript returning `svg(...)`, see `engine/src/draw.mjs`) and `widgets/`.
 3. `npm run build`: the shelf picks it up. Chapters are written on request, as in `AUTHORING.md`.
+
+## Spaces and where their plans stand
+
+| Space | Plan | Pages written |
+|---|---|---|
+| `mathematics` | `spaces/mathematics/plan/README.md` | 3 of 127 chapters |
+| `ai` | `spaces/ai/plan/README.md` (45-unit trunk in eight books, 16 Ascents, 37 dated frontier cards) | none yet |
+
+The AI plan's page conventions (the Five Questions, the Keys, the Bench) are in `spaces/ai/plan/06-builders-guide/`; its voice is in `voice-and-sample.md` there. `AUTHORING.md` covers the shared page syntax.

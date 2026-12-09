@@ -1,0 +1,19 @@
+item_id,item,weight,tracer_suggested,tracer_note,resolved_in,depth
+F015,"Linear independence, basis and dimension",3,U05,"linear independence and basis are never defined; needed to reason about rank, span, low-rank adapters and superposition (more directions than dimensions)",U05,use
+F016,"Rank, image and kernel (null space)",3,U05,rank appears only operationally as low rank (U17 U26) and image/null space never appear; needed for underdetermined systems (U27 minimum-norm) and low-rank arguments,U05,use
+F102,Mutual information,3,U08,computed in U16 as information gain but never defined or named; needed for InfoNCE and contrastive bounds (U26) and much representation-learning and interpretability work,U08,use
+F159,Rational agents and performance measures,3,U14,the rational-agent definition (act to maximise expected performance) is never stated; the Five Questions replace it but readers meet this framing throughout the literature,U14,meet
+F160,Task environments (PEAS) and environment properties,3,U32,the taxonomy of task environments (observable deterministic episodic static discrete single-agent) is never laid out; its pieces are scattered across U14 U32 U34 U36,U32,meet
+F242,D-separation and conditional independence in graphs,3,U14,d-separation appears only in A15; readers of any graphical or causal model need to read independences off a graph,U14,use
+F258,Kalman filters,2,U14,the Gaussian form of the forward algorithm; basis of tracking and robot state estimation and of linear state-space sequence models,U14,meet
+F300,"Four approaches to AI (thinking/acting, humanly/rationally)",3,P0,the standard framing of what AI is (thinking/acting humanly/rationally) is absent; readers meet it in every survey and definition debate,U13,meet
+F301,Turing test,3,U13,the founding test of machine intelligence is never mentioned; still referenced in evaluation debates about language models,U13,meet
+F307,Artificial general intelligence and the singularity,2,U43,AGI and its definitions and timelines frame current safety and policy debates the reader will meet,U43,meet
+L003,"Lasso (L1 regularisation, sparsity)",3,U09,"L1 penalty appears only in U42 as an SAE sparsity term; the L1-vs-L2 contrast for knobs (sparsity, feature selection) is never taught in U09",U09,use
+L012,Perceptron algorithm,2,U20,the historical first learning machine and its XOR limitation are standard AI literacy; neither the perceptron rule nor its history appears (U13 tells symbolic history only),U20,meet
+L041,AdaBoost,3,U16,"U16 teaches boosting only as gradient boosting; the canonical reweighting algorithm (AdaBoost, exponential loss) is never named or built",U16,meet
+L140,Importance sampling,2,U07,"only special cases appear (likelihood weighting U14, policy ratios U34); the general reweighting of proposal samples underlies off-policy RL, PPO and many estimators",U14,use
+A109,State-space models (Mamba) and linear attention,2,U24,state-space models and linear attention are the main alternative to attention in current hybrids; only in A01 B1,U38,meet
+A240,SHAP and LIME,2,U42,"model-agnostic attribution (Shapley values, local surrogates) is the standard explanation tool in applied and tabular ML and is absent everywhere",U42,meet
+A392,Literature search and survey reading,3,U44,finding the relevant prior work and surveys is not taught: Ascent ladders are handed over and A00's literature search is a builder procedure,U44,use
+A398,Version control and experiment management,2,U44,version control and experiment management underpin every reproduction and release and are never taught,U21,use

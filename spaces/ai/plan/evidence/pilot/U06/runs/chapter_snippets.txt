@@ -1,0 +1,29 @@
+-- block A: making Values
+1.5 0.0 [] 0
+0.5 0.0 [] 1
+2
+-- block B: one multiply
+Value(data=3, grad=0)
+[Value(data=1.5, grad=0), Value(data=2, grad=0)]
+[2.0, 1.5] 3
+-- block F: plain numbers on the left
+Value(data=-1, grad=0) Value(data=1.5, grad=0) Value(data=5, grad=0)
+-- block C: a set
+2 True False
+-- block D: the full example
+Value(data=0.25, grad=0)
+20 0.25 1
+19 -0.5 2
+18 4.0 0
+17 3.5 2
+16 3.0 2
+15 2.0 0
+14 0.5 0
+13 1.5 0
+-- block E: backward
+-2.0 -1.0
+-2.0 -1.0
+-- block G: gradient check
+(True, [6.9353758, 8.67716102], [6.93537579898873, 8.6771610199321])
+-- block H: train the one-knob machine
+[2.015945986317182] 1.099289906110247 0.009730703997960393
