@@ -220,12 +220,13 @@ function buildSpace(slug, errors) {
       ? `<li id="${c.id}" class="written"><a href="${c.pages[0].url}"><span>${md.renderInline(c.title)}</span><i></i><span class="pp">${c.pages[0].folio}</span></a></li>`
       : `<li id="${c.id}"><span>${md.renderInline(c.title)}</span></li>`).join('')}</ol></details>`;
   }).join('');
+  const begin = pages[0]?.url ?? `#b${outline.books[0].n}`;
   const coverFile = at('spaces', slug, 'cover.fig');
   const cover = fs.existsSync(coverFile) ? draw(fs.readFileSync(coverFile, 'utf8'), `${slug}/cover.fig`) : '';
   fs.writeFileSync(path.join(out, 'index.html'), shell({
     title: outline.title, cls: 'cover', ...stack(0), prev: '../index.html',
-    head: `<header class="running"><a href="../index.html">${little(outline.series)}</a><span></span>${lamp}</header>`, next: pages[0]?.url ?? '#b0',
-    body: `<main><section class="title-page"><h1>${little(outline.title)}</h1><p class="sub">${esc(outline.subtitle)}</p><div class="plate">${cover}</div><p class="begin"><a data-continue href="${pages[0]?.url ?? '#b0'}">Begin</a></p></section><section class="contents"><h2>Contents</h2>${toc}</section></main>`,
+    head: `<header class="running"><a href="../index.html">${little(outline.series)}</a><span></span>${lamp}</header>`, next: begin,
+    body: `<main><section class="title-page"><h1>${little(outline.title)}</h1><p class="sub">${esc(outline.subtitle)}</p><div class="plate">${cover}</div><p class="begin"><a${pages.length ? ' data-continue' : ''} href="${begin}">${pages.length ? 'Begin' : 'Contents'}</a></p></section><section class="contents"><h2>Contents</h2>${toc}</section></main>`,
   }));
   fs.writeFileSync(path.join(out, 'end.html'), shell({
     title: 'To be continued', cls: 'page end', prev: pages.at(-1)?.url, ...stack(pages.length),
@@ -247,7 +248,7 @@ export function build() {
   const series = spaces[0].outline.series, [first, ...rest] = series.split(' ');
   const slips = spaces.map(x => `<span class="slip" data-space="${x.slug}" aria-hidden="true"><span>${esc(x.outline.space)}</span></span>`).join('');
   const shows = spaces.map(x => `.home:has(.shelf [data-space="${x.slug}"] a:is(:hover, :focus-visible)) .slip[data-space="${x.slug}"] { grid-template-columns: 1fr; margin-left: 0; opacity: 1 }`).join('\n');
-  const books = spaces.map(x => `<li data-space="${x.slug}"><a class="little" data-turn="open" href="${x.slug}/index.html" aria-label="${esc(x.outline.title)}"><b>${little(x.outline.title)}</b><span class="plate">${x.cover}</span></a><p><a data-turn="open" href="${x.slug}/index.html">${esc(x.outline.space)}</a></p><p class="place"><a data-continue="${x.slug}/" data-turn="open" href="${x.slug}/${x.first}">Begin</a></p></li>`).join('');
+  const books = spaces.map(x => `<li data-space="${x.slug}"><a class="little" data-turn="open" href="${x.slug}/index.html" aria-label="${esc(x.outline.title)}"><b>${little(x.outline.title)}</b><span class="plate">${x.cover}</span></a><p><a data-turn="open" href="${x.slug}/index.html">${esc(x.outline.space)}</a></p><p class="place"><a${x.pages ? ` data-continue="${x.slug}/"` : ''} data-turn="open" href="${x.slug}/${x.first}">${x.pages ? 'Begin' : 'Planned'}</a></p></li>`).join('');
   fs.writeFileSync(path.join(dist, 'index.html'), shell({
     title: series, cls: 'home', up: '', next: `${spaces[0].slug}/index.html`,
     head: `<header class="running"><span></span><span></span>${lamp}</header><style>@media (min-width: 70rem) {\n${shows}\n}</style>`,

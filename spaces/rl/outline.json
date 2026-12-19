@@ -1,0 +1,146 @@
+{
+ "series": "All in Little",
+ "space": "Reinforcement Learning",
+ "title": "All Reinforcement Learning in Little",
+ "subtitle": "in six books",
+ "books": [
+  {
+   "n": 1,
+   "title": "Decisions and consequences",
+   "question": "how can one decision change the value of the next?",
+   "chapters": [
+    {
+     "id": "R01",
+     "title": "Learning from consequences"
+    },
+    {
+     "id": "R02",
+     "title": "The value of uncertainty"
+    },
+    {
+     "id": "R03",
+     "title": "Decisions that change the future"
+    },
+    {
+     "id": "R04",
+     "title": "Learning without knowing the world"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Learning what cannot be enumerated",
+   "question": "what can we learn about states we have never visited?",
+   "chapters": [
+    {
+     "id": "R05",
+     "title": "Generalization"
+    },
+    {
+     "id": "R06",
+     "title": "When learning becomes unstable"
+    },
+    {
+     "id": "R07",
+     "title": "The search for useful experience"
+    },
+    {
+     "id": "R08",
+     "title": "Learning to anticipate"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Learning to act",
+   "question": "how do we improve a policy from samples?",
+   "chapters": [
+    {
+     "id": "R09",
+     "title": "Differentiating behavior"
+    },
+    {
+     "id": "R10",
+     "title": "Learning from someone else’s experience"
+    },
+    {
+     "id": "R11",
+     "title": "The geometry of improvement"
+    },
+    {
+     "id": "R12",
+     "title": "Stable policy optimization"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Language, preference and reasoning",
+   "question": "what can a model learn from the answers it generates?",
+   "chapters": [
+    {
+     "id": "R13",
+     "title": "Language as action"
+    },
+    {
+     "id": "R14",
+     "title": "Learning what is desirable"
+    },
+    {
+     "id": "R15",
+     "title": "Reinforcement learning for reasoning"
+    },
+    {
+     "id": "R16",
+     "title": "The computational structure of thought"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Intelligence in an environment",
+   "question": "what changes when information is incomplete and other agents act?",
+   "chapters": [
+    {
+     "id": "R17",
+     "title": "Acting with incomplete information"
+    },
+    {
+     "id": "R18",
+     "title": "Intelligence in the physical world"
+    },
+    {
+     "id": "R19",
+     "title": "When the environment learns"
+    },
+    {
+     "id": "R20",
+     "title": "The limits of reward"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Scale, guarantees and discovery",
+   "question": "how do we tell whether an improvement is real?",
+   "chapters": [
+    {
+     "id": "R21",
+     "title": "Reinforcement learning at scale"
+    },
+    {
+     "id": "R22",
+     "title": "What can be guaranteed?"
+    },
+    {
+     "id": "R23",
+     "title": "What have we actually learned?"
+    },
+    {
+     "id": "R24",
+     "title": "Discovering better ways to learn"
+    }
+   ]
+  }
+ ]
+}

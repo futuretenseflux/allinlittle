@@ -11,7 +11,8 @@ spaces/
     content/<unit>/     the pages, NN-slug.md
     widgets/            interactive pieces and drills of this space
     plan/               the plan the chapters are written from
-  ai/                   All Artificial Intelligence in Little (planned, no pages yet; same layout)
+  ai/                   All Artificial Intelligence in Little
+  rl/                   All Reinforcement Learning in Little (plan only)
 AUTHORING.md            how to write a page (voice, syntax)
 ```
 
@@ -29,5 +30,6 @@ AUTHORING.md            how to write a page (voice, syntax)
 |---|---|---|
 | `mathematics` | `spaces/mathematics/plan/README.md` | 3 of 127 chapters |
 | `ai` | `spaces/ai/plan/README.md` (45-unit trunk in eight books, 16 Ascents, 37 dated frontier cards) | 3 of 45 chapters (P0, U02, U03: demo, 6 pages each) |
+| `rl` | [Reinforcement Learning](spaces/rl/plan/README.md) (24 units in six books, 65 projects, six research routes) | 0 of 24 chapters |
 
 The AI plan's page conventions (the Five Questions, the Keys, the Bench) are in `spaces/ai/plan/06-builders-guide/`; its voice is in `voice-and-sample.md` there. `AUTHORING.md` covers the shared page syntax.

@@ -115,7 +115,7 @@ svg .s-ink { stroke: var(--ink) } svg .s-red { stroke: var(--red) } svg .s-blue 
 
 /* the shelf: the little book carries the name of the leaf, so opening it grows it into the page */
 .home .leaves { display: none } .home main { view-transition-name: none; max-width: none; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem 0 6vh }
-.home h1 { font-size: clamp(3rem, 1.8rem + 5vw, 5.2rem); letter-spacing: -.02em; margin: 0; display: flex; gap: .24em; white-space: nowrap }
+.home h1 { font-size: clamp(2rem, 6vw, 5.2rem); letter-spacing: -.02em; margin: 0; display: flex; gap: .24em; white-space: nowrap }
 .slip { display: grid; grid-template-columns: 0fr; margin-left: -.24em; opacity: 0; transition: grid-template-columns .45s cubic-bezier(.3, 0, .1, 1), margin .45s cubic-bezier(.3, 0, .1, 1), opacity .3s } .slip > span { min-width: 0; overflow: clip; overflow-clip-margin: .1em; color: var(--red-t) }
 /* the rule that opens a slip on hover is written per space by engine/build.mjs */
 @media (prefers-reduced-motion: reduce) { .slip { transition: none } }
@@ -125,6 +125,20 @@ svg .s-ink { stroke: var(--ink) } svg .s-red { stroke: var(--red) } svg .s-blue 
 a.little { view-transition-name: leaf; background: linear-gradient(90deg, transparent .45rem, var(--hair) .45rem calc(.45rem + 1px), transparent calc(.45rem + 1px)), var(--paper); box-shadow: 2px 1px 0 var(--paper), 3px 1px 0 var(--hair), 5px 2px 0 var(--paper), 6px 2px 0 var(--hair), 8px 3px 0 var(--paper), 9px 3px 0 var(--hair), 10px 14px 22px -10px rgb(0 0 0 / .22); transition: translate .25s } a.little:hover { translate: 0 -4px }
 .little b { font-weight: 400; font-size: 1.06rem; line-height: 1.15; text-wrap: balance } .little .plate { width: 68% } .little .plate svg { display: block } .little .plate svg > * { filter: none; stroke-width: 1 }
 .to-come { border-style: dashed; border-color: var(--ghost); font-style: italic; font-size: .92rem; line-height: 1.4; color: var(--soft) }
+
+/* Keep long field names on one line while the shelf title expands. */
+@media (min-width: 70rem) { .home h1 { font-size: min(4.6vw, 5.2rem) } .slip > span { white-space: nowrap } }
+.shelf { flex-wrap: wrap; justify-content: center; width: 100% }
+.shelf li { width: clamp(8.4rem, 38vw, 11rem) }
+@media (max-width: 69.99rem) { .shelf { max-width: 26rem } }
+@media (max-width: 31rem) {
+  .home h1 { font-size: 11vw }
+  .shelf { gap: 1.5rem 5% }
+  .shelf li { width: 47.5%; font-size: .9rem }
+  .little { width: 100%; padding-inline: .7rem .4rem; font-size: min(4.15vw, 1rem) }
+  .little b { font-size: inherit }
+  .cover h1 { font-size: min(10vw, 2.8rem) }
+}
 
 /* cover and contents */
 .cover main { max-width: 40rem; padding-top: 0 } .title-page { min-height: calc(100dvh - 4rem); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 0; padding-bottom: 5vh }

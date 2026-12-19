@@ -1,0 +1,170 @@
+item_id,item,where
+S001,"Linear algebra",R05
+S002,"Calculus",R05
+S003,"Probability",R01
+S004,"Statistics and estimation",R01
+S005,"Optimization",R05
+S006,"Information theory",R11
+S007,"Machine learning",R05
+S008,"Deep learning",R05
+S009,"Programming and systems",R01
+S010,"RL interaction",R01
+S011,"Markov chains",R03
+S012,"Markov reward processes",R03
+S013,"MDPs",R03
+S014,"Extensions of MDPs",R17
+S015,"Policies",R03
+S016,"Value functions",R03
+S017,"Bellman equations",R03
+S018,"Algorithm taxonomy",R03
+S019,"Multi-armed bandits",R02
+S020,"Confidence and Bayesian bandits",R02
+S021,"Contextual bandits",R02
+S022,"Specialized bandits",R02
+S023,"Dynamic programming",R03
+S024,"Monte Carlo methods",R04
+S025,"Temporal differences",R04
+S026,"Multistep learning",R04
+S027,"Planning and learning",R08
+S028,"Value approximation",R05
+S029,"Stability and convergence",R06
+S030,"DQN",R06
+S031,"DQN extensions",R06
+S032,"Representation learning",R06
+S033,"Policy gradient fundamentals",R09
+S034,"REINFORCE",R09
+S035,"Actor-critic",R12
+S036,"Advantage estimation",R12
+S037,"Natural gradients",R12
+S038,"TRPO",R12
+S039,"PPO",R12
+S040,"Continuous-action RL",R12
+S041,"Maximum entropy",R11
+S042,"Control as inference",R11
+S043,"Distributional RL",R06
+S044,"Alternative optimizers",R11
+S045,"Memory and partial observability",R17
+S046,"Exploration",R07
+S047,"Intrinsic motivation",R07
+S048,"Hard exploration",R07
+S049,"Unsupervised skill discovery",R07
+S050,"Model-based RL",R08
+S051,"Planning algorithms",R08
+S052,"MCTS",R08
+S053,"Model-based methods",R08
+S054,"World models",R08
+S055,"AlphaGo to MuZero",R08
+S056,"Offline fundamentals",R10
+S057,"Offline algorithms",R10
+S058,"Off-policy evaluation",R10
+S059,"Offline to online",R10
+S060,"Imitation",R05
+S061,"Inverse RL",R14
+S062,"Adversarial imitation",R14
+S063,"Human feedback",R14
+S064,"Hierarchical RL",R17
+S065,"Goal-conditioned RL",R17
+S066,"Multitask RL",R07
+S067,"Multi-objective RL",R20
+S068,"Transfer",R07
+S069,"Meta-RL",R07
+S070,"Continual RL",R07
+S071,"Curricula",R07
+S072,"Game theory",R19
+S073,"Multi-agent foundations",R19
+S074,"Multi-agent methods",R19
+S075,"Population learning",R19
+S076,"Imperfect-information games",R19
+S077,"Communication",R19
+S078,"Safety constraints",R20
+S079,"Risk sensitivity",R20
+S080,"Robustness",R20
+S081,"Reward design",R20
+S082,"Alignment and oversight",R20
+S083,"MDP theory",R03
+S084,"Sample complexity and regret",R22
+S085,"Provably efficient algorithms",R22
+S086,"Approximation theory",R22
+S087,"Optimization theory",R22
+S088,"Bayesian RL",R22
+S089,"Causal RL",R10
+S090,"Specialized theory",R22
+S091,"Classical control",R18
+S092,"Optimal control",R18
+S093,"Robotics",R18
+S094,"Sim to real",R18
+S095,"Sequence modeling",R13
+S096,"Generative policies",R18
+S097,"In-context RL",R13
+S098,"Language model foundations",R13
+S099,"Language as an MDP",R13
+S100,"Post-training pipeline",R14
+S101,"Preference data",R14
+S102,"Reward modeling",R14
+S103,"PPO-based RLHF",R15
+S104,"KL in language models",R15
+S105,"AI feedback",R14
+S106,"DPO",R14
+S107,"Preference method families",R14
+S108,"Rejection sampling and distillation",R14
+S109,"Verifiable rewards",R15
+S110,"GRPO",R15
+S111,"Reasoning optimization",R15
+S112,"Process and outcome supervision",R16
+S113,"Emergent reasoning",R16
+S114,"Reasoning failure modes",R15
+S115,"Model case studies",R15
+S116,"Inference scaling",R16
+S117,"Sampling and selection",R16
+S118,"Reasoning search",R16
+S119,"Refinement",R16
+S120,"Agent foundations",R17
+S121,"Interactive training environments",R17
+S122,"Agent training",R17
+S123,"Long-horizon credit",R17
+S124,"Persistent memory",R17
+S125,"Retrieval and search",R17
+S126,"Multi-agent language models",R19
+S127,"Vision-language RL",R18
+S128,"Generative media",R18
+S129,"Vision-language-action models",R18
+S130,"Generalist world models",R18
+S131,"RL engineering",R06
+S132,"Distributed RL",R21
+S133,"LLM rollout infrastructure",R21
+S134,"Large-model training",R21
+S135,"Scaling failures",R21
+S136,"Libraries",R21
+S137,"RL evaluation",R01
+S138,"Statistical evaluation",R01
+S139,"LLM training metrics",R15
+S140,"Classical benchmarks",R06
+S141,"Foundation model benchmarks",R23
+S142,"Reasoning evaluation",R16
+S143,"Games",R19
+S144,"Recommendation",R02
+S145,"Finance",R10
+S146,"Healthcare",R10
+S147,"Autonomy",R18
+S148,"Industrial optimization",R18
+S149,"Computing and engineering",R21
+S150,"Scientific discovery",R24
+S151,"Foundation model applications",R17
+S152,"Elicitation and acquisition",R23
+S153,"Scaling laws",R21
+S154,"Beyond proximal and group updates",R15
+S155,"Language exploration",R07
+S156,"Reward research",R14
+S157,"Self-improvement",R07
+S158,"Long-horizon autonomy",R17
+S159,"Latent reasoning",R16
+S160,"General world models",R08
+S161,"Post-deployment adaptation",R07
+S162,"Frontier safety",R20
+S163,"Automated research",R24
+S164,"Books",references
+S165,"Courses",references
+S166,"Classical papers",references
+S167,"Deep RL papers",references
+S168,"Preference papers",references
+S169,"Reasoning papers",references

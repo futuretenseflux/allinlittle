@@ -1,0 +1,12 @@
+// A binary policy tree. The sampled decisions are red, the return at the leaf is gold.
+const route = [0, 1, 2, 5], branches = [], nodes = [];
+const x = (d, i) => 30 + 116 * d;
+const y = (d, i) => (i + .5) * 368 / 2 ** d;
+for (let d = 0; d < route.length; d++) {
+  for (let i = 0; i < 2 ** d; i++) {
+    const chosen = route[d] === i;
+    if (d) branches.push(line(x(d-1), y(d-1, i >> 1), x(d), y(d, i), chosen ? 's-red thick' : 's-ghost'));
+    nodes.push(circle(x(d), y(d, i), chosen ? 19 : 12, chosen ? (d === 3 ? 'gold' : 'red') : 'blue'));
+  }
+}
+return svg(408, 368, branches, nodes);
