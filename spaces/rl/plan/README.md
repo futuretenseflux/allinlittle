@@ -1,6 +1,6 @@
 # A compressed path through reinforcement learning
 
-**All Reinforcement Learning in Little** is one space in six Books. These are instructions for building it. The [outline](../outline.json) puts the 24 units on the shelf. No chapter has been written.
+**All Reinforcement Learning in Little** is one space in six Books. These are instructions for building it. The [outline](../outline.json) puts the 24 units on the shelf. The first chapter, [Learning from consequences](../content/R01/), is available as a pilot. Its [sampling experiment](../bench/samples.py) runs with the Python standard library.
 
 Start with school arithmetic and a record of ten decisions. Finish by reconstructing a recent paper’s central claim and designing an experiment that can distinguish it from a rival explanation. The central question is what a system can learn about an action from the consequences it actually observes. Every time an assumption about those observations fails, the next technique has a job to do.
 
@@ -30,4 +30,4 @@ Budget **285 reader-hours** for the trunk, including the main exercises. These a
 
 From this directory run `python3 scripts/check.py`. To assemble a self-contained planning packet for a model, run `python3 scripts/check.py R15 > /tmp/R15.md`. Replace R15 with any unit ID. Supply the predecessor’s actual closing page and verified sources when drafting.
 
-**Scope of the checks.** The inventory traces the proposed curriculum. It is not an independent survey of the field. Structural checks do not establish that every named method can be learned in the space allotted. No reading trial, model-written pilot, literature refresh or full experiment run is claimed.
+**Scope of the checks.** The inventory traces the proposed curriculum. It is not an independent survey of the field. Structural checks do not establish that every named method can be learned in the space allotted. R01 has an executable pilot. Human readability, retention and the later units remain untested.

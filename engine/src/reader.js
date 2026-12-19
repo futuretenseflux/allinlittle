@@ -7,10 +7,27 @@ const store = {
 };
 
 // ---- where you are ----
+// A cover and its link on the shelf share a book directory, even under a Pages subpath.
+const placeKey = href => 'place:' + new URL('.', new URL(href, document.baseURI)).pathname;
 const page = document.body.dataset.page;
-if (page) store.set('place', { url: page, folio: document.body.dataset.folio });
-const cont = $('[data-continue]'), place = store.get('place');
-if (cont && place && +place.folio > 1) { cont.href = cont.dataset.continue + place.url; cont.textContent = `Continue at page ${place.folio}`; }
+if (page) store.set(placeKey(page), { url: page, folio: document.body.dataset.folio });
+for (const cont of $$('[data-continue]')) {
+  const key = placeKey(cont.href);
+  let place = store.get(key);
+  if (!place && document.body.classList.contains('cover')) {
+    // Migrate a pre-space bookmark only if this cover lists its chapter.
+    const old = store.get('place');
+    const unit = old?.url?.match(/^([\w.]+)-\d+\.html$/)?.[1];
+    if (unit && document.getElementById(unit)?.classList.contains('written')) {
+      store.set(key, old);
+      place = old;
+    }
+  }
+  if (place && +place.folio > 1) {
+    cont.href = cont.dataset.continue + place.url;
+    cont.textContent = `Continue at page ${place.folio}`;
+  }
+}
 const target = location.hash && document.getElementById(location.hash.slice(1))?.closest('details'); if (target) target.open = true;
 
 // ---- turning pages ----
