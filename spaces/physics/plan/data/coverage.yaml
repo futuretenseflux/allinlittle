@@ -1,0 +1,8943 @@
+built_from: data/coverage_parts (round-one audit) + data/coverage_overrides.yaml + Ladder 'Coverage owed' sections
+items:
+- id: BB-001
+  area: qft
+  name: Canonical quantization of free scalar field
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+- id: BB-002
+  area: qft
+  name: Klein–Gordon and Dirac equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+  - U47
+- id: BB-003
+  area: qft
+  name: Dirac spinors, gamma matrices, Lorentz group reps
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U47
+- id: BB-004
+  area: qft
+  name: Noether's theorem and conserved currents in field theory
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+  - U11
+- id: BB-005
+  area: qft
+  name: Propagators and Green's functions in QFT
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+  - U16
+- id: BB-006
+  area: qft
+  name: Wick's theorem
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-007
+  area: qft
+  name: LSZ reduction formula
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R1
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-008
+  area: qft
+  name: S-matrix, cross sections, and decay rates
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-009
+  area: qft
+  name: Feynman rules for scalar phi^4 theory
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-010
+  area: qft
+  name: Feynman rules for QED
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-011
+  area: qft
+  name: Compton scattering and e+e- to mu+mu-
+  type: problem_type
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-012
+  area: qft
+  name: Path integral quantization of fields
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-013
+  area: qft
+  name: Generating functionals and Schwinger–Dyson equations
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R1
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-014
+  area: qft
+  name: Ultraviolet divergences and power counting
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-015
+  area: qft
+  name: Dimensional regularization
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U49
+- id: BB-016
+  area: qft
+  name: Renormalization of QED
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+  - U48
+- id: BB-017
+  area: qft
+  name: Electron anomalous magnetic moment g-2
+  type: problem_type
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-018
+  area: qft
+  name: Vacuum polarization and Lamb shift
+  type: problem_type
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-019
+  area: qft
+  name: Running coupling and beta function
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-020
+  area: qft
+  name: Callan–Symanzik equation
+  type: law
+  level: tier B
+  round1: gap
+  rung: L05-R3
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-021
+  area: qft
+  name: Wilsonian renormalization group
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-022
+  area: qft
+  name: Spontaneous symmetry breaking and Goldstone theorem
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+  - U40
+- id: BB-023
+  area: qft
+  name: Effective field theory and operator power counting
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-024
+  area: qft
+  name: Faddeev–Popov gauge fixing and ghosts
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R2
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-025
+  area: qft
+  name: Non-abelian gauge theory Feynman rules
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U50
+- id: BB-026
+  area: qft
+  name: Yang–Mills asymptotic freedom
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-027
+  area: qft
+  name: BRST symmetry
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R2
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-028
+  area: qft
+  name: Ward–Takahashi identities
+  type: law
+  level: tier B
+  round1: gap
+  rung: L05-R1
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-029
+  area: qft
+  name: Infrared divergences and Bloch–Nordsieck
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R3
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-030
+  area: qft
+  name: Soft and collinear divergences, KLN theorem
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R3
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-031
+  area: qft
+  name: Optical theorem and unitarity cuts
+  type: law
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+  - U37
+- id: BB-032
+  area: qft
+  name: Dispersion relations and analyticity of S-matrix
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R1
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-033
+  area: qft
+  name: Spin-statistics and CPT theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U47
+- id: BB-034
+  area: qft
+  name: 'Anomalies: chiral and ABJ anomaly'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-035
+  area: qft
+  name: Fujikawa method for anomalies
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R2
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-036
+  area: qft
+  name: Instantons and theta vacuum
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R4
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-037
+  area: qft
+  name: Solitons, kinks, and monopoles
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-038
+  area: qft
+  name: Large-N expansion
+  type: method
+  level: tier B
+  round1: gap
+  rung: L11-R2
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-039
+  area: qft
+  name: Thermal field theory and Matsubara formalism
+  type: method
+  level: tier B
+  round1: gap
+  rung: L11-R2
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-040
+  area: qft
+  name: Schwinger effect and pair production in strong fields
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R4
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-041
+  area: qft
+  name: Casimir effect from field theory
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+- id: BB-042
+  area: qft
+  name: Schwinger–Keldysh closed-time-path formalism
+  type: method
+  level: tier B
+  round1: gap
+  rung: L11-R2
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-043
+  area: qft
+  name: Conformal field theory basics (2D, Virasoro)
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L11-R4
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-044
+  area: qft
+  name: Supersymmetry basics
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-045
+  area: qft
+  name: Gauge/gravity (AdS/CFT) idea
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-046
+  area: qft
+  name: Quantum field theory in curved spacetime
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L11-R3
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-047
+  area: qft
+  name: Unruh effect and Hawking radiation derivation
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L11-R3
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-048
+  area: particle
+  name: Standard Model gauge group SU(3)xSU(2)xU(1) and field content
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-049
+  area: particle
+  name: Electroweak theory and Weinberg angle
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-050
+  area: particle
+  name: Higgs mechanism
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-051
+  area: particle
+  name: Higgs boson production and decay channels
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U51
+  - U53
+- id: BB-052
+  area: particle
+  name: Fermion masses and Yukawa couplings
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-053
+  area: particle
+  name: CKM matrix and unitarity triangle
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-054
+  area: particle
+  name: PMNS matrix and neutrino oscillations
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-055
+  area: particle
+  name: 'Neutrino mass: Dirac vs Majorana, seesaw'
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-056
+  area: particle
+  name: CP violation in K and B systems
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-057
+  area: particle
+  name: Meson mixing (K0, B0)
+  type: problem_type
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U29
+  - U51
+- id: BB-058
+  area: particle
+  name: Quark model, SU(3) flavour, hadron multiplets
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-059
+  area: particle
+  name: Color confinement and QCD vacuum
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-060
+  area: particle
+  name: Parton model and deep inelastic scattering
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-061
+  area: particle
+  name: Parton distribution functions and DGLAP evolution
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R3
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-062
+  area: particle
+  name: Bjorken scaling and structure functions
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U50
+- id: BB-063
+  area: particle
+  name: Jets and hadronization
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-064
+  area: particle
+  name: Lattice QCD idea
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-065
+  area: particle
+  name: Chiral symmetry breaking and pions
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-066
+  area: particle
+  name: Chiral perturbation theory
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R4
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-067
+  area: particle
+  name: Heavy quark effective theory
+  type: method
+  level: tier B
+  round1: gap
+  rung: L05-R4
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-068
+  area: particle
+  name: Z-pole precision observables and electroweak fits
+  type: experimental
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-069
+  area: particle
+  name: W and Z boson properties and gauge boson self-couplings
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-070
+  area: particle
+  name: Parity violation in weak interactions, V-A
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-071
+  area: particle
+  name: Fermi theory of beta decay and muon decay
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-072
+  area: particle
+  name: Cross-section calculation Mandelstam variables, Lorentz invariants
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BB-073
+  area: particle
+  name: Hadron collider kinematics (rapidity, pT)
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L06-R1
+  status: taught in Ladder
+  where:
+  - L06
+- id: BB-074
+  area: particle
+  name: Dark matter particle candidates (WIMP, axion)
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+  - U59
+- id: BB-075
+  area: particle
+  name: Strong CP problem and axions
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L05-R4
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-076
+  area: particle
+  name: Hierarchy problem and naturalness
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U49
+- id: BB-077
+  area: particle
+  name: Grand unification SU(5)
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-078
+  area: particle
+  name: Proton decay
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-079
+  area: particle
+  name: 'Beyond-Standard-Model: supersymmetry, extra dimensions'
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+  - U51
+- id: BB-080
+  area: particle
+  name: Flavor changing neutral currents and GIM mechanism
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BB-081
+  area: particle
+  name: Electroweak baryogenesis and Sakharov conditions
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+  - U51
+- id: BB-082
+  area: particle
+  name: Anomalous magnetic moment of the muon
+  type: problem_type
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U49
+- id: BB-083
+  area: nuclear
+  name: Nuclear binding energy and semi-empirical mass formula
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-084
+  area: nuclear
+  name: Nuclear shell model and magic numbers
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-085
+  area: nuclear
+  name: Liquid drop model
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U52
+- id: BB-086
+  area: nuclear
+  name: Nuclear radii and charge distributions, form factors
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U37
+- id: BB-087
+  area: nuclear
+  name: Nucleon-nucleon interaction, deuteron
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-088
+  area: nuclear
+  name: Alpha decay and Gamow tunneling
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-089
+  area: nuclear
+  name: Beta decay and Fermi–Kurie plot
+  type: law
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U52
+- id: BB-090
+  area: nuclear
+  name: Gamma decay and selection rules
+  type: law
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U32
+- id: BB-091
+  area: nuclear
+  name: Radioactive decay law and decay chains
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-092
+  area: nuclear
+  name: Nuclear fission
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-093
+  area: nuclear
+  name: Nuclear fusion and Gamow peak
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-094
+  area: nuclear
+  name: Nuclear reaction cross-sections, Breit–Wigner resonance
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U37
+- id: BB-095
+  area: nuclear
+  name: Compound nucleus and optical model
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L07-R2
+  status: taught in Ladder
+  where:
+  - L07
+- id: BB-096
+  area: nuclear
+  name: Rutherford scattering
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+  - U11
+- id: BB-097
+  area: nuclear
+  name: 'Collective models: rotation and vibration'
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L07-R1
+  status: taught in Ladder
+  where:
+  - L07
+- id: BB-098
+  area: nuclear
+  name: Isospin symmetry
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BB-099
+  area: nuclear
+  name: Neutron star matter and nuclear equation of state
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U58
+  - U39
+- id: BB-100
+  area: nuclear
+  name: Big bang and stellar nucleosynthesis networks
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U59
+- id: BB-101
+  area: nuclear
+  name: Neutron transport and criticality
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U52
+- id: BB-102
+  area: nuclear
+  name: Double beta decay and neutrinoless searches
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L06-R3
+  status: taught in Ladder
+  where:
+  - L06
+- id: BB-103
+  area: nuclear
+  name: Nuclear magnetic moments and Schmidt lines
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L07-R1
+  status: taught in Ladder
+  where:
+  - L07
+- id: BB-104
+  area: nuclear
+  name: Quark-gluon plasma and heavy-ion collisions
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BB-105
+  area: nuclear
+  name: Nuclear halos and drip lines
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L07-R1
+  status: taught in Ladder
+  where:
+  - L07
+- id: BB-106
+  area: nuclear
+  name: Mössbauer effect
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L07-R1
+  status: taught in Ladder
+  where:
+  - L07
+- id: BB-107
+  area: gr
+  name: Equivalence principle
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-108
+  area: gr
+  name: Tensors, metric, and covariant derivative
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-109
+  area: gr
+  name: Christoffel connection and parallel transport
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-110
+  area: gr
+  name: Riemann curvature, Ricci, Einstein tensors
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-111
+  area: gr
+  name: Geodesic equation
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-112
+  area: gr
+  name: Einstein field equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-113
+  area: gr
+  name: Newtonian limit and weak-field gravity
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+  - U55
+- id: BB-114
+  area: gr
+  name: Schwarzschild solution
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-115
+  area: gr
+  name: 'Schwarzschild geodesics: perihelion precession, light bending'
+  type: problem_type
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-116
+  area: gr
+  name: Gravitational redshift and Shapiro delay
+  type: problem_type
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+  - U55
+- id: BB-117
+  area: gr
+  name: Gravitational waves in linearized gravity
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U56
+- id: BB-118
+  area: gr
+  name: Quadrupole formula and binary inspiral
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U56
+- id: BB-119
+  area: gr
+  name: Black hole thermodynamics and Hawking radiation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-120
+  area: gr
+  name: Kerr solution, ergosphere, frame dragging
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-121
+  area: gr
+  name: Reissner–Nordström black holes
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-122
+  area: gr
+  name: Penrose diagrams and causal structure
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-123
+  area: gr
+  name: Kruskal–Szekeres coordinates, horizons
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-124
+  area: gr
+  name: Singularity theorems
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-125
+  area: gr
+  name: Energy conditions
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L10-R1
+  status: taught in Ladder
+  where:
+  - L10
+- id: BB-126
+  area: gr
+  name: Killing vectors and conserved quantities
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-127
+  area: gr
+  name: Stress-energy tensor of matter and fluids
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-128
+  area: gr
+  name: Bianchi identities and conservation
+  type: law
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U55
+- id: BB-129
+  area: gr
+  name: Einstein–Hilbert action and variational principle
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-130
+  area: gr
+  name: ADM formalism and 3+1 decomposition
+  type: method
+  level: tier B
+  round1: gap
+  rung: L10-R2
+  status: taught in Ladder
+  where:
+  - L10
+- id: BB-131
+  area: gr
+  name: Numerical relativity basics
+  type: method
+  level: tier B
+  round1: gap
+  rung: L10-R2
+  status: taught in Ladder
+  where:
+  - L10
+- id: BB-132
+  area: gr
+  name: Tolman–Oppenheimer–Volkoff equation
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-133
+  area: gr
+  name: Gravitational lensing
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BB-134
+  area: gr
+  name: Cosmological horizons and de Sitter space
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U59
+  - U60
+- id: BB-135
+  area: gr
+  name: Anti-de Sitter space
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U61
+- id: BB-136
+  area: gr
+  name: Gravitational wave detection with interferometers (LIGO)
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U56
+- id: BB-137
+  area: gr
+  name: 'Tests of GR: Pulsar timing, Hulse–Taylor'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+  - U58
+- id: BB-138
+  area: gr
+  name: Black hole information paradox
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U61
+- id: BB-139
+  area: gr
+  name: Quasinormal modes and ringdown
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L10-R3
+  status: taught in Ladder
+  where:
+  - L10
+- id: BB-140
+  area: gr
+  name: Tetrad/spin connection formalism
+  type: math
+  level: tier B
+  round1: gap
+  rung: L10-R1
+  status: taught in Ladder
+  where:
+  - L10
+- id: BB-141
+  area: cosmology
+  name: Cosmological principle and FLRW metric
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-142
+  area: cosmology
+  name: Friedmann equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-143
+  area: cosmology
+  name: Hubble law and cosmological redshift
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-144
+  area: cosmology
+  name: Cosmic distance ladder and luminosity/angular diameter distance
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+  - U59
+- id: BB-145
+  area: cosmology
+  name: Matter, radiation, and Lambda domination eras
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-146
+  area: cosmology
+  name: Cosmological constant and dark energy equation of state
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-147
+  area: cosmology
+  name: LambdaCDM parameters
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-148
+  area: cosmology
+  name: Horizon problem and flatness problem
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-149
+  area: cosmology
+  name: Inflation and slow-roll dynamics
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-150
+  area: cosmology
+  name: Primordial power spectrum and scalar spectral index
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-151
+  area: cosmology
+  name: Tensor modes and tensor-to-scalar ratio
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-152
+  area: cosmology
+  name: Quantum fluctuations during inflation
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-153
+  area: cosmology
+  name: Thermal history of the universe, freeze-out
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-154
+  area: cosmology
+  name: Big bang nucleosynthesis and light element abundances
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-155
+  area: cosmology
+  name: Recombination and last scattering
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-156
+  area: cosmology
+  name: Cosmic microwave background blackbody spectrum
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+  - U39
+- id: BB-157
+  area: cosmology
+  name: CMB acoustic peaks
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-158
+  area: cosmology
+  name: CMB temperature anisotropy angular power spectrum
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-159
+  area: cosmology
+  name: CMB polarization E and B modes
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-160
+  area: cosmology
+  name: Sachs–Wolfe effect and ISW
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-161
+  area: cosmology
+  name: Baryon acoustic oscillations
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-162
+  area: cosmology
+  name: Linear perturbation theory, Jeans instability
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+  - U58
+- id: BB-163
+  area: cosmology
+  name: Matter power spectrum and transfer function
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-164
+  area: cosmology
+  name: Growth of structure and growth factor
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-165
+  area: cosmology
+  name: Press–Schechter and halo mass function
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L09-R3
+  status: taught in Ladder
+  where:
+  - L09
+- id: BB-166
+  area: cosmology
+  name: 'Dark matter evidence: rotation curves, bullet cluster'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-167
+  area: cosmology
+  name: Dark matter relic density (WIMP miracle)
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+  - U60
+- id: BB-168
+  area: cosmology
+  name: Type Ia supernovae and accelerating expansion
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BB-169
+  area: cosmology
+  name: Weak lensing and cosmic shear
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L09-R3
+  status: taught in Ladder
+  where:
+  - L09
+- id: BB-170
+  area: cosmology
+  name: N-body simulations of structure formation
+  type: method
+  level: tier B
+  round1: gap
+  rung: L09-R3
+  status: taught in Ladder
+  where:
+  - L09
+- id: BB-171
+  area: cosmology
+  name: Reionization and 21 cm cosmology
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+  - U58
+- id: BB-172
+  area: cosmology
+  name: Hubble tension
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-173
+  area: cosmology
+  name: Baryogenesis and matter-antimatter asymmetry
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U60
+- id: BB-174
+  area: cosmology
+  name: Cosmological gravitational waves and primordial black holes
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L09-R4
+  status: taught in Ladder
+  where:
+  - L09
+- id: BB-175
+  area: astro
+  name: Stellar structure equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-176
+  area: astro
+  name: Hydrostatic equilibrium
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-177
+  area: astro
+  name: 'Equations of state: ideal, degenerate, radiation pressure'
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U58
+  - U39
+- id: BB-178
+  area: astro
+  name: 'Stellar nuclear burning: pp chain and CNO cycle'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U58
+- id: BB-179
+  area: astro
+  name: Opacity and radiative transfer in stars
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-180
+  area: astro
+  name: Convection and mixing length theory
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U58
+- id: BB-181
+  area: astro
+  name: Hertzsprung–Russell diagram and main sequence
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-182
+  area: astro
+  name: Stellar evolution tracks and mass-luminosity relation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-183
+  area: astro
+  name: Eddington luminosity
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-184
+  area: astro
+  name: Virial theorem for self-gravitating systems
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U11
+- id: BB-185
+  area: astro
+  name: Jeans mass and star formation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-186
+  area: astro
+  name: White dwarfs and the Chandrasekhar limit
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BB-187
+  area: astro
+  name: Neutron stars and pulsars
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-188
+  area: astro
+  name: Supernovae core collapse and thermonuclear
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-189
+  area: astro
+  name: Black hole accretion disks and shakura-Sunyaev
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R2
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-190
+  area: astro
+  name: Active galactic nuclei and quasars
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R2
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-191
+  area: astro
+  name: Radiative transfer equation and opacity
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-192
+  area: astro
+  name: Blackbody radiation and Planck/Wien/Stefan–Boltzmann in astrophysics
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BB-193
+  area: astro
+  name: Synchrotron radiation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+  - U22
+- id: BB-194
+  area: astro
+  name: Bremsstrahlung and inverse Compton scattering
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+  - U58
+- id: BB-195
+  area: astro
+  name: Spectral line formation and Einstein coefficients
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-196
+  area: astro
+  name: Doppler shift and radial velocity method
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+  - U08
+- id: BB-197
+  area: astro
+  name: 'Exoplanet detection: transit and radial velocity'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-198
+  area: astro
+  name: Galaxy rotation curves and Tully–Fisher
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U59
+- id: BB-199
+  area: astro
+  name: Galactic structure and Milky Way dynamics
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R3
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-200
+  area: astro
+  name: Dynamical friction and relaxation time
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R3
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-201
+  area: astro
+  name: Interstellar medium phases and HII regions
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R1
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-202
+  area: astro
+  name: Cosmic rays and Fermi acceleration
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-203
+  area: astro
+  name: Gamma-ray bursts and fireballs
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R4
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-204
+  area: astro
+  name: 'Gravitational wave sources: compact binaries'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U56
+- id: BB-205
+  area: astro
+  name: Solar physics and helioseismology
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BB-206
+  area: astro
+  name: Magnetohydrodynamics in astrophysical settings, dynamos
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-207
+  area: astro
+  name: Bondi accretion and Bondi–Hoyle
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L08-R2
+  status: taught in Ladder
+  where:
+  - L08
+- id: BB-208
+  area: astro
+  name: Astronomical coordinates, magnitudes, and photometry
+  type: experimental
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U58
+- id: BB-209
+  area: astro
+  name: Telescope optics and diffraction limit
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BB-210
+  area: condensed
+  name: Crystal lattices, Bravais lattices, reciprocal lattice
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-211
+  area: condensed
+  name: X-ray, neutron diffraction and structure factor
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-212
+  area: condensed
+  name: Bloch theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-213
+  area: condensed
+  name: Nearly free electron model and band gaps
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-214
+  area: condensed
+  name: Tight-binding model
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-215
+  area: condensed
+  name: Band structure, Fermi surface
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-216
+  area: condensed
+  name: Effective mass and holes
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-217
+  area: condensed
+  name: Drude and Sommerfeld models of metals
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-218
+  area: condensed
+  name: Boltzmann transport equation in solids
+  type: method
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U41
+  - U27
+- id: BB-219
+  area: condensed
+  name: 'Phonons: lattice vibrations and dispersions'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-220
+  area: condensed
+  name: Debye and Einstein models of specific heat
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+  - U24
+- id: BB-221
+  area: condensed
+  name: Anharmonic effects and thermal expansion
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-222
+  area: condensed
+  name: 'Semiconductors: doping, p-n junction'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-223
+  area: condensed
+  name: Transistors and device physics
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-224
+  area: condensed
+  name: Optical properties of solids, excitons
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U41
+- id: BB-225
+  area: condensed
+  name: Dielectric function and plasmons
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+  - U42
+- id: BB-226
+  area: condensed
+  name: de Haas–van Alphen and Shubnikov–de Haas
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-227
+  area: condensed
+  name: Landau levels and Landau diamagnetism
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BB-228
+  area: condensed
+  name: Integer quantum Hall effect
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-229
+  area: condensed
+  name: Fractional quantum Hall effect and Laughlin state
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-230
+  area: condensed
+  name: Berry phase and Berry curvature
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+  - U34
+- id: BB-231
+  area: condensed
+  name: TKNN invariant and Chern number
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-232
+  area: condensed
+  name: Topological insulators
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-233
+  area: condensed
+  name: Dirac and Weyl semimetals
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-234
+  area: condensed
+  name: Graphene band structure
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-235
+  area: condensed
+  name: Second quantization for many-body systems
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BB-236
+  area: condensed
+  name: Hartree–Fock approximation
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BB-237
+  area: condensed
+  name: Density functional theory (Hohenberg–Kohn)
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-238
+  area: condensed
+  name: Landau Fermi liquid theory
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BB-239
+  area: condensed
+  name: Green's functions in many-body theory
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BB-240
+  area: condensed
+  name: Feynman diagrams at finite temperature
+  type: method
+  level: tier B
+  round1: gap
+  rung: L01-R1
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-241
+  area: condensed
+  name: Random phase approximation and screening
+  type: method
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U42
+- id: BB-242
+  area: condensed
+  name: Thomas–Fermi screening
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BB-243
+  area: condensed
+  name: Kondo effect
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-244
+  area: condensed
+  name: Anderson localization
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-245
+  area: condensed
+  name: Mesoscopic transport and Landauer formula
+  type: law
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-246
+  area: condensed
+  name: Weak localization
+  type: concept
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U44
+- id: BB-247
+  area: condensed
+  name: Superconductivity phenomenology and Meissner effect
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-248
+  area: condensed
+  name: London equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-249
+  area: condensed
+  name: BCS theory and gap equation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-250
+  area: condensed
+  name: Cooper pairing
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-251
+  area: condensed
+  name: Ginzburg–Landau theory of superconductors
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-252
+  area: condensed
+  name: Josephson effect and SQUIDs
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-253
+  area: condensed
+  name: Type-II superconductors and vortices
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-254
+  area: condensed
+  name: High-Tc cuprates
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-255
+  area: condensed
+  name: Bose–Einstein condensation and superfluid helium
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+  - U43
+- id: BB-256
+  area: condensed
+  name: Gross–Pitaevskii equation
+  type: law
+  level: tier B
+  round1: gap
+  rung: L02-R3
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-257
+  area: condensed
+  name: Two-fluid model and Landau criterion
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+  - U42
+- id: BB-258
+  area: condensed
+  name: 'Magnetism: Heisenberg model and exchange'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-259
+  area: condensed
+  name: Spin waves and magnons
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-260
+  area: condensed
+  name: Ising model and mean field theory
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-261
+  area: condensed
+  name: Mermin–Wagner theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-262
+  area: condensed
+  name: Landau theory of phase transitions
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-263
+  area: condensed
+  name: Critical exponents and universality
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-264
+  area: condensed
+  name: Kosterlitz–Thouless transition
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-265
+  area: condensed
+  name: Quantum phase transitions
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R3
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-266
+  area: condensed
+  name: Hubbard model and Mott insulators
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+  - U44
+- id: BB-267
+  area: condensed
+  name: Spin liquids and frustrated magnetism
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R4
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-268
+  area: condensed
+  name: Quantum Monte Carlo for lattice models
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-269
+  area: condensed
+  name: Density matrix renormalization group
+  type: method
+  level: tier B
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U44
+- id: BB-270
+  area: condensed
+  name: Quantum spin chains and Bethe ansatz
+  type: method
+  level: tier B
+  round1: gap
+  rung: L01-R4
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-271
+  area: condensed
+  name: Luttinger liquid and bosonization
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R4
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-272
+  area: condensed
+  name: Symmetry breaking and Goldstone bosons in condensed matter
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+  - U43
+- id: BB-273
+  area: condensed
+  name: Topological order and anyons
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-274
+  area: condensed
+  name: Quasicrystals and amorphous solids
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-275
+  area: condensed
+  name: Defects, dislocations, and mechanical properties
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-276
+  area: condensed
+  name: Thermoelectric effects
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R1
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-277
+  area: condensed
+  name: Hall effect and magnetoresistance
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+  - U18
+- id: BB-278
+  area: condensed
+  name: Scanning tunneling microscopy and ARPES
+  type: experimental
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U41
+- id: BB-279
+  area: condensed
+  name: Neutron scattering and dynamic structure factor
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L01-R1
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-280
+  area: condensed
+  name: Electron-phonon interaction and polarons
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+  - U41
+- id: BB-281
+  area: condensed
+  name: Fermi liquid instabilities, charge density waves
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L01-R3
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-282
+  area: amo
+  name: 'Atomic structure: fine structure, hyperfine structure'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BB-283
+  area: amo
+  name: Zeeman and Stark effects
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BB-284
+  area: amo
+  name: LS and jj coupling, term symbols
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-285
+  area: amo
+  name: Hartree–Fock for atoms and quantum defect theory
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-286
+  area: amo
+  name: Selection rules and dipole transitions
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+  - U32
+- id: BB-287
+  area: amo
+  name: Einstein A and B coefficients
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-288
+  area: amo
+  name: Lifetimes, linewidths, and line broadening
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-289
+  area: amo
+  name: Two-level atom and Rabi oscillations
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+  - U36
+- id: BB-290
+  area: amo
+  name: Optical Bloch equations
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-291
+  area: amo
+  name: Rotating wave approximation
+  type: method
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U36
+  - U29
+- id: BB-292
+  area: amo
+  name: Dressed states and AC Stark shift
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U36
+- id: BB-293
+  area: amo
+  name: Autler–Townes splitting and EIT
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L02-R2
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-294
+  area: amo
+  name: 'Laser basics: gain, cavity, and modes'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-295
+  area: amo
+  name: Laser rate equations and threshold
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-296
+  area: amo
+  name: Doppler cooling
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-297
+  area: amo
+  name: Magneto-optical trap
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-298
+  area: amo
+  name: Sub-Doppler cooling and Sisyphus
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L02-R1
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-299
+  area: amo
+  name: Optical tweezers and lattices
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U36
+  - U39
+- id: BB-300
+  area: amo
+  name: Evaporative cooling and BEC in trapped gases
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+  - U39
+- id: BB-301
+  area: amo
+  name: Feshbach resonances
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L02-R3
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-302
+  area: amo
+  name: Ultracold Fermi gases, BEC–BCS crossover
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L02-R3
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-303
+  area: amo
+  name: Atomic clocks and frequency standards
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-304
+  area: amo
+  name: Ramsey spectroscopy
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-305
+  area: amo
+  name: Ion traps (Paul trap)
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L02-R1
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-306
+  area: amo
+  name: Cavity QED and Jaynes–Cummings model
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U36
+- id: BB-307
+  area: amo
+  name: Quantization of the electromagnetic field
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+- id: BB-308
+  area: amo
+  name: Coherent states and squeezed states
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U31
+- id: BB-309
+  area: amo
+  name: Photon statistics and Hanbury Brown–Twiss
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BB-310
+  area: amo
+  name: Hong–Ou–Mandel effect
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L04-R4
+  status: taught in Ladder
+  where:
+  - L04
+- id: BB-311
+  area: amo
+  name: Spontaneous emission and Wigner–Weisskopf
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+  - U46
+- id: BB-312
+  area: amo
+  name: Density matrix and Lindblad master equation
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-313
+  area: amo
+  name: Quantum noise and input-output theory
+  type: method
+  level: tier B
+  round1: gap
+  rung: L02-R4
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-314
+  area: amo
+  name: 'Nonlinear optics: second harmonic generation, phase matching'
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U20
+- id: BB-315
+  area: amo
+  name: 'Molecular spectra: rotational, vibrational, electronic'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-316
+  area: amo
+  name: Born–Oppenheimer approximation
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-317
+  area: amo
+  name: Franck–Condon principle
+  type: law
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-318
+  area: amo
+  name: Molecular bonding and potential energy surfaces
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BB-319
+  area: amo
+  name: Atomic collisions and scattering length
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BB-320
+  area: amo
+  name: Ultrafast optics and high-harmonic generation
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L04-R3
+  status: taught in Ladder
+  where:
+  - L04
+- id: BB-321
+  area: qinfo
+  name: Qubits and Bloch sphere
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+  - U38
+- id: BB-322
+  area: qinfo
+  name: Density matrices and mixed states
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-323
+  area: qinfo
+  name: Entanglement and Schmidt decomposition
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U38
+- id: BB-324
+  area: qinfo
+  name: Bell inequalities and CHSH
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-325
+  area: qinfo
+  name: EPR paradox and local hidden variables
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-326
+  area: qinfo
+  name: Quantum measurement, POVMs
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U38
+- id: BB-327
+  area: qinfo
+  name: Quantum gates and circuits
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-328
+  area: qinfo
+  name: No-cloning theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-329
+  area: qinfo
+  name: Quantum teleportation
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-330
+  area: qinfo
+  name: Superdense coding
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-331
+  area: qinfo
+  name: Quantum Fourier transform
+  type: method
+  level: tier B
+  round1: gap
+  rung: L03-R2
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-332
+  area: qinfo
+  name: Shor's algorithm
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-333
+  area: qinfo
+  name: Grover's search
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-334
+  area: qinfo
+  name: Quantum complexity classes BQP
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L03-R2
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-335
+  area: qinfo
+  name: 'Entropy: von Neumann and entanglement entropy'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-336
+  area: qinfo
+  name: Quantum channels and Kraus operators
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L03-R1
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-337
+  area: qinfo
+  name: Decoherence and T1/T2 times
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+  - U29
+- id: BB-338
+  area: qinfo
+  name: Quantum error correction codes
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-339
+  area: qinfo
+  name: Surface code idea
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L03-R3
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-340
+  area: qinfo
+  name: Threshold theorem
+  type: law
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-341
+  area: qinfo
+  name: Quantum key distribution BB84
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BB-342
+  area: qinfo
+  name: Quantum simulation (Feynman, Trotterization)
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U38
+- id: BB-343
+  area: qinfo
+  name: Variational quantum eigensolver
+  type: method
+  level: tier B
+  round1: gap
+  rung: L03-R2
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-344
+  area: qinfo
+  name: Superconducting qubits (transmon)
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L03-R4
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-345
+  area: qinfo
+  name: Trapped-ion and neutral-atom qubits
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L03-R4
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-346
+  area: qinfo
+  name: Area laws and tensor networks
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+  - U38
+- id: BB-347
+  area: qinfo
+  name: Holevo bound and quantum capacity
+  type: law
+  level: tier B
+  round1: gap
+  rung: L03-R1
+  status: taught in Ladder
+  where:
+  - L03
+- id: BB-348
+  area: plasma
+  name: Plasma definition, Debye shielding
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-349
+  area: plasma
+  name: Plasma frequency and plasma parameter
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U20
+- id: BB-350
+  area: plasma
+  name: 'Single particle orbits: E×B, grad-B drifts'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U18
+- id: BB-351
+  area: plasma
+  name: Adiabatic invariants and magnetic mirrors
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U12
+- id: BB-352
+  area: plasma
+  name: Vlasov equation and kinetic theory
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-353
+  area: plasma
+  name: Landau damping
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-354
+  area: plasma
+  name: 'Fluid description: two-fluid equations'
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U57
+- id: BB-355
+  area: plasma
+  name: Magnetohydrodynamics equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-356
+  area: plasma
+  name: 'MHD waves: Alfvén and magnetosonic'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-357
+  area: plasma
+  name: MHD equilibrium and Grad–Shafranov
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L13-R1
+  status: taught in Ladder
+  where:
+  - L13
+- id: BB-358
+  area: plasma
+  name: 'MHD instabilities: kink, sausage, interchange, Rayleigh–Taylor'
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L13-R1
+  status: taught in Ladder
+  where:
+  - L13
+- id: BB-359
+  area: plasma
+  name: Magnetic reconnection
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-360
+  area: plasma
+  name: Plasma waves in cold plasma and dispersion relations
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U20
+  - U57
+- id: BB-361
+  area: plasma
+  name: 'Collisional processes: Coulomb logarithm, resistivity'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-362
+  area: plasma
+  name: Debye length and sheaths
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U42
+- id: BB-363
+  area: plasma
+  name: 'Magnetic confinement fusion: tokamak, stellarator'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-364
+  area: plasma
+  name: Lawson criterion
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-365
+  area: plasma
+  name: Inertial confinement fusion
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-366
+  area: plasma
+  name: Laser–plasma interaction
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L13-R4
+  status: taught in Ladder
+  where:
+  - L13
+- id: BB-367
+  area: plasma
+  name: 'Space plasmas: solar wind and magnetosphere'
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L13-R4
+  status: taught in Ladder
+  where:
+  - L13
+- id: BB-368
+  area: plasma
+  name: Particle-in-cell simulations
+  type: method
+  level: tier B
+  round1: gap
+  rung: L13-R2
+  status: taught in Ladder
+  where:
+  - L13
+- id: BB-369
+  area: fluids
+  name: Continuity and Euler equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BB-370
+  area: fluids
+  name: Navier–Stokes equations
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BB-371
+  area: fluids
+  name: Bernoulli's theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BB-372
+  area: fluids
+  name: Stress and strain tensors, elasticity
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BB-373
+  area: fluids
+  name: Hooke's law and elastic waves
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+  - U05
+- id: BB-374
+  area: fluids
+  name: Viscosity and Reynolds number scaling
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BB-375
+  area: fluids
+  name: Dimensional analysis and Buckingham pi
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+  - U09
+- id: BB-376
+  area: fluids
+  name: Potential flow and d'Alembert paradox
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BB-377
+  area: fluids
+  name: Vorticity dynamics and Kelvin's circulation theorem
+  type: law
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U09
+- id: BB-378
+  area: fluids
+  name: Stokes flow and low-Reynolds number
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+  - U09
+- id: BB-379
+  area: fluids
+  name: Boundary layers (Prandtl)
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-380
+  area: fluids
+  name: Lift, drag, and aerodynamic forces
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R4
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-381
+  area: fluids
+  name: Surface waves and gravity-capillary dispersion
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U45
+- id: BB-382
+  area: fluids
+  name: Sound waves and acoustics
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+  - U27
+- id: BB-383
+  area: fluids
+  name: Shock waves and Rankine–Hugoniot
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-384
+  area: fluids
+  name: Compressible flow and Mach number
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-385
+  area: fluids
+  name: Rayleigh–Bénard convection and Rayleigh number
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-386
+  area: fluids
+  name: Kelvin–Helmholtz and Rayleigh–Taylor instabilities
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-387
+  area: fluids
+  name: 'Turbulence: Kolmogorov 1941 scaling'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+- id: BB-388
+  area: fluids
+  name: Energy cascade and Richardson
+  type: concept
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U57
+- id: BB-389
+  area: fluids
+  name: Rotating fluids, Coriolis, geostrophic balance
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R2
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-390
+  area: fluids
+  name: Hydrodynamic stability and linear stability analysis
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U57
+  - U14
+- id: BB-391
+  area: fluids
+  name: Lattice Boltzmann and CFD basics
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R1
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-392
+  area: fluids
+  name: Solitons and KdV equation
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R4
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-393
+  area: fluids
+  name: Elastic beams, plates, buckling
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R4
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-394
+  area: nonlinear
+  name: Fixed points and linear stability
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-395
+  area: nonlinear
+  name: 'Bifurcations: saddle-node, pitchfork, Hopf'
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-396
+  area: nonlinear
+  name: Phase portraits and limit cycles
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-397
+  area: nonlinear
+  name: Poincaré–Bendixson theorem
+  type: law
+  level: tier B
+  round1: gap
+  rung: L14-R1
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-398
+  area: nonlinear
+  name: Logistic map and period doubling
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-399
+  area: nonlinear
+  name: Feigenbaum universality
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+  - U40
+- id: BB-400
+  area: nonlinear
+  name: Lyapunov exponents
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-401
+  area: nonlinear
+  name: Strange attractors, Lorenz system
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U14
+- id: BB-402
+  area: nonlinear
+  name: Fractal dimension
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U14
+- id: BB-403
+  area: nonlinear
+  name: Hamiltonian chaos, KAM theorem
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-404
+  area: nonlinear
+  name: Poincaré sections
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-405
+  area: nonlinear
+  name: Synchronization and Kuramoto model
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R1
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-406
+  area: nonlinear
+  name: Pattern formation and Turing instability
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-407
+  area: nonlinear
+  name: Reaction-diffusion systems
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-408
+  area: nonlinear
+  name: Nonlinear oscillators and Duffing equation
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-409
+  area: soft_bio
+  name: Polymer chain statistics and random walks
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+  - U23
+- id: BB-410
+  area: soft_bio
+  name: Flory exponent
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-411
+  area: soft_bio
+  name: Rubber elasticity and entropic force
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-412
+  area: soft_bio
+  name: Brownian motion and Einstein relation
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BB-413
+  area: soft_bio
+  name: Langevin equation
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BB-414
+  area: soft_bio
+  name: Fokker–Planck equation
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BB-415
+  area: soft_bio
+  name: Fluctuation-dissipation theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BB-416
+  area: soft_bio
+  name: Diffusion equation and first-passage times
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U27
+- id: BB-417
+  area: soft_bio
+  name: Liquid crystals and nematic order
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-418
+  area: soft_bio
+  name: Colloids and DLVO theory
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-419
+  area: soft_bio
+  name: Self-assembly and micelles, critical micelle concentration
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-420
+  area: soft_bio
+  name: Membranes and bending rigidity
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-421
+  area: soft_bio
+  name: Surface tension, wetting, capillarity
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-422
+  area: soft_bio
+  name: Glass transition and jamming
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-423
+  area: soft_bio
+  name: Granular matter
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R3
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-424
+  area: soft_bio
+  name: Active matter and Vicsek model
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-425
+  area: soft_bio
+  name: Reptation and polymer dynamics
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R2
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-426
+  area: soft_bio
+  name: Viscoelasticity and rheology
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R2
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-427
+  area: soft_bio
+  name: Protein folding and energy landscapes
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R3
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-428
+  area: soft_bio
+  name: Molecular motors and ratchets
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-429
+  area: soft_bio
+  name: 'Neuron membrane: Hodgkin–Huxley, cable equation'
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R1
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-430
+  area: soft_bio
+  name: Entropic forces, osmotic pressure and Donnan equilibrium
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+  - U25
+- id: BB-431
+  area: soft_bio
+  name: Low Reynolds number swimming, Purcell
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U45
+- id: BB-432
+  area: soft_bio
+  name: Population dynamics, Lotka–Volterra
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L14-R1
+  status: taught in Ladder
+  where:
+  - L14
+- id: BB-433
+  area: soft_bio
+  name: Stochastic gene expression and chemical master equation
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L12-R1
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-434
+  area: soft_bio
+  name: Single-molecule force spectroscopy
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L12-R2
+  status: taught in Ladder
+  where:
+  - L12
+- id: BB-435
+  area: computational
+  name: Floating-point arithmetic and numerical error
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U02
+- id: BB-436
+  area: computational
+  name: Numerical integration (Simpson, Gaussian quadrature)
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U02
+- id: BB-437
+  area: computational
+  name: Root finding and Newton's method
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U02
+- id: BB-438
+  area: computational
+  name: 'ODE integration: Runge–Kutta'
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BB-439
+  area: computational
+  name: Symplectic integrators (leapfrog, Verlet)
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+  - U14
+- id: BB-440
+  area: computational
+  name: 'Linear algebra: LU, QR, SVD'
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U07
+- id: BB-441
+  area: computational
+  name: Eigenvalue solvers and diagonalization
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+- id: BB-442
+  area: computational
+  name: Fast Fourier transform
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BB-443
+  area: computational
+  name: Finite-difference methods for PDEs
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+  - U16
+- id: BB-444
+  area: computational
+  name: Stability analysis, CFL condition
+  type: concept
+  level: tier B
+  round1: gap
+  rung: L15-R1
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-445
+  area: computational
+  name: Finite element method
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R2
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-446
+  area: computational
+  name: Spectral methods
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R1
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-447
+  area: computational
+  name: Monte Carlo integration
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-448
+  area: computational
+  name: Metropolis algorithm
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-449
+  area: computational
+  name: Importance sampling and Markov chain Monte Carlo
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+  - U40
+- id: BB-450
+  area: computational
+  name: Cluster algorithms and critical slowing down
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R3
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-451
+  area: computational
+  name: Molecular dynamics with thermostats
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U26
+- id: BB-452
+  area: computational
+  name: Lennard–Jones potential
+  type: concept
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U26
+- id: BB-453
+  area: computational
+  name: Exact diagonalization and Lanczos
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R2
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-454
+  area: computational
+  name: Tensor network and DMRG numerics
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+- id: BB-455
+  area: computational
+  name: Quantum Monte Carlo (VMC, DMC)
+  type: method
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U44
+  - U34
+- id: BB-456
+  area: computational
+  name: 'Optimization: gradient descent, simulated annealing'
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U23
+  - U40
+- id: BB-457
+  area: computational
+  name: Random number generation
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U23
+- id: BB-458
+  area: computational
+  name: Finite-size scaling
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BB-459
+  area: computational
+  name: Parallel computing and HPC
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R5
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-460
+  area: computational
+  name: Machine learning in physics (neural nets)
+  type: method
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U53
+- id: BB-461
+  area: computational
+  name: Automatic differentiation
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R4
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-462
+  area: computational
+  name: Sparse matrices and iterative solvers (conjugate gradient)
+  type: method
+  level: tier B
+  round1: gap
+  rung: L15-R2
+  status: taught in Ladder
+  where:
+  - L15
+- id: BB-463
+  area: experimental
+  name: Maximum likelihood fitting
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-464
+  area: experimental
+  name: Least squares and chi-square fitting
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-465
+  area: experimental
+  name: Error propagation
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+  - U01
+- id: BB-466
+  area: experimental
+  name: Poisson, Gaussian, and binomial distributions
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-467
+  area: experimental
+  name: Central limit theorem
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-468
+  area: experimental
+  name: Confidence intervals and hypothesis testing
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-469
+  area: experimental
+  name: Bayesian inference and priors
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BB-470
+  area: experimental
+  name: p-values and significance (5 sigma)
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+  - U23
+- id: BB-471
+  area: experimental
+  name: Systematic uncertainties
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-472
+  area: experimental
+  name: Monte Carlo simulation and unfolding
+  type: method
+  level: tier B
+  round1: gap
+  rung: L06-R2
+  status: taught in Ladder
+  where:
+  - L06
+- id: BB-473
+  area: experimental
+  name: Look-elsewhere effect
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-474
+  area: experimental
+  name: Signal-to-noise and Johnson noise
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+  - U53
+- id: BB-475
+  area: experimental
+  name: Shot noise and 1/f noise
+  type: concept
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+  - U53
+- id: BB-476
+  area: experimental
+  name: Lock-in amplification
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-477
+  area: experimental
+  name: Fourier analysis and spectral estimation, Nyquist
+  type: method
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+  - U53
+  - U27
+- id: BB-478
+  area: experimental
+  name: Vacuum technology and pumps
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-479
+  area: experimental
+  name: Cryogenics and dilution refrigerators
+  type: experimental
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-480
+  area: experimental
+  name: 'Photodetectors: PMT, photodiode, CCD'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-481
+  area: experimental
+  name: Bethe–Bloch energy loss
+  type: law
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-482
+  area: experimental
+  name: 'Radiation detectors: scintillators, gas, semiconductor'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-483
+  area: experimental
+  name: Calorimetry and tracking
+  type: experimental
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-484
+  area: experimental
+  name: 'Particle accelerators: synchrotrons, beam optics'
+  type: experimental
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-485
+  area: experimental
+  name: Interferometry
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BB-486
+  area: experimental
+  name: 'Optics: Gaussian beams and cavities'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+  - U22
+- id: BB-487
+  area: experimental
+  name: 'Electronics: op-amps, feedback, filters'
+  type: experimental
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+  - U18
+- id: BB-488
+  area: experimental
+  name: Superconducting magnets and SQUID magnetometry
+  type: experimental
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BB-489
+  area: experimental
+  name: Electron microscopy and AFM
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-490
+  area: experimental
+  name: Mass spectrometry
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L02-R1
+  status: taught in Ladder
+  where:
+  - L02
+- id: BB-491
+  area: experimental
+  name: Time-of-flight and coincidence techniques
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L06-R1
+  status: taught in Ladder
+  where:
+  - L06
+- id: BB-492
+  area: experimental
+  name: Trigger and data acquisition systems
+  type: experimental
+  level: tier B
+  round1: gap
+  rung: L06-R1
+  status: taught in Ladder
+  where:
+  - L06
+- id: BB-493
+  area: experimental
+  name: Blinding and cross-checks
+  type: concept
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BB-494
+  area: math_adv
+  name: 'Group theory: Lie groups and Lie algebras'
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+  - U11
+  - U32
+- id: BB-495
+  area: math_adv
+  name: Representation theory of SU(2) and SU(3)
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+  - U32
+- id: BB-496
+  area: math_adv
+  name: Lorentz and Poincaré groups
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U47
+  - U15
+- id: BB-497
+  area: math_adv
+  name: Clifford algebras and spinors
+  type: math
+  level: tier B
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U47
+- id: BB-498
+  area: math_adv
+  name: Young tableaux and tensor products of reps
+  type: math
+  level: tier B
+  round1: gap
+  rung: L05-R2
+  status: taught in Ladder
+  where:
+  - L05
+- id: BB-499
+  area: math_adv
+  name: Differential manifolds and tangent spaces
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U54
+- id: BB-500
+  area: math_adv
+  name: Differential forms and exterior calculus
+  type: math
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U54
+- id: BB-501
+  area: math_adv
+  name: Stokes' theorem on manifolds
+  type: math
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U54
+- id: BB-502
+  area: math_adv
+  name: Lie derivatives
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-503
+  area: math_adv
+  name: Fiber bundles and connections
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-504
+  area: math_adv
+  name: Homotopy groups and topological defects
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-505
+  area: math_adv
+  name: Homology, Euler characteristic
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-506
+  area: math_adv
+  name: Chern–Simons and characteristic classes
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R1
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-507
+  area: math_adv
+  name: 'Complex analysis: residues and contour integrals'
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BB-508
+  area: math_adv
+  name: Analytic continuation and branch cuts
+  type: math
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U20
+- id: BB-509
+  area: math_adv
+  name: Saddle point method
+  type: math
+  level: tier A
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U31
+  - U23
+- id: BB-510
+  area: math_adv
+  name: Asymptotic expansions and WKB
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U31
+- id: BB-511
+  area: math_adv
+  name: Green's functions for PDEs
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+  - U17
+  - U22
+- id: BB-512
+  area: math_adv
+  name: 'Special functions: Bessel, Legendre, spherical harmonics'
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BB-513
+  area: math_adv
+  name: Sturm–Liouville theory
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BB-514
+  area: math_adv
+  name: Fourier and Laplace transforms
+  type: math
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U08
+  - U18
+- id: BB-515
+  area: math_adv
+  name: Distributions and delta functions
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BB-516
+  area: math_adv
+  name: Hilbert space and operator theory
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+  - U29
+- id: BB-517
+  area: math_adv
+  name: Functional derivative and functional integrals
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+  - U10
+- id: BB-518
+  area: math_adv
+  name: Gaussian integrals and Grassmann variables
+  type: math
+  level: tier A
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U48
+- id: BB-519
+  area: math_adv
+  name: Zeta-function regularization
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R2
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-520
+  area: math_adv
+  name: Probability and stochastic processes
+  type: math
+  level: tier A
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+  - U27
+- id: BB-521
+  area: math_adv
+  name: Perturbation theory and Borel summation
+  type: math
+  level: tier B
+  round1: gap
+  rung: L11-R2
+  status: taught in Ladder
+  where:
+  - L11
+- id: BB-522
+  area: math_adv
+  name: Random matrix theory
+  type: math
+  level: tier B
+  round1: gap
+  rung: L01-R2
+  status: taught in Ladder
+  where:
+  - L01
+- id: BB-523
+  area: math_adv
+  name: Elliptic integrals and elliptic functions
+  type: math
+  level: tier B
+  round1: gap
+  rung: L14-R1
+  status: taught in Ladder
+  where:
+  - L14
+- id: BC-001
+  area: mechanics
+  name: Newton's laws
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U03
+- id: BC-002
+  area: mechanics
+  name: Inertial frames and Galilean relativity
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U03
+- id: BC-003
+  area: mechanics
+  name: Projectile motion with air resistance
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U03
+- id: BC-004
+  area: mechanics
+  name: Work-energy theorem
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-005
+  area: mechanics
+  name: Conservative forces and potential energy
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-006
+  area: mechanics
+  name: Energy conservation in one dimension
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-007
+  area: mechanics
+  name: Momentum conservation and collisions
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-008
+  area: mechanics
+  name: Elastic and inelastic collisions
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-009
+  area: mechanics
+  name: Center of mass and two-body reduction
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+  - U06
+- id: BC-010
+  area: mechanics
+  name: Variable-mass systems and rocket equation
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-011
+  area: mechanics
+  name: Angular momentum and torque
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U04
+- id: BC-012
+  area: mechanics
+  name: Central force motion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U11
+- id: BC-013
+  area: mechanics
+  name: Effective potential for radial motion
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+- id: BC-014
+  area: mechanics
+  name: Kepler's laws
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+- id: BC-015
+  area: mechanics
+  name: Orbit equation and conic sections
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+- id: BC-016
+  area: mechanics
+  name: Kepler problem and Laplace-Runge-Lenz vector
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U11
+- id: BC-017
+  area: mechanics
+  name: Rutherford scattering and cross section
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+  - U11
+- id: BC-018
+  area: mechanics
+  name: Classical scattering by central potentials
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U11
+- id: BC-019
+  area: mechanics
+  name: Non-inertial frames and fictitious forces
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-020
+  area: mechanics
+  name: Coriolis force and Foucault pendulum
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-021
+  area: mechanics
+  name: Simple harmonic oscillator
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-022
+  area: mechanics
+  name: Damped oscillator
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-023
+  area: mechanics
+  name: Driven oscillator and resonance
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-024
+  area: mechanics
+  name: Quality factor
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-025
+  area: mechanics
+  name: Coupled oscillators and normal modes
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+- id: BC-026
+  area: mechanics
+  name: Small oscillations about equilibrium
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+  - U05
+- id: BC-027
+  area: mechanics
+  name: Waves on a string and normal modes of continuous systems
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-028
+  area: mechanics
+  name: Constraints and generalized coordinates
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-029
+  area: mechanics
+  name: D'Alembert's principle
+  type: law
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U10
+- id: BC-030
+  area: mechanics
+  name: Principle of least action
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-031
+  area: mechanics
+  name: Calculus of variations and Euler-Lagrange equation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-032
+  area: mechanics
+  name: Lagrange's equations
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-033
+  area: mechanics
+  name: Lagrange multipliers for constraints
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-034
+  area: mechanics
+  name: Cyclic coordinates and conserved momenta
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-035
+  area: mechanics
+  name: Noether's theorem
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U11
+- id: BC-036
+  area: mechanics
+  name: Lagrangian for charged particle in EM field
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-037
+  area: mechanics
+  name: Hamilton's equations
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-038
+  area: mechanics
+  name: Legendre transformation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-039
+  area: mechanics
+  name: Phase space and Liouville's theorem
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-040
+  area: mechanics
+  name: Poisson brackets
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-041
+  area: mechanics
+  name: Canonical transformations
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-042
+  area: mechanics
+  name: Generating functions
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-043
+  area: mechanics
+  name: Hamilton-Jacobi equation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-044
+  area: mechanics
+  name: Action-angle variables
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-045
+  area: mechanics
+  name: Adiabatic invariants
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-046
+  area: mechanics
+  name: Canonical perturbation theory
+  type: method
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U14
+- id: BC-047
+  area: mechanics
+  name: Integrability and chaos basics
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BC-048
+  area: mechanics
+  name: Rigid body kinematics and rotation matrices
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-049
+  area: mechanics
+  name: Inertia tensor and principal axes
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-050
+  area: mechanics
+  name: Euler's equations for rigid body
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-051
+  area: mechanics
+  name: Euler angles
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-052
+  area: mechanics
+  name: Free rotation of symmetric top
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-053
+  area: mechanics
+  name: Heavy symmetric top and precession
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U13
+- id: BC-054
+  area: mechanics
+  name: Stress and strain in elastic media
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-055
+  area: mechanics
+  name: Fluid statics and Bernoulli's equation
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-056
+  area: mechanics
+  name: Euler equation for ideal fluids
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-057
+  area: mechanics
+  name: Continuity equation and incompressible flow
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-058
+  area: mechanics
+  name: Viscosity and Navier-Stokes equation
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-059
+  area: mechanics
+  name: Moment of inertia and parallel-axis theorem
+  type: method
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U04
+- id: BC-060
+  area: mechanics
+  name: Rolling motion
+  type: problem_type
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U04
+- id: BC-061
+  area: em
+  name: Coulomb's law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-062
+  area: em
+  name: Electric field and superposition
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-063
+  area: em
+  name: Gauss's law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-064
+  area: em
+  name: Electric potential
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-065
+  area: em
+  name: Poisson and Laplace equations
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-066
+  area: em
+  name: Uniqueness theorems
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-067
+  area: em
+  name: Electrostatic energy and field energy density
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-068
+  area: em
+  name: Conductors and induced charge
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-069
+  area: em
+  name: Capacitance and capacitors
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-070
+  area: em
+  name: Method of images
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-071
+  area: em
+  name: Separation of variables in Cartesian coordinates
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-072
+  area: em
+  name: Separation of variables in spherical coordinates
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-073
+  area: em
+  name: Separation of variables in cylindrical coordinates
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-074
+  area: em
+  name: Legendre polynomials in potential problems
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-075
+  area: em
+  name: Green's functions for electrostatics
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+  - U17
+- id: BC-076
+  area: em
+  name: Multipole expansion
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-077
+  area: em
+  name: Electric dipole fields and torque
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-078
+  area: em
+  name: Polarization and bound charge
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-079
+  area: em
+  name: Electric displacement field D
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-080
+  area: em
+  name: Linear dielectrics and boundary conditions
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-081
+  area: em
+  name: Dielectric sphere in uniform field
+  type: problem_type
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U17
+- id: BC-082
+  area: em
+  name: Ohm's law and resistivity
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-083
+  area: em
+  name: Kirchhoff's rules
+  type: law
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U18
+- id: BC-084
+  area: em
+  name: RC RL and RLC circuits
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-085
+  area: em
+  name: AC circuits and impedance
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-086
+  area: em
+  name: Resonance and power in AC circuits
+  type: problem_type
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U18
+  - U05
+- id: BC-087
+  area: em
+  name: Biot-Savart law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-088
+  area: em
+  name: Ampere's law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-089
+  area: em
+  name: Magnetic vector potential
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-090
+  area: em
+  name: Magnetic dipole and multipole expansion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+  - U17
+- id: BC-091
+  area: em
+  name: Lorentz force
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-092
+  area: em
+  name: Charged particle motion in uniform fields
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-093
+  area: em
+  name: Magnetization and H field
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-094
+  area: em
+  name: Boundary conditions for B and H
+  type: concept
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U20
+  - U18
+- id: BC-095
+  area: em
+  name: Faraday's law of induction
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-096
+  area: em
+  name: Lenz's law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-097
+  area: em
+  name: Self and mutual inductance
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-098
+  area: em
+  name: Magnetic energy
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U18
+- id: BC-099
+  area: em
+  name: Displacement current
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-100
+  area: em
+  name: Maxwell's equations in vacuum
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-101
+  area: em
+  name: Maxwell's equations in matter
+  type: law
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U19
+  - U17
+  - U18
+- id: BC-102
+  area: em
+  name: Electromagnetic potentials and gauge freedom
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-103
+  area: em
+  name: Lorenz and Coulomb gauges
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-104
+  area: em
+  name: Retarded potentials
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-105
+  area: em
+  name: Liénard-Wiechert potentials
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-106
+  area: em
+  name: Poynting theorem and Poynting vector
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-107
+  area: em
+  name: Maxwell stress tensor
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-108
+  area: em
+  name: Electromagnetic momentum and radiation pressure
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-109
+  area: em
+  name: Conservation laws of electrodynamics
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-110
+  area: em
+  name: Plane electromagnetic waves
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-111
+  area: em
+  name: Wave polarization
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-112
+  area: em
+  name: Stokes parameters and Jones calculus
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+  - U19
+- id: BC-113
+  area: em
+  name: Reflection and refraction at interfaces
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-114
+  area: em
+  name: Fresnel equations
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-115
+  area: em
+  name: Brewster angle and total internal reflection
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-116
+  area: em
+  name: Dispersion in dielectrics and Drude-Lorentz model
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-117
+  area: em
+  name: Waveguides and cavity resonators
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-118
+  area: em
+  name: Electric dipole radiation
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-119
+  area: em
+  name: Larmor formula
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-120
+  area: em
+  name: Antenna radiation patterns
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-121
+  area: em
+  name: Radiation from relativistic charges
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-122
+  area: em
+  name: Synchrotron radiation
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-123
+  area: em
+  name: Thomson and Rayleigh scattering
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U22
+- id: BC-124
+  area: em
+  name: Scattering of waves by small particles
+  type: problem_type
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U22
+- id: BC-125
+  area: em
+  name: Geometrical optics and Fermat's principle
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+  - U10
+- id: BC-126
+  area: em
+  name: Thin lenses and mirrors
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-127
+  area: em
+  name: Young's double slit interference
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-128
+  area: em
+  name: Thin-film interference
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-129
+  area: em
+  name: Michelson interferometer
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-130
+  area: em
+  name: Fabry-Perot interferometer
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-131
+  area: em
+  name: Fraunhofer diffraction by a slit
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+  - U21
+- id: BC-132
+  area: em
+  name: Diffraction grating
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-133
+  area: em
+  name: Fresnel diffraction and zone plates
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-134
+  area: em
+  name: Huygens-Fresnel principle and Kirchhoff diffraction
+  type: concept
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U21
+  - U08
+- id: BC-135
+  area: em
+  name: Rayleigh resolution criterion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-136
+  area: quantum
+  name: Photoelectric effect
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-137
+  area: quantum
+  name: Blackbody radiation and Planck's law
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-138
+  area: quantum
+  name: Compton scattering
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-139
+  area: quantum
+  name: de Broglie waves and wave-particle duality
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-140
+  area: quantum
+  name: Wave function and Born interpretation
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+  - U29
+- id: BC-141
+  area: quantum
+  name: Time-dependent Schrödinger equation
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-142
+  area: quantum
+  name: Time-independent Schrödinger equation
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-143
+  area: quantum
+  name: Probability current and continuity
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-144
+  area: quantum
+  name: Stationary states
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-145
+  area: quantum
+  name: Infinite square well
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-146
+  area: quantum
+  name: Finite square well
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-147
+  area: quantum
+  name: Delta-function potential
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-148
+  area: quantum
+  name: Potential step and barrier tunneling
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-149
+  area: quantum
+  name: Transmission and reflection coefficients
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-150
+  area: quantum
+  name: Double well and tunneling splitting
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-151
+  area: quantum
+  name: Bloch's theorem and Kronig-Penney model
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+  - U30
+- id: BC-152
+  area: quantum
+  name: Harmonic oscillator by analytic method
+  type: problem_type
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U31
+- id: BC-153
+  area: quantum
+  name: Ladder operators for harmonic oscillator
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U31
+- id: BC-154
+  area: quantum
+  name: Hilbert space and Dirac notation
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+  - U30
+- id: BC-155
+  area: quantum
+  name: Observables as Hermitian operators
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-156
+  area: quantum
+  name: Commutators and compatible observables
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-157
+  area: quantum
+  name: Heisenberg uncertainty principle
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+  - U29
+- id: BC-158
+  area: quantum
+  name: Generalized uncertainty relation
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-159
+  area: quantum
+  name: Position and momentum representations
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-160
+  area: quantum
+  name: Expectation values and Ehrenfest's theorem
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U30
+- id: BC-161
+  area: quantum
+  name: Measurement and collapse postulate
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+  - U38
+- id: BC-162
+  area: quantum
+  name: Schrödinger Heisenberg and interaction pictures
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U31
+  - U34
+- id: BC-163
+  area: quantum
+  name: Unitary time evolution
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-164
+  area: quantum
+  name: Two-level systems
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-165
+  area: quantum
+  name: Spin-1/2 and Pauli matrices
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-166
+  area: quantum
+  name: Stern-Gerlach experiment
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-167
+  area: quantum
+  name: Spin precession in magnetic field
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-168
+  area: quantum
+  name: Orbital angular momentum operators
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-169
+  area: quantum
+  name: Angular momentum commutation relations
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-170
+  area: quantum
+  name: Spherical harmonics
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-171
+  area: quantum
+  name: Angular momentum eigenvalue algebra
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-172
+  area: quantum
+  name: Addition of angular momenta
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-173
+  area: quantum
+  name: Clebsch-Gordan coefficients
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-174
+  area: quantum
+  name: Wigner-Eckart theorem
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-175
+  area: quantum
+  name: Tensor operators
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-176
+  area: quantum
+  name: Rotation operators and Wigner D-matrices
+  type: method
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U32
+- id: BC-177
+  area: quantum
+  name: Central potentials and radial equation
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-178
+  area: quantum
+  name: Hydrogen atom spectrum and wave functions
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-179
+  area: quantum
+  name: Degeneracy of hydrogen levels and hidden symmetry
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-180
+  area: quantum
+  name: Three-dimensional harmonic oscillator
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-181
+  area: quantum
+  name: Charged particle in magnetic field and Landau levels
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-182
+  area: quantum
+  name: Aharonov-Bohm effect
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-183
+  area: quantum
+  name: Gauge invariance in quantum mechanics
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U33
+- id: BC-184
+  area: quantum
+  name: Parity
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-185
+  area: quantum
+  name: Time-reversal symmetry
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-186
+  area: quantum
+  name: Translational symmetry and momentum conservation
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-187
+  area: quantum
+  name: Symmetries and conservation laws
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-188
+  area: quantum
+  name: Nondegenerate perturbation theory
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-189
+  area: quantum
+  name: Degenerate perturbation theory
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-190
+  area: quantum
+  name: Fine structure of hydrogen
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-191
+  area: quantum
+  name: Hyperfine structure and 21 cm line
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-192
+  area: quantum
+  name: Zeeman effect
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+  - U33
+- id: BC-193
+  area: quantum
+  name: Stark effect
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-194
+  area: quantum
+  name: Variational principle
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-195
+  area: quantum
+  name: Helium atom variational calculation
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+  - U34
+- id: BC-196
+  area: quantum
+  name: WKB approximation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U31
+- id: BC-197
+  area: quantum
+  name: Bohr-Sommerfeld quantization
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U31
+- id: BC-198
+  area: quantum
+  name: Time-dependent perturbation theory
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-199
+  area: quantum
+  name: Fermi's golden rule
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-200
+  area: quantum
+  name: Sudden and adiabatic approximations
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U34
+- id: BC-201
+  area: quantum
+  name: Harmonic perturbation and absorption emission
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BC-202
+  area: quantum
+  name: Selection rules for dipole transitions
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BC-203
+  area: quantum
+  name: Einstein A and B coefficients
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BC-204
+  area: quantum
+  name: Rabi oscillations
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+  - U36
+- id: BC-205
+  area: quantum
+  name: Scattering amplitude and cross section
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-206
+  area: quantum
+  name: Partial wave analysis
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-207
+  area: quantum
+  name: Optical theorem
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-208
+  area: quantum
+  name: Born approximation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-209
+  area: quantum
+  name: Scattering length and low-energy scattering
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-210
+  area: quantum
+  name: Resonance scattering and Breit-Wigner
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U37
+- id: BC-211
+  area: quantum
+  name: Identical particles and exchange symmetry
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-212
+  area: quantum
+  name: Pauli exclusion principle
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-213
+  area: quantum
+  name: Slater determinants
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-214
+  area: quantum
+  name: Atomic structure and Hund's rules
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-215
+  area: quantum
+  name: LS and jj coupling
+  type: concept
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U35
+- id: BC-216
+  area: quantum
+  name: Born-Oppenheimer approximation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-217
+  area: quantum
+  name: Density matrix
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-218
+  area: quantum
+  name: Pure and mixed states
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-219
+  area: quantum
+  name: Entanglement and Bell inequalities
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-220
+  area: quantum
+  name: EPR paradox
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-221
+  area: quantum
+  name: Decoherence and open systems
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-222
+  area: quantum
+  name: Quantization of the EM field
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U46
+- id: BC-223
+  area: quantum
+  name: Spontaneous emission
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+  - U46
+- id: BC-224
+  area: quantum
+  name: Second quantization
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+  - U46
+- id: BC-225
+  area: quantum
+  name: Creation and annihilation operators for fermions
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U42
+- id: BC-226
+  area: thermal
+  name: Temperature and zeroth law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+  - U24
+- id: BC-227
+  area: thermal
+  name: Equations of state of ideal gas
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+  - U25
+- id: BC-228
+  area: thermal
+  name: van der Waals equation
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-229
+  area: thermal
+  name: Virial expansion
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-230
+  area: thermal
+  name: First law of thermodynamics
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-231
+  area: thermal
+  name: Heat capacity
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-232
+  area: thermal
+  name: Adiabatic and isothermal processes
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-233
+  area: thermal
+  name: Enthalpy
+  type: concept
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U25
+- id: BC-234
+  area: thermal
+  name: Second law of thermodynamics
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U24
+  - U25
+- id: BC-235
+  area: thermal
+  name: Carnot cycle and efficiency
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-236
+  area: thermal
+  name: Heat engines and refrigerators
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-237
+  area: thermal
+  name: Entropy as state function
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-238
+  area: thermal
+  name: Clausius inequality
+  type: law
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U25
+- id: BC-239
+  area: thermal
+  name: Third law of thermodynamics
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-240
+  area: thermal
+  name: Thermodynamic potentials
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-241
+  area: thermal
+  name: Helmholtz and Gibbs free energy
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+  - U25
+- id: BC-242
+  area: thermal
+  name: Maxwell relations
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-243
+  area: thermal
+  name: Joule-Thomson effect
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-244
+  area: thermal
+  name: Chemical potential
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+  - U24
+- id: BC-245
+  area: thermal
+  name: Phase equilibrium and Clausius-Clapeyron equation
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U25
+- id: BC-246
+  area: thermal
+  name: Gibbs phase rule
+  type: law
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U25
+- id: BC-247
+  area: thermal
+  name: Le Chatelier principle
+  type: concept
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U25
+- id: BC-248
+  area: thermal
+  name: Microstates and macrostates
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U24
+- id: BC-249
+  area: thermal
+  name: Microcanonical ensemble
+  type: concept
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U24
+- id: BC-250
+  area: thermal
+  name: Boltzmann entropy formula
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U24
+- id: BC-251
+  area: thermal
+  name: Canonical ensemble and partition function
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+  - U24
+- id: BC-252
+  area: thermal
+  name: Two-level system thermodynamics
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U24
+- id: BC-253
+  area: thermal
+  name: Paramagnet in canonical ensemble
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-254
+  area: thermal
+  name: Grand canonical ensemble
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-255
+  area: thermal
+  name: Gibbs paradox and indistinguishability
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-256
+  area: thermal
+  name: Ideal gas partition function
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+  - U24
+- id: BC-257
+  area: thermal
+  name: Maxwell-Boltzmann velocity distribution
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-258
+  area: thermal
+  name: Density of states
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-259
+  area: thermal
+  name: Fluctuations and response functions
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-260
+  area: thermal
+  name: Energy fluctuations and heat capacity
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-261
+  area: thermal
+  name: Liouville theorem in statistical mechanics
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U12
+- id: BC-262
+  area: thermal
+  name: Ergodic hypothesis
+  type: concept
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U24
+- id: BC-263
+  area: thermal
+  name: Density matrix in statistical mechanics
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U38
+- id: BC-264
+  area: thermal
+  name: 'Quantum statistics: Fermi-Dirac and Bose-Einstein'
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-265
+  area: thermal
+  name: Ideal Fermi gas at zero temperature
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-266
+  area: thermal
+  name: Sommerfeld expansion
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-267
+  area: thermal
+  name: Electronic heat capacity of metals
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-268
+  area: thermal
+  name: Ideal Bose gas
+  type: problem_type
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-269
+  area: thermal
+  name: Bose-Einstein condensation
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-270
+  area: thermal
+  name: Photon gas and Planck distribution
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-271
+  area: thermal
+  name: Stefan-Boltzmann law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-272
+  area: thermal
+  name: Wien displacement law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-273
+  area: thermal
+  name: Einstein model of heat capacity
+  type: problem_type
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U24
+  - U39
+- id: BC-274
+  area: thermal
+  name: Debye model of heat capacity
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+- id: BC-275
+  area: thermal
+  name: Rotational and vibrational heat capacity of diatomics
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U26
+- id: BC-276
+  area: thermal
+  name: Kinetic theory of gases
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-277
+  area: thermal
+  name: Mean free path and collision rate
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-278
+  area: thermal
+  name: 'Transport coefficients: viscosity and thermal conductivity'
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-279
+  area: thermal
+  name: Boltzmann transport equation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-280
+  area: thermal
+  name: H-theorem
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-281
+  area: thermal
+  name: Diffusion equation and Fick's law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+  - U27
+- id: BC-282
+  area: thermal
+  name: Brownian motion and Einstein relation
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-283
+  area: thermal
+  name: Langevin equation
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-284
+  area: thermal
+  name: Fluctuation-dissipation theorem
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-285
+  area: thermal
+  name: Onsager reciprocal relations
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U27
+- id: BC-286
+  area: thermal
+  name: Ising model
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-287
+  area: thermal
+  name: Mean-field theory
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-288
+  area: thermal
+  name: Landau theory of phase transitions
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-289
+  area: thermal
+  name: Critical exponents and universality
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-290
+  area: thermal
+  name: Renormalization group basics
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+  - U49
+- id: BC-291
+  area: thermal
+  name: Spontaneous symmetry breaking
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-292
+  area: thermal
+  name: Transfer matrix method
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U40
+- id: BC-293
+  area: relativity
+  name: Postulates of special relativity
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-294
+  area: relativity
+  name: Time dilation
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-295
+  area: relativity
+  name: Length contraction
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-296
+  area: relativity
+  name: Relativity of simultaneity
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-297
+  area: relativity
+  name: Lorentz transformation
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-298
+  area: relativity
+  name: Velocity addition
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-299
+  area: relativity
+  name: Spacetime diagrams
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-300
+  area: relativity
+  name: Spacetime interval and causality
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-301
+  area: relativity
+  name: Four-vectors
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-302
+  area: relativity
+  name: Proper time and four-velocity
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-303
+  area: relativity
+  name: Relativistic momentum and energy
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-304
+  area: relativity
+  name: Energy-momentum invariant and mass shell
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-305
+  area: relativity
+  name: Relativistic collisions and threshold energy
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-306
+  area: relativity
+  name: Relativistic Doppler effect
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-307
+  area: relativity
+  name: Twin paradox
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U15
+- id: BC-308
+  area: relativity
+  name: Lorentz transformation of electromagnetic fields
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-309
+  area: relativity
+  name: Covariant formulation of electrodynamics
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-310
+  area: relativity
+  name: Field tensor F_mu_nu
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U19
+- id: BC-311
+  area: math
+  name: Vector algebra and dot and cross products
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U03
+  - U04
+- id: BC-312
+  area: math
+  name: Gradient divergence and curl
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-313
+  area: math
+  name: Divergence theorem and Stokes' theorem
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-314
+  area: math
+  name: Curvilinear coordinates and scale factors
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-315
+  area: math
+  name: Tensors and index notation
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+  - U13
+  - U54
+- id: BC-316
+  area: math
+  name: Levi-Civita symbol and Kronecker delta
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-317
+  area: math
+  name: Matrices and determinants
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+- id: BC-318
+  area: math
+  name: Eigenvalues and eigenvectors
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+- id: BC-319
+  area: math
+  name: Diagonalization of matrices
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+- id: BC-320
+  area: math
+  name: Hermitian and unitary matrices
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U29
+- id: BC-321
+  area: math
+  name: Lie groups and Lie algebras
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BC-322
+  area: math
+  name: Group representations basics
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+- id: BC-323
+  area: math
+  name: SU(2) and SO(3)
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U32
+  - U13
+- id: BC-324
+  area: math
+  name: Taylor series and convergence
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U02
+- id: BC-325
+  area: math
+  name: Asymptotic series and Stirling's approximation
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U23
+- id: BC-326
+  area: math
+  name: Multiple integrals and Jacobians
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U06
+  - U09
+- id: BC-327
+  area: math
+  name: Gaussian integrals
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-328
+  area: math
+  name: Dirac delta function
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-329
+  area: math
+  name: Gamma function
+  type: math
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U23
+- id: BC-330
+  area: math
+  name: Complex numbers and Euler's formula
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-331
+  area: math
+  name: Analytic functions and Cauchy-Riemann equations
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-332
+  area: math
+  name: Contour integration and residue theorem
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U20
+- id: BC-333
+  area: math
+  name: Laurent series and singularities
+  type: math
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U20
+- id: BC-334
+  area: math
+  name: Branch cuts
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U20
+- id: BC-335
+  area: math
+  name: Jordan's lemma and principal value integrals
+  type: math
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U20
+- id: BC-336
+  area: math
+  name: Conformal mapping
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U20
+- id: BC-337
+  area: math
+  name: Method of steepest descent
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U31
+- id: BC-338
+  area: math
+  name: Analytic continuation
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U20
+- id: BC-339
+  area: math
+  name: Fourier series
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-340
+  area: math
+  name: Fourier transform
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-341
+  area: math
+  name: Laplace transform
+  type: math
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U18
+- id: BC-342
+  area: math
+  name: Convolution theorem
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U08
+- id: BC-343
+  area: math
+  name: Parseval's theorem
+  type: math
+  level: G
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U08
+- id: BC-344
+  area: math
+  name: First-order ordinary differential equations
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U02
+- id: BC-345
+  area: math
+  name: Second-order linear ODEs with constant coefficients
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U05
+- id: BC-346
+  area: math
+  name: Series solutions and Frobenius method
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-347
+  area: math
+  name: Sturm-Liouville theory
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-348
+  area: math
+  name: Legendre polynomials
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-349
+  area: math
+  name: Associated Legendre functions
+  type: math
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U17
+  - U32
+- id: BC-350
+  area: math
+  name: Bessel functions
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-351
+  area: math
+  name: Hermite and Laguerre polynomials
+  type: math
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U31
+  - U33
+- id: BC-352
+  area: math
+  name: Orthogonal function expansions and completeness
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-353
+  area: math
+  name: Green's functions for ODEs
+  type: math
+  level: G
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U17
+  - U16
+- id: BC-354
+  area: math
+  name: Wave equation
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+- id: BC-355
+  area: math
+  name: Heat and diffusion equation
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U09
+- id: BC-356
+  area: math
+  name: Laplace equation
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U16
+- id: BC-357
+  area: math
+  name: Separation of variables for PDEs
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U17
+- id: BC-358
+  area: math
+  name: Boundary and initial value problems
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U08
+  - U17
+- id: BC-359
+  area: math
+  name: Calculus of variations
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U10
+- id: BC-360
+  area: math
+  name: Perturbation methods for ODEs
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BC-361
+  area: math
+  name: Linear stability analysis
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BC-362
+  area: math
+  name: Phase portraits and fixed points
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U14
+- id: BC-363
+  area: math
+  name: Probability distributions
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-364
+  area: math
+  name: Binomial Poisson and Gaussian distributions
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-365
+  area: math
+  name: Central limit theorem
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-366
+  area: math
+  name: Random walks
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-367
+  area: math
+  name: Numerical integration
+  type: math
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U02
+- id: BC-368
+  area: math
+  name: Numerical solution of ODEs
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U02
+  - U14
+- id: BC-369
+  area: math
+  name: Monte Carlo methods
+  type: math
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-370
+  area: math
+  name: Least squares fitting
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-371
+  area: math
+  name: 'Linear algebra: vector spaces and bases'
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U07
+  - U17
+- id: BC-372
+  area: math
+  name: Dimensional analysis
+  type: math
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+- id: BC-373
+  area: general
+  name: Bohr model of hydrogen
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-374
+  area: general
+  name: Rydberg formula and spectral series
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U28
+- id: BC-375
+  area: general
+  name: Atomic spectra and electron configurations
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-376
+  area: general
+  name: X-ray production and Moseley's law
+  type: law
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U35
+- id: BC-377
+  area: general
+  name: Characteristic X-rays and Auger effect
+  type: concept
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U35
+- id: BC-378
+  area: general
+  name: Lasers and population inversion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U36
+- id: BC-379
+  area: general
+  name: Spectroscopic notation and term symbols
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U35
+- id: BC-380
+  area: general
+  name: Nuclear binding energy and semi-empirical mass formula
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-381
+  area: general
+  name: Nuclear size and charge radius
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-382
+  area: general
+  name: Radioactive decay law
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U02
+- id: BC-383
+  area: general
+  name: Alpha decay and Gamow tunneling
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-384
+  area: general
+  name: Beta decay and neutrino
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U51
+- id: BC-385
+  area: general
+  name: Gamma decay and internal conversion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-386
+  area: general
+  name: Nuclear shell model and magic numbers
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-387
+  area: general
+  name: Fission and fusion
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-388
+  area: general
+  name: Nuclear reactions and Q-value
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+- id: BC-389
+  area: general
+  name: Interaction of radiation with matter
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-390
+  area: general
+  name: Standard Model particles and families
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BC-391
+  area: general
+  name: Fundamental interactions
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BC-392
+  area: general
+  name: 'Conservation laws: baryon lepton number'
+  type: law
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U51
+- id: BC-393
+  area: general
+  name: Quark model and hadron classification
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U50
+- id: BC-394
+  area: general
+  name: Feynman diagrams
+  type: method
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U48
+- id: BC-395
+  area: general
+  name: Weak interaction and parity violation
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U51
+- id: BC-396
+  area: general
+  name: Mesons and baryons
+  type: concept
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U50
+- id: BC-397
+  area: general
+  name: Particle detectors
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-398
+  area: general
+  name: Accelerators and colliders
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-399
+  area: general
+  name: Crystal structure and Bravais lattices
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-400
+  area: general
+  name: Reciprocal lattice and Brillouin zone
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-401
+  area: general
+  name: X-ray and neutron diffraction from crystals
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-402
+  area: general
+  name: Bragg's law
+  type: law
+  level: UG
+  round1: implied
+  status: in trunk (implied by a named item)
+  where:
+  - U41
+- id: BC-403
+  area: general
+  name: Free electron model of metals
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+  - U39
+- id: BC-404
+  area: general
+  name: Band theory and Bloch electrons
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-405
+  area: general
+  name: Metals insulators and semiconductors
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-406
+  area: general
+  name: Doped semiconductors and p-n junction
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-407
+  area: general
+  name: Effective mass and holes
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-408
+  area: general
+  name: Hall effect
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+  - U18
+- id: BC-409
+  area: general
+  name: Lattice vibrations and phonons
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-410
+  area: general
+  name: Superconductivity and Meissner effect
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BC-411
+  area: general
+  name: BCS theory basics
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+- id: BC-412
+  area: general
+  name: Magnetism in solids
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U43
+  - U18
+- id: BC-413
+  area: general
+  name: Fermi surface
+  type: concept
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-414
+  area: general
+  name: Stellar structure and hydrostatic equilibrium
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BC-415
+  area: general
+  name: Hertzsprung-Russell diagram
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+- id: BC-416
+  area: general
+  name: Stellar nucleosynthesis
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U52
+  - U58
+- id: BC-417
+  area: general
+  name: Virial theorem and Jeans mass
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U58
+  - U25
+- id: BC-418
+  area: general
+  name: Degenerate stars and Chandrasekhar limit
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U39
+  - U58
+- id: BC-419
+  area: general
+  name: Black holes and Schwarzschild radius
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U55
+- id: BC-420
+  area: general
+  name: Hubble's law and expanding universe
+  type: law
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BC-421
+  area: general
+  name: Cosmic microwave background
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+  - U60
+- id: BC-422
+  area: general
+  name: Friedmann equations
+  type: law
+  level: G
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BC-423
+  area: general
+  name: Dark matter evidence
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U59
+- id: BC-424
+  area: general
+  name: Oscilloscope and signal measurement
+  type: experimental
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U53
+- id: BC-425
+  area: general
+  name: Counting statistics and Poisson noise
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+  - U53
+- id: BC-426
+  area: general
+  name: Propagation of uncertainty
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-427
+  area: general
+  name: Systematic versus statistical errors
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-428
+  area: general
+  name: Chi-squared fitting and goodness of fit
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U23
+- id: BC-429
+  area: general
+  name: Signal-to-noise ratio and noise sources
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-430
+  area: general
+  name: Operational amplifiers
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-431
+  area: general
+  name: Diodes and transistors
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U41
+- id: BC-432
+  area: general
+  name: Photodetectors and PMTs
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+- id: BC-433
+  area: general
+  name: Spectrometers and monochromators
+  type: experimental
+  level: UG
+  round1: gap
+  status: added to trunk after audit
+  where:
+  - U21
+- id: BC-434
+  area: general
+  name: Interferometry in the laboratory
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U21
+- id: BC-435
+  area: general
+  name: Fourier transforms of data and aliasing
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U53
+  - U08
+- id: BC-436
+  area: general
+  name: Significant figures and uncertainty reporting
+  type: experimental
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+- id: BC-437
+  area: general
+  name: Order-of-magnitude estimation
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+- id: BC-438
+  area: general
+  name: Fermi problems
+  type: problem_type
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+- id: BC-439
+  area: general
+  name: Dimensional analysis for estimates
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+- id: BC-440
+  area: general
+  name: Scaling arguments
+  type: method
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+  - U11
+- id: BC-441
+  area: general
+  name: Fundamental constants and unit conversions
+  type: concept
+  level: UG
+  round1: explicit
+  status: in trunk (named)
+  where:
+  - U01
+  - U28
+  - U19

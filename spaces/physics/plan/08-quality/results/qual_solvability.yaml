@@ -1,0 +1,1062 @@
+problems:
+- id: QP-01
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Lagrangian with rotating constraint, energy function
+    unit: U10
+  - need: effective potential and equilibrium stability
+    unit: U04
+  - need: bifurcation at critical spin rate
+    unit: U14
+  - need: small-oscillation frequency about stable point
+    unit: U05
+  plan_techniques:
+  - T18
+  - T09
+  - T24
+  - T08
+- id: QP-02
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: effective potential for central force, circular-orbit stability
+    unit: U11
+  - need: radial oscillation frequency
+    unit: U05
+  - need: classical scattering cross section from impact parameter
+    unit: U11
+  plan_techniques:
+  - T21
+  - T24
+  - T08
+- id: QP-03
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: energy conservation for stretched rope
+    unit: U04
+  - need: variable-mass momentum balance for heap (dissipative)
+    unit: U04
+  - need: inequality comparison
+    unit: U02
+  plan_techniques:
+  - T06
+  - T16
+  - T03
+- id: QP-04
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: projectile fall time
+    unit: U03
+  - need: rotational kinematics, uniform angular rate
+    unit: U04
+  - need: Fermi estimate
+    unit: U01
+  plan_techniques:
+  - T02
+  - T16
+  - T05
+- id: QP-05
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: angular momentum conservation in perfectly inelastic collision
+    unit: U04
+  - need: moment of inertia of point masses/rod
+    unit: U04
+  - need: energy conservation to swing angle
+    unit: U04
+  plan_techniques:
+  - T06
+  - T22
+- id: QP-06
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Lagrangian with holonomic constraint
+    unit: U10
+  - need: Lagrange multipliers give constraint force
+    unit: U10
+  - need: horizontal momentum conservation (cyclic coordinate)
+    unit: U10
+  plan_techniques:
+  - T18
+  - T06
+- id: QP-07
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Euler angles and Euler equations
+    unit: U13
+  - need: torque-free symmetric top precession
+    unit: U13
+  - need: Earth oblateness/inertia ratio estimate
+    unit: U13
+  plan_techniques:
+  - T22
+  - T02
+- id: QP-08
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Coriolis force in rotating frame, Foucault pendulum
+    unit: U13
+  - need: small oscillations
+    unit: U05
+  - need: Lagrangian and Hamiltonian in rotating frame
+    unit: U12
+  plan_techniques:
+  - T23
+  - T18
+  - T19
+- id: QP-09
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: inertia tensor integrals
+    unit: U13
+  - need: L = I omega for non-principal axes
+    unit: U13
+  - need: multiple integrals over cube
+    unit: U06
+  plan_techniques:
+  - T22
+- id: QP-10
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Lagrangian of charge in potentials, minimal coupling
+    unit: U19
+  - need: Legendre transform to Hamiltonian
+    unit: U12
+  - need: H equals energy condition (energy function)
+    unit: U10
+  plan_techniques:
+  - T18
+  - T19
+- id: QP-11
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: angular momentum conservation, planar motion
+    unit: U11
+  - need: effective potential, capture impact parameter
+    unit: U06
+  - need: gravitational focusing cross section
+    unit: U11
+  plan_techniques:
+  - T21
+  - T06
+- id: QP-12
+  area: classical mechanics
+  verdict: partial
+  needs:
+  - need: wave equation on string with variable density
+    unit: U08
+  - need: Lagrangian density and Hamiltonian density for a continuum string
+    unit: MISSING
+  - need: energy flux and reflection/transmission at density step
+    unit: U08
+  plan_techniques:
+  - T74
+  - T28
+  - T40
+  note: Continuum Lagrangian/Hamiltonian density of a string not taught until U46; no field-variation derivation in Book II.
+- id: QP-13
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: Lagrangian with pulley constraint, cyclic coordinate
+    unit: U10
+  - need: Hamiltonian and Hamilton equations
+    unit: U12
+  - need: normal-mode frequency
+    unit: U07
+  plan_techniques:
+  - T18
+  - T19
+  - T20
+- id: QP-14
+  area: classical mechanics
+  verdict: ready
+  needs:
+  - need: damped driven oscillator, Q factor
+    unit: U05
+  - need: energy decay time
+    unit: U05
+  - need: resonance amplitude and frequency
+    unit: U05
+  plan_techniques:
+  - T17
+  - T03
+- id: QP-15
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: Fourier decomposition of surface charge
+    unit: U17
+  - need: Laplace equation separation and boundary conditions at sheet
+    unit: U17
+  - need: long-wavelength limit check
+    unit: U16
+  plan_techniques:
+  - T29
+  - T28
+  - T40
+  - T03
+- id: QP-16
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: method of images, force on charge
+    unit: U16
+  - need: small-oscillation frequency about equilibrium
+    unit: U05
+  plan_techniques:
+  - T38
+  - T08
+- id: QP-17
+  area: electromagnetism
+  verdict: partial
+  needs:
+  - need: Ampere law in core and gap
+    unit: U18
+  - need: H and B in magnetised medium, boundary conditions
+    unit: U18
+  - need: magnetic energy
+    unit: U18
+  - need: force as energy derivative (virtual work) at constant current
+    unit: MISSING
+  plan_techniques:
+  - T37
+  - T40
+  note: Magnetic-circuit analysis and virtual-work force (constant current vs flux) are not in any teaches line.
+- id: QP-18
+  area: electromagnetism
+  verdict: partial
+  needs:
+  - need: Lorentz oscillator dielectric function, plasma frequency
+    unit: U20
+  - need: charged-particle motion in static B (cyclotron)
+    unit: U18
+  - need: circular-polarisation normal modes of magnetised medium and Faraday rotation
+    unit: MISSING
+  plan_techniques:
+  - T43
+  - T17
+  - T87
+  note: 'Gyrotropic/magnetoactive medium: oscillator with Lorentz force, circular modes, Faraday rotation not taught.'
+- id: QP-19
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: wave equation with longitudinal-field separation
+    unit: U17
+  - need: conductor boundary conditions
+    unit: U20
+  - need: mode cutoff
+    unit: U20
+  plan_techniques:
+  - T44
+  - T29
+  - T40
+- id: QP-20
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: boundary conditions at dielectric interface
+    unit: U17
+  - need: Fresnel equations and Brewster angle
+    unit: U20
+  - need: oblique incidence coefficients
+    unit: U20
+  plan_techniques:
+  - T40
+  - T43
+- id: QP-21
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: Lienard-Wiechert fields of moving charge
+    unit: U22
+  - need: retarded time
+    unit: U22
+  - need: relativistic Larmor, synchrotron radiation
+    unit: U22
+  plan_techniques:
+  - T45
+  - T27
+- id: QP-22
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: parallel-plate waveguide TE/TM modes, cutoff
+    unit: U20
+  - need: dispersion, group velocity and arrival delay
+    unit: U08
+  - need: skin depth
+    unit: U20
+  plan_techniques:
+  - T44
+  - T43
+  - T02
+- id: QP-23
+  area: electromagnetism
+  verdict: partial
+  needs:
+  - need: surface current of rotating charge
+    unit: U18
+  - need: Laplace equation with Legendre expansion
+    unit: U17
+  - need: magnetic scalar potential in current-free region and B boundary conditions
+    unit: MISSING
+  plan_techniques:
+  - T29
+  - T40
+  - T39
+  note: Magnetic scalar potential (curl-free H) and matching B/H across surface current not taught.
+- id: QP-24
+  area: electromagnetism
+  verdict: partial
+  needs:
+  - need: multiple-beam interference, Fabry-Perot transmission, Q
+    unit: U21
+  - need: resonance width and finesse
+    unit: U20
+  - need: intensity-dependent index shifting resonance (optical bistability, graphical solution)
+    unit: MISSING
+  plan_techniques:
+  - T46
+  - T09
+  - T24
+  note: Nonlinear (Kerr-type) refractive index and optical bistability not covered.
+- id: QP-25
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: electric dipole radiation pattern
+    unit: U22
+  - need: continuity equation to relate dipole to current
+    unit: U09
+  - need: retarded potentials, low-frequency expansion
+    unit: U22
+  plan_techniques:
+  - T45
+  - T39
+  - T31
+- id: QP-26
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: separation of variables in cylindrical coordinates
+    unit: U17
+  - need: Bessel functions
+    unit: U17
+  - need: matching potential boundary conditions on plates and cylinder
+    unit: U17
+  plan_techniques:
+  - T29
+  - T40
+- id: QP-27
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: motional emf
+    unit: U18
+  - need: Ohm law, Joule loss
+    unit: U18
+  - need: power balance with mechanical work
+    unit: U04
+  plan_techniques:
+  - T42
+  - T06
+- id: QP-28
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: flux through small loop, Faraday and Lenz
+    unit: U18
+  - need: mutual inductance
+    unit: U18
+  - need: force from power balance
+    unit: U04
+  plan_techniques:
+  - T42
+  - T41
+- id: QP-29
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: field of solenoid
+    unit: U18
+  - need: magnetic pressure / Maxwell stress
+    unit: U19
+  - need: force balance on winding tension
+    unit: U04
+  plan_techniques:
+  - T37
+  - T05
+- id: QP-30
+  area: electromagnetism
+  verdict: ready
+  needs:
+  - need: Lorentz force, circular motion in B
+    unit: U18
+  - need: geometry of trajectory
+    unit: U03
+  plan_techniques:
+  - T16
+  - T07
+- id: QP-31
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: oscillator ladder spectrum
+    unit: U31
+  - need: completing the square, coordinate shift
+    unit: U31
+  plan_techniques:
+  - T60
+  - T59
+- id: QP-32
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: angular-momentum addition of two spin-1
+    unit: U32
+  - need: Clebsch-Gordan via lowering operators
+    unit: U32
+  - need: check J^2 eigenstate
+    unit: U32
+  plan_techniques:
+  - T61
+  - T58
+- id: QP-33
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: WKB tunnelling through triangular barrier
+    unit: U31
+  - need: electrons in metal, work function and Fermi energy
+    unit: U39
+  - need: estimate of required field
+    unit: U01
+  plan_techniques:
+  - T64
+  - T02
+- id: QP-34
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: degenerate perturbation theory (n=2)
+    unit: U34
+  - need: hydrogen wavefunctions
+    unit: U33
+  - need: parity selection rules, Stark effect
+    unit: U34
+  - need: lifetimes from spontaneous emission
+    unit: U36
+  plan_techniques:
+  - T62
+  - T61
+- id: QP-35
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: addition of spins F=S+I
+    unit: U32
+  - need: S.I = (F^2-S^2-I^2)/2, hyperfine splitting
+    unit: U34
+  plan_techniques:
+  - T61
+  - T62
+- id: QP-36
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: time reversal anti-unitary operator
+    unit: U32
+  - need: action on momentum and angular momentum
+    unit: U32
+  - need: Kramers degeneracy and EDM implications
+    unit: U32
+  plan_techniques:
+  - T35
+  - T58
+  - T04
+- id: QP-37
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: Heisenberg exchange Hamiltonian
+    unit: U43
+  - need: total spin multiplets by addition
+    unit: U32
+  - need: permutation symmetry and representations
+    unit: U32
+  plan_techniques:
+  - T61
+  - T35
+  - T20
+- id: QP-38
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: delta-function matching, transmission
+    unit: U30
+  - need: square barrier variant
+    unit: U30
+  - need: time dependence of expectation values (Ehrenfest)
+    unit: U30
+  plan_techniques:
+  - T59
+  - T58
+- id: QP-39
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: antisymmetrised two-electron wavefunction
+    unit: U35
+  - need: exchange effect on mean separation
+    unit: U35
+  - need: expectation values of r12^2
+    unit: U30
+  plan_techniques:
+  - T67
+  - T58
+- id: QP-40
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: variational method with Gaussian trial function
+    unit: U34
+  - need: delta-function well bound state
+    unit: U30
+  - need: Gaussian integrals
+    unit: U23
+  plan_techniques:
+  - T63
+  - T59
+- id: QP-41
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: free Gaussian wavepacket spreading
+    unit: U30
+  - need: propagator and linear potential (uniform acceleration)
+    unit: U31
+  - need: symmetry of Schrodinger equation under complex time shift
+    unit: U30
+  plan_techniques:
+  - T59
+  - T10
+  - T04
+- id: QP-42
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: first-order perturbation theory
+    unit: U34
+  - need: hydrogen ground state, expansion in R/a0
+    unit: U33
+  - need: muonic atom scaling
+    unit: U33
+  plan_techniques:
+  - T62
+  - T08
+  - T05
+- id: QP-43
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: 2D oscillator ladder operators and degeneracies
+    unit: U31
+  - need: angular momentum in circular basis
+    unit: U32
+  plan_techniques:
+  - T60
+  - T61
+- id: QP-44
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: first and second-order perturbation of oscillator
+    unit: U34
+  - need: ladder-operator matrix elements
+    unit: U31
+  - need: variational Gaussian trial
+    unit: U34
+  plan_techniques:
+  - T62
+  - T63
+  - T60
+- id: QP-45
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: sudden approximation
+    unit: U34
+  - need: infinite well eigenfunctions
+    unit: U30
+  - need: overlap integrals
+    unit: U30
+  plan_techniques:
+  - T59
+  - T58
+- id: QP-46
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: Born approximation, Fourier transform of potential
+    unit: U37
+  - need: low-energy s-wave scattering
+    unit: U37
+  - need: differential cross section
+    unit: U37
+  plan_techniques:
+  - T68
+  - T28
+- id: QP-47
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: spin-1 matrices
+    unit: U32
+  - need: diagonalisation and time evolution
+    unit: U29
+  - need: Born rule probability
+    unit: U29
+  plan_techniques:
+  - T58
+  - T61
+  - T66
+- id: QP-48
+  area: quantum mechanics
+  verdict: ready
+  needs:
+  - need: first-order time-dependent perturbation theory
+    unit: U34
+  - need: ladder-operator matrix elements
+    unit: U31
+  - need: exponentially switched perturbation integral
+    unit: U34
+  plan_techniques:
+  - T65
+  - T60
+- id: QP-49
+  area: thermodynamics/statistical mechanics
+  verdict: partial
+  needs:
+  - need: grand canonical ensemble, Bose distribution
+    unit: U39
+  - need: density of states in d dimensions
+    unit: U39
+  - need: BEC criterion, Tc
+    unit: U39
+  - need: Bose integrals as polylog g_n(z) and behaviour near z=1; absence of BEC in d<=2
+    unit: MISSING
+  plan_techniques:
+  - T53
+  - T49
+  - T50
+  note: Bose-function/polylog (zeta) integrals with fugacity and their d<=2 divergence not taught; only Planck-type zeta integrals implied.
+- id: QP-50
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: configurational integral, canonical ensemble
+    unit: U26
+  - need: excluded volume via change of variables
+    unit: U26
+  - need: Stirling approximation and equation of state
+    unit: U23
+  plan_techniques:
+  - T49
+  - T34
+  - T48
+- id: QP-51
+  area: thermodynamics/statistical mechanics
+  verdict: partial
+  needs:
+  - need: Landau levels
+    unit: U33
+  - need: grand canonical ensemble
+    unit: U26
+  - need: high-T expansion of free energy
+    unit: U26
+  - need: 'Landau diamagnetism: susceptibility from sum over degenerate Landau levels'
+    unit: MISSING
+  plan_techniques:
+  - T49
+  - T53
+  - T08
+  note: Landau diamagnetism (Euler-Maclaurin/Poisson summation over Landau levels, chi_L=-chi_P/3) not taught.
+- id: QP-52
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: degenerate Fermi gas energy and heat capacity
+    unit: U39
+  - need: energy minimisation of white dwarf
+    unit: U39
+  - need: ultra-relativistic limit and Chandrasekhar mass
+    unit: U39
+  plan_techniques:
+  - T53
+  - T84
+  - T05
+- id: QP-53
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: two-level paramagnet statistics
+    unit: U24
+  - need: Debye and electronic heat capacity of copper
+    unit: U39
+  - need: adiabatic demagnetisation, entropy of B/T
+    unit: U25
+  plan_techniques:
+  - T48
+  - T49
+  - T50
+- id: QP-54
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: equal chemical potentials
+    unit: U25
+  - need: Clausius-Clapeyron
+    unit: U25
+  - need: ideal-gas vapour integration
+    unit: U25
+  plan_techniques:
+  - T52
+  - T50
+- id: QP-55
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: Maxwell relation / thermodynamic identities
+    unit: U25
+  - need: photon density of states and Planck law
+    unit: U39
+  - need: thermodynamics of radiation
+    unit: U25
+  plan_techniques:
+  - T50
+  - T53
+- id: QP-56
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: force balance with ideal gas pressure
+    unit: U25
+  - need: Taylor expansion with symmetry
+    unit: U05
+  - need: Landau symmetry-breaking analysis
+    unit: U40
+  plan_techniques:
+  - T54
+  - T24
+  - T04
+- id: QP-57
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: adiabatic relations, diatomic heat capacity
+    unit: U25
+  - need: cycle efficiency, T-S diagram
+    unit: U25
+  - need: Carnot bound
+    unit: U25
+  plan_techniques:
+  - T51
+- id: QP-58
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: dimensional analysis of ultra-relativistic gas
+    unit: U01
+  - need: thermodynamic identities
+    unit: U25
+  - need: adiabatic relation for E=pc gas
+    unit: U25
+  plan_techniques:
+  - T01
+  - T50
+  - T51
+- id: QP-59
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: ideal-gas mixing entropy
+    unit: U24
+  - need: Gibbs paradox
+    unit: U26
+  - need: final pressure from conservation
+    unit: U25
+  plan_techniques:
+  - T48
+  - T50
+- id: QP-60
+  area: thermodynamics/statistical mechanics
+  verdict: partial
+  needs:
+  - need: density of states in 2D linear dispersion
+    unit: U39
+  - need: grand canonical Bose gas, BEC temperature
+    unit: U39
+  - need: heat capacity below Tc
+    unit: U39
+  - need: dN/dmu near condensation via Bose function expansion
+    unit: MISSING
+  plan_techniques:
+  - T53
+  - T49
+  note: Polylog/Bose-function expansion near z=1 (needed for dN/dmu) not taught.
+- id: QP-61
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: microcanonical phase-space counting
+    unit: U24
+  - need: d-dimensional sphere volume, Gaussian integrals
+    unit: U23
+  - need: Stirling and thermodynamic derivatives
+    unit: U24
+  plan_techniques:
+  - T48
+  - T34
+  - T50
+- id: QP-62
+  area: thermodynamics/statistical mechanics
+  verdict: ready
+  needs:
+  - need: Bose-Einstein statistics and 2D density of states
+    unit: U39
+  - need: Planck law derivation
+    unit: U39
+  - need: Stefan-Boltzmann analogue integral
+    unit: U39
+  plan_techniques:
+  - T53
+  - T05
+- id: QP-63
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: relativistic Doppler shift
+    unit: U15
+  - need: photon recoil momentum and energy balance, rapidity
+    unit: U15
+  - need: proper time of accelerated motion
+    unit: U15
+  plan_techniques:
+  - T26
+  - T06
+- id: QP-64
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: four-momentum conservation and invariant mass threshold
+    unit: U15
+  - need: decay kinematics
+    unit: U15
+  plan_techniques:
+  - T26
+  - T27
+- id: QP-65
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: Bloch theorem
+    unit: U41
+  - need: nearly-free-electron model
+    unit: U41
+  - need: semiclassical dynamics under applied field
+    unit: U41
+  plan_techniques:
+  - T72
+  - T19
+- id: QP-66
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: Fermi estimates of mass, radius
+    unit: U01
+  - need: pressure/temperature via virial theorem
+    unit: U11
+  - need: Coulomb barrier and tunnelling, pp chain
+    unit: U52
+  plan_techniques:
+  - T02
+  - T84
+  - T64
+- id: QP-67
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: Fermi momentum from density
+    unit: U39
+  - need: nuclear density
+    unit: U52
+  - need: relativistic kinematics at colliders
+    unit: U15
+  plan_techniques:
+  - T53
+  - T26
+  - T80
+- id: QP-68
+  area: general/modern
+  verdict: partial
+  needs:
+  - need: circular-orbit enclosed mass, isothermal profile
+    unit: U06
+  - need: rotation-curve evidence for dark matter and why SM particles fail (baryon budget, hot neutrinos)
+    unit: U59
+  plan_techniques:
+  - T02
+  - T84
+  note: Dark-matter candidate argument (BBN baryon limit, neutrino free-streaming) only in U59/U60, outside U01-U45+U52.
+- id: QP-69
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: kinetic impingement rate
+    unit: U27
+  - need: Maxwell-Boltzmann distribution
+    unit: U26
+  - need: monolayer adsorption (Langmuir)
+    unit: U26
+  plan_techniques:
+  - T56
+  - T02
+- id: QP-70
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: invariant mass threshold with asymmetric beams
+    unit: U15
+  - need: Lorentz boost, time dilation
+    unit: U15
+  - need: decay length in two frames
+    unit: U15
+  plan_techniques:
+  - T26
+  - T27
+- id: QP-71
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: four-momentum conservation, Compton formula
+    unit: U15
+  - need: lab and CM frames
+    unit: U15
+  - need: scale of Compton wavelength vs X-ray
+    unit: U28
+  plan_techniques:
+  - T26
+  - T27
+- id: QP-72
+  area: general/modern
+  verdict: ready
+  needs:
+  - need: Born-Oppenheimer scaling with mass
+    unit: U35
+  - need: atomic energy scales
+    unit: U28
+  - need: spectral regions
+    unit: U19
+  plan_techniques:
+  - T05
+  - T02
+  - T01
+summary:
+  total:
+    ready: 63
+    partial: 9
+    not_ready: 0
+  by_area:
+    classical mechanics:
+      ready: 13
+      partial: 1
+      not_ready: 0
+    electromagnetism:
+      ready: 12
+      partial: 4
+      not_ready: 0
+    quantum mechanics:
+      ready: 18
+      partial: 0
+      not_ready: 0
+    thermodynamics/statistical mechanics:
+      ready: 11
+      partial: 3
+      not_ready: 0
+    general/modern:
+      ready: 9
+      partial: 1
+      not_ready: 0
+missing_items:
+- item: continuum Lagrangian/Hamiltonian density of a string
+  problems:
+  - QP-12
+- item: magnetic circuits and virtual-work force at constant current
+  problems:
+  - QP-17
+- item: 'magnetoactive medium: circular modes and Faraday rotation'
+  problems:
+  - QP-18
+- item: magnetic scalar potential and B boundary conditions at surface current
+  problems:
+  - QP-23
+- item: nonlinear refractive index / optical bistability
+  problems:
+  - QP-24
+- item: Bose-function/polylog integrals and low-dimension BEC absence
+  problems:
+  - QP-49
+  - QP-60
+- item: Landau diamagnetism (sum over Landau levels)
+  problems:
+  - QP-51
+- item: dark-matter candidate argument (only in U59/U60, out of scope)
+  problems:
+  - QP-68
+unused_techniques:
+- T11
+- T12
+- T13
+- T14
+- T15
+- T25
+- T30
+- T32
+- T33
+- T36
+- T47
+- T55
+- T57
+- T69
+- T70
+- T71
+- T73
+- T75
+- T76
+- T77
+- T78
+- T79
+- T81
+- T82
+- T83
+- T85
+- T86
+- T88
+- T89
+- T90
+- T91
+- T92
+- T93
+- T94

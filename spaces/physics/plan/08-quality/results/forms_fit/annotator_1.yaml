@@ -1,0 +1,843 @@
+items:
+- id: BB-182
+  name: Stellar evolution tracks and mass-luminosity relation
+  form: NONE
+  fit: N
+  reason: no Form carries stellar structure phenomenology
+- id: BC-092
+  name: Charged particle motion in uniform fields
+  form: F01
+  second: F09
+  fit: B
+  reason: gyration is oscillation; field geometry is separate
+- id: BB-108
+  name: Tensors, metric, and covariant derivative
+  form: F21
+  fit: B
+  reason: covariant derivative is connection; tensor/metric machinery extra
+- id: BC-098
+  name: Magnetic energy
+  form: NONE
+  fit: N
+  reason: field energy density is a law/definition
+- id: BC-297
+  name: Lorentz transformation
+  form: F09
+  fit: B
+  reason: Lorentz invariance symmetry; kinematics content extra
+- id: BC-397
+  name: Particle detectors
+  form: NONE
+  fit: N
+  reason: instrument
+- id: BB-129
+  name: Einstein–Hilbert action and variational principle
+  form: F08
+  second: F21
+  fit: A
+  reason: action principle applied to metric
+- id: BC-301
+  name: Four-vectors
+  form: NONE
+  fit: N
+  reason: definition of 4-vectors
+- id: BC-232
+  name: Adiabatic and isothermal processes
+  form: NONE
+  fit: N
+  reason: thermodynamic process facts
+- id: BB-137
+  name: 'Tests of GR: Pulsar timing, Hulse–Taylor'
+  form: F12
+  second: F04
+  fit: B
+  reason: orbital decay from Kepler plus GW emission specifics
+- id: BC-363
+  name: Probability distributions
+  form: NONE
+  fit: N
+  reason: probability mathematics
+- id: BB-180
+  name: Convection and mixing length theory
+  form: F25
+  fit: B
+  reason: convective instability criterion; much stellar content
+- id: BB-473
+  name: Look-elsewhere effect
+  form: NONE
+  fit: N
+  reason: statistical methodology
+- id: BC-016
+  name: Kepler problem and Laplace-Runge-Lenz vector
+  form: F12
+  second: F09
+  fit: A
+  reason: inverse-square plus conserved LRL vector
+- id: BB-177
+  name: 'Equations of state: ideal, degenerate, radiation pressure'
+  form: F14
+  second: F13
+  fit: B
+  reason: state counting; specific equations of state extra
+- id: BC-168
+  name: Orbital angular momentum operators
+  form: F09
+  fit: B
+  reason: rotation generators; operator algebra specifics
+- id: BB-115
+  name: 'Schwarzschild geodesics: perihelion precession, light bending'
+  form: F12
+  fit: B
+  reason: effective potential; GR correction terms extra
+- id: BC-025
+  name: Coupled oscillators and normal modes
+  form: F02
+  second: F01
+  fit: A
+  reason: normal modes of coupled oscillators
+- id: BB-305
+  name: Ion traps (Paul trap)
+  form: F23
+  second: F01
+  fit: B
+  reason: time-averaged ponderomotive trapping; device specifics
+- id: BC-316
+  name: Levi-Civita symbol and Kronecker delta
+  form: NONE
+  fit: N
+  reason: mathematical symbol
+- id: BC-241
+  name: Helmholtz and Gibbs free energy
+  form: F10
+  fit: A
+  reason: Legendre transform of energy
+- id: BC-184
+  name: Parity
+  form: F09
+  fit: B
+  reason: discrete symmetry labels states
+- id: BB-318
+  name: Molecular bonding and potential energy surfaces
+  form: F23
+  second: F11
+  fit: B
+  reason: Born-Oppenheimer surfaces; bonding chemistry extra
+- id: BB-045
+  name: Gauge/gravity (AdS/CFT) idea
+  form: NONE
+  fit: N
+  reason: holographic duality is its own content
+- id: BB-120
+  name: Kerr solution, ergosphere, frame dragging
+  form: NONE
+  fit: N
+  reason: specific exact solution
+- id: BB-371
+  name: Bernoulli's theorem
+  form: F07
+  fit: B
+  reason: energy conservation along flow; fluid specifics
+- id: BC-261
+  name: Liouville theorem in statistical mechanics
+  form: F07
+  second: F09
+  fit: A
+  reason: continuity in phase space
+- id: BC-235
+  name: Carnot cycle and efficiency
+  form: NONE
+  fit: N
+  reason: cycle result, engineering law
+- id: BC-174
+  name: Wigner-Eckart theorem
+  form: F09
+  fit: B
+  reason: symmetry selection rules; tensor algebra extra
+- id: BB-057
+  name: Meson mixing (K0, B0)
+  form: F11
+  fit: A
+  reason: two-level mixing and oscillation
+- id: BC-075
+  name: Green's functions for electrostatics
+  form: F05
+  fit: A
+  reason: point-source response solves Poisson
+- id: BC-254
+  name: Grand canonical ensemble
+  form: F13
+  fit: A
+  reason: partition sum with chemical potential
+- id: BC-128
+  name: Thin-film interference
+  form: F04
+  fit: B
+  reason: wave superposition; optics specifics
+- id: BB-300
+  name: Evaporative cooling and BEC in trapped gases
+  form: F13
+  second: F17
+  fit: B
+  reason: statistics plus condensation; trap specifics
+- id: BB-121
+  name: Reissner–Nordström black holes
+  form: NONE
+  fit: N
+  reason: specific exact solution
+- id: BB-474
+  name: Signal-to-noise and Johnson noise
+  form: F19
+  second: F13
+  fit: B
+  reason: fluctuation noise; measurement specifics
+- id: BC-240
+  name: Thermodynamic potentials
+  form: F10
+  fit: A
+  reason: Legendre transforms of energy
+- id: BC-233
+  name: Enthalpy
+  form: F10
+  fit: A
+  reason: Legendre transform to enthalpy
+- id: BB-374
+  name: Viscosity and Reynolds number scaling
+  form: F18
+  fit: B
+  reason: dimensionless scaling; viscosity itself extra
+- id: BC-134
+  name: Huygens-Fresnel principle and Kirchhoff diffraction
+  form: F05
+  second: F03
+  fit: A
+  reason: Green function/Fourier of aperture
+- id: BC-028
+  name: Constraints and generalized coordinates
+  form: F08
+  fit: B
+  reason: constraints in action principle; some extra
+- id: BC-043
+  name: Hamilton-Jacobi equation
+  form: F08
+  second: F16
+  fit: B
+  reason: action stationary; HJ needs own formalism
+- id: BC-258
+  name: Density of states
+  form: F14
+  fit: A
+  reason: density of states counting
+- id: BB-070
+  name: Parity violation in weak interactions, V-A
+  form: NONE
+  fit: N
+  reason: specific nature of weak interaction
+- id: BC-072
+  name: Separation of variables in spherical coordinates
+  form: F02
+  second: F05
+  fit: B
+  reason: eigenfunction expansion; coordinate specifics
+- id: BC-203
+  name: Einstein A and B coefficients
+  form: F13
+  second: F20
+  fit: B
+  reason: detailed balance; atomic coefficients extra
+- id: BC-056
+  name: Euler equation for ideal fluids
+  form: F07
+  fit: B
+  reason: momentum conservation flow; fluid content extra
+- id: BB-238
+  name: Landau Fermi liquid theory
+  form: F22
+  fit: B
+  reason: quasiparticle self-consistency; Fermi liquid content extra
+- id: BB-268
+  name: Quantum Monte Carlo for lattice models
+  form: F13
+  fit: B
+  reason: sampling of partition sum; algorithm content
+- id: BC-139
+  name: de Broglie waves and wave-particle duality
+  form: F04
+  fit: B
+  reason: matter waves dispersion; duality postulate extra
+- id: BB-471
+  name: Systematic uncertainties
+  form: NONE
+  fit: N
+  reason: experimental methodology
+- id: BC-264
+  name: 'Quantum statistics: Fermi-Dirac and Bose-Einstein'
+  form: F13
+  second: F14
+  fit: A
+  reason: Fermi/Bose weights with mode counting
+- id: BB-329
+  name: Quantum teleportation
+  form: NONE
+  fit: N
+  reason: quantum information protocol
+- id: BC-034
+  name: Cyclic coordinates and conserved momenta
+  form: F09
+  second: F08
+  fit: A
+  reason: cyclic coordinate gives conserved momentum
+- id: BC-377
+  name: Characteristic X-rays and Auger effect
+  form: NONE
+  fit: N
+  reason: atomic phenomenon
+- id: BC-267
+  name: Electronic heat capacity of metals
+  form: F14
+  second: F13
+  fit: B
+  reason: density of states times Fermi; metal specifics
+- id: BC-207
+  name: Optical theorem
+  form: F20
+  fit: A
+  reason: cross-section unitarity relation
+- id: BC-331
+  name: Analytic functions and Cauchy-Riemann equations
+  form: NONE
+  fit: N
+  reason: pure mathematics
+- id: BC-158
+  name: Generalized uncertainty relation
+  form: F03
+  fit: B
+  reason: conjugate variables; operator proof extra
+- id: BB-034
+  name: 'Anomalies: chiral and ABJ anomaly'
+  form: F09
+  fit: B
+  reason: symmetry anomaly; field-theory content extra
+- id: BB-365
+  name: Inertial confinement fusion
+  form: NONE
+  fit: N
+  reason: applied engineering concept
+- id: BC-013
+  name: Effective potential for radial motion
+  form: F12
+  fit: A
+  reason: effective potential for radial motion
+- id: BB-124
+  name: Singularity theorems
+  form: NONE
+  fit: N
+  reason: geometric theorem
+- id: BB-461
+  name: Automatic differentiation
+  form: NONE
+  fit: N
+  reason: numerical technique
+- id: BB-017
+  name: Electron anomalous magnetic moment g-2
+  form: F15
+  second: F24
+  fit: B
+  reason: perturbative QED; specific loops extra
+- id: BB-303
+  name: Atomic clocks and frequency standards
+  form: F11
+  fit: B
+  reason: two-level Ramsey; clock engineering
+- id: BC-245
+  name: Phase equilibrium and Clausius-Clapeyron equation
+  form: F10
+  fit: B
+  reason: equal chemical potentials; phase facts extra
+- id: BB-355
+  name: Magnetohydrodynamics equations
+  form: F07
+  second: F23
+  fit: B
+  reason: flow equations; plasma specifics
+- id: BB-016
+  name: Renormalization of QED
+  form: F18
+  second: F15
+  fit: B
+  reason: running couplings; QED specifics
+- id: BC-099
+  name: Displacement current
+  form: F07
+  fit: B
+  reason: charge continuity; Maxwell-specific
+- id: BC-114
+  name: Fresnel equations
+  form: F04
+  fit: B
+  reason: boundary-matched waves; optics specifics
+- id: BC-310
+  name: Field tensor F_mu_nu
+  form: F21
+  fit: B
+  reason: curvature of gauge connection; tensor extra
+- id: BB-421
+  name: Surface tension, wetting, capillarity
+  form: NONE
+  fit: N
+  reason: surface phenomenon
+- id: BC-119
+  name: Larmor formula
+  form: F05
+  fit: B
+  reason: radiation from sources; formula specific
+- id: BC-182
+  name: Aharonov-Bohm effect
+  form: F21
+  fit: A
+  reason: holonomy of connection
+- id: BB-370
+  name: Navier–Stokes equations
+  form: F07
+  fit: B
+  reason: conservation laws; viscosity phenomenology
+- id: BB-039
+  name: Thermal field theory and Matsubara formalism
+  form: F13
+  second: F24
+  fit: B
+  reason: thermal weights for fields; formalism extra
+- id: BC-284
+  name: Fluctuation-dissipation theorem
+  form: F19
+  second: F13
+  fit: A
+  reason: response and fluctuations linked
+- id: BC-309
+  name: Covariant formulation of electrodynamics
+  form: F21
+  second: F08
+  fit: B
+  reason: gauge structure; relativistic content extra
+- id: BB-038
+  name: Large-N expansion
+  form: F22
+  second: F18
+  fit: B
+  reason: large-N saddle; combinatorics extra
+- id: BB-483
+  name: Calorimetry and tracking
+  form: NONE
+  fit: N
+  reason: instrument
+- id: BB-496
+  name: Lorentz and Poincaré groups
+  form: F09
+  fit: B
+  reason: group symmetries; representations extra
+- id: BB-001
+  name: Canonical quantization of free scalar field
+  form: F24
+  fit: A
+  reason: modes as oscillators give quanta
+- id: BC-143
+  name: Probability current and continuity
+  form: F07
+  fit: A
+  reason: continuity equation for probability
+- id: BB-099
+  name: Neutron star matter and nuclear equation of state
+  form: NONE
+  fit: N
+  reason: astrophysical matter specifics
+- id: BC-364
+  name: Binomial Poisson and Gaussian distributions
+  form: F06
+  fit: B
+  reason: distribution limits; probability extra
+- id: BC-407
+  name: Effective mass and holes
+  form: F04
+  second: F14
+  fit: B
+  reason: band dispersion; solid-state specifics
+- id: BB-521
+  name: Perturbation theory and Borel summation
+  form: F15
+  fit: B
+  reason: asymptotic series; resummation extra
+- id: BC-161
+  name: Measurement and collapse postulate
+  form: NONE
+  fit: N
+  reason: postulate of measurement
+- id: BC-367
+  name: Numerical integration
+  form: NONE
+  fit: N
+  reason: numerical technique
+- id: BC-106
+  name: Poynting theorem and Poynting vector
+  form: F07
+  fit: A
+  reason: energy continuity with flux
+- id: BB-436
+  name: Numerical integration (Simpson, Gaussian quadrature)
+  form: NONE
+  fit: N
+  reason: numerical technique
+- id: BC-172
+  name: Addition of angular momenta
+  form: F09
+  fit: B
+  reason: angular momentum symmetry; coupling coefficients extra
+- id: BB-438
+  name: 'ODE integration: Runge–Kutta'
+  form: NONE
+  fit: N
+  reason: numerical technique
+- id: BB-143
+  name: Hubble law and cosmological redshift
+  form: NONE
+  fit: N
+  reason: observational law
+- id: BC-152
+  name: Harmonic oscillator by analytic method
+  form: F01
+  fit: A
+  reason: oscillator solved by ladder method
+- id: BC-039
+  name: Phase space and Liouville's theorem
+  form: F07
+  second: F09
+  fit: A
+  reason: phase-space flow incompressible
+- id: BB-297
+  name: Magneto-optical trap
+  form: F19
+  fit: B
+  reason: damped driven cooling; laser trapping specifics
+- id: BC-176
+  name: Rotation operators and Wigner D-matrices
+  form: F09
+  fit: B
+  reason: rotation symmetry; matrix content extra
+- id: BC-250
+  name: Boltzmann entropy formula
+  form: F13
+  fit: A
+  reason: entropy counts weighted states
+- id: BC-206
+  name: Partial wave analysis
+  form: F20
+  fit: A
+  reason: partial waves decompose scattering
+- id: BB-306
+  name: Cavity QED and Jaynes–Cummings model
+  form: F11
+  second: F24
+  fit: A
+  reason: two-level coupled to a mode
+- id: BC-024
+  name: Quality factor
+  form: F19
+  fit: A
+  reason: resonance width defines Q
+- id: BC-371
+  name: 'Linear algebra: vector spaces and bases'
+  form: NONE
+  fit: N
+  reason: linear algebra mathematics
+- id: BC-020
+  name: Coriolis force and Foucault pendulum
+  form: NONE
+  fit: N
+  reason: fictitious force fact
+- id: BC-138
+  name: Compton scattering
+  form: F20
+  fit: B
+  reason: scattering cross-section; kinematics specifics
+- id: BB-035
+  name: Fujikawa method for anomalies
+  form: F09
+  fit: B
+  reason: anomaly from measure; technique specific
+- id: BC-097
+  name: Self and mutual inductance
+  form: F05
+  fit: B
+  reason: fields from currents; circuit definitions
+- id: BB-125
+  name: Energy conditions
+  form: NONE
+  fit: N
+  reason: inequality conditions on matter
+- id: BC-180
+  name: Three-dimensional harmonic oscillator
+  form: F01
+  second: F09
+  fit: A
+  reason: oscillator in three dimensions
+- id: BB-216
+  name: Effective mass and holes
+  form: F04
+  second: F14
+  fit: B
+  reason: band dispersion; solid-state specifics
+- id: BB-341
+  name: Quantum key distribution BB84
+  form: NONE
+  fit: N
+  reason: quantum cryptography protocol
+- id: BB-075
+  name: Strong CP problem and axions
+  form: F17
+  second: F09
+  fit: B
+  reason: broken symmetry axion; QCD specifics
+- id: BC-314
+  name: Curvilinear coordinates and scale factors
+  form: NONE
+  fit: N
+  reason: coordinate math
+- id: BC-115
+  name: Brewster angle and total internal reflection
+  form: F04
+  fit: B
+  reason: boundary-matched waves; optics specifics
+- id: BB-330
+  name: Superdense coding
+  form: NONE
+  fit: N
+  reason: quantum information protocol
+- id: BC-319
+  name: Diagonalization of matrices
+  form: F02
+  fit: A
+  reason: eigen-decomposition of linear operator
+- id: BB-011
+  name: Compton scattering and e+e- to mu+mu-
+  form: F20
+  fit: B
+  reason: QED scattering amplitude; calculation specifics
+- id: BB-348
+  name: Plasma definition, Debye shielding
+  form: F05
+  second: F22
+  fit: B
+  reason: screened potential; plasma content
+- id: BC-246
+  name: Gibbs phase rule
+  form: NONE
+  fit: N
+  reason: thermodynamic rule
+- id: BC-292
+  name: Transfer matrix method
+  form: F13
+  fit: B
+  reason: partition sum by matrices; model specifics
+- id: BC-303
+  name: Relativistic momentum and energy
+  form: NONE
+  fit: N
+  reason: relativistic kinematics definition
+- id: BB-276
+  name: Thermoelectric effects
+  form: F07
+  fit: B
+  reason: coupled flows; material specifics
+- id: BB-040
+  name: Schwinger effect and pair production in strong fields
+  form: F16
+  second: F24
+  fit: B
+  reason: tunnelling exponent; pair production specifics
+- id: BB-310
+  name: Hong–Ou–Mandel effect
+  form: F24
+  second: F11
+  fit: B
+  reason: photon interference; beam splitter specifics
+- id: BB-007
+  name: LSZ reduction formula
+  form: F20
+  fit: B
+  reason: S-matrix to amplitudes; field theory content
+- id: BB-232
+  name: Topological insulators
+  form: F21
+  fit: B
+  reason: band-geometry connection; topology extra
+- id: BB-135
+  name: Anti-de Sitter space
+  form: NONE
+  fit: N
+  reason: specific geometry
+- id: BB-236
+  name: Hartree–Fock approximation
+  form: F22
+  fit: A
+  reason: Hartree-Fock self-consistent average
+- id: BC-033
+  name: Lagrange multipliers for constraints
+  form: F08
+  fit: B
+  reason: constraint in action principle
+- id: BB-262
+  name: Landau theory of phase transitions
+  form: F17
+  fit: A
+  reason: free energy expanded in order parameter
+- id: BB-117
+  name: Gravitational waves in linearized gravity
+  form: F04
+  second: F05
+  fit: B
+  reason: linear waves sourced; GR content extra
+- id: BB-271
+  name: Luttinger liquid and bosonization
+  form: F24
+  fit: B
+  reason: bosonised field quanta; condensed content
+- id: BB-190
+  name: Active galactic nuclei and quasars
+  form: NONE
+  fit: N
+  reason: astrophysical objects
+- id: BB-012
+  name: Path integral quantization of fields
+  form: F08
+  second: F16
+  fit: B
+  reason: action sum over histories; field content
+- id: BC-384
+  name: Beta decay and neutrino
+  form: NONE
+  fit: N
+  reason: weak-interaction phenomenon
+- id: BC-045
+  name: Adiabatic invariants
+  form: F23
+  fit: A
+  reason: slow variable adiabatic invariant
+- id: BC-317
+  name: Matrices and determinants
+  form: NONE
+  fit: N
+  reason: matrix mathematics
+- id: BB-047
+  name: Unruh effect and Hawking radiation derivation
+  form: F24
+  second: F21
+  fit: B
+  reason: mode mixing particles; horizon specifics
+- id: BB-119
+  name: Black hole thermodynamics and Hawking radiation
+  form: F13
+  fit: B
+  reason: thermodynamics of horizons; gravity extra
+- id: BB-020
+  name: Callan–Symanzik equation
+  form: F18
+  fit: A
+  reason: scale dependence equation
+- id: BC-087
+  name: Biot-Savart law
+  form: F05
+  fit: A
+  reason: currents as sources of field
+- id: BC-078
+  name: Polarization and bound charge
+  form: F05
+  fit: B
+  reason: bound charge sources; media extra
+- id: BB-049
+  name: Electroweak theory and Weinberg angle
+  form: F21
+  second: F17
+  fit: B
+  reason: gauge structure with symmetry breaking
+- id: BB-174
+  name: Cosmological gravitational waves and primordial black holes
+  form: NONE
+  fit: N
+  reason: cosmological phenomena
+- id: BC-171
+  name: Angular momentum eigenvalue algebra
+  form: F09
+  fit: B
+  reason: angular momentum algebra; spin content
+- id: BC-123
+  name: Thomson and Rayleigh scattering
+  form: F19
+  second: F20
+  fit: B
+  reason: driven dipole scattering; specifics
+- id: BB-269
+  name: Density matrix renormalization group
+  form: F23
+  fit: B
+  reason: truncation of scales; algorithm extra
+- id: BB-167
+  name: Dark matter relic density (WIMP miracle)
+  form: F23
+  fit: B
+  reason: freeze-out rate hierarchy; cosmology extra
+- id: BB-033
+  name: Spin-statistics and CPT theorem
+  form: F24
+  fit: B
+  reason: field quanta; theorem needs own proof
+- id: BC-077
+  name: Electric dipole fields and torque
+  form: F05
+  fit: A
+  reason: dipole field from source
+- id: BC-228
+  name: van der Waals equation
+  form: F22
+  fit: B
+  reason: mean-field interaction; gas specifics
+- id: BC-365
+  name: Central limit theorem
+  form: F06
+  fit: A
+  reason: sum of independent steps gives Gaussian
+- id: BB-453
+  name: Exact diagonalization and Lanczos
+  form: NONE
+  fit: N
+  reason: numerical technique
+- id: BC-141
+  name: Time-dependent Schrödinger equation
+  form: F02
+  fit: B
+  reason: eigenstate evolution; equation itself extra
+- id: BB-308
+  name: Coherent states and squeezed states
+  form: F24
+  second: F01
+  fit: B
+  reason: oscillator-mode states; squeezing specifics
+- id: BB-316
+  name: Born–Oppenheimer approximation
+  form: F23
+  fit: A
+  reason: fast electrons adiabatic to slow nuclei
+- id: BB-361
+  name: 'Collisional processes: Coulomb logarithm, resistivity'
+  form: F06
+  second: F20
+  fit: B
+  reason: collisions as random scattering; plasma specifics
+- id: BC-198
+  name: Time-dependent perturbation theory
+  form: F15
+  second: F19
+  fit: A
+  reason: first-order perturbation transitions
+- id: BC-385
+  name: Gamma decay and internal conversion
+  form: NONE
+  fit: N
+  reason: nuclear decay phenomenon

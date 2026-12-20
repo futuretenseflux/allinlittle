@@ -1,0 +1,90 @@
+findings:
+  - unit: U05
+    section: Reader can afterwards
+    kind: convention
+    quote: "oscillator equations using `e^{iωt}`"
+    problem: "conventions.md fixes phasor time dependence as e^{−iωt}; the seed card and the response function χ(ω) = 1/[m(ω₀² − ω² − iγω)] in this same unit already use e^{−iωt}. With e^{+iωt} the sign of the iγω term flips."
+    correction: "Write `e^{−iωt}` (as in seed card item 2)."
+  - unit: U05
+    section: Seed card
+    kind: misleading
+    quote: "peak near `ω₀`, width `γ`, phase lag 90° at the peak"
+    problem: "The phase lag is exactly 90° at ω = ω₀. The displacement-amplitude peak sits at √(ω₀² − γ²/2), where the lag is less than 90°. Only the absorbed-power (velocity) peak is exactly at ω₀. The difference matters at low Q, which P4's critically damped car suspension involves."
+    correction: "Phase lag 90° at ω = ω₀ (where absorbed power peaks); the amplitude peak lies slightly below ω₀, at √(ω₀² − γ²/2)."
+  - unit: U07
+    section: Seed card
+    kind: misleading
+    quote: "Symmetric `K`: real `ω²`, orthogonal modes"
+    problem: "For the generalised problem Ka = ω²Ma with unequal masses, the mode vectors are not orthogonal in the ordinary dot product. They are M-orthogonal (a_iᵀ M a_j = 0). Counter-example from this unit's own P4: CO₂'s antisymmetric stretch (1, −2m_O/m_C, 1) dotted with the translation (1, 1, 1) gives 2 − 2m_O/m_C ≠ 0."
+    correction: "Symmetric K and M: real ω², modes orthogonal with the mass as weight (a_iᵀMa_j = 0), or orthogonal in mass-weighted coordinates √M x. Energy is then a sum over modes."
+  - unit: U10
+    section: Problems (U10-P6)
+    kind: misleading
+    quote: "integrate them with the leapfrog method of The orbit. Check the energy function"
+    problem: "Leapfrog (Störmer–Verlet) is explicit and symplectic only when the acceleration depends on positions alone, i.e. H = T(p) + V(q). The double pendulum's kinetic energy depends on θ₁ − θ₂ and its accelerations contain θ̇² terms. Naive kick-drift-kick in (θ, θ̇) is therefore neither the leapfrog of The orbit nor symplectic, and the bounded energy error the reader is told to expect is not guaranteed."
+    correction: "Use RK4 with a small step (or scipy solve_ivp at tight tolerance) and monitor the energy drift, or say explicitly that a symplectic method for this non-separable H needs an implicit scheme (e.g. implicit midpoint)."
+  - unit: U11
+    section: Arc
+    kind: misleading
+    quote: "its turning points creep round. Planets' do not."
+    problem: "Planetary perihelia do precess: Mercury about 5.6″/yr (574″/century), and Earth's apsidal line with a period of order 10⁵ yr. The cause is perturbations from other planets plus general relativity. Orbits close only for an isolated two-body 1/r potential. The Purpose's 'close for billions of turns' is false for the same reason."
+    correction: "Planets' turning points creep only very slowly, through the pull of other planets (and relativity). An isolated inverse-square orbit closes exactly."
+  - unit: U11
+    section: Must contain
+    kind: misleading
+    quote: "closed orbits for `n = −2` and `n = 1`"
+    problem: "P5 asks which n give closed nearly circular orbits. From the apsidal angle π/√(n+3), any n with √(n+3) rational closes a nearly circular orbit, e.g. n = 6 gives π/3. Bertrand's theorem singles out n = −2 and n = 1 only for the stronger property that all bounded orbits close."
+    correction: "Nearly circular orbits close whenever √(n + 3) is rational. Only n = −2 and n = 1 make every bounded orbit close (Bertrand's theorem)."
+  - unit: U14
+    section: Seed card
+    kind: misleading
+    quote: "gaps shrink by `δ ≈ 4.669` for every one-humped map"
+    problem: "Feigenbaum's δ = 4.669… is universal only for one-humped maps whose maximum is quadratic, the generic smooth case. Maps with a maximum of order z (|x − x_c|^z, z ≠ 2) have different δ. The same wording is in Arc 6 and Rosetta F18."
+    correction: "…for every smooth one-humped map with a quadratic maximum (the generic case)."
+  - unit: U15
+    section: Must contain
+    kind: error
+    quote: "Lagrangian `−mc²√(1 − v²/c²)`; low-speed limit `mc² + ½mv²`"
+    problem: "The low-speed limit of the Lagrangian is −mc² + ½mv². The expression mc² + ½mv² is the low-speed limit of the energy E = γmc². As written, the line attributes the energy's expansion to L."
+    correction: "Lagrangian −mc²√(1 − v²/c²) ≈ −mc² + ½mv²; energy γmc² ≈ mc² + ½mv²."
+  - unit: U26
+    section: Rosetta lines
+    kind: error
+    quote: "`−k_BT ln Z` plays the role `S/k_B` played for an isolated system"
+    problem: "−k_BT ln Z = F is an energy and is minimised. S/k_B = ln Ω is dimensionless and maximised. The dictionary is wrong in both sign and dimension."
+    correction: "`ln Z` (= −F/k_BT) plays the role `ln Ω = S/k_B` played for an isolated system: F is minimised where S was maximised."
+  - unit: U27
+    section: Arc
+    kind: error
+    quote: "after an hour it has spread about a centimetre"
+    problem: "With D ≈ 10⁻⁹ m²/s, the value this unit's P1 gives and that U23 uses, diffusion over an hour gives √(2Dt) ≈ 2.7 mm. U23's scene correctly says 'a millimetre or so in an hour'. A centimetre in an hour would need convection, which undermines the beat's point that pure diffusion is slow."
+    correction: "after an hour it has spread only a few millimetres."
+  - unit: U28
+    section: Arc
+    kind: error
+    quote: "under a fluorescent or LED lamp ... separate coloured lines, not a smooth rainbow"
+    problem: "White LEDs (blue diode plus phosphor) emit a broad continuous spectrum, not discrete lines. Only the fluorescent (mercury) lamp shows lines. P1 itself correctly treats LED and incandescent sources as the continuous comparison."
+    correction: "Under a fluorescent lamp: separate coloured lines. Under an LED or incandescent bulb: a continuous band."
+clean:
+  - U01
+  - U02
+  - U03
+  - U04
+  - U06
+  - U08
+  - U09
+  - U12
+  - U13
+  - U16
+  - U17
+  - U18
+  - U19
+  - U20
+  - U21
+  - U22
+  - U23
+  - U24
+  - U25
+  - U29
+  - U30
+  - U31

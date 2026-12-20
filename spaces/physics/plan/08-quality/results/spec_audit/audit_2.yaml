@@ -1,0 +1,1292 @@
+units:
+- unit: U16
+  ancestry:
+  - what: Chemistry/atomic facts for counting electrons in a person (mass of a person, proton mass, roughly
+      one electron per two nucleons) and proton mass for the 10^36 ratio
+    where: Arc 2, Problem P2 (and the 10^36 claim)
+    severity: minor
+    declared_local: false
+  - what: Green's first identity / vector identity div(phi grad psi) = |grad psi|^2 + psi lap psi, and
+      the argument that the surface term vanishes
+    where: 'Must contain: uniqueness theorems via Green''s first identity'
+    severity: minor
+    declared_local: false
+  - what: Finite-difference form of the Laplacian (neighbour average) for a grid; reader has only Euler
+      stepping and partial derivatives
+    where: Arc 7 and P7
+    severity: minor
+    declared_local: true
+  - what: Charge invariance and Lorentz transformation are NOT needed here, but hand-off to U18 promises
+      charge densities 'to be Lorentz-transformed'; the unit never states that charge is frame-independent
+    where: Hand-offs U18
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Green''s function for Poisson''s equation with boundary conditions (Dirichlet Green''s function):
+      only the free-space 1/(4 pi |r-r''|) kernel is provided; the link from images (sphere) to the boundary
+      Green''s function is not made'
+    extra:
+    - Electrostatic pressure on a conductor (sigma^2/2 eps0) is not in Teaches
+    - Laplace's mean-value property, Green's first identity and the diverging self-energy of a point charge
+      are not in Teaches
+    - Capacitors in series and parallel are promised in the U18 hand-off ('capacitance in circuits') but
+      appear nowhere in Arc or Must contain
+  ambiguity:
+  - where: P7 Relaxing a grid
+    issue: Grid size, electrode size and its position in grid units, boundary values at the corners where
+      the 1 V side meets grounded sides, and the reference for 'error' are all unspecified; the 'exactly
+      1/4 V' check holds only if corner values are treated symmetrically on the discrete grid. Error must
+      be measured against a converged or exact solution that the problem does not say how to obtain.
+  - where: Beat 6 (Dipole) and P8
+    issue: Beat 6 has no problem; the only dipole problem (P8, regenerate) sits in beat 7 after the Green's
+      function material, so the dipole is practised only from the seed card, not first met in a problem.
+  - where: P1 Two balloons
+    issue: Asks for charge 'with an error' using thread angle but never says the charges are assumed equal
+      and point-like, nor that Coulomb force vs gravity vs tension balance is the route; separation measured
+      between centres of finite balloons breaks the point-charge model. Reader needs a hint about the
+      size of this systematic.
+  - where: P2 and Arc 2
+    issue: Number of electrons in a person is not supplied; the builder must decide whether to give body
+      mass and electrons-per-kg or have the reader estimate it. Also the comparison 'weight of the Earth'
+      is a force, but the spec does not say to use m g with Earth mass.
+  - where: Hand-off to U17
+    issue: '''Laplace''s equation in curvilinear coordinates'' is listed as a hand-off but no curvilinear
+      Laplacian is used in this unit, only the symmetric Gauss-law cases.'
+  seeds:
+    must_contain: 11
+    rebuildable: 6
+    not_rebuildable:
+    - item: Coulomb's law; charge quantised and conserved; superposition
+      missing: Quantisation and conservation of charge are not on the seed card (only the force law and
+        superposition)
+    - item: Uniqueness theorems via Green's first identity
+      missing: The identity and surface-term argument; the fixed-charge (conductor) version. Seed line
+        5 gives only the conclusion
+    - item: 'Images: plane and grounded sphere'
+      missing: Sphere result q' = -qR/a at R^2/a is not on the card and takes a calculation to rederive
+    - item: 'Dirac delta: sifting, 3D form, narrow-Gaussian limit, Fourier integral'
+      missing: Definition by sifting, Gaussian-limit representation and the integral of e^{ikx}/(2 pi);
+        seed line 6 gives only the 1/r identity
+    - item: Jacobi or Gauss-Seidel relaxation; iterations grow as grid size squared
+      missing: The two update rules and the N^2 scaling of iteration count are not on the card
+- unit: U17
+  ancestry:
+  - what: Hyperbolic functions sinh, cosh and their properties
+    where: 'Arc 3 (box: sines and hyperbolic sines), P2, Must contain Cartesian separation'
+    severity: minor
+    declared_local: false
+  - what: Frobenius method with an indicial equation at a regular singular point (needed for Bessel's
+      equation at r = 0)
+    where: 'Must contain: Power-series (Frobenius) solution; Arc 5 ''solved the same way'' for Bessel'
+    severity: minor
+    declared_local: true
+  - what: Associated Legendre functions P_l^m and the azimuthal separation giving e^{i m phi}
+    where: Arc 4 'spherical harmonics for the full angle', Must contain Y_lm
+    severity: minor
+    declared_local: false
+  - what: Cartesian quadrupole moment tensor (or q_2 moment) definition
+    where: Must contain monopole, dipole, quadrupole; P5
+    severity: minor
+    declared_local: false
+  - what: Microwave radiation as an electromagnetic wave of wavelength 12 cm, and the wave-vs-static link
+      in the mesh argument
+    where: Arc 1 and P1
+    severity: minor
+    declared_local: false
+  - what: Axisymmetric (cylindrical) finite-difference Laplacian; the relaxation code from U16 solved
+      a 2-D square, not a cylinder
+    where: P4 'check the centre value against your relaxation code'
+    severity: minor
+    declared_local: false
+  - what: Gibbs overshoot of a truncated Fourier/Bessel series
+    where: P4 and artifact S1
+    severity: minor
+    declared_local: false
+  - what: Atomic polarisability alpha and p = alpha E for a molecule; supplied permittivities are given,
+      but the idea of number density n of molecules from a gas/liquid density needs mass density and molar
+      mass
+    where: P7, Must contain Clausius-Mossotti
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Gibbs overshoot of series at a discontinuity (P4, S1) is not in Teaches or Must contain
+    - Hyperbolic functions and the associated Legendre functions are used but are not in Teaches
+    - Linear dielectric susceptibility chi_e and P = eps0 chi_e E are needed but not named in Must contain
+  ambiguity:
+  - where: P4 A can with a charged lid
+    issue: The 'relaxation code from Charge and the static field' is a 2-D Cartesian square solver; the
+      cylinder needs an axisymmetric (r, z) version or a 3-D cube grid. The builder must either extend
+      the code (untaught discretisation of the 1/r term) or the problem is unsolvable as worded. Also
+      'overshoot near the rim' is a Gibbs effect at the lid-wall corner, not visible 'on the axis' where
+      the plot is requested.
+  - where: P1 / Arc 1
+    issue: The microwave mesh blocks a 12 cm wave, which is a time-dependent EM wave, but the argument
+      given is the static Laplace decay e^{-kz}. The link between the two (cutoff for holes much smaller
+      than the wavelength) is never stated, so the builder may assert something the reader cannot check
+      until U19-U20.
+  - where: P5 and Must contain
+    issue: Multipole moments are never defined to a convention (spherical q_lm, Cartesian traceless tensor,
+      or ordinary tensor), yet P5 asks for 'the first non-zero multipole moment' and for 'which moments
+      symmetry forbids'.
+  - where: Arc 5 / Must contain Sturm-Liouville
+    issue: '''Completeness stated'' without proof is fine, but the beat promises that Legendre and Bessel
+      come from the same SL machinery while Legendre was solved by power series in beat 4 before SL form
+      is introduced; the builder must say how the Legendre equation is put into SL form with p = 1 - x^2
+      and w = 1, which the spec does not.'
+  - where: P2 Box with a live lid
+    issue: The task asks for 'the value at the centre to two figures' from a double series and a check
+      against 1/6, but gives no instruction how to sum (by hand to a few terms or by code); with gate
+      = true the solution must be hand-doable.
+  - where: Arc 7 / P7
+    issue: The local-field argument needs the field inside a uniformly polarised sphere (-P/(3 eps0));
+      this is derivable from P6 but no beat or Must contain line says so. 'A correction to the dilute
+      limit the reader can test' needs liquid and gas permittivities supplied with densities; none are
+      specified.
+  - where: P8
+    issue: Ring of charge 'everywhere' requires the potential off the axis; the on-axis value fixes the
+      coefficients only after the Legendre expansion of the on-axis potential is explained, and the problem
+      does not say whether the ring is in the equatorial plane.
+  seeds:
+    must_contain: 10
+    rebuildable: 3
+    not_rebuildable:
+    - item: Power series; termination giving P_l; Rodrigues' formula; normalisation 2/(2l+1)
+      missing: Rodrigues' formula and the normalisation integral are not on the seed card; line 3 gives
+        only the general solution and integer l
+    - item: General solution with P_l; Y_lm with e^{i m phi}, orthonormal
+      missing: Associated Legendre functions, normalisation constant of Y_lm
+    - item: Bessel's equation; J_0, J_m and zeros; cylinder with held end-cap
+      missing: 'No cylindrical line on the seed card at all: Bessel''s equation, form of the cylinder
+        solution, I_0/sinh-type radial or axial factor'
+    - item: Expansion of 1/|r-r'| ; monopole, dipole, quadrupole; addition theorem
+      missing: Definition of the quadrupole moment and the addition theorem for Y_lm
+    - item: 'Bound charge, D and permittivity: rho_b = -div P, sigma_b = P.n, D = eps0 E + P'
+      missing: rho_b and sigma_b formulas (seed gives only D and div D); needs a derivation from the dipole
+        potential
+    - item: Local field E + P/(3 eps0) and Clausius-Mossotti
+      missing: The Lorentz-cavity term P/(3 eps0); the seed gives only the final relation
+    - item: Sturm-Liouville -(p y')' + q y = lambda w y with real eigenvalues, orthogonality, completeness
+      missing: The explicit operator form with p, q, w and the integration-by-parts proof of real eigenvalues;
+        seed line 4 states only orthogonality with weight w
+- unit: U18
+  ancestry:
+  - what: Transformation of force between frames under a boost (F_perp = F'_perp / gamma); U15 teaches
+      four-vectors and energy-momentum but not force transformation
+    where: Must contain wire argument; Arc 3; P2
+    severity: minor
+    declared_local: true
+  - what: Charge is the same in every frame (invariance of charge)
+    where: Seed card 1; Arc 3
+    severity: minor
+    declared_local: true
+  - what: Number density of conduction electrons in copper (atoms per volume, one free electron per atom)
+    where: P1 and Must contain drift speed in household wire
+    severity: minor
+    declared_local: false
+  - what: The force between two currents, mu0 I1 I2/(2 pi d), is needed to answer P1 but is not derived
+      until beat 3-4
+    where: P1 (beat 1)
+    severity: blocking
+    declared_local: false
+  - what: Partial fractions and inverse Laplace transform by table or by residues
+    where: Must contain Laplace transform; P7
+    severity: minor
+    declared_local: true
+  - what: Hyperbolic/ exponential solutions and the idea of characteristic impedance via the wave equation;
+      telegrapher's equations derivation reuses the wave equation of U08 (ok) but needs inductance and
+      capacitance per length of a line, which needs B and E of a coax
+    where: Must contain telegrapher's equations; Arc 7
+    severity: minor
+    declared_local: false
+  - what: Coulomb gauge div A = 0 and the vector identity curl curl A = grad div A - lap A
+    where: Must contain B = curl A, lap A = -mu0 J with div A = 0; Arc 4
+    severity: minor
+    declared_local: false
+  - what: Mutual inductance and the flux-linkage idea for coupled coils
+    where: Must contain transformers V2/V1 = N2/N1
+    severity: minor
+    declared_local: false
+  - what: Numerical integrator for velocity-dependent force (Boris or Runge-Kutta); U06 taught leapfrog
+      for position-only forces
+    where: P8
+    severity: minor
+    declared_local: false
+  - what: Fields of the relativistic transformation of E and B (low-speed E' = E + v x B) used for motional
+      emf in the rod frame
+    where: Arc 6; P9
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Joule heating is in Must contain but not in Teaches
+    - Mutual inductance, Coulomb gauge div A = 0, and force transformation under a boost are used but
+      not in Teaches
+    - Charge invariance under a boost is used but not listed
+  ambiguity:
+  - where: P1 (beat 1)
+    issue: Asks for the force between two 1 m wires 1 cm apart before the force law between currents or
+      mu0 has appeared (derived only in beats 3-4), and for a drift speed before J = nqv (beat 2) and
+      without the electron density of copper. Reader cannot do it from the arc order as written.
+  - where: P8 Drifting charges
+    issue: The Hall part ('show in a slab of conductor how a Hall field cancels the sideways drift') needs
+      a model of charges piling up on the slab faces (steady state with collisions or a fixed-current
+      constraint); none is specified, and a collisionless single-particle integration will not show cancellation.
+      The integrator for v x B is not specified.
+  - where: Arc 4 Magnetic dipoles
+    issue: The dipole field B = (mu0/4pi)[3(m.r)r - m]/r^3 is named without a route (far-field expansion
+      of the loop's A, or analogy to the electric dipole of U16 via a scalar potential). Without it a
+      builder may simply state it.
+  - where: Arc 7 Laplace transform
+    issue: Spec lists f' -> sF - f(0) and partial fractions but gives no rule for the inverse transform
+      (table of exp, sin, cos); builder must guess the level.
+  - where: Arc 7 and Must contain (filters, transformers, transmission lines)
+    issue: Low-pass, band-pass, transformers and matched lines have no problem and no stated depth (e.g.
+      whether transmission-line standing waves or the Smith chart appear); scope vs the 13,200-word budget
+      is unclear.
+  - where: P6 A rod on rails
+    issue: Task says 'horizontal field B' with vertical rails; the rod moves in a vertical plane and the
+      rod must be horizontal for the emf to be non-zero. Orientation of rod and B relative to rails is
+      not stated.
+  - where: P4 Fridge magnet
+    issue: Subtracting the Earth's field and fitting a power law on axis only works if the magnet axis
+      is aligned with or perpendicular to the Earth's field; the spec does not say how to handle the phone's
+      sensor offset or the near-field regime where the dipole law fails, and gives no expected size of
+      the effect.
+  - where: Hand-off U33
+    issue: P3 says the solenoid's outside A is 'needed for U33's Aharonov-Bohm phase' but the Hand-offs
+      list does not mention U33; the builder is not told whether to introduce the phase.
+  seeds:
+    must_contain: 11
+    rebuildable: 5
+    not_rebuildable:
+    - item: Continuity, J = sigma E, Joule heating; drift speed in household wire
+      missing: J = sigma E, Joule heating P = J.E and J = n q v; seed card has none of these
+    - item: B = curl A, lap A = -mu0 J with div A = 0; A nonzero outside a solenoid
+      missing: The gauge choice div A = 0 (seed gives only B = curl A)
+    - item: Magnetic dipole m = IA, field, torque, energy
+      missing: 'No magnetic dipole line on the card: m = IA, the field formula and energy -m.B'
+    - item: 'Magnetisation: J_b = curl M, H = B/mu0 - M, curl H = J_f; interface conditions; H = -grad
+        phi_M; gap formula'
+      missing: 'All of it: no line on matter in the seed card'
+    - item: Laplace transform F(s), f' -> sF - f(0), partial fractions
+      missing: Entire topic absent from the seed card
+    - item: Filters, transformers, telegrapher's equations, v, Z0, reflection coefficient
+      missing: Telegrapher's equations, Z0 = sqrt(L'/C'), turns-ratio rule; the card has only impedances
+- unit: U19
+  ancestry:
+  - what: 'Rank-2 tensors in spacetime: how a two-index object F_mu_nu transforms under a boost (U15 teaches
+      four-vectors and the metric only)'
+    where: Arc 6, Must contain E' and B' transformation, P6
+    severity: minor
+    declared_local: false
+  - what: Euler-Lagrange equations for a four-component field in four dimensions with a Lagrangian density
+      (U10 gives only a string in one space dimension)
+    where: Arc 7, P8, Must contain Maxwell action
+    severity: minor
+    declared_local: false
+  - what: Solar irradiance at Earth's distance (about 1.4 kW/m^2) and the mass-ratio constants
+    where: P4
+    severity: minor
+    declared_local: false
+  - what: Frequency (2.45 GHz) printed on a microwave oven and the idea that antinodes of a standing wave
+      sit lambda/2 apart in a cavity
+    where: Arc 1, P1
+    severity: minor
+    declared_local: false
+  - what: General notion of a connection and curvature (parallel transport, holonomy) used to name A_mu
+      and F_mu_nu
+    where: Arc 8, Must contain F21
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Standing-wave cavity measurement of c (P1) and the microwave oven are not in Teaches
+    - Bianchi identity (named in P9 and Must contain) is not in Teaches
+    - The d'Alembertian operator and the Jones change-of-basis matrix are used but not listed
+  ambiguity:
+  - where: Arc 8 Machinery / F21 (forge)
+    issue: F21 is forged in a single clause ('potentials as a connection, the field as its curvature')
+      with no worked example, no problem aimed at it (P9 is about the tensor/vector translation), and
+      no statement of what a connection is. The builder cannot tell how much geometry to teach; a forging
+      claim with no derivation is likely to be hollow.
+  - where: P8 The first field theory
+    issue: Asks the reader to vary the action but the unit has not told them how to take Euler-Lagrange
+      equations for a field with first derivatives of a four-vector; the step 'integrate by parts and
+      drop the boundary term' and treatment of the antisymmetric tensor is left to the builder.
+  - where: P4 Pushing with sunlight
+    issue: No irradiance value is supplied, and 'reflecting sail' means 2I/c only if perfectly reflecting
+      at normal incidence; neither is stated. Also 'how long to gain 1 km/s' mixes a 10 kg sail of 100
+      m x 100 m, an unusually heavy sail; the builder may be tempted to alter the numbers.
+  - where: P5 Energy enters a wire from the side
+    issue: Needs E along the resistor from Ohm's law and B from Ampere, and that tangential E is continuous
+      across the surface; unit does not say whether surface charge is to be mentioned (it gives E_perp
+      outside) and the Poynting flux through the end caps is not discussed.
+  - where: Beat 5 (Potentials and gauge)
+    issue: Beat 5 contains no problem; Coulomb and Lorenz gauge manipulations are first exercised in P9
+      at beat 8, after the covariant form. The Lorenz-gauge wave equation for the potentials is therefore
+      derived in Arc 5 without practice.
+  - where: P7 Lorentz force from an action
+    issue: Task writes L with gamma = gamma(v) and asks for 'the equation of motion'; the reader must
+      differentiate gamma m v. The relativistic dp/dt form (m gamma^3 along v) from U15 is not recalled
+      in the spec, so the builder may state it without derivation.
+  - where: Seed card line 2 / Must contain Jones vectors
+    issue: 'Spec says ''Jones vectors: linear, circular, elliptical'' but never says whether Jones matrices
+      of optical elements (polarisers, waveplates) are to appear; P3 stops at basis change. Hand-off to
+      U29 depends on this.'
+  seeds:
+    must_contain: 11
+    rebuildable: 8
+    not_rebuildable:
+    - item: Maxwell stress tensor T_ij and radiation pressure
+      missing: The explicit form of T_ij; seed 3 gives u, S and momentum density only
+    - item: 'F21: A_mu connection, F_mu_nu curvature, loop integral = flux'
+      missing: The connection/curvature vocabulary and what makes A a connection; the card has no line
+        for it
+    - item: SI to Gaussian dictionary
+      missing: All conversion rules (E, B, charge, eps0 and mu0 replacements); nothing on the card
+- unit: U20
+  ancestry:
+  - what: Number density and conductivity of copper (free electrons per atom, sigma about 6e7 S/m); atomic
+      number densities need mass density and atomic mass
+    where: P1, P2 (skin depth at 50 Hz and 1 GHz)
+    severity: minor
+    declared_local: false
+  - what: Snell's law (equal tangential wavevector across an interface) as the starting point of Fresnel
+      derivation; U08 covers interference and Huygens but never states refraction
+    where: Arc 6, Must contain Fresnel, total internal reflection
+    severity: minor
+    declared_local: false
+  - what: Numerical principal-value integration of a singular integrand (U02 covers only trapezoid and
+      Simpson on smooth integrands)
+    where: P5
+    severity: minor
+    declared_local: false
+  - what: Dielectric tensor (permittivity as a matrix) and wave propagation in an anisotropic medium;
+      U17 gives scalar epsilon only
+    where: Arc 7, Must contain uniaxial birefringence
+    severity: minor
+    declared_local: false
+  - what: Equation of motion of a bound electron in a static magnetic field, giving epsilon for circular
+      polarisations
+    where: Must contain Faraday rotation
+    severity: minor
+    declared_local: true
+  - what: Perturbative solution of the anharmonic oscillator (cubic term) for second harmonic
+    where: Arc 8
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Hand-off to U31 promises 'contours deformed through saddle points' but steepest descent or saddle-point
+      deformation appears nowhere in Arc or Must contain
+    - Hand-off to U36 promises oscillator strengths; no beat or Must contain line mentions them
+    extra:
+    - High-frequency (f-)sum rule and the phase-velocity-above-c causality discussion are not in Teaches
+    - Principal value integral and Jordan's lemma are used but are only in Must contain, not Teaches
+    - Lightning-rod consequence of the edge field (P8 why) is outside Teaches
+  ambiguity:
+  - where: Arc 4 (Causality)
+    issue: One beat must introduce analytic functions, Cauchy's theorem, Laurent series and residues from
+      nothing, before a single problem (P4), which needs only simple poles. Laurent series and Jordan's
+      lemma have no problem and no stated depth; builder cannot tell how rigorous to be.
+  - where: Beat 7 (Asymmetric springs)
+    issue: Birefringence, wave plates and Faraday rotation appear in Must contain but have no problem
+      and no derivation steps in the Arc. 'Faraday rotation theta = V B L' needs a definition of the Verdet
+      constant V; the spec gives no route from the magnetised oscillator to V.
+  - where: P5 Refraction from an absorption spectrum
+    issue: Noise level, sampling grid, frequency window, and the random seed (required by the conventions)
+      are unspecified; 'error from truncating the frequency range' has no stated target behaviour. Handling
+      the pole at omega' = omega numerically is left open.
+  - where: P7 Brewster with a phone screen
+    issue: Many current phones (OLED with circular polarisers) emit circularly or unpolarised light, so
+      the premise 'a display emits polarised light' fails for them. The spec does not say how to check
+      polarisation first or what to do if the reflection never vanishes.
+  - where: P9 and beat 8
+    issue: P9 regenerates the Kramers-Kronig derivation but sits in beat 8 (nonlinear optics); beats 6-8
+      contain no problem on the beat-8 content itself, so the nonlinear section has no exercise.
+  - where: P8 The field at an edge
+    issue: The map w = sqrt(z) must be chosen so that the half-plane sits on the cut and the potential
+      is the imaginary part; the problem does not say which function is the potential, nor that the field
+      is E = -dphi/dr, so the builder may leave a gap.
+  - where: Hand-offs U22 and U31
+    issue: U22 is told contour integration for the retarded Green's function is provided, but the only
+      contour calculation here is inverting a damped-oscillator response (P4); nothing computes a Green's
+      function of a wave equation.
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Cauchy-Riemann, Cauchy's theorem and integral formula, Laurent series, residues, Jordan's
+        lemma, principal value
+      missing: Seed 3 gives only the residue sum; CR equations, integral formula, Laurent expansion, Jordan's
+        lemma and the PV prescription must be remembered
+    - item: Branch points and cuts, analytic continuation
+      missing: 'No seed line: definition of branch point, choice of sheet, continuation by power series'
+    - item: Uniaxial birefringence, wave plates, Faraday rotation theta = V B L
+      missing: The anisotropic and magnetised oscillator equations (epsilon tensor, epsilon for circular
+        polarisations), retardation formula and the Verdet constant; seed 7 is one line
+- unit: U21
+  ancestry:
+  - what: Wave plates, birefringence and retardation (taught in U20, which is not an ancestor of U21)
+    where: 'Reader can afterwards: ''follow it through polarisers and wave plates''; Arc 8'
+    severity: minor
+    declared_local: false
+  - what: Reflection and transmission amplitudes at a dielectric interface (Fresnel coefficients, U20,
+      not an ancestor); only the impedance-based normal-incidence reflection of U08 is available
+    where: P6 Fabry-Perot and anti-reflection coating; Arc 6
+    severity: minor
+    declared_local: false
+  - what: Pupil, aperture stop and exit pupil as concepts of instrument optics
+    where: P2 'locate its exit pupil'
+    severity: minor
+    declared_local: false
+  - what: Grating equation at oblique incidence, d(sin theta_m - sin theta_i) = m lambda, for a reflective
+      CD
+    where: P5
+    severity: minor
+    declared_local: false
+  - what: Linewidths of a sodium lamp and a laser pointer; angular diameter of the Sun; pupil diameter
+      of the eye
+    where: P7, Must contain resolution of the eye
+    severity: minor
+    declared_local: false
+  - what: Helmholtz equation (time-harmonic wave equation) and the scalar-wave approximation
+    where: Must contain eikonal from the Helmholtz equation
+    severity: minor
+    declared_local: false
+  - what: Two-dimensional FFT with zero-padding and sampling scale (U08 gives the 1-D FFT)
+    where: P4, Must contain circular aperture by FFT
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Wave plates (Teaches: polarisation optics; reader outcome) have no home in Arc or Must contain:
+      only Malus''s law and Stokes parameters are listed, and wave plates were taught in U20, which is
+      not an ancestor'
+    - 'Microscope (Teaches) has no content in Must contain or any problem: only the telescope''s angular
+      magnification is given; no numerical aperture or Abbe limit'
+    - Eye (Teaches) is covered only by 'resolution of the eye'; no optics of the eye (accommodation, near
+      point)
+    extra:
+    - Fabry-Perot finesse and Airy transmission, Fermat's principle, and the Fresnel number are in Must
+      contain but only partly in Teaches (Fabry-Perot appears; Fresnel number as Fresnel diffraction)
+    - Fringe visibility is used but not in Teaches
+  ambiguity:
+  - where: P2 A telescope in matrices
+    issue: Asks to 'locate its exit pupil' but pupils and stops are not defined in Arc or Must contain;
+      the matrix method alone does not locate a pupil without an aperture. Builder must invent the definition.
+  - where: P5 Reading a CD with a torch
+    issue: A CD is a reflective grating illuminated obliquely by a phone torch; the spec gives only 'the
+      grating' and the normal-incidence relation. Incidence angle, the known distance geometry, and which
+      colour order to read are unspecified; the quoted 10 per cent accuracy is not achievable without
+      the oblique-incidence form.
+  - where: P4 and Must contain circular aperture by FFT
+    issue: Reading off 1.22 lambda/D from an FFT needs zero-padding, the pixel-to-angle conversion and
+      interpolation of the first zero; none are specified, and with a coarse grid the answer is 1.2 only
+      by luck.
+  - where: Beat 8 and P8
+    issue: P8 asks for Stokes parameters 'at each stage' through polarisers; for the third polariser case
+      the reader needs the Stokes vector of a polarised beam at angle theta, but no rule connecting a
+      Jones vector (U19) to Stokes parameters is in Must contain.
+  - where: Beat 5 Resolution
+    issue: Beat 5 holds the Rayleigh criterion, grating resolving power, spectrometers, Fresnel diffraction
+      and zone plate, with no problem placed in it; the Fresnel number and zone plate have no exercise
+      at all.
+  - where: P7 How coherent is sunlight?
+    issue: Sodium-lamp and laser bandwidths and the Sun's angular size are not supplied or sourced; sunlight
+      has no single bandwidth, so 'temporal coherence length of sunlight' needs a stated band (white light,
+      about 1 micron). Gate = true but the numbers are not guaranteed to be known to the reader.
+  - where: Arc 2 and F16 (seed)
+    issue: Fresnel zones are to 'show why only paths near the ray survive' without naming stationary phase;
+      the spec does not say how the zone argument is made quantitative (zone radii sqrt(n lambda L)),
+      and P1 uses sqrt(lambda L) before zones are introduced.
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Ray-transfer matrices; spherical and chromatic aberration (qualitative); telescope magnification
+      missing: Elements of the matrices are derivable, but the descriptions of spherical and chromatic
+        aberration are not on the card
+    - item: Fresnel number a^2/(lambda L); zone construction and the zone plate
+      missing: 'No seed line on near-field diffraction at all: the Fresnel number and zone radii'
+    - item: Malus's law, Stokes parameters, degree of polarisation; holography and spatial filtering
+      missing: 'No polarisation or holography line on the card: Stokes definitions, cos^2 rule, hologram
+        idea'
+- unit: U22
+  ancestry:
+  - what: Composition of the Dirac delta with a function of the integration variable (delta of retarded
+      time, Jacobian 1 - n.beta) used to evaluate the Lienard-Wiechert potentials; U16 teaches only sifting
+      and basic forms
+    where: Arc 4, Must contain Lienard-Wiechert
+    severity: minor
+    declared_local: false
+  - what: Lorentz invariance of radiated power (the argument that dE/dt of radiation is the same in all
+      frames) needed for the relativistic Larmor formula
+    where: Arc 4, Must contain relativistic form P = q^2 gamma^6 ...
+    severity: minor
+    declared_local: false
+  - what: Three-dimensional Fourier transform of the wave operator, with angular integration, to reach
+      delta(t - r/c)/(4 pi r)
+    where: Arc 4, P5
+    severity: minor
+    declared_local: false
+  - what: Solar mean and central density, and proton mass (to turn density into electron number density)
+    where: P4
+    severity: minor
+    declared_local: false
+  - what: Number density of air, electrons per molecule, and the resonance frequency omega_0 of air molecules
+      in the ultraviolet
+    where: P1
+    severity: minor
+    declared_local: false
+  - what: Electrical conductivity of copper
+    where: P2 (Q of a 10 GHz copper cavity)
+    severity: minor
+    declared_local: false
+  - what: Surface currents and boundary conditions of a perfect conductor (E_tangential = 0, B_normal
+      = 0) and power loss per unit wall area from skin depth
+    where: Arc 2, Must contain TE/TM modes, Q
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Hand-off to U28 promises 'the counting of cavity modes' (modes per frequency interval in a box);
+      nothing in Arc or Must contain counts modes
+    - Hand-off to U56 promises 'the quadrupole-formula pattern'; the unit has only the (ka)^2 scaling
+      of quadrupole radiation, not the quadrupole power formula or pattern
+    extra:
+    - Photon mean free path inside the Sun (Sun question, P4) is not in Teaches
+    - Classical electron radius r_e, radiation resistance and the Abraham-Lorentz equation are in Must
+      contain but only partly in Teaches
+  ambiguity:
+  - where: P7 Synchrotron light
+    issue: Task asks for gamma = 1, 3 and 10; gamma = 1 is a charge at rest, which radiates nothing and
+      has no orbit. The intended values (perhaps gamma = 1.1 or beta = 0.5) must be chosen by the builder.
+  - where: Arc 6 and P4 (Sun beat)
+    issue: Arc says the Thomson mean free path is 'millimetres to centimetres'. With the P4 inputs (mean
+      density about 1.4 g/cm^3, centre about a hundred times larger) a fully ionised hydrogen estimate
+      gives about 2 cm at mean density and about 0.2 mm at the centre, so the lower end is sub-millimetre.
+      The text and the problem disagree.
+  - where: P5 The wave equation's Green's function
+    issue: The task says do the frequency integral by residues, but the spatial 3D Fourier integral (angular
+      integration then a k integral with poles at +-omega/c) must be done first and is itself a contour
+      integral; the order of the two transforms and where the pole displacement enters is unspecified.
+  - where: Arc 4 relativistic Larmor
+    issue: Relativistic generalisation P = q^2 gamma^6 [...] is listed without a derivation route (covariance
+      of radiated power, or the Lienard-Wiechert acceleration field); no problem asks for it.
+  - where: P1 Why the sky is blue
+    issue: Must contain gives sigma = sigma_T (omega/omega_0)^4 per electron, but air molecules have several
+      electrons and omega_0 for air is not supplied. Whether electrons scatter coherently within a molecule
+      changes the answer by a factor of order 100; the attenuation length expected (tens of kilometres)
+      is not stated.
+  - where: P2 Modes in a pipe
+    issue: Asks for the microwave-oven mesh explanation, which U17 (Arc 1, P1) already treats with the
+      static-decay argument, and for a cavity Q in the same problem; three tasks in one gate problem.
+      The builder may repeat U17's argument rather than the waveguide cutoff argument.
+  - where: Beat 5 Antennas
+    issue: No problem; half-wave radiation resistance (about 73 ohm) needs an angular integral and an
+      assumed sinusoidal current, neither stated in the spec.
+  seeds:
+    must_contain: 8
+    rebuildable: 5
+    not_rebuildable:
+    - item: Kink derivation of Larmor; relativistic form P = (q^2 gamma^6 / 6 pi eps0 c)[...]
+      missing: The relativistic (gamma^6) generalisation is not on the seed card and is not a short derivation
+    - item: Lienard-Wiechert velocity and radiation fields by contour integration
+      missing: The field expressions with the (1 - n.beta)^3 factors and retarded-time bookkeeping; card
+        gives only the scalar Green's function
+    - item: Short-dipole and half-wave radiation resistance
+      missing: Half-wave antenna current distribution and the pattern integral giving about 73 ohm
+- unit: U23
+  ancestry:
+  - what: Combinatorics (permutations, combinations, binomial coefficients) and elementary probability
+      from equally likely cases
+    where: Arc 2, Must contain
+    severity: minor
+    declared_local: true
+  - what: Chi-squared distribution with k degrees of freedom (needed for the p-value) and the Gaussian-limit
+      argument that gives it
+    where: Arc 7, P6
+    severity: minor
+    declared_local: false
+  - what: Bernoulli numbers or an equivalent route to the higher terms of Stirling's asymptotic series
+    where: Arc 4 'asymptotic series that diverge yet give the best numbers'; Trap on best truncation
+    severity: minor
+    declared_local: false
+  - what: Surface and volume of an n-dimensional ball by Gaussian integrals in polar form (multiple integrals
+      appear in U06, which is not an ancestor; only U09 volume integrals are available)
+    where: Must contain n-dimensional Gaussian integral; P4; hand-off to U24
+    severity: minor
+    declared_local: false
+  - what: Improper (flat) prior on a rate and the Gamma distribution as the resulting posterior
+    where: P5
+    severity: minor
+    declared_local: false
+  - what: Pseudo-random generator internals (linear congruential or similar); only the use of a seed is
+      needed
+    where: Must contain pseudo-random generators
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - Confidence interval construction and the idea of a hypothesis test (null hypothesis, test statistic)
+      are in Teaches but Arc 7 gives only 'p-values and confidence intervals, and what they do not mean';
+      no construction of an interval is in Arc or Must contain
+    extra:
+    - Volume of the n-dimensional ball pi^(d/2)/Gamma(d/2+1) is used in P4 and promised to U24 but is
+      not in Teaches or derived anywhere in Arc or Must contain
+    - Inverse-transform sampling and Poisson-as-rare-event limit are in Must contain but not Teaches
+  ambiguity:
+  - where: Arc 2 versus Arc 4
+    issue: Beat 2 states the Gaussian as the many-trials limit of the binomial, before Stirling (beat
+      4) or the central limit theorem (beat 4) is available; the builder must either assert it unproved
+      and prove later, or reorder.
+  - where: P5 A lifetime from five decays
+    issue: The five decay times are not given and no fallback numbers are named; a flat prior on the rate
+      is improper and the posterior (a Gamma density) depends on the sum of the times. The builder must
+      invent data and say how the 'naive mean' differs.
+  - where: Arc 4 / Trap 'asymptotic series'
+    issue: The Trap asks to show Stirling's series reaching a best truncation, but the spec gives only
+      ln N! to O(1) and the first correction; the series coefficients are not supplied or derivable at
+      this level, so the demonstration cannot be built from the pack.
+  - where: P4 The volume of a ball in ten dimensions
+    issue: Two unrelated tasks (ball volume by Monte Carlo and a histogram of 10^4 random-walk end points)
+      in one problem; the formula pi^(d/2)/Gamma(d/2+1) is supplied, not derived, though the hand-off
+      to U24 says the hypersphere volume is taught. The seed and sample counts are unspecified.
+  - where: Hand-off U24 'hypersphere volume'
+    issue: U24 will assume it was taught, but nowhere does the Arc derive it from the n-dimensional Gaussian
+      integral; only P4 checks it numerically.
+  - where: Beat 7 (Fitting and testing)
+    issue: Hypothesis tests and confidence intervals share one clause with gradient descent; no example
+      of a confidence interval is constructed, and the claim 'maximum likelihood with Gaussian errors
+      is least squares' is not tied to a problem other than P6, which fits a Poisson not a Gaussian.
+  - where: P6 Rutherford and Geiger
+    issue: The 1910 table is cited with a fallback copy 'included', but the pack contains no data; the
+      builder must reproduce the numbers from memory or a fetch, risking errors. The expected chi-squared
+      and p-value are not stated.
+  seeds:
+    must_contain: 8
+    rebuildable: 5
+    not_rebuildable:
+    - item: Permutations and combinations; binomial; Poisson; Gaussian
+      missing: Nothing on the seed card about counting or these three distributions (seed 1 covers only
+        means and variances)
+    - item: Gaussian integrals, Gamma function, Stirling, asymptotic versus convergent series
+      missing: Definition of Gamma as an integral, higher Stirling terms and what makes a series asymptotic
+    - item: Bayes, likelihood, least squares, chi-squared, degrees of freedom, gradient descent, p-value,
+        confidence interval
+      missing: Definitions of p-value, confidence interval, degrees of freedom and gradient descent; seed
+        6 gives only Bayes and chi-squared
+- unit: U24
+  ancestry:
+  - what: Magnetic moment of a spin and its energy -m.B (U18, which teaches magnetic dipole energy, is
+      not an ancestor)
+    where: Arc 2 and 5 paramagnet; P4; Rosetta F11 states the two levels
+    severity: minor
+    declared_local: true
+  - what: Heat and work as energy transfers, and the words 'heat flows' (no thermodynamics unit precedes;
+      U09 only has heat conduction)
+    where: Arc 1, Arc 4 second law and direction of heat flow
+    severity: minor
+    declared_local: false
+  - what: Hypersphere volume pi^(n/2)/Gamma(n/2+1), which U24 assumes U23 taught but U23 only checks numerically
+    where: Arc 6, Must contain ideal-gas multiplicity, P5
+    severity: minor
+    declared_local: false
+  - what: Number density of air and the age of the universe
+    where: P1
+    severity: minor
+    declared_local: false
+  - what: Isothermal expansion work of an ideal gas (integral of P dV with PV = N k T), needed for Szilard's
+      engine
+    where: Arc 8, P7
+    severity: minor
+    declared_local: false
+  - what: Quantisation of oscillator energy in units epsilon and the h cell with 1/N!
+    where: Arc 3, Arc 6
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Szilard's engine and the magnetisation formula N mu tanh(mu B / k T) are in Must contain but not
+      in Teaches
+    - Heat capacity as a derivative of E with respect to T is used but not in Teaches
+  ambiguity:
+  - where: Arc 3 and Must contain Einstein solid
+    issue: Arc says each atom is three Springs, but Omega = C(q+N-1, q) and 'E = N k T, heat capacity
+      N k for N oscillators' use N for oscillators. The builder must decide whether N is atoms or oscillators
+      (3N); P6 then needs a factor of 3 for the solid.
+  - where: P2 Two solids sharing energy
+    issue: The 1/sqrt(N) width and the peak location by Stirling hold only in the regime q much greater
+      than N (high temperature); the problem does not say which regime, and for small q/N the Stirling
+      forms differ.
+  - where: P1 All the air in one half
+    issue: No number of molecules is supplied; 'how many ages of the universe' needs a time between independent
+      samplings of the state and the age of the universe, neither given.
+  - where: Arc 4 (chemical potential)
+    issue: mu/T = -(dS/dN) is defined through particle exchange but no problem or worked example computes
+      mu (for example for the ideal gas from Sackur-Tetrode); U25 is told mu is taught as a derivative
+      of entropy.
+  - where: Arc 6 / P5
+    issue: 'Gate-adjacent hardest count: the 1/N! factor and cell size h are ''given facts'' but the problem
+      says ''derive'' Sackur-Tetrode ''from nothing but counting''; the builder must reconcile the two.
+      Also the reader must know the hypersphere volume from U23 which was not derived there.'
+  - where: Arc 8 arrow of time
+    issue: 'Arrow of time is in Teaches and Must contain but has no derivation step or problem: only ''the
+      climb up the multiplicity peak from a low-entropy start''. P3 hints at it but is placed in beat
+      3. The level of the Loschmidt paradox is not stated.'
+  - where: P8 Maximum ignorance
+    issue: Eliminating two probabilities from three leaves one variable; to show ln p linear in E for
+      arbitrary levels the argument must be generalised 'with inner products', but the spec does not say
+      what the inner-product argument is (gradient of S orthogonal to constraint gradients), so the builder
+      will likely produce Lagrange multipliers instead.
+  seeds:
+    must_contain: 8
+    rebuildable: 4
+    not_rebuildable:
+    - item: Fundamental postulate; ergodic hypothesis (statement and status)
+      missing: Ergodic hypothesis and its status as an assumption; the card has only the equal-probability
+        postulate
+    - item: Paramagnet S(E), T(E) including T < 0, magnetisation N mu tanh
+      missing: Energy of each spin as -+mu B (two-level split 2 mu B); seed 4 gives only the binomial
+        count
+    - item: Ideal-gas multiplicity with momentum-sphere volume; Sackur-Tetrode
+      missing: Cell size h and 1/N! factor, the explicit sphere volume with Gamma(3N/2+1), and the prefactor
+        (4 pi m/3h^2)^(3/2); seed 5 gives only proportionality
+    - item: Shannon entropy and maximum entropy at fixed mean energy
+      missing: No line on the card defines Shannon entropy or the maximum-entropy argument
+- unit: U25
+  ancestry:
+  - what: Magnetic field B, magnetisation M and the magnetic work B dM (U18, which teaches them, is not
+      an ancestor)
+    where: Arc 8 paramagnet, Must contain magnetic work B dM, P9 context
+    severity: minor
+    declared_local: true
+  - what: 'Reference to the eigenvalue stability test of ''When lines bend: nonlinearity and chaos'' (U14,
+      not an ancestor)'
+    where: Rosetta line F25
+    severity: minor
+    declared_local: false
+  - what: Values of latent heat of water, van der Waals constants a and b for N2 and He, and solar mass
+      and radius
+    where: P4, P6, P7
+    severity: minor
+    declared_local: false
+  - what: Chemical reactions, stoichiometric coefficients and equilibrium constants as known from school
+      chemistry
+    where: Arc 7, Must contain mass action
+    severity: minor
+    declared_local: false
+  - what: Pressure of radiation from kinetic theory (P = u/3 with E = pc) and photons as particles
+    where: Arc 8, Must contain radiation
+    severity: minor
+    declared_local: true
+  - what: Hypersphere-volume and Sackur-Tetrode entropy used for the ideal-gas chemical potential; taught
+      in U24, available
+    where: Arc 7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Hand-off to U27 promises 'local equilibrium and Onsager reciprocity'; neither appears anywhere in
+      Arc or Must contain
+    - Hand-off to U26 promises 'fluctuations against response functions'; fluctuations of thermodynamic
+      variables are not treated in the unit
+    - Hand-off to U39 promises the 'chemical potential of quantum gases'; only the classical ideal-gas
+      chemical potential is derived
+    - Le Chatelier's principle (Teaches) is mentioned in Arc 7 but has no line in Must contain and no
+      problem
+    extra:
+    - Virial theorem and negative heat capacity of a star (Sun question, P7) are not in Teaches, which
+      lists only thermodynamic stability and convexity
+    - Critical exponent 1/2 from the van der Waals fit (P5) is not in Teaches
+    - Rosetta line F25 (use) is not in the registry Forms list, which names only F10, F22 and F17
+  ambiguity:
+  - where: P1 The cooling towers (beat 1)
+    issue: Asks for the Carnot limit in beat 1, but 1 - T_c/T_h first appears in beat 3 and the second
+      law is only stated in beat 2. A car engine's working temperature is not supplied.
+  - where: P7 The Sun's thermostat
+    issue: The Arc and the 'why' promise a ten-million-kelvin core 'from one line'; the virial estimate
+      from mass and radius gives a mean temperature of only a few million kelvin (about 3e6 K with mean
+      molecular mass 0.6 m_p), the core value needs a density profile. Expected answer is inconsistent
+      with the method; solar M and R are not supplied.
+  - where: P4 Tea on Everest
+    issue: Integrating Clausius-Clapeyron requires approximating the vapour volume by the ideal-gas value
+      and neglecting the liquid volume; neither step is in Must contain, and the latent heat of water
+      is not given.
+  - where: P8 Thermodynamics of light
+    issue: The energy equation (dE/dV)_T = T(dP/dT)_V - P is named in the task but is not in Must contain
+      or the seed card; the builder must derive it from dE = T dS - P dV and a Maxwell relation or leave
+      it as a given.
+  - where: Beat 7 Chemistry
+    issue: Mass action, Le Chatelier, mixing and osmosis have no problem anywhere in the unit; the 'Derive
+      the law of mass action and osmotic pressure' outcome is untested and the equilibrium constant's
+      temperature dependence is not stated.
+  - where: Arc 4 Joule-Thomson and P6
+    issue: The van der Waals equation is used in P6 and in Must contain (JT inversion 2a/(bk)) before
+      it is introduced in beat 6; also the JT coefficient formula (T(dV/dT)_P - V)/C_P is not listed.
+  - where: Arc 5 Stability
+    issue: Concavity of S yielding C_V > 0 and kappa_T > 0 has no derivation steps listed; the Sun's negative
+      heat capacity requires showing the stability argument fails for a non-extensive system, which the
+      spec states but does not outline.
+  seeds:
+    must_contain: 7
+    rebuildable: 3
+    not_rebuildable:
+    - item: Four laws; ideal-gas processes; C_P - C_V = N k; adiabat
+      missing: Zeroth and third law statements and the first-law bookkeeping dE = dQ + dW with sign convention;
+        card has only the fundamental relation
+    - item: H, F, G; Maxwell relations; C_P - C_V = T V alpha^2/kappa_T; Joule-Thomson inversion about
+        2a/(b k)
+      missing: The van der Waals equation and the JT coefficient formula; the card has no equation of
+        state
+    - item: Clausius-Clapeyron; phase rule; van der Waals equation, T_c = 8a/(27 b k), Maxwell construction
+      missing: The van der Waals equation itself (a, b meanings) and the equal-area rule; card line 5
+        covers coexistence conditions only
+    - item: Radiation P = u/3, u = a T^4; magnetic work B dM
+      missing: P = u/3 (given fact), the energy equation used to get T^4, and the magnetic work term
+- unit: U26
+  ancestry:
+  - what: 'Thermal de Broglie wavelength: the name and idea of a de Broglie wavelength (quantum mechanics
+      is Book V); only the formula lambda = h / sqrt(2 pi m k T) from the phase-space sum is available'
+    where: Arc 3, Must contain Z = (V/lambda^3)^N/N!, Hand-off U28
+    severity: minor
+    declared_local: true
+  - what: Rotor and vibrator energy levels l(l+1) hbar^2/2I and n hbar omega (taken from spectroscopy
+      as given)
+    where: Arc 5, Must contain
+    severity: minor
+    declared_local: true
+  - what: Bond lengths and vibration frequencies of H2 and N2, atomic number density and Dulong-Petit
+      heat capacity of a metal
+    where: P4 ('given' but not supplied), P2 (10 nm grain)
+    severity: minor
+    declared_local: false
+  - what: Homonuclear symmetry (ortho and para hydrogen, symmetry number 2) affecting the measured low-temperature
+      heat capacity of H2
+    where: Arc 1 scene and P4
+    severity: minor
+    declared_local: false
+  - what: Two-dimensional Maxwell-Boltzmann speed distribution f(v) = (m v / k T) exp(-m v^2 / 2 k T)
+    where: P7
+    severity: minor
+    declared_local: false
+  - what: Lennard-Jones potential form and parameters epsilon and sigma
+    where: Must contain, P6, P7
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - Hand-off to U28 promises 'equipartition per field mode'; the unit never counts field modes or applies
+      equipartition to a continuum of modes
+    - Hand-off to U38 promises the thermal density matrix, and to U31 the trace form Z = Tr e^{-beta H};
+      the unit has only the classical sum over states
+    extra:
+    - Boyle temperature, the 2-D Maxwell-Boltzmann form and the susceptibility-fluctuation relation chi
+      = beta <dM^2> are in Must contain or problems but not in Teaches
+  ambiguity:
+  - where: Arc 1 and P4 (heat capacity of hydrogen)
+    issue: The scene quotes the measured hydrogen curve (1.5R to 2.5R to 3.5R), but a rotor model with
+      all l and degeneracy 2l+1 and no nuclear-spin statistics does not reproduce H2 between roughly 30
+      K and 200 K (ortho-para effect). P4 asks for a sketch from 10 K to 5000 K without saying how closely
+      to match, and the rotational temperature of H2 is about 85 K, where the discrepancy is largest.
+  - where: P7 Atoms in a box
+    issue: Number density, time step, potential cutoff, box size, run length and equilibration criterion
+      are all unspecified; the 2-D Maxwell-Boltzmann form to compare with is not in Must contain; 'check
+      energy drift' with a truncated potential needs a shifted potential to be meaningful. The code limit
+      of sixty lines also constrains the neighbour search.
+  - where: P4 Which motions are awake?
+    issue: Task says bond lengths and frequencies are 'given' but the spec supplies none; reduced masses
+      for H2 and N2 must be computed by the builder. Gate = true while data are unspecified.
+  - where: Beat 2 (Estimate)
+    issue: Equipartition and the Maxwell-Boltzmann distribution (a Must contain item and the unit's drill)
+      have no problem placed in beat 2; the first problem using them is P7 in beat 7, and P1 in beat 3
+      does not test the speed distribution.
+  - where: P2 How big are the wobbles?
+    issue: The 10 nm metal grain needs atom count and heat capacity of a metal (Dulong-Petit), neither
+      in the pack or U24-25; the phrase 'when an experiment could see it' has no stated criterion.
+  - where: P5 Gas on a surface
+    issue: The temperature dependence of P0 requires the ideal-gas chemical potential mu = k T ln(n lambda^3)
+      from beat 6 but the problem does not say whether internal degrees of freedom of the adsorbed molecule
+      are included; the answer P0 = (kT/lambda^3) e^{-beta eps} holds only without them.
+  - where: Arc 3 and P1
+    issue: U24 already gave Z-like counting with 1/N! and h as 'given facts' and derived Sackur-Tetrode;
+      P1 asks for the same entropy again, so the builder cannot tell whether to treat it as review or
+      as the first derivation.
+  seeds:
+    must_contain: 10
+    rebuildable: 8
+    not_rebuildable:
+    - item: Rotor levels l(l+1) hbar^2/2I (degeneracy 2l+1) and vibrator levels n hbar omega; rotational
+        and vibrational temperatures; diatomic C_V(T)
+      missing: The level formulas (given facts) and the sizes of the rotational and vibrational temperatures
+        for N2; seed 3 says only that frozen terms need spacing above k T
+    - item: Lennard-Jones potential u = 4 epsilon[(sigma/r)^12 - (sigma/r)^6]; Boyle temperature
+      missing: The potential form and the definition of the Boyle temperature; seed 7 gives only B2 as
+        an integral of an unspecified u
+- unit: U27
+  ancestry:
+  - what: Capacitance, the energy (1/2) C V^2 of a capacitor, RC time constant and Ohm's law (U16 and
+      U18 are not ancestors of U27)
+    where: P7 (resistor across a capacitor, (1/2) C <V^2> = (1/2) k T), Arc 7, Must contain Johnson noise
+      ('resistance and current defined in a line')
+    severity: blocking
+    declared_local: false
+  - what: Dirac delta function and delta-correlated noise (U16 not an ancestor)
+    where: Must contain Langevin noise <xi(t) xi(t')> = 2 gamma k T delta(t - t')
+    severity: minor
+    declared_local: true
+  - what: Seebeck and Peltier (thermoelectric) effects, electrical and heat currents, as the Onsager example
+    where: Must contain Onsager reciprocity 'with a thermoelectric example'; Arc 7
+    severity: minor
+    declared_local: false
+  - what: Stochastic integration of the Langevin equation (Euler-Maruyama, noise increments of size sqrt(dt))
+    where: P5
+    severity: minor
+    declared_local: false
+  - what: Derivation of the Fokker-Planck / Smoluchowski equation from a Langevin or random-walk master
+      equation (Kramers-Moyal expansion)
+    where: Arc 6, Must contain Smoluchowski equation
+    severity: minor
+    declared_local: false
+  - what: Complex susceptibility chi(omega) and its imaginary part as dissipation, in the fluctuation-dissipation
+      formula S = (2 k T/omega) Im chi
+    where: Must contain classical fluctuation-dissipation theorem
+    severity: minor
+    declared_local: false
+  - what: Molecular cross-section sigma of air, solar mass and radius, radiation constant a, solar luminosity
+    where: P1, P4
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Knudsen number, Stokes drag 6 pi eta a and the Smoluchowski equation are in Must contain but not
+      in Teaches
+    - Thermal-conduction contribution to sound attenuation and bulk viscosity are not mentioned though
+      P3 asks for 'the damping rate'
+  ambiguity:
+  - where: P4 A photon's way out of the Sun
+    issue: With the inputs given (free path 1 mm to 1 cm, T_c about 10^7 K, R = 7e8 m) the radiative-diffusion
+      luminosity comes out near 7e27 W to 7e28 W, a factor of 20 to 200 above the measured 3.8e26 W, so
+      'compare with the measured value' fails the factor-of-three rule of the conventions. Using the central
+      temperature for the whole star is the cause. The escape time of tens of thousands of years in the
+      Sun question fits only the 1 mm end of the range.
+  - where: Arc 1 and P1 (ink in water)
+    issue: Scene says the colouring has 'spread about a centimetre' in an hour; with D about 1e-9 m^2/s
+      the diffusion law gives about 2-3 mm, which is also what U23's scene says ('a millimetre or so').
+      P1 asks the reader to compute this number and so contradicts the scene.
+  - where: P7 The hiss of a resistor
+    issue: Needs the capacitor energy (1/2) C V^2 and an RC circuit, which no ancestor of U27 teaches;
+      Must contain defines only resistance and current 'in a line'. The Langevin form of the RC circuit
+      (V as the Brownian variable, R as friction) is not laid out.
+  - where: Arc 3 H-theorem
+    issue: The H-theorem is in Teaches and Must contain, but the unit uses a relaxation-time collision
+      term, for which no proof is given; the full collision integral is not in the pack. The builder cannot
+      tell whether to state the theorem for the BGK form or to describe it qualitatively.
+  - where: P5 A grain on the computer
+    issue: The discretised noise (xi dt of size sqrt(2 gamma k T dt)), time step, units and run length
+      are not given; log-log crossover needs t well below and above m/gamma. The Lorentzian prediction
+      is for the velocity spectrum, which the reader derives only from Wiener-Khinchin in beat 7, after
+      this problem (beat 6).
+  - where: P3 Sound and the slow modes
+    issue: The task lists only the continuity and momentum equations of an ideal gas, but sound needs
+      an adiabatic closure (gamma from U25); the damping rate depends on whether thermal conduction is
+      included (it contributes comparably to viscosity). Unspecified.
+  - where: Beat 7 Onsager
+    issue: Onsager reciprocity is 'stated' with a thermoelectric example, but no problem or derivation
+      exists and Seebeck/Peltier coefficients are undefined for this reader.
+  - where: Contract (Teaches versus Arc)
+    issue: Shot noise S_I = 2 e I is in Teaches and Must contain but the Arc gives no derivation (Poisson
+      counting from U23 is available but no step or problem uses it)
+  seeds:
+    must_contain: 10
+    rebuildable: 5
+    not_rebuildable:
+    - item: H-theorem and the reversibility objection
+      missing: Nothing on the card about H or the reversibility paradox; seed 2 says only that collisions
+        relax f
+    - item: Langevin with delta-correlated noise as a limit; Stokes drag 6 pi eta a quoted
+      missing: Stokes drag formula and the delta-spike definition of white noise
+    - item: Einstein relation; Smoluchowski equation; first-passage and Kramers rate
+      missing: The explicit Smoluchowski equation (drift plus diffusion) and the Kramers rate prefactor;
+        seed 5 gives D = kT/gamma only
+    - item: Wiener-Khinchin; classical fluctuation-dissipation S(omega) = (2 k T/omega) Im chi
+      missing: The FDT formula relating the noise spectrum to Im chi; seed 6 states only that the spectrum
+        is the transform of the correlation
+    - item: Onsager L_ij = L_ji with a thermoelectric example
+      missing: 'Nothing on the card: definition of fluxes and forces, the symmetry statement, Seebeck/Peltier'
+- unit: U28
+  ancestry:
+  - what: Counting standing-wave modes of a box of light in k-space (density omega^2 V/(pi^2 c^3), two
+      polarisations); U22's promised 'counting of cavity modes' is not actually taught there
+    where: Arc 2, Must contain cavity modes
+    severity: minor
+    declared_local: true
+  - what: Bragg's law for reflection from crystal planes (U08 has gratings and Huygens, not crystals)
+    where: Arc 4, Must contain Davisson-Germer as Bragg reflection
+    severity: minor
+    declared_local: false
+  - what: Reflection-grating equation at oblique incidence for a CD (U08 gives only normal-incidence transmission
+      gratings; U21 is not an ancestor)
+    where: P1
+    severity: minor
+    declared_local: false
+  - what: Relativistic kinetic energy E = p c for an electron confined to a few femtometres
+    where: P6 second part (electron in a 5 fm nucleus)
+    severity: minor
+    declared_local: false
+  - what: Proton (nucleon) mass and the ratio m_p/m_e, surface gravity of Earth and Mars, rock composition
+      (mean atomic mass), none of which belong to atomic units
+    where: P8, Must contain Weisskopf-style estimates
+    severity: minor
+    declared_local: false
+  - what: COBE/FIRAS data format and units (MJy/sr, monopole spectrum) and a fallback copy of the numbers
+    where: P3
+    severity: minor
+    declared_local: false
+  - what: The integral of x^3/(e^x - 1) (needs Gamma and zeta of 4) for the T^4 coefficient; only the
+      T^4 scaling is required
+    where: P2
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Molecules and solids (''how big things are: atoms, molecules, solids'') have no content in Arc
+      or Must contain beyond densities of rock: no molecular bond length or binding energy estimate'
+    - Hand-off to U29 promises 'amplitudes as vectors in a complex space' and 'polarisation of single
+      photons'; the unit has amplitudes added and squared but no vector-space framing and no photon polarisation
+    extra:
+    - Cosmic microwave background fit (P3), the solar-core Coulomb barrier (Sun question) and which-path
+      measurement are not in Teaches
+    - Weisskopf-style mountain-height estimate is in Must contain but only 'mountains' appears in Teaches
+  ambiguity:
+  - where: P6 Why the atom has a size (second part)
+    issue: The expression hbar^2/(2 m r^2) is non-relativistic; at r = 5 fm the confinement momentum gives
+      hbar c/r about 40 MeV, far above m_e c^2, so the energy must use E = p c. The task does not say
+      so; the non-relativistic formula gives about 1.5 GeV, off by a factor of 40, though the conclusion
+      (electrons do not fit) survives.
+  - where: P8 How high can a mountain be?
+    issue: '''Using only atomic units'' cannot give a density or a gravitational stress, which need the
+      nucleon mass, mean atomic mass and surface gravity; whether to supply these or build them from m_p/m_e
+      = 1836 is unstated. Earth versus Mars needs g and rock strength; the yield criterion is not specified.'
+  - where: P1 Lines in a lamp
+    issue: CD is a reflection grating illuminated and photographed at a slant; the geometry (incidence
+      angle, camera position) and the equation d(sin theta_m - sin theta_i) = m lambda are not given,
+      so wavelengths cannot be extracted. The mercury green line (546 nm) is quoted by name without a
+      reference value.
+  - where: P3 The sky's blackbody
+    issue: Data problem names the NASA LAMBDA archive but no fallback copy of the numbers is described
+      (required by the conventions) and no unit conversion from MJy/sr to spectral radiance is given;
+      residual interpretation (parts per 10^4) is not stated.
+  - where: Beat 2 and Must contain mode density
+    issue: Density of modes is stated as omega^2 V/(pi^2 c^3) but the derivation steps (k-space lattice
+      of spacing pi/L, octant, two polarisations) are not listed; U22's hand-off to U28 said mode counting
+      would be given, but it was not, so the builder must teach it here without a stated word budget.
+  - where: Beat 7 (Machinery) and P8, P9
+    issue: Beat 7 contains atomic units, scale relations and Weisskopf estimates, with only P8; the relation
+      lambda_C/2pi = alpha a0 and the classical electron radius r_e = alpha^2 a0 are in Arc/Seed but only
+      P9 (beat 8, regenerate) exercises them.
+  - where: P7 Bohr's hydrogen
+    issue: The quantisation step is 'integer number of de Broglie wavelengths on a circular orbit', but
+      the unit has no argument for circular orbits stable in the Coulomb field beyond U6; and Arc 6 'lists
+      wrong angular momenta' without saying what to compare it with (U33 not yet available).
+  seeds:
+    must_contain: 8
+    rebuildable: 5
+    not_rebuildable:
+    - item: Hydrogen spectrum, Rydberg formula, Bohr model and its limits
+      missing: The Bohr quantisation condition L = n hbar (or the standing-wave rule) and the list of
+        what the model gets wrong; seed 5 gives a0 and Ry only
+    - item: 'Single-particle double slit: amplitudes add, multiply along steps, probability = |amplitude|^2,
+        which-path information'
+      missing: The rule that amplitudes multiply along successive steps and that marking the route makes
+        probabilities add; seed 3 states only 'add then square'
+    - item: a0, Ry, alpha, lambda_C; atomic units; Weisskopf-style estimates of densities and mountains
+      missing: Definition of atomic units, the mass ratio m_p/m_e and the Weisskopf reasoning for strength
+        and height; seed 6 says only 'everything solid follows'
+- unit: U29
+  ancestry:
+  - what: Complex Hermitian and unitary matrices, and the matrix exponential e^{-iHt/hbar}; U07 teaches
+      real symmetric matrices and orthogonal diagonalisation, U19 only Jones vectors
+    where: Arc 3-4, Must contain Hermitian operators, unitary evolution
+    severity: minor
+    declared_local: true
+  - what: Cauchy-Schwarz inequality for complex inner products
+    where: Must contain DeltaA DeltaB >= (1/2)|<[A,B]>|
+    severity: minor
+    declared_local: true
+  - what: Transformation to a rotating frame for a quantum two-level system (unitary transformation e^{i
+      omega t sigma_z/2}); U13 'Rotation' is not an ancestor
+    where: Arc 5, P4, Must contain rotating frame
+    severity: minor
+    declared_local: false
+  - what: Gyromagnetic ratio of the proton and the coupling of a spin to a field, H = -gamma B.S
+    where: P4 (proton resonance at 1.5 T), Must contain Larmor omega_L = gamma B
+    severity: minor
+    declared_local: false
+  - what: Malus's law (taught in U21, not an ancestor); derivable from Jones vectors of U19
+    where: Arc 1-2, Must contain Malus's law as a probability
+    severity: minor
+    declared_local: false
+  - what: Neutrino flavour and mass states, and the idea of two flavours mixing
+    where: Arc 6, Must contain neutrino formula
+    severity: minor
+    declared_local: true
+  - what: Magnetic moment and spin of the silver atom, and the g-factor, for the Stern-Gerlach force
+    where: Must contain Stern-Gerlach
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Teaches ''mixed states of a two-state system (unpolarised light and the density matrix, first look)'':
+      nothing in Arc, Must contain, problems or seed card mentions mixed states, the density matrix or
+      unpolarised light as a mixture'
+    - Hand-off to U34/U36 promises Landau-Zener; the unit has the avoided crossing and oscillation only,
+      with no sweep through the crossing
+    - Hand-off to U32 promises 'addition of angular momenta'; the unit has only singlet and triplet for
+      two spin-1/2
+    extra:
+    - Proton NMR/MRI at 1.5 T, the ammonia maser's Stark sorting (P6) and neutrino flavour oscillation
+      are in the unit but only 'magnetic resonance' and 'oscillation between two flavours' appear in Teaches
+    - Cauchy-Schwarz proof of the uncertainty relation and the rotating-wave approximation are not in
+      Teaches
+  ambiguity:
+  - where: Arc 1 and P1 (phone screen)
+    issue: The scene and P1 assume a phone screen emits linearly polarised light. Many current phones
+      (OLED with circular polarisers) do not; the experiment then shows no extinction. No fallback source
+      (a laptop LCD or reflection from a table) is given. Brightness comparison from photographs also
+      needs fixed exposure because camera response is nonlinear.
+  - where: P2 Silver atoms in series
+    issue: '''Recombined without being observed'' needs a stated apparatus (a Stern-Gerlach interferometer
+      or beam rejoining); no such apparatus is described in Must contain. The expected outcome (the atom
+      returns to |+z>, probability 1) relies on coherence being kept.'
+  - where: P4 Precession and the Rabi formula
+    issue: Gate problem needs the proton gyromagnetic ratio (about 2.68e8 rad s^-1 T^-1) which the pack
+      never supplies; the spin Hamiltonian H = -gamma B.S and the definition Omega = gamma B1 are not
+      in Must contain. The rotating-wave step ('drop the counter-rotating term') is not listed.
+  - where: Arc 4 vs Arc 5 (P4)
+    issue: P4 is listed in beat 4 (precession) and beat 5 (resonance); the problem's two halves belong
+      to different beats, so the builder must split it or place it whole after beat 5.
+  - where: Beat 3 and the Teaches 'mixed states'
+    issue: The reader outcome list never mentions mixed states, yet U38 'thermal density matrix' presumes
+      a first look from here; the builder is not told whether to introduce rho at all.
+  - where: P5 Without the rotating-wave trick
+    issue: Initial state, units, total time and what 'population' is measured are unspecified; for B1/B0
+      = 0.3 the discrepancy is the Bloch-Siegert shift, which the spec never names, so 'describe the discrepancy'
+      has no target.
+  - where: P6 Ammonia's coupling
+    issue: The inversion line frequency (24 GHz) and ammonia's dipole moment are quoted rather than supplied
+      as data; estimate of A uses A = h nu/2, which assumes the symmetric two-level splitting 2A, not
+      stated in the problem.
+  - where: Arc 2 / Must contain Stern-Gerlach
+    issue: '''Force grad(mu.B)'' and ''two spots'' require explaining why the beam splits into exactly
+      two, i.e. spin-1/2, which the unit assumes as given; the spec does not say whether the atom''s spin
+      is introduced as an experimental fact or derived.'
+  seeds:
+    must_contain: 10
+    rebuildable: 7
+    not_rebuildable:
+    - item: DeltaA DeltaB >= (1/2)|<[A,B]>| from Cauchy-Schwarz
+      missing: The general uncertainty relation and its proof; no line on the seed card (seed 4 of U28
+        gives only the position-momentum case)
+    - item: Pauli matrices, commutators, eigenstates of n.sigma, Bloch vector
+      missing: Explicit forms of sigma_x, sigma_y, sigma_z and the eigenvectors of n.sigma in (theta,
+        phi); seed 2 gives only the commutation relation
+    - item: i hbar d|psi>/dt = H|psi>; Larmor; rotating frame; Rabi; proton NMR at 1.5 T
+      missing: Gyromagnetic ratio of the proton, the spin Hamiltonian -gamma B.S and the rotating-frame
+        transformation; seed 4 supplies only the final Rabi formula
+- unit: U30
+  ancestry:
+  - what: Band gap of bulk cadmium selenide and the treatment of electron and hole (effective masses)
+      in a quantum dot
+    where: Arc 1 and P1 (emission energy and colour)
+    severity: minor
+    declared_local: false
+  - what: Ground-state energy of a particle in a three-dimensional box or sphere versus the one-dimensional
+      formula, for a dot 'of diameter'
+    where: P1
+    severity: minor
+    declared_local: false
+  - what: Operator splitting (Trotter/split-step) for e^{-i(T+V)dt/hbar}
+    where: Arc 7, Must contain split-step Fourier evolution, P7
+    severity: minor
+    declared_local: true
+  - what: Wronskian argument for absence of bound-state degeneracy in one dimension, and the node theorem
+      proof
+    where: Must contain node theorem, no bound-state degeneracy
+    severity: minor
+    declared_local: false
+  - what: Propagator K(x,t;x',t') (promised to U31 in the hand-off but defined nowhere in the unit)
+    where: Hand-offs U31
+    severity: minor
+    declared_local: false
+  - what: Hilbert space as an infinite-dimensional complex inner-product space (square-integrable functions,
+      completeness of eigenfunctions); U17 gives function space for real Sturm-Liouville problems only
+    where: Arc 2, Teaches Hilbert space and continuous bases
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - 'Teaches ''Hilbert space'' has no dedicated step: Arc 2 and Must contain give delta-normalised continuous
+      bases but not square-integrability, completeness or the inner product of functions as the infinite-dimensional
+      case of U29'
+    - Hand-off to U31 promises 'the propagator'; no propagator appears in Arc, Must contain or problems
+    - Teaches 'delta-function potentials' covers only attractive delta wells (bound states, P5); scattering
+      from a delta barrier is not provided
+    extra:
+    - Quantum dots with effective mass, confinement energy of a nucleon (P1) and the Gamow-style rectangle
+      for the Coulomb barrier are not in Teaches
+    - Absence of bound-state degeneracy in one dimension (Must contain) is not in Teaches
+  ambiguity:
+  - where: P6 (beat 6) versus Arc 7
+    issue: P6 requires building a finite-difference Hamiltonian and diagonalising it, but finite differences,
+      shooting and split-step are introduced only in beat 7 (Machinery). The problem is placed before
+      its tool appears; Arc 7 also lists [P6].
+  - where: Arc 3 [P7] versus P7 beat 7
+    issue: Arc 3 lists P7 (split-step packet evolution) at the free-particle beat, but P7 itself is assigned
+      to beat 7 and needs the split-step method from beat 7; the builder must choose where it goes.
+  - where: P4 and Must contain Sun
+    issue: '''Rectangle of equal area under the barrier'' does not fix a rectangle (height and width are
+      two free numbers); the tunnelling exponent changes by many orders of magnitude depending on the
+      choice. The inner cut-off radius of the Coulomb barrier and whether the particle energy is kT or
+      a Boltzmann-weighted mean are not specified. The Gamow factor needed for comparison is deferred
+      to U31.'
+  - where: P1 Colour from size
+    issue: The task asks for the change in emission colour but gives no bulk band gap; the confinement
+      energy changes by about 0.3 eV between 3 nm and 6 nm for the electron alone, and whether the hole's
+      confinement is included and whether 'diameter' means a 3-D box are unspecified.
+  - where: P7 A packet meets a barrier
+    issue: Packet width, mean energy, barrier size, grid and boundary treatment (periodic grid, absorbing
+      edges) are not specified; a finite-width packet has an energy spread, so 'compare the transmitted
+      fraction with the plane-wave formula' needs a stated averaging.
+  - where: P3 Through the wall
+    issue: Barrier height, width and energy are not given; 'an electron and a proton at the same energy
+      and barrier' needs numbers (for example 1 eV electron, 10 eV barrier) or the comparison is arbitrary.
+  - where: 'Arc 5 and Must contain: ''T approx 16(E/V0)(1 - E/V0) e^{-2 kappa a}'''
+    issue: The thick-barrier form is stated, but P3 asks the reader to derive it from continuity and the
+      current; the spec does not say that the prefactor 16 E(V0-E)/V0^2 is only valid for kappa a much
+      greater than 1, nor that E < V0.
+  - where: Hand-off to U33
+    issue: U33 is told the radial equation is 'a one-dimensional problem' but the reduction u = r R and
+      the boundary condition u(0) = 0 are not in this unit; it is unclear whether U30 or U33 owns that
+      step.
+  seeds:
+    must_contain: 12
+    rebuildable: 9
+    not_rebuildable:
+    - item: 'Sun: Coulomb barrier replaced by an equivalent rectangle; Gamow factor deferred'
+      missing: The prescription for the equivalent rectangle and the barrier numbers; the card has nothing
+        on the Sun or the Coulomb barrier
+    - item: Parity; node theorem; no bound-state degeneracy in one dimension
+      missing: Absence of degeneracy of bound states in one dimension (Wronskian argument); seed 5 gives
+        only node counts and parity
+    - item: Shooting with bisection, finite-difference diagonalisation, split-step Fourier evolution
+      missing: Split-step operator splitting and the finite-difference form of the second derivative;
+        the card has no numerical-methods line

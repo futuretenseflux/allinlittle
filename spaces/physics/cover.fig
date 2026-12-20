@@ -1,0 +1,7 @@
+// The Sun question: a gold Sun, the blue path of the Orbit around it, and the red planet on it.
+const cx = 210, cy = 182, rays = [];
+for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; rays.push(line(cx + 40 * Math.cos(a), cy + 40 * Math.sin(a), cx + 56 * Math.cos(a), cy + 56 * Math.sin(a), 's-gold thick')); }
+const ax = 170, by = 120, ox = cx + 60, px = ox + ax * Math.cos(2.2), py = cy + by * Math.sin(2.2);
+return svg(420, 364,
+  path(`M${ox - ax} ${cy} A${ax} ${by} 0 1 0 ${ox + ax} ${cy} A${ax} ${by} 0 1 0 ${ox - ax} ${cy}`, 'none s-blue thick'),
+  rays, circle(cx, cy, 32, 'gold'), circle(px, py, 15, 'red'));

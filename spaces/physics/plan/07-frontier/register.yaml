@@ -1,0 +1,1530 @@
+compiled: '2026-12-20'
+entries:
+- snapshot: amo_qi_optics
+  key: qi_google_willow_below_threshold
+  claim: Surface-code memory on a 105-qubit superconducting chip; distance 7 (101 qubits) gave 0.143% logical error per cycle, with Λ=2.14 per distance step.
+  as_of: '2024-08-24'
+  source: Quantum error correction below the surface code threshold (Google Quantum AI)
+  url: https://arxiv.org/abs/2408.13687
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_neutral_atom_448_ft_architecture
+  claim: Up to 448 reconfigurable atoms ran surface-code QEC at Λ≈2.14(13) over four rounds, with transversal logic, lattice surgery and teleportation-based universal gates.
+  as_of: '2025-06-25'
+  source: Architectural mechanisms of a universal fault-tolerant quantum computer
+  url: https://arxiv.org/abs/2506.20661
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_helios_logical_qubits
+  claim: On the 98-qubit Helios, error-detecting/concatenated codes gave 48–94 logical qubits that outperformed unencoded circuits (distance 2 and 4 codes).
+  as_of: '2026-02-25'
+  source: Computing with many encoded logical qubits beyond break-even
+  url: https://arxiv.org/abs/2602.22211
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_helios_98_ion_fidelity
+  claim: Helios has 98 barium-ion qubits; average infidelities are 2.5e-5 (1q), 7.9e-4 (2q), 4.8e-4 (SPAM).
+  as_of: '2025-11-07'
+  source: 'Helios: A 98-qubit trapped-ion quantum computer'
+  url: https://arxiv.org/abs/2511.05465
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_ionq_9999_two_qubit
+  claim: IonQ (with Oxford Ionics technology) announced 99.99% two-qubit gate fidelity; this is a company claim from a press/blog release.
+  as_of: '2025-10-21'
+  source: Accelerating Towards Fault Tolerance - Unlocking 99.99% Two-Qubit Gate Fidelities
+  url: https://www.ionq.com/blog/accelerating-towards-fault-tolerance-unlocking-99-99-two-qubit-gate
+  volatility: fast
+  verified_by_search: false
+- snapshot: amo_qi_optics
+  key: qi_caltech_6100_atom_array
+  claim: A 6,100-atom caesium tweezer array with ~13 s coherence and 99.98% single-qubit accuracy (not yet used for computation).
+  as_of: '2025-09-24'
+  source: Caltech team sets record with 6,100 qubit array
+  url: https://www.pma.caltech.edu/news/caltech-team-sets-record-with-6100-qubit-array
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_harvard_3000_continuous
+  claim: A neutral-atom array of >3,000 qubits operated continuously for >2 hours via reloading at ~300,000 atoms/s.
+  as_of: '2025-09-15'
+  source: Continuous operation of a coherent 3,000-qubit system (Nature 646)
+  url: https://eapg.mit.edu/wp-content/uploads/2026/01/3000-qbit-processor-Bluvstein-Nature.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_gidney_rsa2048_2025
+  claim: RSA-2048 factoring estimated at under 1 million noisy superconducting-style qubits in under one week (vs 20 million in 2019).
+  as_of: '2025-05-21'
+  source: How to factor 2048 bit RSA integers with less than a million noisy qubits
+  url: https://arxiv.org/abs/2505.15917
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_cain_10k_atoms_shor
+  claim: Paper estimate that Shor-type attacks fit on ~10,000 reconfigurable atoms; P-256 discrete log in days with 26,000 qubits; RSA-2048 1–2 orders longer.
+  as_of: '2026-03-30'
+  source: Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits
+  url: https://arxiv.org/abs/2603.28627
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_alicebob_cat_rsa_estimate
+  claim: Alice & Bob estimate 22,593 cat qubits break RSA-2048 in ~3.14 days (29,588 qubits for ECDLP-256 in ~62 min); theoretical projection, peer-review status unknown.
+  as_of: '2026-10-29'
+  source: Alice & Bob Estimates 22,593 Qubits to Break RSA-2048 (Quantum Insider)
+  url: https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_resource_estimate_trend_2026
+  claim: Per Physics World, RSA-2048 qubit estimates went ~1M (2025) to ~100,000 (Feb 2026) to 10,000 (May 2026); Google separately puts ECC-256 at ~500,000 superconducting qubits in minutes. Secondary source.
+  as_of: '2026-06-01'
+  source: New findings shorten the road to cryptographically relevant quantum computers
+  url: https://physicsworld.com/a/new-findings-shorten-the-road-to-cryptographically-relevant-quantum-computers/
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_google_quantum_echoes
+  claim: Google claims ~13,000x speedup for a second-order OTOC on Willow (65 of 105 qubits) over a classical supercomputer; NMR application not beyond classical.
+  as_of: '2025-10-22'
+  source: A verifiable quantum advantage (Google Research blog; Nature paper)
+  url: https://research.google/blog/a-verifiable-quantum-advantage/
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_advantage_tensor_network_review
+  claim: A 2026 review examines IBM, D-Wave and Google advantage claims against tensor-network classical simulation and where advantage is most likely to survive.
+  as_of: '2026-03-26'
+  source: Quantum Advantage - a Tensor Network Perspective
+  url: https://arxiv.org/abs/2603.18825
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_eisert_preskill_gaps
+  claim: 'Four gaps separate NISQ from application-scale fault-tolerant machines: error mitigation to correction, scalable fault tolerance, verifiable algorithms, credible simulation advantage.'
+  as_of: '2026-05-21'
+  source: Mind the gaps - The fraught road to quantum advantage
+  url: https://arxiv.org/abs/2510.19928
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_ibm_roadmap
+  claim: IBM roadmap lists Nighthawk 360 qubits/7,500 gates (2026), 1,080 qubits (2027), Starling 200 logical-qubit-class/100M gates (2029), Blue Jay 1B gates (2033+); company roadmap, column reading uncertain.
+  as_of: '2025-12-19'
+  source: IBM Quantum roadmap PDF
+  url: https://www.ibm.com/roadmaps/quantum.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_di_qkd_100km
+  claim: Device-independent QKD between two single-atom nodes over fibre up to 100 km; full results at 11 km, 1.2M Bell pairs over 624 h, 0.112 bits/event finite-size key.
+  as_of: '2026-02-10'
+  source: Device-independent quantum key distribution over 100 km with single atoms
+  url: https://arxiv.org/abs/2602.09596
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_al_ion_clock_5e19
+  claim: Al+ single-ion clock with systematic uncertainty 5.5e-19 and stability 3.5e-16/sqrt(tau).
+  as_of: '2025-07-14'
+  source: High-Stability Single-Ion Clock with 5.5x10^-19 Systematic Uncertainty (PRL 135, 033201)
+  url: https://arxiv.org/abs/2504.13071
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_second_redefinition_timeline
+  claim: CGPM 2026 reviews progress; CCTF 2028-29 shortlists a single option; CGPM 2030 decides on redefinition if criteria and consensus are met.
+  as_of: '2025-12-31'
+  source: FAQ concerning the Redefinition of the Second (BIPM)
+  url: https://bipm.org/faq-redefinition-second
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_th229_frequency_ratio_2024
+  claim: Th-229 nuclear transition frequency and its ratio to Sr-87 were measured with a VUV frequency comb (Nature 633, 63).
+  as_of: '2024-09-07'
+  source: Frequency ratio of the 229mTh nuclear isomeric transition and the 87Sr atomic clock
+  url: https://arxiv.org/abs/2406.18719
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_th229_first_nuclear_clocks
+  claim: Two Nature papers (Vienna; Tsinghua/BAQIS) report first Th-229 nuclear clocks with a feedback loop; performance still far from target; no uncertainty numbers retrieved.
+  as_of: '2026-10-09'
+  source: Researchers in Vienna and Beijing report nuclear clock milestone (ANS news)
+  url: https://www.ans.org/news/2026-10-09/article-8477/researchers-in-vienna-and-beijing-report-nuclear-clock-milestone/
+  volatility: fast
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_electron_edm_jila
+  claim: Electron EDM bound |d_e|<4.1e-30 e cm (90% C.L.) from HfF+ ions; no newer result found in this search.
+  as_of: '2023-01-01'
+  source: An improved bound on the electron's electric dipole moment (JILA, Science 2023; arXiv 2212.11841)
+  url: https://arxiv.org/abs/2212.11841
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_alpha_paris_rb_2020
+  claim: Fine-structure constant 1/137.035999206(11), ~81 ppt, from Rb recoil (Paris, Nature 2020); no newer headline value found.
+  as_of: '2020-12-15'
+  source: Fundamental constant measured at highest precision yet (Physics World)
+  url: https://physicsworld.com/a/fundamental-constant-measured-at-highest-precision-yet/
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_proton_radius_status
+  claim: Proton radius puzzle described as not fully settled; recent hydrogen results near 0.84 fm agree with muonic hydrogen but scattering tensions remain.
+  as_of: '2025-01-01'
+  source: The Proton Radius Puzzle and Discrepancies in Proton Structure Measurements
+  url: https://arxiv.org/abs/2501.11195
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: amo_antihydrogen_hyperfine_2026
+  claim: ALPHA-related result measured antihydrogen ground-state hyperfine splitting to ~4 ppm, 100x better than 2017's 400 ppm.
+  as_of: '2026-06-02'
+  source: UBC researchers help measure tiny energy gap in antimatter
+  url: https://science.ubc.ca/news/2026-06/ubc-researchers-help-measure-tiny-energy-gap-antimatter-improved-precision
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: opt_ligo_o4_squeezing
+  claim: A+ with 300 m filter cavity gave up to 5.2 dB (Hanford) and 6.1 dB (Livingston) squeezing; BNS ranges 152/160 Mpc median.
+  as_of: '2024-11-21'
+  source: Broadband quantum enhancement of the LIGO detectors with frequency-dependent squeezing
+  url: https://arxiv.org/abs/2411.14607
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: opt_integrated_photonic_qc_review
+  claim: A January 2026 review of integrated photonic quantum computing from silicon to lithium niobate exists; only the title was seen.
+  as_of: '2026-01-01'
+  source: Integrated Photonic Quantum Computing - From Silicon to Lithium Niobate
+  url: https://arxiv.org/abs/2601.16484
+  volatility: medium
+  verified_by_search: false
+- snapshot: amo_qi_optics
+  key: qi_neutral_atom_review_2026
+  claim: August 2026 review of neutral-atom quantum computing tracks hardware progress from 2000 to 2026 and lists scalability, loss, lasers and interconnects as bottlenecks.
+  as_of: '2026-08-10'
+  source: Neutral Atom Quantum Computing - Principles, Routes, Progress, and Challenges
+  url: https://arxiv.org/abs/2608.05010
+  volatility: medium
+  verified_by_search: true
+- snapshot: amo_qi_optics
+  key: qi_condmat_simulation_review_2026
+  claim: June 2026 review surveys condensed-matter simulation on digital and analog quantum hardware, calling today's noisy runs prototypes of fault-tolerant simulation.
+  as_of: '2026-06-04'
+  source: Simulating Condensed Matter Physics on Quantum Hardware
+  url: https://arxiv.org/abs/2606.02721
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nickelate_film_tc_onset_record
+  claim: Ambient-pressure (La,Pr)3Ni2O7 films grown by the GAE method reached a reported onset Tc of 63 K, the film record at the time of an April 2026 review. Zero-resistance values are lower.
+  as_of: '2026-04-22'
+  source: 'Superconductivity in Ruddlesden-Popper nickelates: a review of recent progress, focusing on thin films (Zhang, Lin, Maier, Dagotto)'
+  url: https://arxiv.org/html/2604.18385v2
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nickelate_film_discovery
+  claim: Ambient-pressure superconductivity with onset above 40 K was reported in (La,Pr)3Ni2O7 films on compressive substrates (Nature 2025).
+  as_of: '2025-01-01'
+  source: Ambient-pressure superconductivity onset above 40 K in (La,Pr)3Ni2O7 films
+  url: https://www.nature.com/nature-index/article/10.1038/s41586-025-08755-z
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nickelate_film_strain_dependence
+  claim: Tc in La3Ni2O7 films depends strongly on strain; on a less-compressive LAO substrate it falls to about 10 K, versus about 40-50 K on SrLaAlO4.
+  as_of: '2026-04-22'
+  source: Superconductivity in Ruddlesden-Popper nickelates (review)
+  url: https://arxiv.org/html/2604.18385v2
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nickelate_arpes_disagreement
+  claim: ARPES studies of the nickelate films disagree on Fermi-surface topology, and pairing symmetry is unresolved.
+  as_of: '2026-06-03'
+  source: Progress of ambient-pressure superconductivity in bilayer nickelate thin films (Qiu, Yao)
+  url: https://arxiv.org/abs/2603.11235
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_la3ni2o7_bulk_pressure_tc
+  claim: Bulk La3Ni2O7 was reported in 2023 to superconduct near 80 K above about 14 GPa (Sun et al., Nature 2023). Figures are from memory.
+  as_of: '2023-07-01'
+  source: Signatures of superconductivity near 80 K in a nickelate under high pressure
+  url: https://arxiv.org/abs/2305.09586
+  volatility: medium
+  verified_by_search: false
+- snapshot: condensed_matter
+  key: cm_lasch_hydride_claim
+  claim: A Jilin-led preprint reported La-Sc-H (hexagonal LaSc2H24) with onset Tc 271-298 K at 195-266 GPa, with zero resistance and field suppression.
+  as_of: '2025-09-29'
+  source: Room-Temperature Superconductivity at 298 K in Ternary La-Sc-H System at High-pressure Conditions
+  url: https://arxiv.org/abs/2510.01273v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_lasch_hydride_nature_dec2026
+  claim: Per a single secondary news item, three Nature papers (16 Dec 2026) from separate labs report La-Sc-H superconductivity, with resistance onsets near 270 K and zero resistance at about 236-262 K at roughly 190-270 GPa. Primary papers not checked.
+  as_of: '2026-12-17'
+  source: Superconductor near zero Celsius, lanthanum scandium hydride, Nature (news article)
+  url: https://www.martincid.com/science/superconductor-near-zero-celsius-lanthanum-scandium-hydride-nature/
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_lasch_hydride_caveats
+  claim: As of Nov 2025 the isotope effect, critical current and direct Meissner signal for La-Sc-H had not been shown, and the structure data were called not comprehensive.
+  as_of: '2025-11-07'
+  source: Ternary hydride shows signs of room-temperature superconductivity at high pressures (Physics World)
+  url: https://physicsworld.com/a/ternary-hydride-shows-signs-of-room-temperature-superconductivity-at-high-pressures/
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_lah10_record_pre_lasch
+  claim: LaH10 reached about 260 K near 188 GPa, per the intro of a 2026 theory paper; this was the prior benchmark.
+  as_of: '2026-01-04'
+  source: Isotropic Superconductivity in Room-temperature Superconductor LaSc2H24
+  url: https://arxiv.org/html/2601.01398v1
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_dias_lunh_retraction
+  claim: Nature retracted the claimed room-temperature Lu-H-N superconductor paper on 7 Nov 2023, at the request of most coauthors, and a later Rochester investigation found misconduct.
+  as_of: '2023-11-07'
+  source: A controversial room-temperature superconductor result has now been retracted (Science News)
+  url: https://www.sciencenews.org/article/room-temperature-superconductor-retracted-ranga-dias
+  volatility: slow
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_lk99_status
+  claim: LK-99 was not confirmed as a superconductor; Cu2S impurities explain the resistivity drop. Search only found news about Nature retracting a different paper, so the LK-99 detail is from memory.
+  as_of: '2023-11-09'
+  source: Nature Retracts Controversial Room Temperature Superconductor Paper (But Not LK-99)
+  url: https://www.tomshardware.com/tech-industry/superconductors/nature-retracts-controversial-room-temperature-superconductor-paper-but-not-lk-99
+  volatility: slow
+  verified_by_search: false
+- snapshot: condensed_matter
+  key: cm_ambient_tc_records
+  claim: A 2026 review cites 151 K (cuprates) and 55 K (iron-based) as ambient-pressure Tc records. A Nd-based infinite-layer nickelate film reached 74.2 K only at 91.5 GPa.
+  as_of: '2026-04-22'
+  source: Superconductivity in Ruddlesden-Popper nickelates (review)
+  url: https://arxiv.org/html/2604.18385v2
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_tbg_kinetic_inductance
+  claim: Kinetic-inductance measurements on magic-angle twisted bilayer graphene (Nature 2025) show a superfluid stiffness that exceeds conventional expectations and points to quantum-geometric contributions.
+  as_of: '2025-01-01'
+  source: Kinetic Inductance, Quantum Geometry, and Superconductivity in Magic-Angle Twisted Bilayer Graphene
+  url: https://arxiv.org/html/2406.13740v2
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_tbg_pairing_unification_2026
+  claim: A March 2026 theory paper argues that chiral and nematic superconducting states in twisted bilayer graphene can be described in one framework, with nematic usually favoured. Pairing symmetry has no experimental consensus.
+  as_of: '2026-03-09'
+  source: Unifying description of competing chiral and nematic superconducting states in twisted bilayer graphene
+  url: https://arxiv.org/html/2603.06550v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_fqah_review
+  claim: An Annual Review of Condensed Matter Physics article covers FQAH in twisted MoTe2 and rhombohedral multilayer graphene, with composite Fermi liquids, and notes possible routes to non-Abelian states.
+  as_of: '2026-01-01'
+  source: Fractional Quantum Anomalous Hall Effect (Annu. Rev. Condens. Matter Phys.)
+  url: https://www.osti.gov/biblio/3021157
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_fqah_dmrg_tmote2
+  claim: Large-scale DMRG on a minimal two-band model of twisted MoTe2 at filling -2/3 finds FQAH ground states, fractionally charged anyons with density halos, and charge-ordered states next to it.
+  as_of: '2025-12-30'
+  source: Fractional quantum anomalous Hall and anyon density-wave halo in a minimal interacting lattice model of twisted bilayer MoTe2
+  url: https://arxiv.org/pdf/2512.23608v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_rhombohedral_qah_review
+  claim: A review covers QAH in rhombohedral multilayer graphene/hBN, from trilayer Chern insulators to fully quantised states in thicker systems, and the anomalous Hall crystal.
+  as_of: '2026-02-01'
+  source: Quantum Anomalous Hall Effect in Rhombohedral Multilayer Graphene/hBN Moire Superlattices
+  url: https://arxiv.org/pdf/2602.12737.pdf
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_altermagnet_candidates
+  claim: A Feb 2026 ARPES review lists MnTe and CrSb (g-wave), layered d-wave KV2Se2O and Rb1-dV2Te2O, and debated RuO2 as altermagnet candidates.
+  as_of: '2026-02-14'
+  source: Altermagnetism, ARPES, symmetry, non-relativistic band splitting
+  url: https://arxiv.org/abs/2602.13590
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_kagome_review
+  claim: Review of AV3Sb5 kagome superconductors covers CDW, nematicity, pair density wave, and the question of time-reversal symmetry breaking in the CDW state.
+  as_of: '2025-02-21'
+  source: 'AV3Sb5 kagome superconductors: a review with transport measurements'
+  url: https://arxiv.org/html/2502.13608v2
+  volatility: medium
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_rucl3_majorana_bulk_claim
+  claim: A 2025 preprint claims quantitative evidence of Majorana dispersions in ultraclean alpha-RuCl3. Thermal-Hall quantisation in this material remains contested. I did not read the paper.
+  as_of: '2025-05-01'
+  source: 'Bulk excitations in ultraclean alpha-RuCl3: Quantitative evidence for Majorana dispersions in a Kitaev quantum spin liquid'
+  url: https://arxiv.org/pdf/2505.00971
+  volatility: fast
+  verified_by_search: false
+- snapshot: condensed_matter
+  key: cm_hubbard_pseudogap_sim
+  claim: A Harvard cold-atom Fermi-Hubbard simulator reports a compressibility maximum at U/t >= 4.67 and spectral-weight loss in the B1 channel, read as a pseudogap, plus a two-magnon peak near omega/t about 1.27.
+  as_of: '2025-09-01'
+  source: Pseudogap in a Fermi-Hubbard quantum simulator
+  url: https://arxiv.org/html/2509.18075v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nqs_hubbard_stripes
+  claim: Transformer neural quantum states report a half-filled stripe ground state for the 2D Hubbard model with next-nearest-neighbour hopping.
+  as_of: '2025-07-10'
+  source: Solving the Hubbard model with Neural Quantum States
+  url: https://arxiv.org/abs/2507.02644v2
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_nqs_triangular_heisenberg
+  claim: Spatial-attention neural quantum states reach 42x42 triangular Heisenberg clusters and give a thermodynamic-limit magnetisation of 0.148(1), about 30% of the classical value.
+  as_of: '2026-02-02'
+  source: Approaching the Thermodynamic Limit with Neural-Network Quantum States
+  url: https://arxiv.org/html/2602.02665v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_mlip_vs_dft
+  claim: A 2026 perspective argues foundation machine-learned potentials could displace DFT as the default energy engine in computational chemistry within about a decade. This is an opinion, not a measured result.
+  as_of: '2026-04-01'
+  source: A New Paradigm for Computational Chemistry
+  url: https://arxiv.org/abs/2604.01360
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_mlip_failure_modes
+  claim: A paper titled "Local topology hallucinations in universal machine-learned interatomic potentials" shows up in search (arXiv number as listed), which signals that failure modes are being studied. I did not read it.
+  as_of: '2026-11-01'
+  source: Local topology hallucinations in universal machine-learned interatomic potentials
+  url: https://arxiv.org/pdf/2611.21489
+  volatility: fast
+  verified_by_search: false
+- snapshot: condensed_matter
+  key: cm_floquet_light_sc_theory
+  claim: A March 2026 first-principles Migdal-Eliashberg study reproduces pump-probe data for Pb and LaH10 and predicts photo-induced superconductivity in K3C60 and CaC6.
+  as_of: '2026-03-20'
+  source: Ultrafast dynamics and light-induced superconductivity from first principles
+  url: https://arxiv.org/html/2603.18182v1
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_microsoft_majorana_legg
+  claim: In June 2026 Nature published a Matters Arising by Henry Legg disputing Microsoft's topological gap protocol and a Microsoft reply; Microsoft stands by its results, and critics say no topological qubit is shown.
+  as_of: '2026-06-25'
+  source: Top quantum computer expert claims Microsoft's topological qubit doesn't hold up (Scientific American)
+  url: https://www.scientificamerican.com/article/top-quantum-computer-expert-claims-microsofts-topological-qubit-doesnt-hold-up/
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_microsoft_majorana2_roadmap
+  claim: News reports say Microsoft announced a "Majorana 2" chip in June 2026 and a scalable machine by 2029. The 1,000-fold reliability figure comes only from one trade-press article, and I found no primary paper.
+  as_of: '2026-06-25'
+  source: Researchers cast new doubt on Microsoft's quantum computing advance (Computerworld)
+  url: https://www.computerworld.com/article/4189622/researchers-cast-new-doubt-on-microsofts-quantum-computing-advance-2.html
+  volatility: fast
+  verified_by_search: true
+- snapshot: condensed_matter
+  key: cm_kitaev_chain_quantum_dots
+  claim: Delft groups have engineered minimal Kitaev chains in quantum dots, including in 2D electron gases and with single-shot parity readout. These show Majorana-like sweet spots but not topological protection.
+  as_of: '2025-01-01'
+  source: Engineering the Kitaev chain (TU Delft repository)
+  url: https://repository.tudelft.nl/record/uuid:f85b1055-fe65-4924-9a42-b342f4435fd8
+  volatility: fast
+  verified_by_search: false
+- snapshot: cosmo_astro_gw
+  key: cos_h0_local_distance_network
+  claim: Community distance-ladder consensus gives H0 = 73.50 ± 0.81 km/s/Mpc (~1.1%); 7.1 sigma from the Planck+SPT+ACT LCDM value.
+  as_of: 2025-10
+  source: The Local Distance Network, community consensus report on H0 at 1% precision
+  url: https://arxiv.org/abs/2510.23823
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_h0_cmb_spt_act_planck
+  claim: SPT+ACT+Planck CMB combination gives H0 = 67.19 ± 0.38 km/s/Mpc; SPT-3G alone gives 66.66 ± 0.60.
+  as_of: 2025-06
+  source: SPT-3G D1 CMB TT/TE/EE results
+  url: https://arxiv.org/abs/2506.20707
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_act_dr6_params
+  claim: ACT DR6 with Planck (P-ACT) plus lensing and DESI DR1 BAO gives H0 = 68.22 ± 0.36, ns = 0.974 ± 0.003, sigma8 = 0.813 ± 0.005 in LCDM.
+  as_of: 2025-03
+  source: The Atacama Cosmology Telescope, DR6 constraints on extended cosmological models
+  url: https://arxiv.org/abs/2503.14452
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_desi_dr2_dark_energy
+  claim: DESI DR2 BAO plus CMB prefers w0wa dark energy over LCDM at 3.1 sigma; adding supernovae gives 2.8-4.2 sigma depending on the SN sample.
+  as_of: 2025-10
+  source: DESI DR2 Results II, BAO and cosmological constraints
+  url: https://arxiv.org/abs/2503.14738
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_desi_dr2_neutrino_mass
+  claim: DESI DR2 plus CMB gives sum of neutrino masses < 0.064 eV (95%) in LCDM, relaxed to < 0.16 eV in w0wa.
+  as_of: 2025-10
+  source: DESI DR2 Results II, BAO and cosmological constraints
+  url: https://arxiv.org/abs/2503.14738
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_cmb_desi_tension
+  claim: SPT-3G reports a 2.8 sigma mismatch between CMB and DESI DR2 BAO within LCDM; extended models ease it.
+  as_of: 2025-06
+  source: SPT-3G D1 CMB TT/TE/EE results
+  url: https://arxiv.org/abs/2506.20707
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_des_y6_s8
+  claim: DES Y6 3x2pt gives S8 = 0.789 ± 0.012, 1.8 sigma (full space) to 2.6 sigma (S8 only) below CMB; joint fit with CMB bounds sum m_nu < 0.14 eV.
+  as_of: 2026-01
+  source: DES Year 6 cosmology results
+  url: https://arxiv.org/abs/2601.14559
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_s8_status_review
+  claim: A 2026 review finds the S8 tension survey-dependent (DES Y6 2.4-2.7 sigma, KiDS-Legacy under 1 sigma) and likely tied to systematics.
+  as_of: 2026-02
+  source: Status of the S8 tension, a 2026 review of probe discrepancies
+  url: https://arxiv.org/abs/2602.12238
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_tensor_to_scalar_limit
+  claim: Combined Planck/ACT/SPT/BICEP-Keck analysis gives r < 0.034 (95%); ns = 0.9728 ± 0.0029 with DESI BAO.
+  as_of: 2025-12
+  source: Inflation at the end of 2025, constraints on r and ns
+  url: https://arxiv.org/abs/2512.10613
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_simons_observatory_status
+  claim: Simons Observatory was reported fully online on 22 Oct 2026 with 3 SATs, the LAT and ~98,000 detectors; 3 more SATs due within a year.
+  as_of: '2026-10-22'
+  source: Now fully online, Simons Observatory begins probe of universe's birth
+  url: https://simonsfoundation.org/news/now-fully-online-simons-observatory-begins-probe-of-universes-birth
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_euclid_dr1_foundation
+  claim: Euclid DR1-Foundation released 12 Nov 2026 (~2,000 deg2 VIS, >900M galaxies, ~15,000 lens candidates); full DR1 mid-2027.
+  as_of: '2026-11-12'
+  source: Euclid lays foundation for best-ever 3D map of the universe (UCL)
+  url: https://ucl.ac.uk/news/2026/nov/euclid-lays-foundation-best-ever-3d-map-universe
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_rubin_lsst_started
+  claim: Rubin's 10-year LSST was announced as officially started on 30 June 2026; no DR1 date verified.
+  as_of: '2026-06-30'
+  source: Rubin LSST officially begins (CMU)
+  url: https://www.cmu.edu/physics/news-events/2026/0630_rubin-lsst-officially-begins.html
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: cos_hera_phase2_limits
+  claim: HERA Phase II gives 21-cm power-spectrum upper limits for 5.6<=z<=24.4, tightest ~1.8e3 mK^2 at z=7.05 (EoR); no detection.
+  as_of: '2025-11-26'
+  source: First Results from HERA Phase II
+  url: https://arxiv.org/abs/2511.21289
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_jwst_record_redshift
+  claim: Most distant spectroscopically confirmed galaxy found by JWST (as of this source) is MoM-z14 at z = 14.44; a newer record may exist, not checked.
+  as_of: '2026-01-28'
+  source: A cosmic miracle, a remarkably luminous galaxy at z=14.44
+  url: https://arxiv.org/abs/2505.11263
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_little_red_dots
+  claim: The nature of JWST "little red dots" (obscured AGN versus compact starbursts) is still debated; a review ties them to early black-hole growth.
+  as_of: 2026-01
+  source: Little Red Dots, the assembly of early supermassive black holes in the JWST era
+  url: https://arxiv.org/abs/2601.00089
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_nicer_j0437_radius
+  claim: NICER analysis of PSR J0437-4715 (mass 1.418 ± 0.044 Msun) gives R = 11.8-15.1 km (68%), sensitive to nonthermal-emission modelling.
+  as_of: 2025-12
+  source: The radius of PSR J0437-4715 from NICER data
+  url: https://arxiv.org/abs/2512.08790
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_km3net_ultrahigh_neutrino
+  claim: KM3-230213A is the highest-energy neutrino detected (>100 PeV); its rate is in 2-3.5 sigma tension with IceCube non-detections.
+  as_of: 2025-02
+  source: KM3-230213A neutrino, tension with IceCube (arXiv 2502.21299)
+  url: https://www.arxiv.org/abs/2502.21299
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_exoplanet_count
+  claim: NASA Exoplanet Archive lists 6,488 confirmed planets as of 17 Dec 2026.
+  as_of: '2026-12-17'
+  source: NASA Exoplanet Archive
+  url: https://exoplanetarchive.ipac.caltech.edu/
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_roman_launch
+  claim: NASA's page lists Roman Space Telescope launch on 30 Aug 2026 and a Dec 2026 arrival at L2; single-source, verify before use.
+  as_of: '2026-12-11'
+  source: NASA Roman Space Telescope mission page
+  url: https://science.nasa.gov/mission/roman-space-telescope/
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: ast_pta_hd_evidence
+  claim: Four PTAs (2023) and MeerKAT PTA (2024) report Hellings-Downs-correlated nanohertz background evidence at ~2-4.6 sigma; IPTA DR3 (~100-130 pulsars) is expected to be decisive.
+  as_of: 2026-02
+  source: Pulsar Timing Array in the past decade
+  url: https://arxiv.org/pdf/2602.14014
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_o4_run_dates
+  claim: O4 ran 24 May 2023-18 Nov 2025; the next run IR1 is planned from 13 Jan 2027 for ~6 months.
+  as_of: '2026-12-18'
+  source: LVK wraps up O4; AEI GW astronomy page
+  url: https://www.aei.mpg.de/gwastronomy
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_gwtc4_catalog
+  claim: GWTC-4.0 (O4a) added 128 candidates (p_astro>0.5), for 218 total.
+  as_of: 2025-08
+  source: GWTC-4.0 updating the catalog
+  url: https://arxiv.org/abs/2508.18082
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_gwtc5_catalog
+  claim: GWTC-5.0 (26 May 2026) added 161 O4b detections, 390 total; best localisation ~6 deg2 (GW240615).
+  as_of: '2026-05-26'
+  source: LIGO news, GWTC-5.0
+  url: https://www.ligo.caltech.edu/news/ligo20260526
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_gwtc6_catalog
+  claim: GWTC-6.0 (arXiv 15 Dec 2026) adds 100 O4c candidates; 490 total with p_astro>=0.5 (single-listing source).
+  as_of: '2026-12-15'
+  source: GWTC-6.0, observations up to the end of O4
+  url: https://papers.cool/arxiv/2612.23563
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_gw250114
+  claim: GW250114 (network SNR ~80; ~33.6+32.2 Msun) supports the area theorem to high credibility and Kerr ringdown (frequencies within ±30%).
+  as_of: 2025-09
+  source: GW250114, testing Hawking's area law and the Kerr nature of black holes
+  url: https://arxiv.org/abs/2509.08054
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_lisa_status
+  claim: LISA was adopted by ESA in Jan 2024; OHB contract for spacecraft June 2025 (Phase B2).
+  as_of: 2026-01
+  source: ESA LISA news and highlights
+  url: https://www.cosmos.esa.int/web/lisa
+  volatility: medium
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_einstein_telescope_site
+  claim: Lusatia and Sardinia signed a joint double-L bid (17 Jul 2026); ET site decision expected H2 2027; Euregio Meuse-Rhine is the other candidate.
+  as_of: '2026-08-12'
+  source: TU Dresden, joint ET bid Lausitz and Sardinia
+  url: https://tu-dresden.de/kooperation/news/einstein-telescope-lausitz-und-sardinien-besiegeln-gemeinsame-bewerbung
+  volatility: fast
+  verified_by_search: true
+- snapshot: cosmo_astro_gw
+  key: gw_nanograv_15yr
+  claim: NANOGrav 15-yr data showed evidence for a nanohertz GW background with Hellings-Downs correlation (2023).
+  as_of: 2023-06
+  source: The NANOGrav 15-year Data Set, evidence for a GW background
+  url: https://arxiv.org/abs/2306.16213
+  volatility: medium
+  verified_by_search: false
+- snapshot: cosmo_astro_gw
+  key: ast_eht_status
+  claim: EHT imaged M87* (2019) and Sgr A* (2022) and their polarisation; 2026 results not verified.
+  as_of: 2024-03
+  source: Event Horizon Telescope collaboration publications
+  url: https://eventhorizontelescope.org/
+  volatility: medium
+  verified_by_search: false
+- snapshot: gravity_qg_formal
+  key: gr_gw250114_area_law
+  claim: GW250114 (masses ~34+32 Msun, SNR ~80) was used to test the area theorem and showed l=2 plus first-overtone ringdown consistent with Kerr within ~30%.
+  as_of: '2025-09-09'
+  source: 'GW250114: testing Hawking''s area law and the Kerr nature of black holes'
+  url: https://arxiv.org/abs/2509.08054
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_gwtc4_size
+  claim: GWTC-4.0 adds 128 O4a candidates, bringing the catalogue to 218 candidates.
+  as_of: '2026-03-05'
+  source: LIGO science summary on GWTC-4.0 (and MIT News)
+  url: https://ligo.org/science-summaries/O4a_catalog_omnibus/
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_lvk_o4_end
+  claim: O4 ran 24 May 2023 to 18 Nov 2025 with ~250 real-time candidates; a ~6-month science run was expected in 2026-27 after upgrades.
+  as_of: '2025-11-18'
+  source: LVK wraps up its fourth observing run
+  url: https://ligo.org/ligo-virgo-kagra-collaboration-successfully-wraps-up-its-fourth-observing-run/
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_5pm_gsf2
+  claim: Conservative black-hole scattering was computed at 5PM, second self-force order (four loops), needing a prescription to handle a spurious divergence at gamma=3.
+  as_of: '2026-01-22'
+  source: Conservative Black Hole Scattering at Fifth Post-Minkowskian and Second Self-Force Order
+  url: https://arxiv.org/abs/2601.16256
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_emri_hyperbolic_5pm
+  claim: Extreme-mass-ratio hyperbolic-encounter waveforms were computed through 5PM / 6PN accuracy and agree with 4PM results up to a time shift.
+  as_of: '2026-03-12'
+  source: High post-Minkowskian gravitational waveform for hyperbolic encounters in the extreme-mass-ratio limit
+  url: https://arxiv.org/abs/2603.11774
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_gsf_nr_hybrid
+  claim: Second-order self-force inspiral waveforms have been hybridised with 68 SXS NR simulations (mass ratios 1 to 20, non-spinning) to cut the NR cost.
+  as_of: '2025-10-13'
+  source: Hybridization of second-order gravitational self-force and numerical relativity waveforms
+  url: https://arxiv.org/abs/2510.11685
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_lisa_adoption
+  claim: ESA formally adopted LISA in January 2024, with launch planned around 2035 (confirmed at search-headline level only).
+  as_of: '2024-01-25'
+  source: ESA, LISA gets go-ahead
+  url: https://www.esa.int/Science_Exploration/Space_Science/LISA/Capturing_the_ripples_of_spacetime_LISA_gets_go-ahead
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: gr_microscope_wep
+  claim: MICROSCOPE final result tests the weak equivalence principle at roughly the 1e-15 level for Ti vs Pt (number from memory, not read in this session).
+  as_of: '2022-09-30'
+  source: 'MICROSCOPE mission: final results of the test of the equivalence principle'
+  url: https://arxiv.org/abs/2209.15487
+  volatility: slow
+  verified_by_search: false
+- snapshot: gravity_qg_formal
+  key: gr_short_range_update
+  claim: A 2026 review updates short-distance inverse-square-law limits using tabletop, Casimir, neutron-scattering and collider data in one formalism (no numeric bounds read).
+  as_of: '2026-05-18'
+  source: Short-Range Tests of the Gravitational Inverse-Square Law
+  url: https://arxiv.org/abs/2605.18212
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_islands_apologia
+  claim: Argues islands and Page curves arise even with massless gravitons and no external reservoir, and that Hawking-radiation operators can approximate island operators.
+  as_of: '2025-06-04'
+  source: An apologia for islands
+  url: https://arxiv.org/abs/2506.04311
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_islands_blinders
+  claim: Argues the asymptotic algebra is complete in AdS and flat space, so Page curves and islands reflect restricted access, not true information release.
+  as_of: '2026-02-06'
+  source: Seeing Page Curves and Islands with Blinders On
+  url: https://arxiv.org/abs/2602.06543
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_ds_banks
+  claim: Argues that if de Sitter space is a finite-dimensional quantum system, semiclassical reasoning leaves models ambiguous; proposes embedding via flat-space superstring completions.
+  as_of: '2026-08-11'
+  source: What does it mean to have a quantum gravitational theory of de Sitter Space?
+  url: https://arxiv.org/abs/2605.13490
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_ds_edge_partition
+  claim: Computes horizon-edge spectra for gravity and higher-spin fields in de Sitter and Nariai spacetimes, exhibiting universal shift symmetries.
+  as_of: '2026-04-14'
+  source: Horizon Edge Partition Functions in Lambda>0 Quantum Gravity
+  url: https://arxiv.org/abs/2603.20913
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_carrollian_review
+  claim: Review of Carrollian holography (flat-space gravity dual to a Carrollian CFT on null infinity), linking Carrollian and celestial amplitudes.
+  as_of: '2026-09-29'
+  source: Carrollian Physics and Holography
+  url: https://arxiv.org/abs/2602.02644
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_desi_swampland
+  claim: Review arguing that the difficulty of stable de Sitter vacua in string theory plus DESI evolving-dark-energy hints put LambdaCDM under pressure (an advocacy-leaning review).
+  as_of: '2026-07-21'
+  source: Breaking Free from the Swampland of Impossible Universes through the DESI Portal
+  url: https://arxiv.org/abs/2605.10476
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_desi_dr2
+  claim: DESI DR2 BAO+CMB prefers dynamical dark energy at 3.1 sigma; adding supernovae gives 2.8 to 4.2 sigma depending on sample.
+  as_of: '2025-03-18'
+  source: DESI DR2 Results II (abstract)
+  url: https://arxiv.org/abs/2503.14738
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_desi_critical_review
+  claim: A critical review finds the preference at or below ~3 sigma for most combinations, ~3.8 sigma only with DES-SN5Y, and removed if low-z supernovae are excluded.
+  as_of: '2025-12-24'
+  source: Is Dark Energy Dynamical in the DESI Era? A Critical Review
+  url: https://arxiv.org/abs/2512.10585
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_asymptotic_safety_review
+  claim: Asymptotic safety is presented as a candidate unifying theory with quantum scale symmetry, studied by functional-RG and lattice methods; no decisive result.
+  as_of: '2025-09-30'
+  source: 'Asymptotically safe quantum gravity: functional and lattice perspectives'
+  url: https://arxiv.org/abs/2509.26352
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_bmv_spin_whitepaper
+  claim: A 55-author white paper proposes a spin-based test of gravity-mediated entanglement between micron crystals; it is a proposal, not an observation.
+  as_of: '2025-09-01'
+  source: A Spin-Based Pathway to Testing the Quantum Nature of Gravity
+  url: https://arxiv.org/abs/2509.01586
+  volatility: medium
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: qg_sycamore_wormhole_critique
+  claim: The 2022 Sycamore wormhole-dynamics claim was challenged in 2023 on grounds that the simplified Hamiltonian and the signal are not uniquely gravitational.
+  as_of: '2023-03-23'
+  source: Quanta, Wormhole experiment called into question
+  url: https://www.quantamagazine.org/wormhole-experiment-called-into-question-20230323
+  volatility: slow
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_macroscopic_superposition
+  claim: Vienna group reports interference of ~8 nm sodium clusters (>170,000 amu, macroscopicity 15.5) in Nature; sources disagree on the date (Jan vs May 2026).
+  as_of: '2026-05-11'
+  source: ScienceDaily / Scientific American coverage of the Nature paper
+  url: https://sciencedaily.com/releases/2026/05/260509210650.htm
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_ai_single_minus_gluon
+  claim: A preprint reports nonzero single-minus gluon tree amplitudes in the half-collinear regime; general formula proposed by GPT-5.2 Pro and proved by an internal model.
+  as_of: '2026-02-13'
+  source: OpenAI post and arXiv:2602.12176
+  url: https://openai.com/index/new-result-theoretical-physics/
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_ai_aletheia
+  claim: DeepMind's Aletheia agent reports autonomous solutions to four open Erdős problems and a machine-written paper (self-reported).
+  as_of: '2026-02-10'
+  source: Towards Autonomous Mathematics Research
+  url: https://arxiv.org/abs/2602.10177
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_ai_math_quanta
+  claim: Quanta reports AI tools are now routinely used in maths research (e.g. AlphaEvolve improved 23 of 67 problems), with caveats on failures and verification.
+  as_of: '2026-04-13'
+  source: The AI Revolution in Math Has Arrived
+  url: https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/
+  volatility: fast
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_generalized_symmetries_notes
+  claim: Kaidi's lecture notes introduce higher-form and non-invertible symmetries via fusion categories, self-contained for newcomers.
+  as_of: '2026-09-18'
+  source: Introduction to Generalized Symmetries
+  url: https://arxiv.org/abs/2603.08798
+  volatility: slow
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_bootstrap_history
+  claim: Rychkov's review traces the conformal bootstrap from the 1970s to the numerical 3D Ising determination and lists open challenges.
+  as_of: '2026-09-18'
+  source: 'Conformal bootstrap: from Polyakov to our times'
+  url: https://arxiv.org/abs/2509.02779
+  volatility: slow
+  verified_by_search: true
+- snapshot: gravity_qg_formal
+  key: th_bell_loophole_free
+  claim: Three groups closed the main Bell-test loopholes in 2015 (search-headline level).
+  as_of: '2015-10-30'
+  source: Physics Today, three groups close the loopholes in tests of Bell's theorem
+  url: https://physicstoday.aip.org/news/three-groups-close-the-loopholes-in-tests-of-bells-theorem
+  volatility: slow
+  verified_by_search: true
+- snapshot: hep
+  key: hep_estrat_2026_fcc_preferred
+  claim: CERN Council updated the European Strategy on 22 May 2026, naming FCC-ee the preferred next flagship after HL-LHC and planning a decision around 2028.
+  as_of: '2026-05-22'
+  source: CERN Courier, "CERN Council updates the European Strategy"
+  url: https://cerncourier.com/cern-council-updates-the-european-strategy/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_estrat_2026_fallback_descoped
+  claim: The Strategy Group (Dec 2025) named a descoped FCC-ee as the fallback if the full FCC-ee proves unaffordable.
+  as_of: '2025-12-12'
+  source: CERN, "European Strategy for Particle Physics reaches important milestone"
+  url: https://home.cern/european-strategy-particle-physics-reaches-important-milestone/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_fccee_baseline
+  claim: FCC-ee is a 90.7 km ring with four operating energies (Z, WW, ZH, tt̄), planning ~6×10¹² Z and 2.7×10⁶ Higgs bosons in 15 years.
+  as_of: '2026-07-23'
+  source: CERN Courier, "CERN Council updates the European Strategy"
+  url: https://cerncourier.com/cern-council-updates-the-european-strategy/
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_cepc_not_in_15fyp
+  claim: CEPC is absent from China's 2026–30 Five-Year Plan; IHEP plans to resubmit in 2030 or join FCC if approved first.
+  as_of: '2025-10-26'
+  source: CERN Courier, "CEPC matures but approval is on hold"
+  url: https://cerncourier.com/a/cepc-matures-but-approval-is-on-hold/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_lhc_run3_end_ls3
+  claim: LHC Run 3 physics ended in June 2026 and Long Shutdown 3 began; the machine is expected back as HL-LHC in 2030.
+  as_of: 2026-03
+  source: 'CERN, "Accelerator Report: 2026 run will be short, intense"'
+  url: https://home.cern/accelerator-report-2026-run-will-be-short-intense/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_hh_combo_run2_kappalambda
+  claim: Joint ATLAS+CMS Run 2 HH combination finds no HH signal (1.1σ) and constrains the Higgs trilinear modifier to −0.71<κλ<6.1 at 95% CL.
+  as_of: '2026-03-02'
+  source: ATLAS and CMS, combination of HH searches (arXiv:2602.23991)
+  url: https://arxiv.org/abs/2602.23991
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_atlas_hmumu_evidence
+  claim: ATLAS Run 2+3 data give 3.4σ evidence for H→μμ with signal strength 1.4±0.4.
+  as_of: '2025-12-05'
+  source: ATLAS, Evidence for the dimuon decay of the Higgs boson (arXiv:2507.03595)
+  url: https://arxiv.org/pdf/2507.03595
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_ttbar_threshold_toponium
+  claim: CMS (>5σ) and ATLAS (7.7σ) see a tt̄ threshold excess, leading interpretation a toponium-like quasi-bound state; QCD modelling still being refined.
+  as_of: '2025-07-08'
+  source: CERN, "Elusive romance of top-quark pairs observed at the LHC"
+  url: https://home.cern/elusive-romance-top-quark-pairs-observed-lhc/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_gm2_sm_prediction_2025
+  claim: 2025 Theory Initiative white paper gives a_μ(SM)=116592033(62)×10⁻¹¹ using lattice HVP, only 38(63)×10⁻¹¹ from experiment.
+  as_of: 2025-05
+  source: Muon g-2 Theory Initiative, White Paper (2025)
+  url: https://muon-gm2-theory.illinois.edu/white-paper-25/
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_gm2_exp_average
+  claim: The E821+E989 experimental average is a_μ=116592071.5(14.5)×10⁻¹¹ (final Fermilab result included).
+  as_of: 2025-05
+  source: Muon g-2 Theory Initiative, White Paper (2025)
+  url: https://muon-gm2-theory.illinois.edu/white-paper-25/
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_hvp_lattice_bmw_2024
+  claim: BMW/DMZ lattice-based HVP reaches ~0.45% precision in a hybrid approach and agrees with experiment within 0.5σ; independent lattice groups confirm.
+  as_of: '2026-03-04'
+  source: Stokes & Zhang, BMW/DMZ proceedings (arXiv:2603.03835)
+  url: https://arxiv.org/html/2603.03835v1
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_w_mass_world_avg_2026
+  claim: LHC-TeV W-mass working group (May 2026) average is 80.3625±0.0077 GeV; CDF 2022 is excluded as inconsistent.
+  as_of: 2026-05
+  source: PDG RPP 2026, W-boson mass review
+  url: https://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-w-mass.pdf
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_lhcb_gamma_run3
+  claim: LHCb Run 3 (2024 data, 5.8 fb⁻¹) measures CKM angle γ=(68.1±6.7)° from B→DK/Dπ.
+  as_of: '2026-08-10'
+  source: LHCb, Measurement of γ (arXiv:2605.03501)
+  url: https://arxiv.org/pdf/2605.03501
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_belle2_bknunu_excess
+  claim: Belle II B⁺→K⁺νν̄ is ~2.7σ above the SM; a light invisible resonance near 2.1 GeV is one tested explanation.
+  as_of: '2026-09-28'
+  source: Gärtner et al., arXiv:2602.09666
+  url: https://arxiv.org/abs/2602.09666
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_rdstar_hflav_2026
+  claim: HFLAV R(D*) average 0.280±0.011 vs SM average 0.254±0.005, a ~2σ tension (my arithmetic).
+  as_of: 2026-07
+  source: HFLAV ICHEP 2026 R(D*) summary
+  url: https://hflav-eos.web.cern.ch/hflav-eos/semi/ichep26/r_dtaunu/rdrds_rds_ichep26.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_juno_first_result
+  claim: JUNO's first 59.1 days gave sin²θ₁₂=0.3092±0.0087 and Δm²₂₁=(7.50±0.12)×10⁻⁵ eV², 1.6× better than prior combined precision.
+  as_of: '2025-11-18'
+  source: JUNO Collaboration, first measurements (arXiv:2511.14593)
+  url: https://arxiv.org/abs/2511.14593
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_juno_207d_ordering
+  claim: JUNO 207 live days measure Δm²₃₁ to ~1% and, with long-baseline data, favour normal ordering at ≥2.1σ. Preprint number looks unusual; treat as provisional.
+  as_of: '2026-09-29'
+  source: JUNO Collaboration, Measurement of oscillation parameters (arXiv:2609.37895)
+  url: https://arxiv.org/pdf/2609.37895
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_t2k_nova_joint
+  claim: Joint T2K+NOvA analysis shows no significant mass-ordering preference and a CP-phase interval still allowing CP-conserving values at 3σ in normal ordering.
+  as_of: '2025-10-24'
+  source: T2K and NOvA, joint analysis (arXiv:2510.19888)
+  url: https://arxiv.org/pdf/2510.19888
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_katrin_0p45
+  claim: KATRIN's 259-day result limits the effective electron-antineutrino mass to <0.45 eV (90% CL); final-data result not verified.
+  as_of: '2025-04-11'
+  source: KIT press release 029/2025
+  url: https://www.kit.edu/kit/english/pi_2025_029_astroparticle-physics-neutrinos-weigh-less-than-0-45-electronvolts.php
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_kamlandzen_0vbb
+  claim: KamLAND-Zen limits Xe-136 0νββ half-life to >3.8×10²⁶ y, i.e. m_ββ<28–122 meV depending on nuclear matrix elements.
+  as_of: '2026-03-23'
+  source: KamLAND-Zen, arXiv:2406.11438 v2
+  url: https://arxiv.org/abs/2406.11438v2
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_microboone_sterile
+  claim: MicroBooNE (Nature, Dec 2025) excludes the single sterile-neutrino explanation of LSND/MiniBooNE at 95% CL.
+  as_of: '2025-12-03'
+  source: Fermilab news, "MicroBooNE finds no evidence for a sterile neutrino"
+  url: https://news.fnal.gov/2025/12/microboone-finds-no-evidence-for-a-sterile-neutrino/
+  volatility: medium
+  verified_by_search: true
+- snapshot: hep
+  key: hep_dune_construction
+  claim: DUNE far-detector cryostat construction began at SURF in late 2026; detectors due ~2030 and PIP-II beam ~2031.
+  as_of: '2026-11-10'
+  source: Berkeley Lab news, "Construction begins on DUNE far detectors"
+  url: https://newscenter.lbl.gov/2026/11/10/construction-begins-on-dune-far-detectors/
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_hyperk_start_2028
+  claim: Hyper-Kamiokande was scheduled to begin operation in 2028 (mid-2025 report); no 2026 schedule update verified.
+  as_of: '2025-08-25'
+  source: U. Tokyo, Hyper-K cavern tour
+  url: https://www.u-tokyo.ac.jp/focus/en/articles/z0208_00226.html
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_lz_4p2_tonne_year
+  claim: 'LZ 4.2 tonne-year result: σ_SI<2.2×10⁻⁴⁸ cm² at 40 GeV (90% CL), PRL 135, 011802.'
+  as_of: '2025-07-01'
+  source: LZ Collaboration, arXiv:2410.17036
+  url: https://arxiv.org/abs/2410.17036
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_xenonnt_pandax_b8
+  claim: XENONnT and PandaX-4T report ~2.7σ and ~2.6σ indications of solar ⁸B CEνNS; LZ reports 4.5σ (secondary source).
+  as_of: 2025-10
+  source: ICRC 2025 dark-matter review (arXiv:2510.17473); arXiv:2603.00554
+  url: https://arxiv.org/pdf/2510.17473
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_admx_ksvz
+  claim: ADMX (data Dec 2023–Nov 2024) excluded KSVZ axions at 4.54–5.41 µeV but did not reach DFSZ sensitivity in that run.
+  as_of: '2025-10-03'
+  source: ADMX Collaboration, arXiv:2504.07279
+  url: https://arxiv.org/html/2504.07279v2
+  volatility: fast
+  verified_by_search: true
+- snapshot: hep
+  key: hep_hllhc_hh_kappalambda_projection
+  claim: HL-LHC projected sensitivity on κλ is of order tens of percent; exact projection not checked here.
+  as_of: '2026-12-20'
+  source: not found in this session
+  url: https://arxiv.org/abs/1910.00012
+  volatility: medium
+  verified_by_search: false
+- snapshot: hep
+  key: hep_lz_xenonnt_2026_updates
+  claim: LZ and XENONnT likely released updated datasets in 2026; not checked here.
+  as_of: '2026-12-20'
+  source: not found in this session
+  url: https://arxiv.org/abs/2410.17036
+  volatility: fast
+  verified_by_search: false
+- snapshot: nuclear_plasma_fluids
+  key: nuc_frib_status
+  claim: FRIB has delivered over 570 rare-isotope beams since user operations began in May 2022; FRIB400 and the High Rigidity Spectrometer are the planned upgrades (HRS beamline due about 2029).
+  as_of: 2026-07
+  source: FRIB Quick Facts July 2026
+  url: https://frib.msu.edu/sites/default/files/2026-07/FRIB_quick_facts_july-2026.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_element120_search
+  claim: Berkeley made two livermorium atoms with a Ti-50 beam in 2024 and planned an element-120 search needing a Cf-249 target. No discovery of element 120 was found in my searches.
+  as_of: '2024-07-23'
+  source: Berkeley Lab news, new way to make element 116
+  url: https://newscenter.lbl.gov/2024/07/23/a-new-way-to-make-element-116-opens-the-door-to-heavier-atoms/
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_rhic_final_run
+  claim: RHIC's 25th and final run ended with final collisions on 6 Feb 2026; sPHENIX has about 300 PB total, and STAR took Au+Au, p+p, fixed-target and O+O data.
+  as_of: 2026-05
+  source: The Apex of RHIC Physics, 2026 Users' Meeting recap
+  url: https://www.bnl.gov/newsroom/news.php?a=222983
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_eic_cd3b
+  claim: DOE approved CD-3B for the EIC on 6 Feb 2026, about $67M of long-lead procurement; first RHIC cryostat removal came on 12 May 2026. A completion date was not found.
+  as_of: '2026-02-06'
+  source: DOE Approves Next Phase of Funding for Electron-Ion Collider
+  url: https://www.bnl.gov/newsroom/news.php?a=122807
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_star_bes2_netproton
+  claim: STAR BES-II net-proton C4/C2 in central Au+Au (7.7–27 GeV) lies below Poisson; deviation from non-critical baselines is smallest-valued near 19.6 GeV at 2–5σ, and BES-II does not support the BES-I non-monotonic trend. No critical point is claimed.
+  as_of: 2025-04
+  source: Precision Measurement of (Net-)proton Number Fluctuations in Au+Au Collisions at RHIC
+  url: https://arxiv.org/abs/2504.00817
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_lhc_light_ions
+  claim: The 2025 LHC O–O and Ne–Ne runs gave flow coefficients comparable to heavy systems; CMS saw R_AA dip to about 0.6–0.65, consistent with parton energy loss.
+  as_of: '2025'
+  source: Light ions at the LHC, first results from O–O and Ne–Ne (CERN EP news)
+  url: https://ep-news.web.cern.ch/light-ions-lhc-first-results-oxygen-oxygen-and-neon-neon-collisions/
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_neutron_lifetime_jparc
+  claim: J-PARC electron-detection beam measurement gives 877.2 s (stat 1.7, sys +4.0/−3.6), consistent with bottle results and 2.3σ from earlier proton-detection beams.
+  as_of: 2024-12
+  source: Improved measurements of neutron lifetime with cold neutron beam at J-PARC
+  url: https://arxiv.org/abs/2412.19519
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_nedm_limit
+  claim: Best neutron EDM limit is |d_n| < 1.8e-26 e·cm (PSI, 2020); n2EDM design daily sensitivity is 2.6e-26 e·cm, with data taking planned after the summer 2025 shutdown. I did not verify any later result.
+  as_of: '2025-05-13'
+  source: B. Lauss, n2EDM talk (Caltech)
+  url: https://indico-tdli.sjtu.edu.cn/event/4106/contributions/15623/attachments/6095/10106/Caltech-Lauss.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_proton_radius_status
+  claim: A 2026 arXiv article states the proton radius puzzle is resolved by recent experiments. Community consensus not independently checked.
+  as_of: 2026-04
+  source: The Proton Radius Puzzle
+  url: https://arxiv.org/abs/2604.15546
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_lattice_mass_decomposition
+  claim: First lattice-QCD test of hadron mass and trace-anomaly sum rules, done for charmonium; extension to nucleons is stated as future work.
+  as_of: 2026-01
+  source: Lattice-QCD validation of hadron mass and trace-anomaly decomposition sum rules
+  url: https://arxiv.org/abs/2601.13070
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_rprocess_sites
+  claim: A 2026 comparison of seven early-universe r-process scenarios favours magnetorotational supernovae for lighter and common-envelope jets supernovae for third-peak elements; the site question remains open.
+  as_of: 2026-01
+  source: The early r-process nucleosynthesis scenarios
+  url: https://arxiv.org/abs/2601.15187
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: nuc_chiral_eft_relativistic
+  claim: Review of relativistic chiral nuclear forces built to NNLO, with applications to nuclear matter, finite nuclei and hypernuclei.
+  as_of: 2026-03
+  source: Recent developments and applications of the relativistic chiral nuclear force
+  url: https://arxiv.org/abs/2603.01819
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_nif_record
+  claim: NIF record yield 8.6 MJ with target gain above 4; an Enhanced Yield Capability project starting 2026 adds 20% laser energy, aiming at 30 MJ and above.
+  as_of: '2026-03-12'
+  source: NIF and JLF user groups celebrate milestones
+  url: https://lmf.llnl.gov/news/nif-jlf-user-groups-celebrate-milestones-new-capabilities
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_iter_baseline
+  claim: 'ITER baseline: research operation 2034, full magnetic energy 2036, D-T 2039; cost up about €5B.'
+  as_of: '2026-09-09'
+  source: ITER reports substantial progress in assembly (ANS)
+  url: https://www.ans.org/news/2026-09-09/article-8375/iter-reports-substantial-progress-in-assembly-and-installation-work
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_iter_modules
+  claim: Six of nine tokamak sector modules were in the pit on 29 July 2026; the last is targeted for mid-2027, and module 9 is the critical path.
+  as_of: '2026-07-29'
+  source: ITER press release, two-thirds of tokamak core in place
+  url: https://www.iter.org/sites/default/files/media/2026-07/2026-07_pr_two-thirds-of-tokamak-core-in-place_0.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_w7x_triple_product
+  claim: W7-X set a long-duration triple-product record for 43 s on 22 May 2025, plus 1.8 GJ energy turnover over 360 s. IPP says JET has comparable unpublished values for up to 60 s. No numeric triple product was found on the pages read.
+  as_of: '2025-06-30'
+  source: Wendelstein 7-X sets new performance records (IPP)
+  url: https://www.ipp.mpg.de/5532945/w7x
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_sparc_claims
+  claim: CFS claims SPARC is almost 80% complete (Aug 2026) with first plasma in 2027, the first of 18 magnets installed in Jan 2026, and Q>1 as a goal; ARC is claimed for the early 2030s. All are company claims.
+  as_of: '2026-08-05'
+  source: CFS blog, SPARC progress
+  url: https://blog.cfs.energy/sparc-progress-doe-milestone-approvals-reflect-cfs-power-plant-maturity/
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_helion_claims
+  claim: Helion claims Polaris reached 150 million °C and runs on D-T fuel; no third-party verification was found and breakeven was not claimed. Its Orion plant is promised to Microsoft for 2028.
+  as_of: '2026-02-13'
+  source: TechCrunch, Helion hits blistering temps
+  url: https://techcrunch.com/2026/02/13/fusion-startup-helion-hits-blistering-temps-as-it-races-toward-2028-deadline/
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_tritium_challenge
+  claim: Tritium supply and breeding self-sufficiency are widely flagged as the main fuel-cycle uncertainty for fusion plants. I did not read the sources in depth, so no number is given.
+  as_of: '2025'
+  source: The fusion industry must rise to its tritium challenge (Physics World)
+  url: https://physicsworld.com/a/the-fusion-industry-must-rise-to-its-tritium-challenge/
+  volatility: medium
+  verified_by_search: false
+- snapshot: nuclear_plasma_fluids
+  key: pla_wakefield_facet2
+  claim: A SLAC/UCLA plasma stage more than doubled bunch energy in 4 m with over tenfold brightness gain over the FACET-II beam.
+  as_of: '2026-01-05'
+  source: SLAC and UCLA researchers build plasma accelerator
+  url: https://www6.slac.stanford.edu/news/2026-01-05-slac-and-ucla-researchers-build-plasma-accelerator-boosts-electron-energy-and
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: pla_mms_reconnection
+  claim: NASA MMS reported a new reconnection process in turbulent magnetosheath plasma (electron-only reconnection); details were not read.
+  as_of: '2025'
+  source: NASA spacecraft discovers new magnetic process in turbulent space
+  url: https://science.nasa.gov/solar-system/nasa-spacecraft-discovers-new-magnetic-process-in-turbulent-space
+  volatility: medium
+  verified_by_search: false
+- snapshot: nuclear_plasma_fluids
+  key: flu_deepmind_singularities
+  claim: Unstable self-similar singularities were found for porous-media and boundary Euler equations at near machine precision using ML plus Gauss-Newton; the authors say this is precise enough for computer-assisted proofs. Navier–Stokes remains open.
+  as_of: '2025-09-17'
+  source: Discovery of Unstable Singularities
+  url: https://arxiv.org/abs/2509.14185
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: flu_ns_open
+  claim: Navier–Stokes global regularity remains an open Clay problem; the Euler-with-boundary results are analogues, not a resolution.
+  as_of: 2025-09
+  source: Physics World, neural networks discover unstable singularities
+  url: https://physicsworld.com/a/neural-networks-discover-unstable-singularities-in-fluid-systems/
+  volatility: fast
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: flu_frontier_dns
+  claim: A 35-trillion-point (32,768³) Frontier DNS found classical scaling laws including the dissipative anomaly hold, but intermittency corrections are stronger than usually assumed.
+  as_of: '2026-02-09'
+  source: Frontier simulations test turbulence theories at record 35 trillion grid points (ORNL)
+  url: https://www.ornl.gov/news/frontier-simulations-test-turbulence-theories-record-35-trillion-grid-points
+  volatility: medium
+  verified_by_search: true
+- snapshot: nuclear_plasma_fluids
+  key: flu_ecmwf_aifs
+  claim: ECMWF's AIFS has been operational since Feb 2025 (v1.1); real-time runs of external ML models were stopped with IFS Cycle 50r1; AIFS v2 is fine-tuned but undated.
+  as_of: '2026'
+  source: Farewell to the external AI models (ECMWF)
+  url: https://www.ecmwf.int/en/about/media-centre/aifs-blog/2026/farewell-external-ai-models
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: soft_active_matter_definition_2026
+  claim: Rev. Mod. Phys. colloquium defines active matter as systems with local energy input producing motion/forces not set by external fields, and discusses active field theories and nonreciprocity.
+  as_of: '2026-07-13'
+  source: 'Colloquium: What do we mean by ''active matter''?'
+  url: https://journals.aps.org/rmp/abstract/10.1103/wd4f-q7kv
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: soft_active_phase_separation_review
+  claim: Review of active fluid-fluid phase separation; active interfaces can carry several, even negative, tensions, enabling microphase separation (reverse Ostwald ripening).
+  as_of: '2025-07-10'
+  source: 'Active phase separation: new phenomenology from non-equilibrium physics (Cates, Nardini)'
+  url: https://arxiv.org/abs/2412.02854
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: soft_biomedical_active_matter_review
+  claim: A March 2026 review frames collective function in living active matter (cilia, biofilms, neurons, condensates) and its breakdown in disease.
+  as_of: '2026-03-16'
+  source: 'Biomedical active matter: Emergence and breakdown of collective functionalities'
+  url: https://arxiv.org/abs/2603.15778
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: soft_glass_transition_unresolved_2026
+  claim: A Perspective says no single glass-transition theory is established; deep equilibration and direct measurement of entropy, lengths and barriers now discriminate between theories.
+  as_of: '2026-10-28'
+  source: 'The Glass Transition: From Competing Theories to Discriminating Tests'
+  url: https://arxiv.org/pdf/2610.36071
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: soft_jamming_marginal_solid_review
+  claim: Standard review of the jamming transition and marginally stable solids from infinite-dimensional mean-field theory (2022 chapter; no 2026 update verified).
+  as_of: '2022-09-06'
+  source: The Jamming Transition and the Marginally Stable Solid
+  url: https://arxiv.org/pdf/2209.02829
+  volatility: slow
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: bio_condensate_roadmap_2026
+  claim: Community roadmap says equilibrium models are insufficient for cellular condensates and lists open problems in non-equilibrium theory, multiscale simulation and in-cell measurement.
+  as_of: '2026-01-07'
+  source: Roadmap for Condensates in Cell Biology
+  url: https://arxiv.org/html/2601.03677v1
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: bio_single_molecule_review
+  claim: Review of single-molecule methods (tweezers, AFM, super-resolution) and their pairing with theory; molecular machines operate a few k_BT from equilibrium.
+  as_of: '2025-08-27'
+  source: Single-molecule biophysics (Leake)
+  url: https://arxiv.org/pdf/2508.19829
+  volatility: slow
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: bio_multiphase_field_tissues
+  claim: Multi-phase-field models are a current tool for tissue mechanics and morphogenesis (review exists; details only skimmed).
+  as_of: '2025-03-07'
+  source: Multi-phase-field Models of Biological Tissues
+  url: https://arxiv.org/html/2503.05053v2
+  volatility: medium
+  verified_by_search: false
+- snapshot: soft_bio_stat_ml
+  key: bio_alphafold_nobel_chem_2024
+  claim: The 2024 Chemistry Nobel recognised Baker (protein design) and Hassabis and Jumper (structure prediction); only a search-result fragment, not the page, was seen.
+  as_of: '2024-10-09'
+  source: Nobel Prize in Chemistry 2024 press release
+  url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+  volatility: slow
+  verified_by_search: false
+- snapshot: soft_bio_stat_ml
+  key: bio_boltz2_open_affinity
+  claim: Boltz-2 (MIT/Recursion, MIT licence, June 2025) predicts structure and binding affinity; claimed FEP-like accuracy at about 1000x speed is self-reported.
+  as_of: '2025-06-06'
+  source: 'Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction'
+  url: https://jclinic.mit.edu/boltz-2-towards-accurate-and-efficient-binding-affinity-prediction/
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_tur_entropy_production_bounds
+  claim: Seifert review collects model-free lower bounds on entropy production from coarse-grained data (TUR, tick counting, waiting times) for Markov dynamics.
+  as_of: '2025-12-08'
+  source: Universal bounds on entropy production from fluctuating coarse-grained trajectories
+  url: https://www.arxiv.org/pdf/2512.07772
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_mbl_thermodynamic_limit_open
+  claim: Review concludes MBL remains unproven in the thermodynamic limit; numerics show finite-size drifts toward ergodicity but strong slowing at large disorder.
+  as_of: '2025-02-10'
+  source: Many-Body Localization in the Age of Classical Computing
+  url: https://arxiv.org/abs/2403.07111v3
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_mbl_sceptical_chapter
+  claim: Introductory book chapter says MBL existence is not proven beyond reasonable doubt and no evidence exists in the thermodynamic limit.
+  as_of: '2025-09-19'
+  source: Chapter 0 Many-body localization (Zakrzewski)
+  url: https://arxiv.org/html/2604.12464v1
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_mbl_facets_2026
+  claim: Jan 2026 review still treats MBL as robust ergodicity breaking at accessible sizes while granting the thermodynamic-limit question is open.
+  as_of: '2026-01-15'
+  source: Facets of Many Body Localization
+  url: https://arxiv.org/html/2601.09494v1
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_time_crystal_taxonomy_2026
+  claim: May 2026 review of time crystals on quantum devices proposes a classification beyond discrete/continuous (open, critical, topological, quasiperiodic).
+  as_of: '2026-05-26'
+  source: Time Crystals on Quantum Devices
+  url: https://elib.dlr.de/224701/1/2605.27211v1.pdf
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_nobel_2021_complex_systems
+  claim: '2021 physics Nobel (5 Oct 2021): Manabe and Hasselmann for climate modelling, Parisi for disorder and fluctuations in physical systems.'
+  as_of: '2021-10-05'
+  source: Nobel Prize in Physics 2021 press release
+  url: https://www.nobelprize.org/prizes/physics/2021/press-release/
+  volatility: slow
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_higher_order_reducibility
+  claim: Nov 2026 review argues many higher-order-interaction signatures can come from pairwise mechanisms, and proposes a formal reducibility notion.
+  as_of: '2026-11-24'
+  source: 'Higher-Order Interactions in Complex Systems: Mechanisms, Behaviour, Representation and Reducibility'
+  url: https://arxiv.org/pdf/2609.20142
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_nobel_physics_2024
+  claim: 2024 physics Nobel (announced 8 Oct 2024) to Hopfield and Hinton for foundational discoveries enabling machine learning with artificial neural networks.
+  as_of: '2024-10-08'
+  source: Nobel Prize in Physics 2024 press release
+  url: https://www.nobelprize.org/prizes/physics/2024/press-release/
+  volatility: slow
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_dl_theory_stat_phys_review
+  claim: Topical review surveys mean-field, loss-landscape, random-matrix and Fokker–Planck approaches to deep-learning theory.
+  as_of: '2026-11-21'
+  source: 'Deep Learning Theory through the Lens of Statistical Physics: A Topical Review'
+  url: https://arxiv.org/pdf/2611.09138
+  volatility: medium
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_diffusion_speciation_collapse
+  claim: Dec 2026 preprint classes speciation as second-order and collapse (memorisation) as first-order transitions in a Gaussian-mixture diffusion model via Yang–Lee zeros.
+  as_of: '2026-12-02'
+  source: 'Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models'
+  url: https://arxiv.org/pdf/2612.02062
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_uma_universal_potential
+  claim: Meta FAIR's UMA family of universal atomic models trained on roughly half a billion structures, with released code and weights; the dataset count is stated inconsistently in the paper.
+  as_of: '2026-03-04'
+  source: 'UMA: A Family of Universal Models for Atoms'
+  url: https://arxiv.org/pdf/2506.23971v2
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_lean_erdos_agent
+  claim: DeepMind-led Lean proof-search agent solved 9 of 353 open Erdős problems and 44 of 492 OEIS conjectures at a few hundred dollars per problem.
+  as_of: '2026-06-08'
+  source: Advancing Mathematics Research with AI-Driven Formal Proof Search
+  url: https://arxiv.org/abs/2605.22763
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_openai_unit_distance_press
+  claim: Quanta reports OpenAI announced on 20 May 2026 a counterexample to Erdős's unit distance conjecture; secondary source only.
+  as_of: '2026-08-03'
+  source: How AI tore through a mathematical community (Quanta)
+  url: https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: ml_ecmwf_aifs_operational
+  claim: ECMWF's data-driven AIFS Single became operational on 25 Feb 2025 at 28 km grid alongside the physics-based IFS.
+  as_of: '2025-02-25'
+  source: ECMWF's AI forecasts become operational
+  url: https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational
+  volatility: fast
+  verified_by_search: true
+- snapshot: soft_bio_stat_ml
+  key: stat_climate_indicators_2025
+  claim: Warming reached 1.37 °C above 1850–1900 in 2025; human-induced warming ran at 0.27 °C/decade in 2016–2025; Earth energy imbalance 1.04 W m⁻² (2006–2025).
+  as_of: '2026-06-11'
+  source: Indicators of Global Climate Change 2025
+  url: https://essd.copernicus.org/articles/18/3889/2026/
+  volatility: fast
+  verified_by_search: true

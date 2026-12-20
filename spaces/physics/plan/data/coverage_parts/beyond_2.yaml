@@ -1,0 +1,1984 @@
+items:
+- id: BB-261
+  name: Mermin–Wagner theorem
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-262
+  name: Landau theory of phase transitions
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-263
+  name: Critical exponents and universality
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-264
+  name: Kosterlitz–Thouless transition
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-265
+  name: Quantum phase transitions
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No quantum critical points or transverse-field Ising quantum phase transition
+- id: BB-266
+  name: Hubbard model and Mott insulators
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U42
+  - U44
+- id: BB-267
+  name: Spin liquids and frustrated magnetism
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No frustrated magnetism, spin liquids or RVB states
+- id: BB-268
+  name: Quantum Monte Carlo for lattice models
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U44
+- id: BB-269
+  name: Density matrix renormalization group
+  area: condensed
+  tier: B
+  grade: implied
+  where:
+  - U44
+- id: BB-270
+  name: Quantum spin chains and Bethe ansatz
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No 1D quantum spin chains, Bethe ansatz or integrability
+- id: BB-271
+  name: Luttinger liquid and bosonization
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No Luttinger liquids or bosonization; 1D interacting fermions absent
+- id: BB-272
+  name: Symmetry breaking and Goldstone bosons in condensed matter
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40
+  - U43
+- id: BB-273
+  name: Topological order and anyons
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U44
+- id: BB-274
+  name: Quasicrystals and amorphous solids
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No quasicrystals; amorphous solids only via glass map
+- id: BB-275
+  name: Defects, dislocations, and mechanical properties
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: Elasticity taught, but not dislocations, plasticity, yield or fracture
+- id: BB-276
+  name: Thermoelectric effects
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No Seebeck/Peltier or thermoelectric figure of merit
+- id: BB-277
+  name: Hall effect and magnetoresistance
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+  - U18
+- id: BB-278
+  name: Scanning tunneling microscopy and ARPES
+  area: condensed
+  tier: A
+  grade: gap
+  where: []
+  suggest: U41
+  note: No STM or ARPES as probes of surfaces and band structure
+- id: BB-279
+  name: Neutron scattering and dynamic structure factor
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: Static structure factor only; no inelastic neutron scattering or S(q,omega)
+- id: BB-280
+  name: Electron-phonon interaction and polarons
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U42
+  - U41
+- id: BB-281
+  name: Fermi liquid instabilities, charge density waves
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No charge-density waves, Peierls instability or spin-density waves
+- id: BB-282
+  name: 'Atomic structure: fine structure, hyperfine structure'
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U34
+- id: BB-283
+  name: Zeeman and Stark effects
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U34
+- id: BB-284
+  name: LS and jj coupling, term symbols
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U35
+- id: BB-285
+  name: Hartree–Fock for atoms and quantum defect theory
+  area: amo
+  tier: B
+  grade: explicit
+  where:
+  - U35
+- id: BB-286
+  name: Selection rules and dipole transitions
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+  - U32
+- id: BB-287
+  name: Einstein A and B coefficients
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-288
+  name: Lifetimes, linewidths, and line broadening
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-289
+  name: Two-level atom and Rabi oscillations
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U29
+  - U36
+- id: BB-290
+  name: Optical Bloch equations
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-291
+  name: Rotating wave approximation
+  area: amo
+  tier: A
+  grade: implied
+  where:
+  - U36
+  - U29
+- id: BB-292
+  name: Dressed states and AC Stark shift
+  area: amo
+  tier: A
+  grade: implied
+  where:
+  - U36
+- id: BB-293
+  name: Autler–Townes splitting and EIT
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: No Autler-Townes splitting or electromagnetically induced transparency
+- id: BB-294
+  name: 'Laser basics: gain, cavity, and modes'
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-295
+  name: Laser rate equations and threshold
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-296
+  name: Doppler cooling
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-297
+  name: Magneto-optical trap
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-298
+  name: Sub-Doppler cooling and Sisyphus
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: Optical molasses only; no sub-Doppler or Sisyphus cooling
+- id: BB-299
+  name: Optical tweezers and lattices
+  area: amo
+  tier: A
+  grade: implied
+  where:
+  - U36
+  - U39
+- id: BB-300
+  name: Evaporative cooling and BEC in trapped gases
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+  - U39
+- id: BB-301
+  name: Feshbach resonances
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: Scattering length taught; no Feshbach resonances or tunable interactions
+- id: BB-302
+  name: Ultracold Fermi gases, BEC–BCS crossover
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: No BEC-BCS crossover or strongly interacting Fermi gases
+- id: BB-303
+  name: Atomic clocks and frequency standards
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-304
+  name: Ramsey spectroscopy
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-305
+  name: Ion traps (Paul trap)
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: No Paul or ion traps
+- id: BB-306
+  name: Cavity QED and Jaynes–Cummings model
+  area: amo
+  tier: A
+  grade: gap
+  where: []
+  suggest: U36
+  note: No Jaynes-Cummings model or cavity QED strong coupling
+- id: BB-307
+  name: Quantization of the electromagnetic field
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U46
+- id: BB-308
+  name: Coherent states and squeezed states
+  area: amo
+  tier: A
+  grade: gap
+  where: []
+  suggest: U36
+  note: Coherent states taught (U31); squeezed states and quadratures absent
+- id: BB-309
+  name: Photon statistics and Hanbury Brown–Twiss
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-310
+  name: Hong–Ou–Mandel effect
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L04
+  note: No two-photon interference or beam-splitter quantum optics
+- id: BB-311
+  name: Spontaneous emission and Wigner–Weisskopf
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U36
+  - U46
+- id: BB-312
+  name: Density matrix and Lindblad master equation
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-313
+  name: Quantum noise and input-output theory
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: No input-output theory or quantum Langevin treatment of noise
+- id: BB-314
+  name: 'Nonlinear optics: second harmonic generation, phase matching'
+  area: amo
+  tier: A
+  grade: gap
+  where: []
+  suggest: U20
+  note: No nonlinear susceptibility, second-harmonic generation or phase matching
+- id: BB-315
+  name: 'Molecular spectra: rotational, vibrational, electronic'
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U35
+- id: BB-316
+  name: Born–Oppenheimer approximation
+  area: amo
+  tier: A
+  grade: explicit
+  where:
+  - U35
+- id: BB-317
+  name: Franck–Condon principle
+  area: amo
+  tier: B
+  grade: explicit
+  where:
+  - U35
+- id: BB-318
+  name: Molecular bonding and potential energy surfaces
+  area: amo
+  tier: B
+  grade: explicit
+  where:
+  - U35
+- id: BB-319
+  name: Atomic collisions and scattering length
+  area: amo
+  tier: B
+  grade: explicit
+  where:
+  - U37
+- id: BB-320
+  name: Ultrafast optics and high-harmonic generation
+  area: amo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L04
+  note: No femtosecond pulses, mode locking or high-harmonic generation
+- id: BB-321
+  name: Qubits and Bloch sphere
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U29
+  - U38
+- id: BB-322
+  name: Density matrices and mixed states
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-323
+  name: Entanglement and Schmidt decomposition
+  area: qinfo
+  tier: A
+  grade: implied
+  where:
+  - U38
+- id: BB-324
+  name: Bell inequalities and CHSH
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-325
+  name: EPR paradox and local hidden variables
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-326
+  name: Quantum measurement, POVMs
+  area: qinfo
+  tier: A
+  grade: gap
+  where: []
+  suggest: U38
+  note: No generalised measurements or POVMs; only projective measurement
+- id: BB-327
+  name: Quantum gates and circuits
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-328
+  name: No-cloning theorem
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-329
+  name: Quantum teleportation
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-330
+  name: Superdense coding
+  area: qinfo
+  tier: B
+  grade: explicit
+  where:
+  - U38
+- id: BB-331
+  name: Quantum Fourier transform
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: Quantum Fourier transform not named; Shor only as an idea
+- id: BB-332
+  name: Shor's algorithm
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-333
+  name: Grover's search
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-334
+  name: Quantum complexity classes BQP
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No complexity classes such as BQP
+- id: BB-335
+  name: 'Entropy: von Neumann and entanglement entropy'
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-336
+  name: Quantum channels and Kraus operators
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No quantum channels or Kraus operators; Lindblad only stated
+- id: BB-337
+  name: Decoherence and T1/T2 times
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+  - U29
+- id: BB-338
+  name: Quantum error correction codes
+  area: qinfo
+  tier: A
+  grade: explicit
+  where:
+  - U38
+- id: BB-339
+  name: Surface code idea
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: Stabiliser ideas only; no surface code
+- id: BB-340
+  name: Threshold theorem
+  area: qinfo
+  tier: B
+  grade: explicit
+  where:
+  - U38
+- id: BB-341
+  name: Quantum key distribution BB84
+  area: qinfo
+  tier: B
+  grade: explicit
+  where:
+  - U38
+- id: BB-342
+  name: Quantum simulation (Feynman, Trotterization)
+  area: qinfo
+  tier: A
+  grade: gap
+  where: []
+  suggest: U38
+  note: No Feynman's simulation argument or Trotter product formulas
+- id: BB-343
+  name: Variational quantum eigensolver
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No variational quantum algorithms or NISQ-era methods
+- id: BB-344
+  name: Superconducting qubits (transmon)
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No circuit QED or transmon qubit (Josephson effect only)
+- id: BB-345
+  name: Trapped-ion and neutral-atom qubits
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No ion or neutral-atom qubit platforms and gate implementations
+- id: BB-346
+  name: Area laws and tensor networks
+  area: qinfo
+  tier: B
+  grade: explicit
+  where:
+  - U44
+  - U38
+- id: BB-347
+  name: Holevo bound and quantum capacity
+  area: qinfo
+  tier: B
+  grade: gap
+  where: []
+  suggest: L03
+  note: No Holevo bound, channel capacity or quantum information theory
+- id: BB-348
+  name: Plasma definition, Debye shielding
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-349
+  name: Plasma frequency and plasma parameter
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+  - U20
+- id: BB-350
+  name: 'Single particle orbits: E×B, grad-B drifts'
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+  - U18
+- id: BB-351
+  name: Adiabatic invariants and magnetic mirrors
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+  - U12
+- id: BB-352
+  name: Vlasov equation and kinetic theory
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-353
+  name: Landau damping
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-354
+  name: 'Fluid description: two-fluid equations'
+  area: plasma
+  tier: A
+  grade: gap
+  where: []
+  suggest: U57
+  note: Two-fluid plasma equations absent; MHD named without moment-hierarchy derivation
+- id: BB-355
+  name: Magnetohydrodynamics equations
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-356
+  name: 'MHD waves: Alfvén and magnetosonic'
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-357
+  name: MHD equilibrium and Grad–Shafranov
+  area: plasma
+  tier: B
+  grade: gap
+  where: []
+  suggest: L13
+  note: No MHD equilibrium, Grad-Shafranov or flux surfaces
+- id: BB-358
+  name: 'MHD instabilities: kink, sausage, interchange, Rayleigh–Taylor'
+  area: plasma
+  tier: B
+  grade: gap
+  where: []
+  suggest: L13
+  note: No kink, sausage or interchange instabilities in magnetised plasma
+- id: BB-359
+  name: Magnetic reconnection
+  area: plasma
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-360
+  name: Plasma waves in cold plasma and dispersion relations
+  area: plasma
+  tier: A
+  grade: implied
+  where:
+  - U20
+  - U57
+- id: BB-361
+  name: 'Collisional processes: Coulomb logarithm, resistivity'
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-362
+  name: Debye length and sheaths
+  area: plasma
+  tier: B
+  grade: explicit
+  where:
+  - U57
+  - U42
+- id: BB-363
+  name: 'Magnetic confinement fusion: tokamak, stellarator'
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-364
+  name: Lawson criterion
+  area: plasma
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-365
+  name: Inertial confinement fusion
+  area: plasma
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-366
+  name: Laser–plasma interaction
+  area: plasma
+  tier: B
+  grade: gap
+  where: []
+  suggest: L13
+  note: No laser-plasma interaction or parametric instabilities
+- id: BB-367
+  name: 'Space plasmas: solar wind and magnetosphere'
+  area: plasma
+  tier: B
+  grade: gap
+  where: []
+  suggest: L13
+  note: No solar wind or magnetospheric physics
+- id: BB-368
+  name: Particle-in-cell simulations
+  area: plasma
+  tier: B
+  grade: gap
+  where: []
+  suggest: L13
+  note: No particle-in-cell method
+- id: BB-369
+  name: Continuity and Euler equations
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U09
+- id: BB-370
+  name: Navier–Stokes equations
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U09
+- id: BB-371
+  name: Bernoulli's theorem
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U09
+- id: BB-372
+  name: Stress and strain tensors, elasticity
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-373
+  name: Hooke's law and elastic waves
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U41
+  - U05
+- id: BB-374
+  name: Viscosity and Reynolds number scaling
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U09
+- id: BB-375
+  name: Dimensional analysis and Buckingham pi
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U01
+  - U09
+- id: BB-376
+  name: Potential flow and d'Alembert paradox
+  area: fluids
+  tier: B
+  grade: explicit
+  where:
+  - U09
+- id: BB-377
+  name: Vorticity dynamics and Kelvin's circulation theorem
+  area: fluids
+  tier: A
+  grade: gap
+  where: []
+  suggest: U09
+  note: No vorticity equation or Kelvin circulation theorem
+- id: BB-378
+  name: Stokes flow and low-Reynolds number
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U45
+  - U09
+- id: BB-379
+  name: Boundary layers (Prandtl)
+  area: fluids
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-380
+  name: Lift, drag, and aerodynamic forces
+  area: fluids
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No lift, circulation, Kutta condition or airfoil forces
+- id: BB-381
+  name: Surface waves and gravity-capillary dispersion
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U57
+  - U45
+- id: BB-382
+  name: Sound waves and acoustics
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U08
+  - U27
+- id: BB-383
+  name: Shock waves and Rankine–Hugoniot
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-384
+  name: Compressible flow and Mach number
+  area: fluids
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-385
+  name: Rayleigh–Bénard convection and Rayleigh number
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-386
+  name: Kelvin–Helmholtz and Rayleigh–Taylor instabilities
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-387
+  name: 'Turbulence: Kolmogorov 1941 scaling'
+  area: fluids
+  tier: A
+  grade: explicit
+  where:
+  - U57
+- id: BB-388
+  name: Energy cascade and Richardson
+  area: fluids
+  tier: A
+  grade: implied
+  where:
+  - U57
+- id: BB-389
+  name: Rotating fluids, Coriolis, geostrophic balance
+  area: fluids
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: Coriolis taught (U13) but not geostrophic balance or rotating-fluid dynamics
+- id: BB-390
+  name: Hydrodynamic stability and linear stability analysis
+  area: fluids
+  tier: B
+  grade: explicit
+  where:
+  - U57
+  - U14
+- id: BB-391
+  name: Lattice Boltzmann and CFD basics
+  area: fluids
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No lattice Boltzmann or CFD numerical methods
+- id: BB-392
+  name: Solitons and KdV equation
+  area: fluids
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No solitons or KdV equation
+- id: BB-393
+  name: Elastic beams, plates, buckling
+  area: fluids
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No beam bending, plate theory or Euler buckling
+- id: BB-394
+  name: Fixed points and linear stability
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-395
+  name: 'Bifurcations: saddle-node, pitchfork, Hopf'
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-396
+  name: Phase portraits and limit cycles
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-397
+  name: Poincaré–Bendixson theorem
+  area: nonlinear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No Poincare-Bendixson theorem or planar-flow chaos exclusion
+- id: BB-398
+  name: Logistic map and period doubling
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-399
+  name: Feigenbaum universality
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+  - U40
+- id: BB-400
+  name: Lyapunov exponents
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-401
+  name: Strange attractors, Lorenz system
+  area: nonlinear
+  tier: A
+  grade: gap
+  where: []
+  suggest: U14
+  note: No Lorenz system, strange attractors or continuous-flow chaos
+- id: BB-402
+  name: Fractal dimension
+  area: nonlinear
+  tier: A
+  grade: gap
+  where: []
+  suggest: U14
+  note: No fractal or box-counting dimension
+- id: BB-403
+  name: Hamiltonian chaos, KAM theorem
+  area: nonlinear
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-404
+  name: Poincaré sections
+  area: nonlinear
+  tier: B
+  grade: explicit
+  where:
+  - U14
+- id: BB-405
+  name: Synchronization and Kuramoto model
+  area: nonlinear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No coupled-oscillator synchronisation or Kuramoto model
+- id: BB-406
+  name: Pattern formation and Turing instability
+  area: nonlinear
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-407
+  name: Reaction-diffusion systems
+  area: nonlinear
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-408
+  name: Nonlinear oscillators and Duffing equation
+  area: nonlinear
+  tier: B
+  grade: explicit
+  where:
+  - U14
+- id: BB-409
+  name: Polymer chain statistics and random walks
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U45
+  - U23
+- id: BB-410
+  name: Flory exponent
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U45
+- id: BB-411
+  name: Rubber elasticity and entropic force
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U45
+- id: BB-412
+  name: Brownian motion and Einstein relation
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U27
+- id: BB-413
+  name: Langevin equation
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U27
+- id: BB-414
+  name: Fokker–Planck equation
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U27
+- id: BB-415
+  name: Fluctuation-dissipation theorem
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U27
+- id: BB-416
+  name: Diffusion equation and first-passage times
+  area: soft_bio
+  tier: A
+  grade: gap
+  where: []
+  suggest: U27
+  note: Diffusion equation taught; first-passage and escape-time problems absent
+- id: BB-417
+  name: Liquid crystals and nematic order
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-418
+  name: Colloids and DLVO theory
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-419
+  name: Self-assembly and micelles, critical micelle concentration
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-420
+  name: Membranes and bending rigidity
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-421
+  name: Surface tension, wetting, capillarity
+  area: soft_bio
+  tier: A
+  grade: explicit
+  where:
+  - U45
+- id: BB-422
+  name: Glass transition and jamming
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-423
+  name: Granular matter
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: Jamming only; no granular flows, pressure saturation or grain physics
+- id: BB-424
+  name: Active matter and Vicsek model
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-425
+  name: Reptation and polymer dynamics
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No reptation, Rouse or entangled polymer dynamics
+- id: BB-426
+  name: Viscoelasticity and rheology
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No viscoelasticity, rheology or non-Newtonian fluids
+- id: BB-427
+  name: Protein folding and energy landscapes
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No protein folding or rugged energy landscapes
+- id: BB-428
+  name: Molecular motors and ratchets
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-429
+  name: 'Neuron membrane: Hodgkin–Huxley, cable equation'
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No Hodgkin-Huxley, cable equation or excitable membranes
+- id: BB-430
+  name: Entropic forces, osmotic pressure and Donnan equilibrium
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+  - U25
+- id: BB-431
+  name: Low Reynolds number swimming, Purcell
+  area: soft_bio
+  tier: B
+  grade: explicit
+  where:
+  - U45
+- id: BB-432
+  name: Population dynamics, Lotka–Volterra
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No population dynamics or Lotka-Volterra predator-prey model
+- id: BB-433
+  name: Stochastic gene expression and chemical master equation
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No chemical master equation or stochastic gene expression
+- id: BB-434
+  name: Single-molecule force spectroscopy
+  area: soft_bio
+  tier: B
+  grade: gap
+  where: []
+  suggest: L12
+  note: No single-molecule force spectroscopy or worm-like chain extension
+- id: BB-435
+  name: Floating-point arithmetic and numerical error
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U02
+  note: No floating-point representation, rounding error or catastrophic cancellation
+- id: BB-436
+  name: Numerical integration (Simpson, Gaussian quadrature)
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U02
+  note: No numerical quadrature (Simpson, Gauss); only integral concept
+- id: BB-437
+  name: Root finding and Newton's method
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U02
+  note: No Newton-Raphson or bisection root finding
+- id: BB-438
+  name: 'ODE integration: Runge–Kutta'
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U14
+- id: BB-439
+  name: Symplectic integrators (leapfrog, Verlet)
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U06
+  - U14
+- id: BB-440
+  name: 'Linear algebra: LU, QR, SVD'
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U07
+  note: Eigen-solvers only; no LU, QR or SVD
+- id: BB-441
+  name: Eigenvalue solvers and diagonalization
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U07
+- id: BB-442
+  name: Fast Fourier transform
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U08
+- id: BB-443
+  name: Finite-difference methods for PDEs
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U30
+  - U16
+- id: BB-444
+  name: Stability analysis, CFL condition
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No CFL condition or von Neumann stability of PDE schemes
+- id: BB-445
+  name: Finite element method
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No finite element method
+- id: BB-446
+  name: Spectral methods
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No spectral or pseudospectral methods as such
+- id: BB-447
+  name: Monte Carlo integration
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-448
+  name: Metropolis algorithm
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-449
+  name: Importance sampling and Markov chain Monte Carlo
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U23
+  - U40
+- id: BB-450
+  name: Cluster algorithms and critical slowing down
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No cluster updates or critical slowing down
+- id: BB-451
+  name: Molecular dynamics with thermostats
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U26
+  note: No molecular dynamics or thermostats
+- id: BB-452
+  name: Lennard–Jones potential
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U26
+  note: No Lennard-Jones potential or simple-liquid interaction model
+- id: BB-453
+  name: Exact diagonalization and Lanczos
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No exact diagonalisation of many-body Hamiltonians or Lanczos
+- id: BB-454
+  name: Tensor network and DMRG numerics
+  area: computational
+  tier: B
+  grade: explicit
+  where:
+  - U44
+- id: BB-455
+  name: Quantum Monte Carlo (VMC, DMC)
+  area: computational
+  tier: B
+  grade: explicit
+  where:
+  - U44
+  - U34
+- id: BB-456
+  name: 'Optimization: gradient descent, simulated annealing'
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U23
+  note: No gradient descent or simulated annealing; least squares only
+- id: BB-457
+  name: Random number generation
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U23
+  note: No pseudo-random number generators or their quality
+- id: BB-458
+  name: Finite-size scaling
+  area: computational
+  tier: A
+  grade: explicit
+  where:
+  - U40
+- id: BB-459
+  name: Parallel computing and HPC
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No parallel computing or HPC
+- id: BB-460
+  name: Machine learning in physics (neural nets)
+  area: computational
+  tier: A
+  grade: gap
+  where: []
+  suggest: U53
+  note: No machine learning for physics beyond Hopfield model
+- id: BB-461
+  name: Automatic differentiation
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No automatic differentiation
+- id: BB-462
+  name: Sparse matrices and iterative solvers (conjugate gradient)
+  area: computational
+  tier: B
+  grade: gap
+  where: []
+  suggest: L15
+  note: No sparse matrices or conjugate-gradient solvers
+- id: BB-463
+  name: Maximum likelihood fitting
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-464
+  name: Least squares and chi-square fitting
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-465
+  name: Error propagation
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+  - U01
+- id: BB-466
+  name: Poisson, Gaussian, and binomial distributions
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-467
+  name: Central limit theorem
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-468
+  name: Confidence intervals and hypothesis testing
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-469
+  name: Bayesian inference and priors
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U23
+- id: BB-470
+  name: p-values and significance (5 sigma)
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+  - U23
+- id: BB-471
+  name: Systematic uncertainties
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-472
+  name: Monte Carlo simulation and unfolding
+  area: experimental
+  tier: B
+  grade: gap
+  where: []
+  suggest: L06
+  note: No detector simulation or unfolding of measured distributions
+- id: BB-473
+  name: Look-elsewhere effect
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U53
+- id: BB-474
+  name: Signal-to-noise and Johnson noise
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+  - U27
+- id: BB-475
+  name: Shot noise and 1/f noise
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+  - U27
+- id: BB-476
+  name: Lock-in amplification
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-477
+  name: Fourier analysis and spectral estimation, Nyquist
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U08
+  - U53
+  - U27
+- id: BB-478
+  name: Vacuum technology and pumps
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-479
+  name: Cryogenics and dilution refrigerators
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U53
+- id: BB-480
+  name: 'Photodetectors: PMT, photodiode, CCD'
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-481
+  name: Bethe–Bloch energy loss
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-482
+  name: 'Radiation detectors: scintillators, gas, semiconductor'
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+- id: BB-483
+  name: Calorimetry and tracking
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U53
+- id: BB-484
+  name: 'Particle accelerators: synchrotrons, beam optics'
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U53
+- id: BB-485
+  name: Interferometry
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U21
+- id: BB-486
+  name: 'Optics: Gaussian beams and cavities'
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U21
+  - U20
+- id: BB-487
+  name: 'Electronics: op-amps, feedback, filters'
+  area: experimental
+  tier: A
+  grade: explicit
+  where:
+  - U53
+  - U18
+- id: BB-488
+  name: Superconducting magnets and SQUID magnetometry
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U43
+- id: BB-489
+  name: Electron microscopy and AFM
+  area: experimental
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No electron microscopy or scanning probe microscopy
+- id: BB-490
+  name: Mass spectrometry
+  area: experimental
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: No mass spectrometry
+- id: BB-491
+  name: Time-of-flight and coincidence techniques
+  area: experimental
+  tier: B
+  grade: gap
+  where: []
+  suggest: L06
+  note: No time-of-flight or coincidence timing techniques
+- id: BB-492
+  name: Trigger and data acquisition systems
+  area: experimental
+  tier: B
+  grade: gap
+  where: []
+  suggest: L06
+  note: No trigger or data-acquisition systems
+- id: BB-493
+  name: Blinding and cross-checks
+  area: experimental
+  tier: B
+  grade: explicit
+  where:
+  - U53
+- id: BB-494
+  name: 'Group theory: Lie groups and Lie algebras'
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U50
+  - U11
+  - U32
+- id: BB-495
+  name: Representation theory of SU(2) and SU(3)
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U50
+  - U32
+- id: BB-496
+  name: Lorentz and Poincaré groups
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U47
+  - U15
+- id: BB-497
+  name: Clifford algebras and spinors
+  area: math_adv
+  tier: B
+  grade: explicit
+  where:
+  - U47
+- id: BB-498
+  name: Young tableaux and tensor products of reps
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: No Young tableaux or tensor-product decomposition methods
+- id: BB-499
+  name: Differential manifolds and tangent spaces
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-500
+  name: Differential forms and exterior calculus
+  area: math_adv
+  tier: A
+  grade: gap
+  where: []
+  suggest: U54
+  note: No differential forms or exterior derivative
+- id: BB-501
+  name: Stokes' theorem on manifolds
+  area: math_adv
+  tier: A
+  grade: gap
+  where: []
+  suggest: U54
+  note: Only classical Stokes/Gauss; no generalised Stokes on manifolds
+- id: BB-502
+  name: Lie derivatives
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: No Lie derivative; Killing vectors named without it
+- id: BB-503
+  name: Fiber bundles and connections
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: No fibre bundles; gauge connections not geometrised
+- id: BB-504
+  name: Homotopy groups and topological defects
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Topological defects named; no homotopy groups classification
+- id: BB-505
+  name: Homology, Euler characteristic
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: No homology or Euler characteristic
+- id: BB-506
+  name: Chern–Simons and characteristic classes
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Chern number only; no Chern-Simons or characteristic classes
+- id: BB-507
+  name: 'Complex analysis: residues and contour integrals'
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U20
+- id: BB-508
+  name: Analytic continuation and branch cuts
+  area: math_adv
+  tier: A
+  grade: gap
+  where: []
+  suggest: U20
+  note: Contour integration taught; no branch cuts or analytic continuation
+- id: BB-509
+  name: Saddle point method
+  area: math_adv
+  tier: A
+  grade: implied
+  where:
+  - U31
+  - U23
+- id: BB-510
+  name: Asymptotic expansions and WKB
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U31
+- id: BB-511
+  name: Green's functions for PDEs
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U16
+  - U17
+  - U22
+- id: BB-512
+  name: 'Special functions: Bessel, Legendre, spherical harmonics'
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U17
+- id: BB-513
+  name: Sturm–Liouville theory
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U17
+- id: BB-514
+  name: Fourier and Laplace transforms
+  area: math_adv
+  tier: A
+  grade: gap
+  where: []
+  suggest: U08
+  note: Fourier taught; Laplace transform absent
+- id: BB-515
+  name: Distributions and delta functions
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U16
+- id: BB-516
+  name: Hilbert space and operator theory
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U30
+  - U29
+- id: BB-517
+  name: Functional derivative and functional integrals
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U48
+  - U10
+- id: BB-518
+  name: Gaussian integrals and Grassmann variables
+  area: math_adv
+  tier: A
+  grade: gap
+  where: []
+  suggest: U48
+  note: Gaussian integrals taught; Grassmann variables and fermionic path integrals absent
+- id: BB-519
+  name: Zeta-function regularization
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: No zeta-function regularisation; Casimir energy not derived this way
+- id: BB-520
+  name: Probability and stochastic processes
+  area: math_adv
+  tier: A
+  grade: explicit
+  where:
+  - U23
+  - U27
+- id: BB-521
+  name: Perturbation theory and Borel summation
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: No Borel summation or asymptotic nature of perturbation series
+- id: BB-522
+  name: Random matrix theory
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: No random matrix theory or level statistics
+- id: BB-523
+  name: Elliptic integrals and elliptic functions
+  area: math_adv
+  tier: B
+  grade: gap
+  where: []
+  suggest: L14
+  note: No elliptic integrals; pendulum period done numerically only

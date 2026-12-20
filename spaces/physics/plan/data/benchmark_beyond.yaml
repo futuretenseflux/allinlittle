@@ -1,0 +1,2654 @@
+compiled: '2026-12-20'
+sources:
+- name: David Tong lecture notes index (Cambridge DAMTP)
+  url: https://www.damtp.cam.ac.uk/user/tong/teaching.html
+- name: Tong QFT
+  url: https://www.damtp.cam.ac.uk/user/tong/qft.html
+- name: Tong General Relativity
+  url: https://www.damtp.cam.ac.uk/user/tong/gr.html
+- name: Tong Cosmology
+  url: https://www.damtp.cam.ac.uk/user/tong/cosmo.html
+- name: Tong Standard Model
+  url: https://www.damtp.cam.ac.uk/user/tong/standardmodel.html
+- name: Tong Solid State Physics
+  url: https://www.damtp.cam.ac.uk/user/tong/solidstate.html
+- name: Tong Quantum Hall Effect
+  url: https://www.damtp.cam.ac.uk/user/tong/qhe.html
+- name: Peskin & Schroeder contents
+  url: https://physics.weber.edu/schroeder/qftbook.html
+- name: Thomson Modern Particle Physics
+  url: https://assets.cambridge.org/97811070/34266/frontmatter/9781107034266_frontmatter.pdf
+- name: Baumann Cosmology TOC
+  url: https://assets.cambridge.org/97811088/38078/toc/9781108838078_toc.pdf
+- name: Altland & Simons TOC
+  url: https://assets.cambridge.org/97811084/94601/toc/9781108494601_toc.pdf
+- name: Nielsen & Chuang
+  url: https://michaelnielsen.org/qcqi/
+- name: Chen Plasma Physics (Springer)
+  url: https://link.springer.com/book/10.1007/978-3-319-22309-4
+- name: Foot Atomic Physics / AMO light-forces notes
+  url: https://amowiki.odl.mit.edu/index.php/Chapter_5:_Light_forces
+- name: Strogatz Nonlinear Dynamics and Chaos TOC
+  url: https://www.jstor.org/stable/j.ctvc5pczn
+- name: Cowan Statistical Data Analysis contents
+  url: https://www.pp.rhul.ac.uk/~cowan/sda/contents.html
+- name: Newman Computational Physics resources
+  url: https://websites.umich.edu/~mejn/cp2/
+notes: Items compiled from web-searched TOCs (search results/fetched pages for Tong index and Cowan); finer topics filled from standard textbook scope. Nelson, Carroll&Ostlie, Landau/Kundu, Doi, MIT OCW,
+  Part III/PSI not directly opened.
+items:
+- id: BB-001
+  area: qft
+  name: Canonical quantization of free scalar field
+  type: method
+  tier: A
+- id: BB-002
+  area: qft
+  name: Klein–Gordon and Dirac equations
+  type: law
+  tier: A
+- id: BB-003
+  area: qft
+  name: Dirac spinors, gamma matrices, Lorentz group reps
+  type: math
+  tier: A
+- id: BB-004
+  area: qft
+  name: Noether's theorem and conserved currents in field theory
+  type: law
+  tier: A
+- id: BB-005
+  area: qft
+  name: Propagators and Green's functions in QFT
+  type: concept
+  tier: A
+- id: BB-006
+  area: qft
+  name: Wick's theorem
+  type: method
+  tier: B
+- id: BB-007
+  area: qft
+  name: LSZ reduction formula
+  type: method
+  tier: B
+- id: BB-008
+  area: qft
+  name: S-matrix, cross sections, and decay rates
+  type: concept
+  tier: A
+- id: BB-009
+  area: qft
+  name: Feynman rules for scalar phi^4 theory
+  type: method
+  tier: A
+- id: BB-010
+  area: qft
+  name: Feynman rules for QED
+  type: method
+  tier: A
+- id: BB-011
+  area: qft
+  name: Compton scattering and e+e- to mu+mu-
+  type: problem_type
+  tier: A
+- id: BB-012
+  area: qft
+  name: Path integral quantization of fields
+  type: method
+  tier: A
+- id: BB-013
+  area: qft
+  name: Generating functionals and Schwinger–Dyson equations
+  type: method
+  tier: B
+- id: BB-014
+  area: qft
+  name: Ultraviolet divergences and power counting
+  type: concept
+  tier: A
+- id: BB-015
+  area: qft
+  name: Dimensional regularization
+  type: method
+  tier: A
+- id: BB-016
+  area: qft
+  name: Renormalization of QED
+  type: method
+  tier: A
+- id: BB-017
+  area: qft
+  name: Electron anomalous magnetic moment g-2
+  type: problem_type
+  tier: A
+- id: BB-018
+  area: qft
+  name: Vacuum polarization and Lamb shift
+  type: problem_type
+  tier: B
+- id: BB-019
+  area: qft
+  name: Running coupling and beta function
+  type: concept
+  tier: A
+- id: BB-020
+  area: qft
+  name: Callan–Symanzik equation
+  type: law
+  tier: B
+- id: BB-021
+  area: qft
+  name: Wilsonian renormalization group
+  type: concept
+  tier: A
+- id: BB-022
+  area: qft
+  name: Spontaneous symmetry breaking and Goldstone theorem
+  type: concept
+  tier: A
+- id: BB-023
+  area: qft
+  name: Effective field theory and operator power counting
+  type: concept
+  tier: A
+- id: BB-024
+  area: qft
+  name: Faddeev–Popov gauge fixing and ghosts
+  type: method
+  tier: B
+- id: BB-025
+  area: qft
+  name: Non-abelian gauge theory Feynman rules
+  type: method
+  tier: A
+- id: BB-026
+  area: qft
+  name: Yang–Mills asymptotic freedom
+  type: concept
+  tier: A
+- id: BB-027
+  area: qft
+  name: BRST symmetry
+  type: concept
+  tier: B
+- id: BB-028
+  area: qft
+  name: Ward–Takahashi identities
+  type: law
+  tier: B
+- id: BB-029
+  area: qft
+  name: Infrared divergences and Bloch–Nordsieck
+  type: concept
+  tier: B
+- id: BB-030
+  area: qft
+  name: Soft and collinear divergences, KLN theorem
+  type: concept
+  tier: B
+- id: BB-031
+  area: qft
+  name: Optical theorem and unitarity cuts
+  type: law
+  tier: B
+- id: BB-032
+  area: qft
+  name: Dispersion relations and analyticity of S-matrix
+  type: method
+  tier: B
+- id: BB-033
+  area: qft
+  name: Spin-statistics and CPT theorem
+  type: law
+  tier: A
+- id: BB-034
+  area: qft
+  name: 'Anomalies: chiral and ABJ anomaly'
+  type: concept
+  tier: A
+- id: BB-035
+  area: qft
+  name: Fujikawa method for anomalies
+  type: method
+  tier: B
+- id: BB-036
+  area: qft
+  name: Instantons and theta vacuum
+  type: concept
+  tier: B
+- id: BB-037
+  area: qft
+  name: Solitons, kinks, and monopoles
+  type: concept
+  tier: B
+- id: BB-038
+  area: qft
+  name: Large-N expansion
+  type: method
+  tier: B
+- id: BB-039
+  area: qft
+  name: Thermal field theory and Matsubara formalism
+  type: method
+  tier: B
+- id: BB-040
+  area: qft
+  name: Schwinger effect and pair production in strong fields
+  type: concept
+  tier: B
+- id: BB-041
+  area: qft
+  name: Casimir effect from field theory
+  type: concept
+  tier: A
+- id: BB-042
+  area: qft
+  name: Schwinger–Keldysh closed-time-path formalism
+  type: method
+  tier: B
+- id: BB-043
+  area: qft
+  name: Conformal field theory basics (2D, Virasoro)
+  type: concept
+  tier: B
+- id: BB-044
+  area: qft
+  name: Supersymmetry basics
+  type: concept
+  tier: B
+- id: BB-045
+  area: qft
+  name: Gauge/gravity (AdS/CFT) idea
+  type: concept
+  tier: B
+- id: BB-046
+  area: qft
+  name: Quantum field theory in curved spacetime
+  type: concept
+  tier: B
+- id: BB-047
+  area: qft
+  name: Unruh effect and Hawking radiation derivation
+  type: concept
+  tier: B
+- id: BB-048
+  area: particle
+  name: Standard Model gauge group SU(3)xSU(2)xU(1) and field content
+  type: concept
+  tier: A
+- id: BB-049
+  area: particle
+  name: Electroweak theory and Weinberg angle
+  type: concept
+  tier: A
+- id: BB-050
+  area: particle
+  name: Higgs mechanism
+  type: concept
+  tier: A
+- id: BB-051
+  area: particle
+  name: Higgs boson production and decay channels
+  type: concept
+  tier: A
+- id: BB-052
+  area: particle
+  name: Fermion masses and Yukawa couplings
+  type: concept
+  tier: A
+- id: BB-053
+  area: particle
+  name: CKM matrix and unitarity triangle
+  type: concept
+  tier: A
+- id: BB-054
+  area: particle
+  name: PMNS matrix and neutrino oscillations
+  type: concept
+  tier: A
+- id: BB-055
+  area: particle
+  name: 'Neutrino mass: Dirac vs Majorana, seesaw'
+  type: concept
+  tier: B
+- id: BB-056
+  area: particle
+  name: CP violation in K and B systems
+  type: concept
+  tier: B
+- id: BB-057
+  area: particle
+  name: Meson mixing (K0, B0)
+  type: problem_type
+  tier: B
+- id: BB-058
+  area: particle
+  name: Quark model, SU(3) flavour, hadron multiplets
+  type: concept
+  tier: A
+- id: BB-059
+  area: particle
+  name: Color confinement and QCD vacuum
+  type: concept
+  tier: A
+- id: BB-060
+  area: particle
+  name: Parton model and deep inelastic scattering
+  type: concept
+  tier: A
+- id: BB-061
+  area: particle
+  name: Parton distribution functions and DGLAP evolution
+  type: method
+  tier: B
+- id: BB-062
+  area: particle
+  name: Bjorken scaling and structure functions
+  type: concept
+  tier: B
+- id: BB-063
+  area: particle
+  name: Jets and hadronization
+  type: concept
+  tier: B
+- id: BB-064
+  area: particle
+  name: Lattice QCD idea
+  type: method
+  tier: B
+- id: BB-065
+  area: particle
+  name: Chiral symmetry breaking and pions
+  type: concept
+  tier: A
+- id: BB-066
+  area: particle
+  name: Chiral perturbation theory
+  type: method
+  tier: B
+- id: BB-067
+  area: particle
+  name: Heavy quark effective theory
+  type: method
+  tier: B
+- id: BB-068
+  area: particle
+  name: Z-pole precision observables and electroweak fits
+  type: experimental
+  tier: B
+- id: BB-069
+  area: particle
+  name: W and Z boson properties and gauge boson self-couplings
+  type: concept
+  tier: B
+- id: BB-070
+  area: particle
+  name: Parity violation in weak interactions, V-A
+  type: concept
+  tier: A
+- id: BB-071
+  area: particle
+  name: Fermi theory of beta decay and muon decay
+  type: law
+  tier: A
+- id: BB-072
+  area: particle
+  name: Cross-section calculation Mandelstam variables, Lorentz invariants
+  type: method
+  tier: A
+- id: BB-073
+  area: particle
+  name: Hadron collider kinematics (rapidity, pT)
+  type: concept
+  tier: B
+- id: BB-074
+  area: particle
+  name: Dark matter particle candidates (WIMP, axion)
+  type: concept
+  tier: A
+- id: BB-075
+  area: particle
+  name: Strong CP problem and axions
+  type: concept
+  tier: B
+- id: BB-076
+  area: particle
+  name: Hierarchy problem and naturalness
+  type: concept
+  tier: A
+- id: BB-077
+  area: particle
+  name: Grand unification SU(5)
+  type: concept
+  tier: B
+- id: BB-078
+  area: particle
+  name: Proton decay
+  type: concept
+  tier: B
+- id: BB-079
+  area: particle
+  name: 'Beyond-Standard-Model: supersymmetry, extra dimensions'
+  type: concept
+  tier: B
+- id: BB-080
+  area: particle
+  name: Flavor changing neutral currents and GIM mechanism
+  type: concept
+  tier: B
+- id: BB-081
+  area: particle
+  name: Electroweak baryogenesis and Sakharov conditions
+  type: concept
+  tier: B
+- id: BB-082
+  area: particle
+  name: Anomalous magnetic moment of the muon
+  type: problem_type
+  tier: B
+- id: BB-083
+  area: nuclear
+  name: Nuclear binding energy and semi-empirical mass formula
+  type: law
+  tier: A
+- id: BB-084
+  area: nuclear
+  name: Nuclear shell model and magic numbers
+  type: concept
+  tier: A
+- id: BB-085
+  area: nuclear
+  name: Liquid drop model
+  type: concept
+  tier: B
+- id: BB-086
+  area: nuclear
+  name: Nuclear radii and charge distributions, form factors
+  type: concept
+  tier: B
+- id: BB-087
+  area: nuclear
+  name: Nucleon-nucleon interaction, deuteron
+  type: concept
+  tier: A
+- id: BB-088
+  area: nuclear
+  name: Alpha decay and Gamow tunneling
+  type: law
+  tier: A
+- id: BB-089
+  area: nuclear
+  name: Beta decay and Fermi–Kurie plot
+  type: law
+  tier: A
+- id: BB-090
+  area: nuclear
+  name: Gamma decay and selection rules
+  type: law
+  tier: B
+- id: BB-091
+  area: nuclear
+  name: Radioactive decay law and decay chains
+  type: law
+  tier: A
+- id: BB-092
+  area: nuclear
+  name: Nuclear fission
+  type: concept
+  tier: A
+- id: BB-093
+  area: nuclear
+  name: Nuclear fusion and Gamow peak
+  type: concept
+  tier: A
+- id: BB-094
+  area: nuclear
+  name: Nuclear reaction cross-sections, Breit–Wigner resonance
+  type: law
+  tier: A
+- id: BB-095
+  area: nuclear
+  name: Compound nucleus and optical model
+  type: concept
+  tier: B
+- id: BB-096
+  area: nuclear
+  name: Rutherford scattering
+  type: law
+  tier: A
+- id: BB-097
+  area: nuclear
+  name: 'Collective models: rotation and vibration'
+  type: concept
+  tier: B
+- id: BB-098
+  area: nuclear
+  name: Isospin symmetry
+  type: concept
+  tier: B
+- id: BB-099
+  area: nuclear
+  name: Neutron star matter and nuclear equation of state
+  type: concept
+  tier: B
+- id: BB-100
+  area: nuclear
+  name: Big bang and stellar nucleosynthesis networks
+  type: concept
+  tier: A
+- id: BB-101
+  area: nuclear
+  name: Neutron transport and criticality
+  type: concept
+  tier: B
+- id: BB-102
+  area: nuclear
+  name: Double beta decay and neutrinoless searches
+  type: concept
+  tier: B
+- id: BB-103
+  area: nuclear
+  name: Nuclear magnetic moments and Schmidt lines
+  type: concept
+  tier: B
+- id: BB-104
+  area: nuclear
+  name: Quark-gluon plasma and heavy-ion collisions
+  type: concept
+  tier: B
+- id: BB-105
+  area: nuclear
+  name: Nuclear halos and drip lines
+  type: concept
+  tier: B
+- id: BB-106
+  area: nuclear
+  name: Mössbauer effect
+  type: concept
+  tier: B
+- id: BB-107
+  area: gr
+  name: Equivalence principle
+  type: law
+  tier: A
+- id: BB-108
+  area: gr
+  name: Tensors, metric, and covariant derivative
+  type: math
+  tier: A
+- id: BB-109
+  area: gr
+  name: Christoffel connection and parallel transport
+  type: math
+  tier: A
+- id: BB-110
+  area: gr
+  name: Riemann curvature, Ricci, Einstein tensors
+  type: math
+  tier: A
+- id: BB-111
+  area: gr
+  name: Geodesic equation
+  type: law
+  tier: A
+- id: BB-112
+  area: gr
+  name: Einstein field equations
+  type: law
+  tier: A
+- id: BB-113
+  area: gr
+  name: Newtonian limit and weak-field gravity
+  type: method
+  tier: A
+- id: BB-114
+  area: gr
+  name: Schwarzschild solution
+  type: concept
+  tier: A
+- id: BB-115
+  area: gr
+  name: 'Schwarzschild geodesics: perihelion precession, light bending'
+  type: problem_type
+  tier: A
+- id: BB-116
+  area: gr
+  name: Gravitational redshift and Shapiro delay
+  type: problem_type
+  tier: A
+- id: BB-117
+  area: gr
+  name: Gravitational waves in linearized gravity
+  type: concept
+  tier: A
+- id: BB-118
+  area: gr
+  name: Quadrupole formula and binary inspiral
+  type: law
+  tier: A
+- id: BB-119
+  area: gr
+  name: Black hole thermodynamics and Hawking radiation
+  type: concept
+  tier: A
+- id: BB-120
+  area: gr
+  name: Kerr solution, ergosphere, frame dragging
+  type: concept
+  tier: B
+- id: BB-121
+  area: gr
+  name: Reissner–Nordström black holes
+  type: concept
+  tier: B
+- id: BB-122
+  area: gr
+  name: Penrose diagrams and causal structure
+  type: method
+  tier: B
+- id: BB-123
+  area: gr
+  name: Kruskal–Szekeres coordinates, horizons
+  type: concept
+  tier: B
+- id: BB-124
+  area: gr
+  name: Singularity theorems
+  type: concept
+  tier: B
+- id: BB-125
+  area: gr
+  name: Energy conditions
+  type: concept
+  tier: B
+- id: BB-126
+  area: gr
+  name: Killing vectors and conserved quantities
+  type: method
+  tier: A
+- id: BB-127
+  area: gr
+  name: Stress-energy tensor of matter and fluids
+  type: math
+  tier: A
+- id: BB-128
+  area: gr
+  name: Bianchi identities and conservation
+  type: law
+  tier: B
+- id: BB-129
+  area: gr
+  name: Einstein–Hilbert action and variational principle
+  type: method
+  tier: B
+- id: BB-130
+  area: gr
+  name: ADM formalism and 3+1 decomposition
+  type: method
+  tier: B
+- id: BB-131
+  area: gr
+  name: Numerical relativity basics
+  type: method
+  tier: B
+- id: BB-132
+  area: gr
+  name: Tolman–Oppenheimer–Volkoff equation
+  type: law
+  tier: A
+- id: BB-133
+  area: gr
+  name: Gravitational lensing
+  type: concept
+  tier: A
+- id: BB-134
+  area: gr
+  name: Cosmological horizons and de Sitter space
+  type: concept
+  tier: B
+- id: BB-135
+  area: gr
+  name: Anti-de Sitter space
+  type: concept
+  tier: B
+- id: BB-136
+  area: gr
+  name: Gravitational wave detection with interferometers (LIGO)
+  type: experimental
+  tier: A
+- id: BB-137
+  area: gr
+  name: 'Tests of GR: Pulsar timing, Hulse–Taylor'
+  type: experimental
+  tier: A
+- id: BB-138
+  area: gr
+  name: Black hole information paradox
+  type: concept
+  tier: B
+- id: BB-139
+  area: gr
+  name: Quasinormal modes and ringdown
+  type: concept
+  tier: B
+- id: BB-140
+  area: gr
+  name: Tetrad/spin connection formalism
+  type: math
+  tier: B
+- id: BB-141
+  area: cosmology
+  name: Cosmological principle and FLRW metric
+  type: concept
+  tier: A
+- id: BB-142
+  area: cosmology
+  name: Friedmann equations
+  type: law
+  tier: A
+- id: BB-143
+  area: cosmology
+  name: Hubble law and cosmological redshift
+  type: law
+  tier: A
+- id: BB-144
+  area: cosmology
+  name: Cosmic distance ladder and luminosity/angular diameter distance
+  type: method
+  tier: A
+- id: BB-145
+  area: cosmology
+  name: Matter, radiation, and Lambda domination eras
+  type: concept
+  tier: A
+- id: BB-146
+  area: cosmology
+  name: Cosmological constant and dark energy equation of state
+  type: concept
+  tier: A
+- id: BB-147
+  area: cosmology
+  name: LambdaCDM parameters
+  type: concept
+  tier: A
+- id: BB-148
+  area: cosmology
+  name: Horizon problem and flatness problem
+  type: concept
+  tier: A
+- id: BB-149
+  area: cosmology
+  name: Inflation and slow-roll dynamics
+  type: concept
+  tier: A
+- id: BB-150
+  area: cosmology
+  name: Primordial power spectrum and scalar spectral index
+  type: concept
+  tier: A
+- id: BB-151
+  area: cosmology
+  name: Tensor modes and tensor-to-scalar ratio
+  type: concept
+  tier: B
+- id: BB-152
+  area: cosmology
+  name: Quantum fluctuations during inflation
+  type: method
+  tier: B
+- id: BB-153
+  area: cosmology
+  name: Thermal history of the universe, freeze-out
+  type: concept
+  tier: A
+- id: BB-154
+  area: cosmology
+  name: Big bang nucleosynthesis and light element abundances
+  type: concept
+  tier: A
+- id: BB-155
+  area: cosmology
+  name: Recombination and last scattering
+  type: concept
+  tier: A
+- id: BB-156
+  area: cosmology
+  name: Cosmic microwave background blackbody spectrum
+  type: concept
+  tier: A
+- id: BB-157
+  area: cosmology
+  name: CMB acoustic peaks
+  type: concept
+  tier: A
+- id: BB-158
+  area: cosmology
+  name: CMB temperature anisotropy angular power spectrum
+  type: concept
+  tier: A
+- id: BB-159
+  area: cosmology
+  name: CMB polarization E and B modes
+  type: concept
+  tier: B
+- id: BB-160
+  area: cosmology
+  name: Sachs–Wolfe effect and ISW
+  type: concept
+  tier: B
+- id: BB-161
+  area: cosmology
+  name: Baryon acoustic oscillations
+  type: concept
+  tier: A
+- id: BB-162
+  area: cosmology
+  name: Linear perturbation theory, Jeans instability
+  type: method
+  tier: A
+- id: BB-163
+  area: cosmology
+  name: Matter power spectrum and transfer function
+  type: concept
+  tier: A
+- id: BB-164
+  area: cosmology
+  name: Growth of structure and growth factor
+  type: concept
+  tier: B
+- id: BB-165
+  area: cosmology
+  name: Press–Schechter and halo mass function
+  type: concept
+  tier: B
+- id: BB-166
+  area: cosmology
+  name: 'Dark matter evidence: rotation curves, bullet cluster'
+  type: concept
+  tier: A
+- id: BB-167
+  area: cosmology
+  name: Dark matter relic density (WIMP miracle)
+  type: concept
+  tier: A
+- id: BB-168
+  area: cosmology
+  name: Type Ia supernovae and accelerating expansion
+  type: experimental
+  tier: A
+- id: BB-169
+  area: cosmology
+  name: Weak lensing and cosmic shear
+  type: experimental
+  tier: B
+- id: BB-170
+  area: cosmology
+  name: N-body simulations of structure formation
+  type: method
+  tier: B
+- id: BB-171
+  area: cosmology
+  name: Reionization and 21 cm cosmology
+  type: concept
+  tier: B
+- id: BB-172
+  area: cosmology
+  name: Hubble tension
+  type: concept
+  tier: A
+- id: BB-173
+  area: cosmology
+  name: Baryogenesis and matter-antimatter asymmetry
+  type: concept
+  tier: B
+- id: BB-174
+  area: cosmology
+  name: Cosmological gravitational waves and primordial black holes
+  type: concept
+  tier: B
+- id: BB-175
+  area: astro
+  name: Stellar structure equations
+  type: law
+  tier: A
+- id: BB-176
+  area: astro
+  name: Hydrostatic equilibrium
+  type: law
+  tier: A
+- id: BB-177
+  area: astro
+  name: 'Equations of state: ideal, degenerate, radiation pressure'
+  type: concept
+  tier: A
+- id: BB-178
+  area: astro
+  name: 'Stellar nuclear burning: pp chain and CNO cycle'
+  type: concept
+  tier: A
+- id: BB-179
+  area: astro
+  name: Opacity and radiative transfer in stars
+  type: method
+  tier: A
+- id: BB-180
+  area: astro
+  name: Convection and mixing length theory
+  type: concept
+  tier: B
+- id: BB-181
+  area: astro
+  name: Hertzsprung–Russell diagram and main sequence
+  type: concept
+  tier: A
+- id: BB-182
+  area: astro
+  name: Stellar evolution tracks and mass-luminosity relation
+  type: concept
+  tier: A
+- id: BB-183
+  area: astro
+  name: Eddington luminosity
+  type: law
+  tier: A
+- id: BB-184
+  area: astro
+  name: Virial theorem for self-gravitating systems
+  type: law
+  tier: A
+- id: BB-185
+  area: astro
+  name: Jeans mass and star formation
+  type: concept
+  tier: A
+- id: BB-186
+  area: astro
+  name: White dwarfs and the Chandrasekhar limit
+  type: concept
+  tier: A
+- id: BB-187
+  area: astro
+  name: Neutron stars and pulsars
+  type: concept
+  tier: A
+- id: BB-188
+  area: astro
+  name: Supernovae core collapse and thermonuclear
+  type: concept
+  tier: A
+- id: BB-189
+  area: astro
+  name: Black hole accretion disks and shakura-Sunyaev
+  type: concept
+  tier: B
+- id: BB-190
+  area: astro
+  name: Active galactic nuclei and quasars
+  type: concept
+  tier: B
+- id: BB-191
+  area: astro
+  name: Radiative transfer equation and opacity
+  type: method
+  tier: A
+- id: BB-192
+  area: astro
+  name: Blackbody radiation and Planck/Wien/Stefan–Boltzmann in astrophysics
+  type: law
+  tier: A
+- id: BB-193
+  area: astro
+  name: Synchrotron radiation
+  type: concept
+  tier: A
+- id: BB-194
+  area: astro
+  name: Bremsstrahlung and inverse Compton scattering
+  type: concept
+  tier: A
+- id: BB-195
+  area: astro
+  name: Spectral line formation and Einstein coefficients
+  type: concept
+  tier: A
+- id: BB-196
+  area: astro
+  name: Doppler shift and radial velocity method
+  type: method
+  tier: A
+- id: BB-197
+  area: astro
+  name: 'Exoplanet detection: transit and radial velocity'
+  type: experimental
+  tier: A
+- id: BB-198
+  area: astro
+  name: Galaxy rotation curves and Tully–Fisher
+  type: concept
+  tier: A
+- id: BB-199
+  area: astro
+  name: Galactic structure and Milky Way dynamics
+  type: concept
+  tier: B
+- id: BB-200
+  area: astro
+  name: Dynamical friction and relaxation time
+  type: concept
+  tier: B
+- id: BB-201
+  area: astro
+  name: Interstellar medium phases and HII regions
+  type: concept
+  tier: B
+- id: BB-202
+  area: astro
+  name: Cosmic rays and Fermi acceleration
+  type: concept
+  tier: B
+- id: BB-203
+  area: astro
+  name: Gamma-ray bursts and fireballs
+  type: concept
+  tier: B
+- id: BB-204
+  area: astro
+  name: 'Gravitational wave sources: compact binaries'
+  type: concept
+  tier: A
+- id: BB-205
+  area: astro
+  name: Solar physics and helioseismology
+  type: concept
+  tier: B
+- id: BB-206
+  area: astro
+  name: Magnetohydrodynamics in astrophysical settings, dynamos
+  type: concept
+  tier: B
+- id: BB-207
+  area: astro
+  name: Bondi accretion and Bondi–Hoyle
+  type: concept
+  tier: B
+- id: BB-208
+  area: astro
+  name: Astronomical coordinates, magnitudes, and photometry
+  type: experimental
+  tier: A
+- id: BB-209
+  area: astro
+  name: Telescope optics and diffraction limit
+  type: experimental
+  tier: A
+- id: BB-210
+  area: condensed
+  name: Crystal lattices, Bravais lattices, reciprocal lattice
+  type: concept
+  tier: A
+- id: BB-211
+  area: condensed
+  name: X-ray, neutron diffraction and structure factor
+  type: experimental
+  tier: A
+- id: BB-212
+  area: condensed
+  name: Bloch theorem
+  type: law
+  tier: A
+- id: BB-213
+  area: condensed
+  name: Nearly free electron model and band gaps
+  type: concept
+  tier: A
+- id: BB-214
+  area: condensed
+  name: Tight-binding model
+  type: method
+  tier: A
+- id: BB-215
+  area: condensed
+  name: Band structure, Fermi surface
+  type: concept
+  tier: A
+- id: BB-216
+  area: condensed
+  name: Effective mass and holes
+  type: concept
+  tier: A
+- id: BB-217
+  area: condensed
+  name: Drude and Sommerfeld models of metals
+  type: concept
+  tier: A
+- id: BB-218
+  area: condensed
+  name: Boltzmann transport equation in solids
+  type: method
+  tier: A
+- id: BB-219
+  area: condensed
+  name: 'Phonons: lattice vibrations and dispersions'
+  type: concept
+  tier: A
+- id: BB-220
+  area: condensed
+  name: Debye and Einstein models of specific heat
+  type: law
+  tier: A
+- id: BB-221
+  area: condensed
+  name: Anharmonic effects and thermal expansion
+  type: concept
+  tier: B
+- id: BB-222
+  area: condensed
+  name: 'Semiconductors: doping, p-n junction'
+  type: concept
+  tier: A
+- id: BB-223
+  area: condensed
+  name: Transistors and device physics
+  type: concept
+  tier: B
+- id: BB-224
+  area: condensed
+  name: Optical properties of solids, excitons
+  type: concept
+  tier: B
+- id: BB-225
+  area: condensed
+  name: Dielectric function and plasmons
+  type: concept
+  tier: A
+- id: BB-226
+  area: condensed
+  name: de Haas–van Alphen and Shubnikov–de Haas
+  type: experimental
+  tier: B
+- id: BB-227
+  area: condensed
+  name: Landau levels and Landau diamagnetism
+  type: concept
+  tier: A
+- id: BB-228
+  area: condensed
+  name: Integer quantum Hall effect
+  type: concept
+  tier: A
+- id: BB-229
+  area: condensed
+  name: Fractional quantum Hall effect and Laughlin state
+  type: concept
+  tier: A
+- id: BB-230
+  area: condensed
+  name: Berry phase and Berry curvature
+  type: concept
+  tier: A
+- id: BB-231
+  area: condensed
+  name: TKNN invariant and Chern number
+  type: concept
+  tier: A
+- id: BB-232
+  area: condensed
+  name: Topological insulators
+  type: concept
+  tier: A
+- id: BB-233
+  area: condensed
+  name: Dirac and Weyl semimetals
+  type: concept
+  tier: B
+- id: BB-234
+  area: condensed
+  name: Graphene band structure
+  type: concept
+  tier: A
+- id: BB-235
+  area: condensed
+  name: Second quantization for many-body systems
+  type: method
+  tier: A
+- id: BB-236
+  area: condensed
+  name: Hartree–Fock approximation
+  type: method
+  tier: A
+- id: BB-237
+  area: condensed
+  name: Density functional theory (Hohenberg–Kohn)
+  type: method
+  tier: A
+- id: BB-238
+  area: condensed
+  name: Landau Fermi liquid theory
+  type: concept
+  tier: A
+- id: BB-239
+  area: condensed
+  name: Green's functions in many-body theory
+  type: method
+  tier: A
+- id: BB-240
+  area: condensed
+  name: Feynman diagrams at finite temperature
+  type: method
+  tier: B
+- id: BB-241
+  area: condensed
+  name: Random phase approximation and screening
+  type: method
+  tier: A
+- id: BB-242
+  area: condensed
+  name: Thomas–Fermi screening
+  type: concept
+  tier: B
+- id: BB-243
+  area: condensed
+  name: Kondo effect
+  type: concept
+  tier: B
+- id: BB-244
+  area: condensed
+  name: Anderson localization
+  type: concept
+  tier: A
+- id: BB-245
+  area: condensed
+  name: Mesoscopic transport and Landauer formula
+  type: law
+  tier: B
+- id: BB-246
+  area: condensed
+  name: Weak localization
+  type: concept
+  tier: B
+- id: BB-247
+  area: condensed
+  name: Superconductivity phenomenology and Meissner effect
+  type: concept
+  tier: A
+- id: BB-248
+  area: condensed
+  name: London equations
+  type: law
+  tier: A
+- id: BB-249
+  area: condensed
+  name: BCS theory and gap equation
+  type: concept
+  tier: A
+- id: BB-250
+  area: condensed
+  name: Cooper pairing
+  type: concept
+  tier: A
+- id: BB-251
+  area: condensed
+  name: Ginzburg–Landau theory of superconductors
+  type: concept
+  tier: A
+- id: BB-252
+  area: condensed
+  name: Josephson effect and SQUIDs
+  type: concept
+  tier: A
+- id: BB-253
+  area: condensed
+  name: Type-II superconductors and vortices
+  type: concept
+  tier: A
+- id: BB-254
+  area: condensed
+  name: High-Tc cuprates
+  type: concept
+  tier: B
+- id: BB-255
+  area: condensed
+  name: Bose–Einstein condensation and superfluid helium
+  type: concept
+  tier: A
+- id: BB-256
+  area: condensed
+  name: Gross–Pitaevskii equation
+  type: law
+  tier: B
+- id: BB-257
+  area: condensed
+  name: Two-fluid model and Landau criterion
+  type: concept
+  tier: B
+- id: BB-258
+  area: condensed
+  name: 'Magnetism: Heisenberg model and exchange'
+  type: concept
+  tier: A
+- id: BB-259
+  area: condensed
+  name: Spin waves and magnons
+  type: concept
+  tier: A
+- id: BB-260
+  area: condensed
+  name: Ising model and mean field theory
+  type: concept
+  tier: A
+- id: BB-261
+  area: condensed
+  name: Mermin–Wagner theorem
+  type: law
+  tier: A
+- id: BB-262
+  area: condensed
+  name: Landau theory of phase transitions
+  type: concept
+  tier: A
+- id: BB-263
+  area: condensed
+  name: Critical exponents and universality
+  type: concept
+  tier: A
+- id: BB-264
+  area: condensed
+  name: Kosterlitz–Thouless transition
+  type: concept
+  tier: A
+- id: BB-265
+  area: condensed
+  name: Quantum phase transitions
+  type: concept
+  tier: B
+- id: BB-266
+  area: condensed
+  name: Hubbard model and Mott insulators
+  type: concept
+  tier: A
+- id: BB-267
+  area: condensed
+  name: Spin liquids and frustrated magnetism
+  type: concept
+  tier: B
+- id: BB-268
+  area: condensed
+  name: Quantum Monte Carlo for lattice models
+  type: method
+  tier: B
+- id: BB-269
+  area: condensed
+  name: Density matrix renormalization group
+  type: method
+  tier: B
+- id: BB-270
+  area: condensed
+  name: Quantum spin chains and Bethe ansatz
+  type: method
+  tier: B
+- id: BB-271
+  area: condensed
+  name: Luttinger liquid and bosonization
+  type: concept
+  tier: B
+- id: BB-272
+  area: condensed
+  name: Symmetry breaking and Goldstone bosons in condensed matter
+  type: concept
+  tier: A
+- id: BB-273
+  area: condensed
+  name: Topological order and anyons
+  type: concept
+  tier: B
+- id: BB-274
+  area: condensed
+  name: Quasicrystals and amorphous solids
+  type: concept
+  tier: B
+- id: BB-275
+  area: condensed
+  name: Defects, dislocations, and mechanical properties
+  type: concept
+  tier: B
+- id: BB-276
+  area: condensed
+  name: Thermoelectric effects
+  type: concept
+  tier: B
+- id: BB-277
+  area: condensed
+  name: Hall effect and magnetoresistance
+  type: concept
+  tier: A
+- id: BB-278
+  area: condensed
+  name: Scanning tunneling microscopy and ARPES
+  type: experimental
+  tier: A
+- id: BB-279
+  area: condensed
+  name: Neutron scattering and dynamic structure factor
+  type: experimental
+  tier: B
+- id: BB-280
+  area: condensed
+  name: Electron-phonon interaction and polarons
+  type: concept
+  tier: B
+- id: BB-281
+  area: condensed
+  name: Fermi liquid instabilities, charge density waves
+  type: concept
+  tier: B
+- id: BB-282
+  area: amo
+  name: 'Atomic structure: fine structure, hyperfine structure'
+  type: concept
+  tier: A
+- id: BB-283
+  area: amo
+  name: Zeeman and Stark effects
+  type: concept
+  tier: A
+- id: BB-284
+  area: amo
+  name: LS and jj coupling, term symbols
+  type: concept
+  tier: A
+- id: BB-285
+  area: amo
+  name: Hartree–Fock for atoms and quantum defect theory
+  type: method
+  tier: B
+- id: BB-286
+  area: amo
+  name: Selection rules and dipole transitions
+  type: law
+  tier: A
+- id: BB-287
+  area: amo
+  name: Einstein A and B coefficients
+  type: law
+  tier: A
+- id: BB-288
+  area: amo
+  name: Lifetimes, linewidths, and line broadening
+  type: concept
+  tier: A
+- id: BB-289
+  area: amo
+  name: Two-level atom and Rabi oscillations
+  type: concept
+  tier: A
+- id: BB-290
+  area: amo
+  name: Optical Bloch equations
+  type: method
+  tier: A
+- id: BB-291
+  area: amo
+  name: Rotating wave approximation
+  type: method
+  tier: A
+- id: BB-292
+  area: amo
+  name: Dressed states and AC Stark shift
+  type: concept
+  tier: A
+- id: BB-293
+  area: amo
+  name: Autler–Townes splitting and EIT
+  type: concept
+  tier: B
+- id: BB-294
+  area: amo
+  name: 'Laser basics: gain, cavity, and modes'
+  type: concept
+  tier: A
+- id: BB-295
+  area: amo
+  name: Laser rate equations and threshold
+  type: law
+  tier: A
+- id: BB-296
+  area: amo
+  name: Doppler cooling
+  type: concept
+  tier: A
+- id: BB-297
+  area: amo
+  name: Magneto-optical trap
+  type: concept
+  tier: A
+- id: BB-298
+  area: amo
+  name: Sub-Doppler cooling and Sisyphus
+  type: concept
+  tier: B
+- id: BB-299
+  area: amo
+  name: Optical tweezers and lattices
+  type: concept
+  tier: A
+- id: BB-300
+  area: amo
+  name: Evaporative cooling and BEC in trapped gases
+  type: concept
+  tier: A
+- id: BB-301
+  area: amo
+  name: Feshbach resonances
+  type: concept
+  tier: B
+- id: BB-302
+  area: amo
+  name: Ultracold Fermi gases, BEC–BCS crossover
+  type: concept
+  tier: B
+- id: BB-303
+  area: amo
+  name: Atomic clocks and frequency standards
+  type: experimental
+  tier: A
+- id: BB-304
+  area: amo
+  name: Ramsey spectroscopy
+  type: method
+  tier: A
+- id: BB-305
+  area: amo
+  name: Ion traps (Paul trap)
+  type: experimental
+  tier: B
+- id: BB-306
+  area: amo
+  name: Cavity QED and Jaynes–Cummings model
+  type: concept
+  tier: A
+- id: BB-307
+  area: amo
+  name: Quantization of the electromagnetic field
+  type: concept
+  tier: A
+- id: BB-308
+  area: amo
+  name: Coherent states and squeezed states
+  type: concept
+  tier: A
+- id: BB-309
+  area: amo
+  name: Photon statistics and Hanbury Brown–Twiss
+  type: concept
+  tier: A
+- id: BB-310
+  area: amo
+  name: Hong–Ou–Mandel effect
+  type: concept
+  tier: B
+- id: BB-311
+  area: amo
+  name: Spontaneous emission and Wigner–Weisskopf
+  type: concept
+  tier: A
+- id: BB-312
+  area: amo
+  name: Density matrix and Lindblad master equation
+  type: method
+  tier: A
+- id: BB-313
+  area: amo
+  name: Quantum noise and input-output theory
+  type: method
+  tier: B
+- id: BB-314
+  area: amo
+  name: 'Nonlinear optics: second harmonic generation, phase matching'
+  type: concept
+  tier: A
+- id: BB-315
+  area: amo
+  name: 'Molecular spectra: rotational, vibrational, electronic'
+  type: concept
+  tier: A
+- id: BB-316
+  area: amo
+  name: Born–Oppenheimer approximation
+  type: method
+  tier: A
+- id: BB-317
+  area: amo
+  name: Franck–Condon principle
+  type: law
+  tier: B
+- id: BB-318
+  area: amo
+  name: Molecular bonding and potential energy surfaces
+  type: concept
+  tier: B
+- id: BB-319
+  area: amo
+  name: Atomic collisions and scattering length
+  type: concept
+  tier: B
+- id: BB-320
+  area: amo
+  name: Ultrafast optics and high-harmonic generation
+  type: concept
+  tier: B
+- id: BB-321
+  area: qinfo
+  name: Qubits and Bloch sphere
+  type: concept
+  tier: A
+- id: BB-322
+  area: qinfo
+  name: Density matrices and mixed states
+  type: concept
+  tier: A
+- id: BB-323
+  area: qinfo
+  name: Entanglement and Schmidt decomposition
+  type: concept
+  tier: A
+- id: BB-324
+  area: qinfo
+  name: Bell inequalities and CHSH
+  type: concept
+  tier: A
+- id: BB-325
+  area: qinfo
+  name: EPR paradox and local hidden variables
+  type: concept
+  tier: A
+- id: BB-326
+  area: qinfo
+  name: Quantum measurement, POVMs
+  type: concept
+  tier: A
+- id: BB-327
+  area: qinfo
+  name: Quantum gates and circuits
+  type: concept
+  tier: A
+- id: BB-328
+  area: qinfo
+  name: No-cloning theorem
+  type: law
+  tier: A
+- id: BB-329
+  area: qinfo
+  name: Quantum teleportation
+  type: concept
+  tier: A
+- id: BB-330
+  area: qinfo
+  name: Superdense coding
+  type: concept
+  tier: B
+- id: BB-331
+  area: qinfo
+  name: Quantum Fourier transform
+  type: method
+  tier: B
+- id: BB-332
+  area: qinfo
+  name: Shor's algorithm
+  type: method
+  tier: A
+- id: BB-333
+  area: qinfo
+  name: Grover's search
+  type: method
+  tier: A
+- id: BB-334
+  area: qinfo
+  name: Quantum complexity classes BQP
+  type: concept
+  tier: B
+- id: BB-335
+  area: qinfo
+  name: 'Entropy: von Neumann and entanglement entropy'
+  type: concept
+  tier: A
+- id: BB-336
+  area: qinfo
+  name: Quantum channels and Kraus operators
+  type: concept
+  tier: B
+- id: BB-337
+  area: qinfo
+  name: Decoherence and T1/T2 times
+  type: concept
+  tier: A
+- id: BB-338
+  area: qinfo
+  name: Quantum error correction codes
+  type: concept
+  tier: A
+- id: BB-339
+  area: qinfo
+  name: Surface code idea
+  type: concept
+  tier: B
+- id: BB-340
+  area: qinfo
+  name: Threshold theorem
+  type: law
+  tier: B
+- id: BB-341
+  area: qinfo
+  name: Quantum key distribution BB84
+  type: concept
+  tier: B
+- id: BB-342
+  area: qinfo
+  name: Quantum simulation (Feynman, Trotterization)
+  type: method
+  tier: A
+- id: BB-343
+  area: qinfo
+  name: Variational quantum eigensolver
+  type: method
+  tier: B
+- id: BB-344
+  area: qinfo
+  name: Superconducting qubits (transmon)
+  type: experimental
+  tier: B
+- id: BB-345
+  area: qinfo
+  name: Trapped-ion and neutral-atom qubits
+  type: experimental
+  tier: B
+- id: BB-346
+  area: qinfo
+  name: Area laws and tensor networks
+  type: concept
+  tier: B
+- id: BB-347
+  area: qinfo
+  name: Holevo bound and quantum capacity
+  type: law
+  tier: B
+- id: BB-348
+  area: plasma
+  name: Plasma definition, Debye shielding
+  type: concept
+  tier: A
+- id: BB-349
+  area: plasma
+  name: Plasma frequency and plasma parameter
+  type: concept
+  tier: A
+- id: BB-350
+  area: plasma
+  name: 'Single particle orbits: E×B, grad-B drifts'
+  type: concept
+  tier: A
+- id: BB-351
+  area: plasma
+  name: Adiabatic invariants and magnetic mirrors
+  type: concept
+  tier: A
+- id: BB-352
+  area: plasma
+  name: Vlasov equation and kinetic theory
+  type: law
+  tier: A
+- id: BB-353
+  area: plasma
+  name: Landau damping
+  type: concept
+  tier: A
+- id: BB-354
+  area: plasma
+  name: 'Fluid description: two-fluid equations'
+  type: method
+  tier: A
+- id: BB-355
+  area: plasma
+  name: Magnetohydrodynamics equations
+  type: law
+  tier: A
+- id: BB-356
+  area: plasma
+  name: 'MHD waves: Alfvén and magnetosonic'
+  type: concept
+  tier: A
+- id: BB-357
+  area: plasma
+  name: MHD equilibrium and Grad–Shafranov
+  type: concept
+  tier: B
+- id: BB-358
+  area: plasma
+  name: 'MHD instabilities: kink, sausage, interchange, Rayleigh–Taylor'
+  type: concept
+  tier: B
+- id: BB-359
+  area: plasma
+  name: Magnetic reconnection
+  type: concept
+  tier: B
+- id: BB-360
+  area: plasma
+  name: Plasma waves in cold plasma and dispersion relations
+  type: concept
+  tier: A
+- id: BB-361
+  area: plasma
+  name: 'Collisional processes: Coulomb logarithm, resistivity'
+  type: concept
+  tier: A
+- id: BB-362
+  area: plasma
+  name: Debye length and sheaths
+  type: concept
+  tier: B
+- id: BB-363
+  area: plasma
+  name: 'Magnetic confinement fusion: tokamak, stellarator'
+  type: concept
+  tier: A
+- id: BB-364
+  area: plasma
+  name: Lawson criterion
+  type: law
+  tier: A
+- id: BB-365
+  area: plasma
+  name: Inertial confinement fusion
+  type: concept
+  tier: B
+- id: BB-366
+  area: plasma
+  name: Laser–plasma interaction
+  type: concept
+  tier: B
+- id: BB-367
+  area: plasma
+  name: 'Space plasmas: solar wind and magnetosphere'
+  type: concept
+  tier: B
+- id: BB-368
+  area: plasma
+  name: Particle-in-cell simulations
+  type: method
+  tier: B
+- id: BB-369
+  area: fluids
+  name: Continuity and Euler equations
+  type: law
+  tier: A
+- id: BB-370
+  area: fluids
+  name: Navier–Stokes equations
+  type: law
+  tier: A
+- id: BB-371
+  area: fluids
+  name: Bernoulli's theorem
+  type: law
+  tier: A
+- id: BB-372
+  area: fluids
+  name: Stress and strain tensors, elasticity
+  type: concept
+  tier: A
+- id: BB-373
+  area: fluids
+  name: Hooke's law and elastic waves
+  type: law
+  tier: A
+- id: BB-374
+  area: fluids
+  name: Viscosity and Reynolds number scaling
+  type: concept
+  tier: A
+- id: BB-375
+  area: fluids
+  name: Dimensional analysis and Buckingham pi
+  type: method
+  tier: A
+- id: BB-376
+  area: fluids
+  name: Potential flow and d'Alembert paradox
+  type: concept
+  tier: B
+- id: BB-377
+  area: fluids
+  name: Vorticity dynamics and Kelvin's circulation theorem
+  type: law
+  tier: A
+- id: BB-378
+  area: fluids
+  name: Stokes flow and low-Reynolds number
+  type: concept
+  tier: A
+- id: BB-379
+  area: fluids
+  name: Boundary layers (Prandtl)
+  type: concept
+  tier: B
+- id: BB-380
+  area: fluids
+  name: Lift, drag, and aerodynamic forces
+  type: concept
+  tier: B
+- id: BB-381
+  area: fluids
+  name: Surface waves and gravity-capillary dispersion
+  type: concept
+  tier: A
+- id: BB-382
+  area: fluids
+  name: Sound waves and acoustics
+  type: concept
+  tier: A
+- id: BB-383
+  area: fluids
+  name: Shock waves and Rankine–Hugoniot
+  type: concept
+  tier: A
+- id: BB-384
+  area: fluids
+  name: Compressible flow and Mach number
+  type: concept
+  tier: B
+- id: BB-385
+  area: fluids
+  name: Rayleigh–Bénard convection and Rayleigh number
+  type: concept
+  tier: A
+- id: BB-386
+  area: fluids
+  name: Kelvin–Helmholtz and Rayleigh–Taylor instabilities
+  type: concept
+  tier: A
+- id: BB-387
+  area: fluids
+  name: 'Turbulence: Kolmogorov 1941 scaling'
+  type: concept
+  tier: A
+- id: BB-388
+  area: fluids
+  name: Energy cascade and Richardson
+  type: concept
+  tier: A
+- id: BB-389
+  area: fluids
+  name: Rotating fluids, Coriolis, geostrophic balance
+  type: concept
+  tier: B
+- id: BB-390
+  area: fluids
+  name: Hydrodynamic stability and linear stability analysis
+  type: method
+  tier: B
+- id: BB-391
+  area: fluids
+  name: Lattice Boltzmann and CFD basics
+  type: method
+  tier: B
+- id: BB-392
+  area: fluids
+  name: Solitons and KdV equation
+  type: concept
+  tier: B
+- id: BB-393
+  area: fluids
+  name: Elastic beams, plates, buckling
+  type: concept
+  tier: B
+- id: BB-394
+  area: nonlinear
+  name: Fixed points and linear stability
+  type: method
+  tier: A
+- id: BB-395
+  area: nonlinear
+  name: 'Bifurcations: saddle-node, pitchfork, Hopf'
+  type: concept
+  tier: A
+- id: BB-396
+  area: nonlinear
+  name: Phase portraits and limit cycles
+  type: concept
+  tier: A
+- id: BB-397
+  area: nonlinear
+  name: Poincaré–Bendixson theorem
+  type: law
+  tier: B
+- id: BB-398
+  area: nonlinear
+  name: Logistic map and period doubling
+  type: concept
+  tier: A
+- id: BB-399
+  area: nonlinear
+  name: Feigenbaum universality
+  type: concept
+  tier: A
+- id: BB-400
+  area: nonlinear
+  name: Lyapunov exponents
+  type: concept
+  tier: A
+- id: BB-401
+  area: nonlinear
+  name: Strange attractors, Lorenz system
+  type: concept
+  tier: A
+- id: BB-402
+  area: nonlinear
+  name: Fractal dimension
+  type: concept
+  tier: A
+- id: BB-403
+  area: nonlinear
+  name: Hamiltonian chaos, KAM theorem
+  type: concept
+  tier: A
+- id: BB-404
+  area: nonlinear
+  name: Poincaré sections
+  type: method
+  tier: B
+- id: BB-405
+  area: nonlinear
+  name: Synchronization and Kuramoto model
+  type: concept
+  tier: B
+- id: BB-406
+  area: nonlinear
+  name: Pattern formation and Turing instability
+  type: concept
+  tier: B
+- id: BB-407
+  area: nonlinear
+  name: Reaction-diffusion systems
+  type: concept
+  tier: B
+- id: BB-408
+  area: nonlinear
+  name: Nonlinear oscillators and Duffing equation
+  type: concept
+  tier: B
+- id: BB-409
+  area: soft_bio
+  name: Polymer chain statistics and random walks
+  type: concept
+  tier: A
+- id: BB-410
+  area: soft_bio
+  name: Flory exponent
+  type: concept
+  tier: A
+- id: BB-411
+  area: soft_bio
+  name: Rubber elasticity and entropic force
+  type: concept
+  tier: A
+- id: BB-412
+  area: soft_bio
+  name: Brownian motion and Einstein relation
+  type: law
+  tier: A
+- id: BB-413
+  area: soft_bio
+  name: Langevin equation
+  type: method
+  tier: A
+- id: BB-414
+  area: soft_bio
+  name: Fokker–Planck equation
+  type: law
+  tier: A
+- id: BB-415
+  area: soft_bio
+  name: Fluctuation-dissipation theorem
+  type: law
+  tier: A
+- id: BB-416
+  area: soft_bio
+  name: Diffusion equation and first-passage times
+  type: method
+  tier: A
+- id: BB-417
+  area: soft_bio
+  name: Liquid crystals and nematic order
+  type: concept
+  tier: B
+- id: BB-418
+  area: soft_bio
+  name: Colloids and DLVO theory
+  type: concept
+  tier: B
+- id: BB-419
+  area: soft_bio
+  name: Self-assembly and micelles, critical micelle concentration
+  type: concept
+  tier: B
+- id: BB-420
+  area: soft_bio
+  name: Membranes and bending rigidity
+  type: concept
+  tier: B
+- id: BB-421
+  area: soft_bio
+  name: Surface tension, wetting, capillarity
+  type: concept
+  tier: A
+- id: BB-422
+  area: soft_bio
+  name: Glass transition and jamming
+  type: concept
+  tier: B
+- id: BB-423
+  area: soft_bio
+  name: Granular matter
+  type: concept
+  tier: B
+- id: BB-424
+  area: soft_bio
+  name: Active matter and Vicsek model
+  type: concept
+  tier: B
+- id: BB-425
+  area: soft_bio
+  name: Reptation and polymer dynamics
+  type: concept
+  tier: B
+- id: BB-426
+  area: soft_bio
+  name: Viscoelasticity and rheology
+  type: concept
+  tier: B
+- id: BB-427
+  area: soft_bio
+  name: Protein folding and energy landscapes
+  type: concept
+  tier: B
+- id: BB-428
+  area: soft_bio
+  name: Molecular motors and ratchets
+  type: concept
+  tier: B
+- id: BB-429
+  area: soft_bio
+  name: 'Neuron membrane: Hodgkin–Huxley, cable equation'
+  type: concept
+  tier: B
+- id: BB-430
+  area: soft_bio
+  name: Entropic forces, osmotic pressure and Donnan equilibrium
+  type: concept
+  tier: B
+- id: BB-431
+  area: soft_bio
+  name: Low Reynolds number swimming, Purcell
+  type: concept
+  tier: B
+- id: BB-432
+  area: soft_bio
+  name: Population dynamics, Lotka–Volterra
+  type: concept
+  tier: B
+- id: BB-433
+  area: soft_bio
+  name: Stochastic gene expression and chemical master equation
+  type: concept
+  tier: B
+- id: BB-434
+  area: soft_bio
+  name: Single-molecule force spectroscopy
+  type: experimental
+  tier: B
+- id: BB-435
+  area: computational
+  name: Floating-point arithmetic and numerical error
+  type: concept
+  tier: A
+- id: BB-436
+  area: computational
+  name: Numerical integration (Simpson, Gaussian quadrature)
+  type: method
+  tier: A
+- id: BB-437
+  area: computational
+  name: Root finding and Newton's method
+  type: method
+  tier: A
+- id: BB-438
+  area: computational
+  name: 'ODE integration: Runge–Kutta'
+  type: method
+  tier: A
+- id: BB-439
+  area: computational
+  name: Symplectic integrators (leapfrog, Verlet)
+  type: method
+  tier: A
+- id: BB-440
+  area: computational
+  name: 'Linear algebra: LU, QR, SVD'
+  type: method
+  tier: A
+- id: BB-441
+  area: computational
+  name: Eigenvalue solvers and diagonalization
+  type: method
+  tier: A
+- id: BB-442
+  area: computational
+  name: Fast Fourier transform
+  type: method
+  tier: A
+- id: BB-443
+  area: computational
+  name: Finite-difference methods for PDEs
+  type: method
+  tier: A
+- id: BB-444
+  area: computational
+  name: Stability analysis, CFL condition
+  type: concept
+  tier: B
+- id: BB-445
+  area: computational
+  name: Finite element method
+  type: method
+  tier: B
+- id: BB-446
+  area: computational
+  name: Spectral methods
+  type: method
+  tier: B
+- id: BB-447
+  area: computational
+  name: Monte Carlo integration
+  type: method
+  tier: A
+- id: BB-448
+  area: computational
+  name: Metropolis algorithm
+  type: method
+  tier: A
+- id: BB-449
+  area: computational
+  name: Importance sampling and Markov chain Monte Carlo
+  type: method
+  tier: A
+- id: BB-450
+  area: computational
+  name: Cluster algorithms and critical slowing down
+  type: method
+  tier: B
+- id: BB-451
+  area: computational
+  name: Molecular dynamics with thermostats
+  type: method
+  tier: A
+- id: BB-452
+  area: computational
+  name: Lennard–Jones potential
+  type: concept
+  tier: A
+- id: BB-453
+  area: computational
+  name: Exact diagonalization and Lanczos
+  type: method
+  tier: B
+- id: BB-454
+  area: computational
+  name: Tensor network and DMRG numerics
+  type: method
+  tier: B
+- id: BB-455
+  area: computational
+  name: Quantum Monte Carlo (VMC, DMC)
+  type: method
+  tier: B
+- id: BB-456
+  area: computational
+  name: 'Optimization: gradient descent, simulated annealing'
+  type: method
+  tier: A
+- id: BB-457
+  area: computational
+  name: Random number generation
+  type: method
+  tier: A
+- id: BB-458
+  area: computational
+  name: Finite-size scaling
+  type: method
+  tier: A
+- id: BB-459
+  area: computational
+  name: Parallel computing and HPC
+  type: method
+  tier: B
+- id: BB-460
+  area: computational
+  name: Machine learning in physics (neural nets)
+  type: method
+  tier: A
+- id: BB-461
+  area: computational
+  name: Automatic differentiation
+  type: method
+  tier: B
+- id: BB-462
+  area: computational
+  name: Sparse matrices and iterative solvers (conjugate gradient)
+  type: method
+  tier: B
+- id: BB-463
+  area: experimental
+  name: Maximum likelihood fitting
+  type: method
+  tier: A
+- id: BB-464
+  area: experimental
+  name: Least squares and chi-square fitting
+  type: method
+  tier: A
+- id: BB-465
+  area: experimental
+  name: Error propagation
+  type: method
+  tier: A
+- id: BB-466
+  area: experimental
+  name: Poisson, Gaussian, and binomial distributions
+  type: math
+  tier: A
+- id: BB-467
+  area: experimental
+  name: Central limit theorem
+  type: law
+  tier: A
+- id: BB-468
+  area: experimental
+  name: Confidence intervals and hypothesis testing
+  type: method
+  tier: A
+- id: BB-469
+  area: experimental
+  name: Bayesian inference and priors
+  type: method
+  tier: A
+- id: BB-470
+  area: experimental
+  name: p-values and significance (5 sigma)
+  type: concept
+  tier: A
+- id: BB-471
+  area: experimental
+  name: Systematic uncertainties
+  type: concept
+  tier: A
+- id: BB-472
+  area: experimental
+  name: Monte Carlo simulation and unfolding
+  type: method
+  tier: B
+- id: BB-473
+  area: experimental
+  name: Look-elsewhere effect
+  type: concept
+  tier: B
+- id: BB-474
+  area: experimental
+  name: Signal-to-noise and Johnson noise
+  type: concept
+  tier: A
+- id: BB-475
+  area: experimental
+  name: Shot noise and 1/f noise
+  type: concept
+  tier: A
+- id: BB-476
+  area: experimental
+  name: Lock-in amplification
+  type: experimental
+  tier: A
+- id: BB-477
+  area: experimental
+  name: Fourier analysis and spectral estimation, Nyquist
+  type: method
+  tier: A
+- id: BB-478
+  area: experimental
+  name: Vacuum technology and pumps
+  type: experimental
+  tier: A
+- id: BB-479
+  area: experimental
+  name: Cryogenics and dilution refrigerators
+  type: experimental
+  tier: B
+- id: BB-480
+  area: experimental
+  name: 'Photodetectors: PMT, photodiode, CCD'
+  type: experimental
+  tier: A
+- id: BB-481
+  area: experimental
+  name: Bethe–Bloch energy loss
+  type: law
+  tier: A
+- id: BB-482
+  area: experimental
+  name: 'Radiation detectors: scintillators, gas, semiconductor'
+  type: experimental
+  tier: A
+- id: BB-483
+  area: experimental
+  name: Calorimetry and tracking
+  type: experimental
+  tier: B
+- id: BB-484
+  area: experimental
+  name: 'Particle accelerators: synchrotrons, beam optics'
+  type: experimental
+  tier: B
+- id: BB-485
+  area: experimental
+  name: Interferometry
+  type: experimental
+  tier: A
+- id: BB-486
+  area: experimental
+  name: 'Optics: Gaussian beams and cavities'
+  type: experimental
+  tier: A
+- id: BB-487
+  area: experimental
+  name: 'Electronics: op-amps, feedback, filters'
+  type: experimental
+  tier: A
+- id: BB-488
+  area: experimental
+  name: Superconducting magnets and SQUID magnetometry
+  type: experimental
+  tier: B
+- id: BB-489
+  area: experimental
+  name: Electron microscopy and AFM
+  type: experimental
+  tier: B
+- id: BB-490
+  area: experimental
+  name: Mass spectrometry
+  type: experimental
+  tier: B
+- id: BB-491
+  area: experimental
+  name: Time-of-flight and coincidence techniques
+  type: experimental
+  tier: B
+- id: BB-492
+  area: experimental
+  name: Trigger and data acquisition systems
+  type: experimental
+  tier: B
+- id: BB-493
+  area: experimental
+  name: Blinding and cross-checks
+  type: concept
+  tier: B
+- id: BB-494
+  area: math_adv
+  name: 'Group theory: Lie groups and Lie algebras'
+  type: math
+  tier: A
+- id: BB-495
+  area: math_adv
+  name: Representation theory of SU(2) and SU(3)
+  type: math
+  tier: A
+- id: BB-496
+  area: math_adv
+  name: Lorentz and Poincaré groups
+  type: math
+  tier: A
+- id: BB-497
+  area: math_adv
+  name: Clifford algebras and spinors
+  type: math
+  tier: B
+- id: BB-498
+  area: math_adv
+  name: Young tableaux and tensor products of reps
+  type: math
+  tier: B
+- id: BB-499
+  area: math_adv
+  name: Differential manifolds and tangent spaces
+  type: math
+  tier: A
+- id: BB-500
+  area: math_adv
+  name: Differential forms and exterior calculus
+  type: math
+  tier: A
+- id: BB-501
+  area: math_adv
+  name: Stokes' theorem on manifolds
+  type: math
+  tier: A
+- id: BB-502
+  area: math_adv
+  name: Lie derivatives
+  type: math
+  tier: B
+- id: BB-503
+  area: math_adv
+  name: Fiber bundles and connections
+  type: math
+  tier: B
+- id: BB-504
+  area: math_adv
+  name: Homotopy groups and topological defects
+  type: math
+  tier: B
+- id: BB-505
+  area: math_adv
+  name: Homology, Euler characteristic
+  type: math
+  tier: B
+- id: BB-506
+  area: math_adv
+  name: Chern–Simons and characteristic classes
+  type: math
+  tier: B
+- id: BB-507
+  area: math_adv
+  name: 'Complex analysis: residues and contour integrals'
+  type: math
+  tier: A
+- id: BB-508
+  area: math_adv
+  name: Analytic continuation and branch cuts
+  type: math
+  tier: A
+- id: BB-509
+  area: math_adv
+  name: Saddle point method
+  type: math
+  tier: A
+- id: BB-510
+  area: math_adv
+  name: Asymptotic expansions and WKB
+  type: math
+  tier: A
+- id: BB-511
+  area: math_adv
+  name: Green's functions for PDEs
+  type: math
+  tier: A
+- id: BB-512
+  area: math_adv
+  name: 'Special functions: Bessel, Legendre, spherical harmonics'
+  type: math
+  tier: A
+- id: BB-513
+  area: math_adv
+  name: Sturm–Liouville theory
+  type: math
+  tier: A
+- id: BB-514
+  area: math_adv
+  name: Fourier and Laplace transforms
+  type: math
+  tier: A
+- id: BB-515
+  area: math_adv
+  name: Distributions and delta functions
+  type: math
+  tier: A
+- id: BB-516
+  area: math_adv
+  name: Hilbert space and operator theory
+  type: math
+  tier: A
+- id: BB-517
+  area: math_adv
+  name: Functional derivative and functional integrals
+  type: math
+  tier: A
+- id: BB-518
+  area: math_adv
+  name: Gaussian integrals and Grassmann variables
+  type: math
+  tier: A
+- id: BB-519
+  area: math_adv
+  name: Zeta-function regularization
+  type: math
+  tier: B
+- id: BB-520
+  area: math_adv
+  name: Probability and stochastic processes
+  type: math
+  tier: A
+- id: BB-521
+  area: math_adv
+  name: Perturbation theory and Borel summation
+  type: math
+  tier: B
+- id: BB-522
+  area: math_adv
+  name: Random matrix theory
+  type: math
+  tier: B
+- id: BB-523
+  area: math_adv
+  name: Elliptic integrals and elliptic functions
+  type: math
+  tier: B

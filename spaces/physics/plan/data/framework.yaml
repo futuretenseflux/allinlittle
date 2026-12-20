@@ -1,0 +1,186 @@
+# Framework of the plan: the fixed vocabulary every spec, check and builder uses.
+# Dated 2026-12-20. Changing an id here requires rerunning scripts/validate.py.
+
+principles:   # the seven ideas from which the laws are regenerated
+  - {id: P1, name: Action,        line: "Nature's paths make a single number, the action, stationary."}
+  - {id: P2, name: Symmetry,      line: "What can be changed without changing the physics fixes what is conserved and what form a law may take."}
+  - {id: P3, name: Superposition, line: "Where responses add, any problem splits into independent simple ones."}
+  - {id: P4, name: Counting,      line: "With many parts, what happens is what can happen in the most ways."}
+  - {id: P5, name: Scale,         line: "Units, sizes and ratios constrain every answer; physics at one scale hides the details of smaller ones."}
+  - {id: P6, name: Locality,      line: "Things affect only their neighbours; what is conserved must flow."}
+  - {id: P7, name: Approximation, line: "Solve the nearest solvable problem exactly, then correct it."}
+
+cast:   # seven physical systems that recur as the story's continuing characters (systems, not persons)
+  - {id: C1, name: the Spring,  what: "mass on a spring, pendulum; later LC circuit, field mode, Josephson junction"}
+  - {id: C2, name: the Orbit,   what: "planet round a sun; later Rutherford's alpha, the hydrogen atom, a photon round a black hole"}
+  - {id: C3, name: the String,  what: "chain of beads, stretched string; later crystal lattice, electromagnetic field, quantum field"}
+  - {id: C4, name: the Spin,    what: "a system with two states; polarisation, spin-1/2, ammonia, neutrino pair, qubit; in crowds, the Ising lattice"}
+  - {id: C5, name: the Box of gas, what: "many particles in a container; later photons, electrons in a metal, a star, the early universe"}
+  - {id: C6, name: the Walker,  what: "random walker; diffusion, Brownian grain, polymer, photon escaping the Sun, path in a path integral"}
+  - {id: C7, name: the Beam,    what: "a beam of light; ray, wave, electromagnetic wave, photon, gauge boson, null geodesic"}
+
+sun_question: "Why does the Sun shine, for how long, and what becomes of it? Asked in every Book and answered one layer deeper each time."
+
+forms:   # the 25 recurring mathematical structures; each is forged once and afterwards recognised
+  - {id: F01, name: Oscillator,                 line: "Near any stable equilibrium the energy is quadratic and the motion sinusoidal."}
+  - {id: F02, name: Eigenmodes,                 line: "A linear system has special patterns that evolve independently; everything is a sum of them."}
+  - {id: F03, name: Fourier duality,            line: "Narrow in one variable means wide in its conjugate; a far-field pattern is the transform of its source."}
+  - {id: F04, name: Waves and dispersion,       line: "A relation omega(k) is the whole story of a linear wave: phase speed, group speed, spreading."}
+  - {id: F05, name: Potential and Green's function, line: "The response to a point source, summed over sources, solves the linear field problem."}
+  - {id: F06, name: Random walk and diffusion,  line: "Many small independent steps give a Gaussian whose width grows as the square root of time."}
+  - {id: F07, name: Continuity and flow,        line: "A conserved quantity changes inside a region only by flowing through its surface."}
+  - {id: F08, name: Stationary action,          line: "Write one scalar for the system; its stationary point yields the equations of motion."}
+  - {id: F09, name: Symmetry and conservation,  line: "Each continuous symmetry gives a conserved quantity, which generates that symmetry and labels states."}
+  - {id: F10, name: Legendre transform,         line: "Trade a variable for its conjugate slope without losing information."}
+  - {id: F11, name: Two-state system,           line: "Two levels and a coupling: splitting, mixing, and oscillation at the splitting frequency."}
+  - {id: F12, name: Inverse-square problem,     line: "A 1/r potential plus angular momentum: effective potential, conic orbits, closed-form spectrum and scattering."}
+  - {id: F13, name: Boltzmann weight and partition sum, line: "Weight each state by exp(-E/kT), sum, and every average is a derivative of the log of the sum."}
+  - {id: F14, name: Counting modes in a box,    line: "States are points on a lattice in k-space; sums become integrals with a density of states."}
+  - {id: F15, name: Perturbation series,        line: "Expand in a small parameter about a solved problem; first order is an average over the unperturbed solution."}
+  - {id: F16, name: Stationary phase,           line: "An integral of a rapidly varying exponential is dominated by its stationary points; the classical limit, rays, WKB, Stirling."}
+  - {id: F17, name: Order parameter and broken symmetry, line: "Below a transition the state picks a direction the laws do not; expand the free energy in that choice."}
+  - {id: F18, name: Scaling and renormalisation, line: "Ask how the description changes when you change the scale; fixed points give power laws and universality."}
+  - {id: F19, name: Linear response and resonance, line: "A weakly driven system answers at the driving frequency with a complex susceptibility that peaks near its natural frequencies."}
+  - {id: F20, name: Scattering amplitude,       line: "What comes out, at what angle and how often: a cross-section computed from an amplitude."}
+  - {id: F21, name: Connection and curvature,   line: "A redundancy in description that varies from point to point needs a connection; its curvature is the physical field."}
+  - {id: F22, name: Mean field and self-consistency, line: "Replace the crowd by its average effect, then demand that the average reproduce itself."}
+  - {id: F23, name: Separation of scales,       line: "Fast variables follow slow ones; average them out to get an effective theory of the slow ones."}
+  - {id: F24, name: Field quanta,               line: "Each mode of a field is an oscillator; its excitations are particles."}
+  - {id: F25, name: Fixed points and stability, line: "Find where nothing changes, linearise around it, and read the fate of small disturbances from the eigenvalues."}
+
+books:
+  - {id: B0, title: "First tools",              units: [U01, U06]}
+  - {id: B1, title: "The linear world",         units: [U07, U09]}
+  - {id: B2, title: "The principle",            units: [U10, U15]}
+  - {id: B3, title: "Fields and light",         units: [U16, U22]}
+  - {id: B4, title: "Chance and heat",          units: [U23, U27]}
+  - {id: B5, title: "Quantum",                  units: [U28, U38]}
+  - {id: B6, title: "Quantum matter",           units: [U39, U45]}
+  - {id: B7, title: "Relativistic quanta",      units: [U46, U53]}
+  - {id: B8, title: "Gravity and the cosmos",   units: [U54, U60]}
+  - {id: B9, title: "The edge",                 units: [U61, U62]}
+
+entry_points:
+  - {id: A, start: U01, for: "School arithmetic only."}
+  - {id: B, start: U07, for: "School calculus and school physics (Newton's laws, energy, simple harmonic motion)."}
+  - {id: C, start: U10, for: "First-year university physics and mathematics (vectors, matrices, Fourier series, vector calculus)."}
+  - {id: D, start: U28, for: "Classical physics to second-year university level; no quantum mechanics yet."}
+  - {id: E, start: U39, for: "A physics degree: quantum mechanics and statistical mechanics at undergraduate level."}
+  - {id: F, start: U46, for: "Graduate core courses done; wants fields, particles, gravity, cosmology."}
+  - {id: G, start: L,   for: "A working physicist changing field: go straight to a Ladder."}
+
+problem_kinds:
+  - {id: estimate,   what: "order-of-magnitude or dimensional answer before any theory"}
+  - {id: derive,     what: "pencil-and-paper derivation or calculation"}
+  - {id: explain,    what: "a qualitative argument, written out"}
+  - {id: compute,    what: "write or modify a short program and interpret its output"}
+  - {id: experiment, what: "a measurement with household materials or a phone"}
+  - {id: data,       what: "analysis of real, openly available data"}
+  - {id: regenerate, what: "blank page: rebuild a named result from the unit's seed card"}
+  - {id: open,       what: "a small open-ended investigation with no single answer"}
+
+techniques:
+  # kinds of reasoning
+  - {id: T01, name: "dimensional analysis"}
+  - {id: T02, name: "order-of-magnitude estimation"}
+  - {id: T03, name: "limiting cases and sanity checks"}
+  - {id: T04, name: "symmetry argument to simplify or forbid"}
+  - {id: T05, name: "scaling argument"}
+  - {id: T06, name: "conservation-law bookkeeping"}
+  - {id: T07, name: "choosing coordinates and frames"}
+  - {id: T08, name: "approximation by expansion in a small parameter"}
+  - {id: T09, name: "graphical and qualitative analysis (energy diagrams, phase portraits, sketches)"}
+  - {id: T10, name: "analogy transfer to a known Form"}
+  - {id: T11, name: "thought experiment and consistency argument"}
+  - {id: T12, name: "uncertainty estimate and error propagation"}
+  - {id: T13, name: "fitting a model to data"}
+  - {id: T14, name: "designing and doing a measurement"}
+  - {id: T15, name: "reading a research paper and reproducing a result"}
+  # mechanics and mathematical methods
+  - {id: T16, name: "free-body and Newton's-law setup"}
+  - {id: T17, name: "solving linear ODEs with complex exponentials"}
+  - {id: T18, name: "Lagrangian setup with constraints"}
+  - {id: T19, name: "Hamiltonian and phase-space methods"}
+  - {id: T20, name: "normal modes and eigenvalue problems"}
+  - {id: T21, name: "effective potential and orbit analysis"}
+  - {id: T22, name: "rigid-body rotation"}
+  - {id: T23, name: "non-inertial frame forces"}
+  - {id: T24, name: "linear stability analysis"}
+  - {id: T25, name: "classical perturbation methods"}
+  - {id: T26, name: "relativistic kinematics with four-vectors and invariants"}
+  - {id: T27, name: "Lorentz transformation of events and fields"}
+  - {id: T28, name: "Fourier analysis"}
+  - {id: T29, name: "separation of variables and eigenfunction expansion"}
+  - {id: T30, name: "Green's function method"}
+  - {id: T31, name: "vector calculus theorems and index notation"}
+  - {id: T32, name: "variational calculus"}
+  - {id: T33, name: "contour integration and residues"}
+  - {id: T34, name: "asymptotic evaluation (saddle point, stationary phase, Stirling)"}
+  - {id: T35, name: "group and representation reasoning"}
+  - {id: T36, name: "tensor calculus on curved space"}
+  # electromagnetism and optics
+  - {id: T37, name: "Gauss's and Ampere's laws with symmetry"}
+  - {id: T38, name: "method of images"}
+  - {id: T39, name: "multipole expansion"}
+  - {id: T40, name: "boundary conditions at interfaces"}
+  - {id: T41, name: "circuit analysis (transients, phasors, impedance)"}
+  - {id: T42, name: "induction and motional emf"}
+  - {id: T43, name: "electromagnetic wave propagation (polarisation, energy flow, media)"}
+  - {id: T44, name: "waveguide and cavity modes"}
+  - {id: T45, name: "radiation from accelerated charges and multipoles"}
+  - {id: T46, name: "interference and diffraction calculation"}
+  - {id: T47, name: "ray optics and imaging"}
+  # thermal and statistical
+  - {id: T48, name: "counting microstates"}
+  - {id: T49, name: "partition-function calculation"}
+  - {id: T50, name: "thermodynamic identities (Maxwell relations, potentials)"}
+  - {id: T51, name: "engine, cycle and process analysis"}
+  - {id: T52, name: "phase and chemical equilibrium"}
+  - {id: T53, name: "quantum-gas calculation with a density of states"}
+  - {id: T54, name: "mean-field theory and Landau expansion"}
+  - {id: T55, name: "renormalisation-group reasoning"}
+  - {id: T56, name: "kinetic and transport estimates"}
+  - {id: T57, name: "stochastic methods (random walk, Langevin, Fokker-Planck)"}
+  # quantum
+  - {id: T58, name: "Dirac-notation algebra (states, operators, commutators)"}
+  - {id: T59, name: "solving one-dimensional Schrodinger problems"}
+  - {id: T60, name: "ladder-operator methods"}
+  - {id: T61, name: "angular-momentum algebra and addition"}
+  - {id: T62, name: "time-independent perturbation theory"}
+  - {id: T63, name: "variational method"}
+  - {id: T64, name: "WKB and tunnelling estimates"}
+  - {id: T65, name: "time-dependent perturbation theory and golden rule"}
+  - {id: T66, name: "two-level dynamics (Rabi, Bloch sphere)"}
+  - {id: T67, name: "identical-particle symmetrisation and exchange"}
+  - {id: T68, name: "scattering calculation (Born, partial waves)"}
+  - {id: T69, name: "density-matrix and entanglement calculation"}
+  - {id: T70, name: "path-integral reasoning"}
+  - {id: T71, name: "second-quantised operator manipulation"}
+  - {id: T72, name: "band-structure calculation"}
+  - {id: T73, name: "linear-response calculation"}
+  # fields and particles
+  - {id: T74, name: "field Lagrangian to equations of motion and Noether currents"}
+  - {id: T75, name: "Feynman-diagram calculation"}
+  - {id: T76, name: "loop and renormalisation reasoning"}
+  - {id: T77, name: "effective-field-theory power counting"}
+  - {id: T78, name: "gauge-symmetry and symmetry-breaking analysis"}
+  - {id: T79, name: "quantum-number bookkeeping for allowed processes"}
+  - {id: T80, name: "nuclear systematics (masses, Q-values, decay rates)"}
+  # gravity, fluids, cosmos
+  - {id: T81, name: "geodesics and conserved quantities in a metric"}
+  - {id: T82, name: "weak-field limit and linearised gravity"}
+  - {id: T83, name: "Friedmann cosmology (distances, ages, thermal history)"}
+  - {id: T84, name: "stellar-structure scaling"}
+  - {id: T85, name: "growth of perturbations and instabilities"}
+  - {id: T86, name: "fluid-dynamics calculation"}
+  - {id: T87, name: "plasma and MHD calculation"}
+  # computation, data, instruments
+  - {id: T88, name: "numerical integration of ODEs"}
+  - {id: T89, name: "numerical linear algebra and FFT"}
+  - {id: T90, name: "numerical solution of PDEs"}
+  - {id: T91, name: "Monte Carlo simulation"}
+  - {id: T92, name: "analysis of real open data"}
+  - {id: T93, name: "statistical inference (Bayes, tests, limits)"}
+  - {id: T94, name: "instrument and detector reasoning (signal, noise, resolution)"}
+  - {id: T95, name: "numerical quadrature, root finding and control of numerical error"}
+  - {id: T96, name: "vector and matrix algebra"}

@@ -1,0 +1,939 @@
+units:
+  - unit: U31
+    ancestry:
+      - what: "Nuclear radius R ~ r0 A^(1/3), nuclear charge/mass numbers, alpha-decay Q-value from mass difference (E=mc^2), needed for the Gamow factor and Geiger-Nuttall fit"
+        where: "Arc 7; Must contain 'Gamow factor; Geiger-Nuttall law'; P8"
+        severity: minor
+        declared_local: false
+      - what: "Gaussian integrals with imaginary or complex coefficients (Fresnel type) and their analytic continuation, for the free propagator and stationary phase"
+        where: "Must contain free K; P4"
+        severity: minor
+        declared_local: true
+      - what: "Photons added to a cavity mode 'in The quantum scale' (U28 lists blackbody/photon quanta but not cavity-mode photon addition)"
+        where: "Arc 2; Rosetta F24"
+        severity: minor
+        declared_local: false
+      - what: "Solar fusion / the Sun's Coulomb barrier ('made exact') relies on a Sun treatment that is not in section 2 (U13/U14/U21 excluded, no solar-physics unit listed)"
+        where: "Arc 7"
+        severity: minor
+        declared_local: false
+      - what: "Lennard-Jones/atomic-interaction depths and size scales for He, Ne, Ar (U26 gives the Lennard-Jones form but no table of parameters)"
+        where: "P1"
+        severity: minor
+        declared_local: false
+      - what: "Trotter/short-time factorisation of e^{-beta H} into kinetic and potential kernels"
+        where: "P6, Arc 6"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Schrodinger vs Heisenberg pictures: Must contain gives only Heisenberg equations and x(t); no statement of the equivalence or a worked change of picture although 'Reader can afterwards' promises it"
+        - "Squeezed states: Must contain reduces to 'idea'; no formula (squeeze operator or variances), no problem; only artifact S1"
+      extra:
+        - "Stirling's formula and its first correction (not named in Teaches)"
+        - "Geiger-Nuttall law and alpha-decay data analysis (not in Teaches)"
+        - "Sun's Coulomb barrier (Arc 7) has no Must-contain item"
+    ambiguity:
+      - where: "P1"
+        issue: "Only the He-He well depth (1 meV) and 0.3 A confinement are given; Ne and Ar depths and confinement lengths are not, so the builder must invent or look up values (a frontier-style data choice not flagged)."
+      - where: "P6"
+        issue: "'short-imaginary-time kernel' on a grid is not specified (Trotter split? which potential? grid spacing). Builder must choose and teach the Trotter formula, which is not in Must contain."
+      - where: "P7"
+        issue: "V = mg|x| exact energies are 'given' as Airy zeros but the pack does not say the even/odd (Ai' / Ai) assignment or the numeric values; 'bouncing particle' half-line versus |x| is ambiguous."
+      - where: "P8"
+        issue: "Requires NNDC NuDat data; no frozen data set or fallback is specified, and the nuclear radius needed for the Gamow slope is not provided."
+      - where: "Hand-offs U40"
+        issue: "Promises saddle-point evaluation of free energies for mean-field theory, but the unit teaches only one-variable steepest descent; multivariable/ field saddle points are absent."
+      - where: "Hand-offs U46/U48"
+        issue: "Promises a path integral for fields; unit contains one-particle path integral only (acceptable as seed) but 'field modes as oscillators' has no content beyond Rosetta F24."
+      - where: "Arc 7 / Must contain WKB"
+        issue: "Connection formulas are 'stated' with no derivation level named (Airy matching needs Airy function asymptotics); builder must decide how much to prove."
+    seeds:
+      must_contain: 8
+      rebuildable: 6
+      not_rebuildable:
+        - item: "WKB, validity |d lambda/dx| << 1, connection formulas stated"
+          missing: "The Airy-function matching at turning points and the resulting phase pi/4 (the origin of the 1/2 in n+1/2) are not in the seed"
+        - item: "Gamma ~ nu e^{-2 int kappa dx}; Gamow factor; Geiger-Nuttall law"
+          missing: "Coulomb-barrier integral result, nuclear radius R = r0 A^(1/3), attempt frequency nu and the Z/sqrt(Q) form of the law"
+  - unit: U32
+    ancestry:
+      - what: "Antilinear operators / complex conjugation operator K and the explicit form Theta = exp(-i pi J_y/hbar) K"
+        where: "Arc 7; Must contain 'time reversal as antiunitary'"
+        severity: minor
+        declared_local: false
+      - what: "Spectroscopic labels 1s, 2p, 3d and hydrogen orbital states (hydrogen is U33's content; U28 has only Bohr n)"
+        where: "P5"
+        severity: minor
+        declared_local: false
+      - what: "Spherical-tensor basis T^k_q and the conversion of Cartesian vector components (x+iy) to it"
+        where: "Must contain tensor operators; P5"
+        severity: minor
+        declared_local: false
+      - what: "Schur's lemma / block-diagonal operator commuting with a representation"
+        where: "Rosetta F02"
+        severity: minor
+        declared_local: false
+      - what: "Conjugacy classes and class functions, needed for characters; symmetric-square character formula chi(g^2) for P7 exchange symmetry"
+        where: "Must contain characters; P7"
+        severity: minor
+        declared_local: false
+      - what: "Nuclear magneton and neutron magnetic moment as a quantity"
+        where: "P3"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home:
+        - "Conservation laws in QM and symmetries as unitary operators are present; nothing missing from Teaches except explicit 'Wigner D-matrices for general j' (only d^{1/2} written out)"
+      extra:
+        - "Neutron interferometry experiment (Arc 1, P3) not in Teaches"
+        - "Hand-off to U34 'Lande projection via Wigner-Eckart': projection theorem is not in Must contain"
+        - "Hand-off to U35 'exchange symmetry as a permutation operator': permutation operators are not taught"
+    ambiguity:
+      - where: "P5"
+        issue: "Ratio <2p,1|x+iy|1s> / <2p,0|z|1s> depends on convention for T^1_q (factor -sqrt2 vs sqrt2); builder not told which phase convention (Condon-Shortley) to fix; labels 1s/2p unexplained."
+      - where: "P7"
+        issue: "Which pieces of 1 x 1 are symmetric under exchange cannot be read from characters of the rotation group alone without the symmetric-square formula; the task says 'use characters'."
+      - where: "Arc 7"
+        issue: "Derivation that Theta^2 = -1 for half-integer spin is named but no route given at this level (needs explicit spin-1/2 time reversal)."
+      - where: "P6"
+        issue: "Asks about 'odd number of electrons' systems; many-electron time reversal Theta^2 = (-1)^N is not in Must contain."
+      - where: "Hand-offs U34, U35"
+        issue: "Promise Lande projection (projection theorem) and permutation operators, neither contained in the unit."
+    seeds:
+      must_contain: 8
+      rebuildable: 6
+      not_rebuildable:
+        - item: "Tensor operators of rank k; Wigner-Eckart"
+          missing: "The definition of a spherical tensor operator ([J_z,T_q] = q T_q and [J_pm,T_q] relations) is not in the seed"
+        - item: "Characters chi_j(theta) = sin((j+1/2)theta)/sin(theta/2); decomposition of products"
+          missing: "chi = Tr D(theta) = sum_m e^{i m theta}, class-function property and geometric-sum step"
+  - unit: U33
+    ancestry:
+      - what: "Positron, muon and their masses (positronium, muonic hydrogen); muon/electron mass ratio not given anywhere in section 2"
+        where: "Arc/Must contain scaling; P1"
+        severity: minor
+        declared_local: false
+      - what: "Laguerre polynomials / explicit radial solution beyond n<=2 and the 3D-oscillator radial solution in (n_r, l)"
+        where: "P5 matching Cartesian levels to (n_r,l); Arc 5"
+        severity: minor
+        declared_local: false
+      - what: "Quantum (operator-ordered) Laplace-Runge-Lenz vector; U11 has only the classical vector"
+        where: "Must contain accidental degeneracy; Arc 4"
+        severity: minor
+        declared_local: true
+      - what: "Counting states in a Landau level needs periodic boundary conditions on a finite sheet to quantise k_y"
+        where: "Must contain Landau levels; P6"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home: []
+      extra:
+        - "Rydberg atoms and n=100 size (P1) are scaling only; not in Teaches but harmless"
+        - "Hand-off U37 'Coulomb as the limit of screened scattering' has no content in the unit (P3 is about bound levels, no scattering)"
+        - "Hand-off U34 'Aharonov-Bohm as the first geometric phase' promises geometric-phase framing not developed here"
+    ambiguity:
+      - where: "P1"
+        issue: "Zeeman shift of the 656 nm line in 1 T: the line is the n=3 to 2 transition with spin, whereas the unit only teaches the normal Zeeman effect Delta E = mu_B B m_l (anomalous deferred to U34). Task must say to treat it as an order-of-magnitude shift ignoring spin, else the builder will get a wrong pattern."
+      - where: "P1"
+        issue: "Muon mass and positron are needed but not given."
+      - where: "Must contain accidental degeneracy"
+        issue: "Quantum LRL 'commutes with H' is only stated; the explicit operator is not given, so builder cannot say what is stated versus shown."
+      - where: "P3"
+        issue: "Shooting for 3s-3p-3d needs separate runs for l=0,1,2 with the units (a0/lambda) and the energy window specified; not given."
+      - where: "Hand-off U36 'hydrogen matrix elements'"
+        issue: "Unit computes radial functions for n<=2 but no dipole matrix elements; U36 may assume them."
+    seeds:
+      must_contain: 8
+      rebuildable: 7
+      not_rebuildable:
+        - item: "Accidental degeneracy: quantum Laplace-Runge-Lenz vector commutes with H; SO(4) stated"
+          missing: "The explicit operator form of the Runge-Lenz vector (symmetrised p x L minus mu k r-hat) and the fact that its conservation is exact for 1/r; seed line 4 gives only the slogan"
+  - unit: U34
+    ancestry:
+      - what: "Projection theorem for vector operators within a j multiplet (vector model) to get g_J; U32 hand-off promises it but U32's Must contain does not contain it"
+        where: "Must contain Zeeman weak field; P4"
+        severity: minor
+        declared_local: false
+      - what: "Proton/nuclear magnetic moment, nuclear spin, Fermi contact interaction (delta-function in magnetisation), giving the 5.9 ueV hyperfine value"
+        where: "Must contain hyperfine; Arc 5; P1"
+        severity: minor
+        declared_local: false
+      - what: "Hydrogen expectation values <1/r>, <1/r^2>, <1/r^3> for general n,l (U33 gives radial functions only for n<=2)"
+        where: "Must contain fine structure E_nj"
+        severity: minor
+        declared_local: false
+      - what: "Beta decay of tritium (nucleus, He-3 daughter, sudden approximation of the nuclear charge change)"
+        where: "Arc 7; Must contain sudden approximation"
+        severity: minor
+        declared_local: false
+      - what: "Sum over continuum states / Dalgarno-Lewis method for ground-state polarisability 9/2 a0^3"
+        where: "Must contain Stark effect"
+        severity: minor
+        declared_local: false
+      - what: "Thomas precession factor and the Darwin term (stated only)"
+        where: "Arc 5"
+        severity: minor
+        declared_local: true
+      - what: "Density of final states for a continuum (box normalisation) used in the golden rule; Dirac delta as limit of sin^2 kernel"
+        where: "Must contain golden rule; P6"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "van der Waals interaction (in Teaches, Arc 4 beat, Reader-can-afterwards) has no Must-contain bullet and no problem; the C6 result and its derivation are unplaced"
+      extra:
+        - "Asymptotic series divergence (P5) is not in Teaches"
+        - "Hand-off U35 'Born-Oppenheimer as adiabatic separation' has no content in the unit"
+        - "Hand-off U36 'AC Stark shift at second order' needs second-order harmonic perturbation theory which is not in Must contain"
+    ambiguity:
+      - where: "Must contain fine structure E_nj"
+        issue: "Formula for general n is required but no route is given at this level (needs <r^-k> for all n,l); builder will either quote it or derive only n=2. Must say which."
+      - where: "Must contain Stark polarisability 9/2 a0^3"
+        issue: "No method named (second-order sum over continuum states needs Dalgarno-Lewis or variational); no problem covers it."
+      - where: "P2"
+        issue: "Relating the first-order energy shift to the pendulum theta0^2/16 requires the step from E(n) to frequency (dE/dn = hbar omega) and the sign/size of the x^4 coefficient from sin; neither is spelled out."
+      - where: "P4"
+        issue: "'Sketch how the six 2p levels move' needs the intermediate-field matrix (diagonalisation) which is not in Must contain; only weak and strong limits are."
+      - where: "P1"
+        issue: "Hyperfine estimate by dimensions alone requires the proton magnetic moment and a|psi(0)|^2 scale; builder must supply them."
+      - where: "Hand-offs U35, U36"
+        issue: "Born-Oppenheimer and second-order AC Stark shift are promised but absent."
+      - where: "Must contain Landau-Zener"
+        issue: "Formula only quoted; seed also only quotes it; P7 compares numerics to it, which is fine, but the pack never says whether a derivation is expected."
+    seeds:
+      must_contain: 11
+      rebuildable: 8
+      not_rebuildable:
+        - item: "Stark effect: n=2 splitting and ground-state polarisability (9/2) a0^3"
+          missing: "Second-order sum over all states (continuum included) for the polarisability; Dalgarno-Lewis or variational trick"
+        - item: "Fine structure: E_nj formula, relativistic, spin-orbit and Darwin terms"
+          missing: "Expectation values <r^-k> for general n,l, the Thomas factor, the Darwin delta-function term and their combination into E_nj"
+        - item: "Hyperfine I.S, 5.9 ueV, 21 cm"
+          missing: "Proton magnetic moment and the contact-interaction coefficient with |psi(0)|^2"
+  - unit: U35
+    ancestry:
+      - what: "Closed-form overlap, Coulomb and exchange integrals of two 1s orbitals as functions of proton separation R (H_AA, H_AB, S) and the Heitler-London integrals; no earlier unit supplies them"
+        where: "P7 'using the given integrals'; Must contain H2+ LCAO and H2 Heitler-London"
+        severity: minor
+        declared_local: false
+      - what: "Spectroscopic wavenumber (cm^-1) as an energy unit, and infrared spectroscopy conventions"
+        where: "P8, P9, D2"
+        severity: minor
+        declared_local: false
+      - what: "Why 4s fills before 3d (penetration and screening in a many-electron atom); only empirical aufbau order is stated"
+        where: "Arc 4; Must contain 's-d competition'"
+        severity: minor
+        declared_local: false
+      - what: "Electric field from a spherically symmetric charge cloud (shell theorem) to build the Hartree potential"
+        where: "P6"
+        severity: minor
+        declared_local: true
+      - what: "Spin-statistics theorem"
+        where: "Must contain exchange operator"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home:
+        - "jj coupling: named in Teaches and Must contain but has no beat content, no problem and no seed line"
+        - "Franck-Condon principle: no problem tests it correctly (P8 misuses it) and Arc 7 only names it"
+      extra:
+        - "Heisenberg exchange form and ferromagnetism (hand-off to U43) are named but not derived"
+        - "Hand-off U42 'Hartree-Fock with exchange' needs the Fock exchange term, which the unit only names"
+    ambiguity:
+      - where: "P8"
+        issue: "Asks why 'vibrational absorption bands are broad in Franck-Condon envelopes'. Franck-Condon envelopes belong to electronic (vibronic) transitions, not infrared vibrational bands; the task mixes the two and the builder will guess."
+      - where: "P7"
+        issue: "'the given integrals' are not given anywhere in the pack; builder must produce the analytic H_AA(R), H_AB(R), S(R) or a table."
+      - where: "Arc 1 vs P1"
+        issue: "Arc says first fifty elements, P1 says Z = 1 to 56; and the NIST download has no frozen fallback beyond '20 values supplied' (not specified which)."
+      - where: "Must contain / P4 notation"
+        issue: "J appears as direct integral (E0 + J +- K), as J_ex in the Heisenberg form and as total angular momentum J in term symbols; sign of K for singlet versus triplet is not stated explicitly."
+      - where: "Arc 5 / P6"
+        issue: "Hartree for helium 1s^2: whether to exclude the electron's self-interaction (factor 1/2 of the charge) is not stated; a naive loop gives the wrong energy."
+      - where: "P5"
+        issue: "Enumerating allowed LS terms of p^2 and p^4 requires a counting method (M_L, M_S table) not in Must contain."
+      - where: "P9 / seed 7"
+        issue: "Line positions of P and R branches ignore anharmonicity and vibration-rotation coupling; the pack does not say that B is taken equal in v=0 and v=1."
+    seeds:
+      must_contain: 11
+      rebuildable: 9
+      not_rebuildable:
+        - item: "Central field; aufbau order; s-d competition; shell closures"
+          missing: "The empirical filling order (1s 2s 2p 3s 3p 4s 3d...) and the penetration argument for 4s below 3d; not derivable from seed line 4"
+        - item: "Hartree self-consistent field (Hartree-Fock named)"
+          missing: "The Hartree potential (charge density of the other electrons, no self-interaction) and the iteration; no seed line carries it"
+  - unit: U36
+    ancestry:
+      - what: "Quantised single-mode electric field E = E_vac (a + a-dagger), E_vac = sqrt(hbar omega / 2 eps0 V), needed for the Jaynes-Cummings coupling g and the vacuum Rabi splitting"
+        where: "Arc 6, Must contain Jaynes-Cummings; Rosetta F24"
+        severity: minor
+        declared_local: false
+      - what: "Equation of motion of the density matrix (von Neumann equation) plus phenomenological decay terms (T1 = 1/Gamma, T2 = 2/Gamma); U29 gives the density matrix only as a first look and U38 is where it is developed"
+        where: "Arc 5; Must contain optical Bloch equations with decay"
+        severity: minor
+        declared_local: true
+      - what: "Second-order coherence function g2 and the photon-number distribution of thermal light (Bose-Einstein occupation of a mode)"
+        where: "Must contain g2(0) = 2, 1, 0; Arc 7"
+        severity: minor
+        declared_local: false
+      - what: "Magnetic-dipole transition rate (matrix element of mu_B S) for the 21 cm line lifetime 10^7 years"
+        where: "P3; Must contain forbidden lines"
+        severity: minor
+        declared_local: false
+      - what: "Rubidium and sodium atomic data (linewidth, dipole matrix element, saturation intensity, vapour pressure at room temperature, collision cross-section) for P2, P5, P7"
+        where: "P5, P7"
+        severity: minor
+        declared_local: false
+      - what: "Projection noise / quantum shot noise and Allan-type fractional frequency uncertainty (stability ~ 1/(Q sqrt(N)))"
+        where: "Must contain Ramsey method; P4"
+        severity: minor
+        declared_local: false
+      - what: "Doppler-cooling heating term (random-walk momentum diffusion from spontaneous emission) behind the limit hbar Gamma / 2"
+        where: "Must contain Doppler limit"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Evaporative cooling: named in Teaches, Arc 6 and Must contain as one word; no mechanism, number or problem"
+        - "Magneto-optical trap: named only; no beat explains the position-dependent force"
+        - "Jaynes-Cummings: Must contain bullet only; no problem, no seed line and no worked energy-level derivation beyond sqrt(n+1)"
+      extra:
+        - "Hand-off U38 'atoms and ions as qubits' has no content in the unit"
+        - "Larmor-based estimate of lifetime ~ alpha^3 omega (Arc 2) is not in Must contain"
+    ambiguity:
+      - where: "P3"
+        issue: "'Explain why the 21 cm line lives about 10^7 years' needs the magnetic-dipole analogue of A; no formula or matrix element is given and the unit teaches only the E1 rate."
+      - where: "P7"
+        issue: "Trap depth for 1 mW, 1 um waist, 100 nm red of 780 nm: needs rubidium Gamma or dipole moment, both fine-structure lines (D1 and D2), and the beam intensity formula I = 2P/pi w^2; rotating-wave approximation is poor at this detuning (about 13 percent of the carrier). None are specified."
+      - where: "P6"
+        issue: "'for given Omega, Delta, Gamma' leaves the numerical values to the builder; no initial state and no time span are given; the compare-with-formula step needs convention agreement for s versus Omega^2/Gamma^2."
+      - where: "P5"
+        issue: "Pressure width for the sodium lamp and Rb cell needs vapour pressure and cross-section data not provided; 'low-pressure street lamp' has no stated pressure."
+      - where: "P1"
+        issue: "Phone-camera spectra of a CD grating cannot reach the stated line widths; the 'instrumental resolution' task is fine but the required deliverable (figures) is not specified, and the experiment cannot be built or checked by a builder."
+      - where: "Arc 2 / P2"
+        issue: "Arc states decay rate ~ alpha^3 omega (nanoseconds) but this is not a Must-contain item and the derivation from Larmor's formula is not requested."
+      - where: "Hand-off U38"
+        issue: "Promises qubits-from-atoms framing; none present."
+      - where: "Volatile references"
+        issue: "Five frontier placeholders listed (clocks, nuclear clock, tweezer arrays) with no beat saying where each goes; Arc 8 says only 'the frontier'."
+    seeds:
+      must_contain: 11
+      rebuildable: 7
+      not_rebuildable:
+        - item: "RWA; optical Bloch equations with decay; steady-state excited population"
+          missing: "The density-matrix equations with decay terms (T1 = 1/Gamma, T2 = 2/Gamma) and the RWA form of the driven Hamiltonian; seed line 4 gives only the result"
+        - item: "Jaynes-Cummings; sqrt(n+1) Rabi frequencies; vacuum Rabi splitting 2g"
+          missing: "The model Hamiltonian, the coupling g = d E_vac / hbar, the vacuum field amplitude; no seed line covers it"
+        - item: "Ramsey method; clock stability ~ 1/(Q sqrt(N)); caesium definition of the second"
+          missing: "Projection-noise argument for 1/sqrt(N) and the caesium hyperfine frequency 9 192 631 770 Hz"
+        - item: "g2(0) = 2, 1, 0"
+          missing: "Definition g2 = <a-dagger a-dagger a a>/<a-dagger a>^2 and the thermal photon-number distribution"
+  - unit: U37
+    ancestry:
+      - what: "Symmetrisation postulate: identical bosons have symmetric and identical fermions antisymmetric states (spin-statistics as a given). Taught in U35 which is explicitly NOT a prerequisite and not in section 2; U37 Teaches lists only 'scattering of identical particles'"
+        where: "Arc 7; Must contain identical bosons and fermions; P7"
+        severity: blocking
+        declared_local: false
+      - what: "Plane-wave expansion e^{ikz} = sum (2l+1) i^l j_l(kr) P_l(cos theta) (needed for partial waves); U17 gives Bessel and Legendre functions but not this expansion"
+        where: "Must contain partial waves f = (1/k) sum ...; Arc 4"
+        severity: minor
+        declared_local: false
+      - what: "Babinet's principle (hair as complement of a slit) for P3"
+        where: "P3"
+        severity: minor
+        declared_local: false
+      - what: "Proton and nuclear charge radii and argon atomic radius for estimating l_max"
+        where: "P1"
+        severity: minor
+        declared_local: false
+      - what: "Yukawa potential and screened Coulomb potential as models"
+        where: "Arc 3; P2"
+        severity: minor
+        declared_local: true
+      - what: "Resonant ansatz tan delta = (Gamma/2)/(E_r - E) for a phase shift passing through pi/2"
+        where: "Must contain Breit-Wigner; Arc 5"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home: []
+      extra:
+        - "Ramsauer-Townsend minimum appears in Must contain and Arc but not in Teaches"
+        - "Hand-off U41 'structure factor as form factor' of a lattice: the unit contains single-centre form factors only, no lattice sum or structure factor"
+        - "Hand-off U42 'scattering length as single parameter of cold-atom interactions' implies a pseudopotential or contact interaction, which is not in the unit"
+        - "Hand-off U48 'relativistic unitarity and invariant amplitude' has no home here"
+    ambiguity:
+      - where: "P5"
+        issue: "An attractive square well gives only broad, virtual-state-like p-wave structure; a clean p-wave Breit-Wigner resonance needs a barrier. As specified the builder may be unable to produce a fit-able resonance in the same well that gives the Ramsauer minimum."
+      - where: "P7"
+        issue: "'using a given f(theta)' - no f is given; for alpha-alpha and electron-electron the Coulomb amplitude with its phase matters; builder must decide whether to use Born/Rutherford and ignore the Coulomb phase."
+      - where: "P1"
+        issue: "Values for target radii (argon, lead nucleus, proton) are not given; the 100 MeV electron needs relativistic k."
+      - where: "P3"
+        issue: "Physical experiment (laser, hair, wall): the 'nuclear form factor first zero' analogue is mentioned without saying which zero (single slit minimum) corresponds; hair width not given."
+      - where: "Must contain Born validity"
+        issue: "Validity is listed without a criterion; builder must guess (V0 m R^2/hbar^2 << 1 versus high energy)."
+      - where: "Hand-offs U41, U42, U48"
+        issue: "Promises of structure factor, contact interaction and relativistic amplitude are not backed by content."
+    seeds:
+      must_contain: 9
+      rebuildable: 8
+      not_rebuildable:
+        - item: "Breit-Wigner sigma_l; lifetime hbar/Gamma; Ramsauer-Townsend minimum"
+          missing: "The resonance form of the phase shift (cot delta linear in E near E_r) giving the Lorentzian in E, and the width-lifetime relation; seed line 5 says only 'delta through pi/2 => Breit-Wigner'"
+  - unit: U38
+    ancestry:
+      - what: "Number theory behind Shor (modular arithmetic, order finding, continued fractions) - only the idea is required"
+        where: "Arc 7; Must contain 'what Shor threatens'"
+        severity: minor
+        declared_local: true
+      - what: "Pauli group and stabiliser formalism (commuting Pauli products, syndrome as eigenvalue); section 2 has Pauli matrices only"
+        where: "Arc 8; Teaches 'stabiliser ideas'"
+        severity: minor
+        declared_local: false
+      - what: "Split-step / product-formula evolution (Trotter) as a method; U30's split-step is NOT in this reader's ancestry (U30-U37 excluded)"
+        where: "Must contain Trotter; P6"
+        severity: minor
+        declared_local: true
+      - what: "Collisional decoherence model: each gas collision that resolves the separation destroys the coherence (de Broglie wavelength of the gas vs separation 10 um); kinetic-theory collision rate for a micron grain"
+        where: "Arc 2; P1"
+        severity: minor
+        declared_local: false
+      - what: "Loophole-free Bell tests and device-independent QKD (frontier items)"
+        where: "Volatile references"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home:
+        - "Stabiliser formalism and threshold: Teaches says 'stabiliser and threshold ideas'; Must contain has only the three-qubit code and 'threshold idea'; stabilisers appear only in Arc 8"
+        - "Interpretations of quantum mechanics (a map): Arc 5 only, no Must contain item, no problem, no seed line"
+        - "Generalised measurement (POVM) and Lindblad form: in Must contain but no problem and no seed line exercise them"
+      extra:
+        - "Hand-off U44 'area law' of entanglement entropy: the unit has no area law (no extended system) - promise without home"
+        - "Hand-off U61 'information problem' has no content here"
+    ambiguity:
+      - where: "P6"
+        issue: "H = J Sigma sigma_z sigma_z + h Sigma sigma_x for three spins: open chain or ring, sign conventions and values of J, h, t are unspecified; the stated 1/n error law holds only for first-order splitting."
+      - where: "P8"
+        issue: "The three-qubit code protects only bit flips; the task does not say phase errors are ignored, nor what 'concatenating below that point' means for a code that fails on phase noise. Threshold of this toy code is p = 1/2, which is not a realistic threshold and may mislead."
+      - where: "P1"
+        issue: "No model of decoherence time is given (rate equals collision rate? scattering of molecules with thermal de Broglie wavelength much shorter than 10 um). Builder must supply the assumption; molecule cross-section and speed not given."
+      - where: "Must contain POVM"
+        issue: "'unambiguous discrimination of two non-orthogonal states' is listed without a problem, a worked construction, or a success-probability formula."
+      - where: "Arc 5"
+        issue: "Interpretations 'one-page map' has no list of which interpretations or how to avoid taking sides; builder will guess."
+      - where: "Must contain Lindblad"
+        issue: "Lindblad is 'stated' but T1, T2 on the Bloch ball require choosing the jump operators; the pack does not say which (sigma_minus, sigma_z)."
+      - where: "Hand-off U44"
+        issue: "Area law is promised but the unit has no spatial or many-body system."
+      - where: "P3"
+        issue: "Photon-polarisation versus spin-1/2 correlation (E = cos 2 theta versus -cos theta) conventions not fixed; Arc 1 uses photons, Must contain uses singlet."
+    seeds:
+      must_contain: 11
+      rebuildable: 7
+      not_rebuildable:
+        - item: "POVMs; unambiguous discrimination of two non-orthogonal states"
+          missing: "The POVM definition and the explicit three-element construction with its success probability; no seed line"
+        - item: "Lindblad equation; T1, T2 on the Bloch ball"
+          missing: "The Lindblad form itself and the choice of jump operators; seed line 6 is only the slogan"
+        - item: "Deutsch-Jozsa; Grover (pi/4) sqrt(N); what Shor threatens"
+          missing: "Oracle definition, Hadamard interference trick, Grover diffusion operator and the rotation angle; no seed line"
+        - item: "BB84; intercept-resend gives 25% errors"
+          missing: "The protocol (two bases, sifting) and the 1/2 x 1/2 error count; no seed line"
+  - unit: U39
+    ancestry:
+      - what: "Riemann zeta function values zeta(3/2), zeta(3), zeta(2) and Bose integrals Gamma(s) zeta(s); U23 gives Gamma function but not zeta"
+        where: "Must contain BEC; P6"
+        severity: minor
+        declared_local: false
+      - what: "Lane-Emden / polytrope structure (n = 3) needed for the coefficient 1.4 solar masses; scaling alone gives only the order of magnitude"
+        where: "Must contain white dwarf 'about 1.4 solar masses'; P5 'evaluate it'"
+        severity: minor
+        declared_local: false
+      - what: "Electron-positron pair statistics: antiparticle states, g-factors, chemical potential of antiparticles (mu_e+ = -mu_e-)"
+        where: "Arc 8; P7"
+        severity: minor
+        declared_local: true
+      - what: "Nuclear composition and the electron fraction per nucleon (mu_e = 2) in a white dwarf"
+        where: "Must contain M_Ch; P1, P5"
+        severity: minor
+        declared_local: false
+      - what: "Stellar parameters (Sun's mass and radius, central pressure scale) for the Sun-corpse estimate"
+        where: "Arc 6; P5"
+        severity: minor
+        declared_local: false
+      - what: "Landau diamagnetism (orbital quantisation of free electrons in B) is quoted; U33 gives Landau levels but the derivation is not in this unit"
+        where: "Must contain chi_L = -chi_P/3"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home: []
+      extra:
+        - "Hand-off U52 'the nucleus as a Fermi gas; degeneracy in neutron stars' has no content in the unit (no nucleon gas problem, no neutron-star pressure)"
+        - "Radiation pressure P = u/3 and the CMB are not in Teaches"
+        - "2D harmonic-trap Bose gas (P6) is not in Must contain, which gives only the 3D-trap formula"
+    ambiguity:
+      - where: "P6"
+        issue: "Asks for a 2D harmonic trap and a 3D/2D box; Must contain gives only the 3D trap T_c formula, so the 2D-trap result (zeta(2)) is not specified; also continuum approximation versus discrete levels (finite N) is not stated."
+      - where: "P5"
+        issue: "'evaluate it' for the Chandrasekhar mass: scaling gives only an order-of-magnitude coefficient; the pack states 1.4 solar masses as if derivable. Builder must say which coefficient is quoted and why."
+      - where: "P1"
+        issue: "Electron density in a white dwarf from 10^9 kg/m^3 needs mu_e; temperature of the copper electrons and of the white dwarf are not given."
+      - where: "P3"
+        issue: "COBE/FIRAS table from NASA LAMBDA with 'ten fallback points supplied' - which ten, with what errors, is unspecified; fit with uncertainty needs covariance information not in the fallback."
+      - where: "P7"
+        issue: "'above 10^10 K' plasma energy density needs g* = 2 + 7/8 x 4 = 11/2 and the assumption mu = 0 for e+/e-; neither is stated, and 'same number of states' is ambiguous (spin versus particle/antiparticle)."
+      - where: "Hand-off U52"
+        issue: "Nuclear Fermi gas and neutron star degeneracy promised but absent."
+      - where: "Arc 5"
+        issue: "'Landau diamagnetism quoted as -1/3 of Pauli' - no statement whether bookkeeping of spin g-factor 2 and effective mass is expected."
+    seeds:
+      must_contain: 8
+      rebuildable: 6
+      not_rebuildable:
+        - item: "E_F, degeneracy pressure, Sommerfeld expansion C = (pi^2/2) N k T/T_F, chi_P = mu0 mu_B^2 g(E_F)/V"
+          missing: "The Sommerfeld expansion lemma (integral of phi f = integral of phi + (pi^2/6)(kT)^2 phi') and the integral value pi^2/12 / pi^2/6; seed line 4 only says a shell of thickness kT responds"
+        - item: "White dwarf R ~ M^(-1/3), P ~ n^(4/3), M_Ch ~ (hbar c/G)^(3/2)/(mu_e m_p)^2 and 1.4 solar masses"
+          missing: "Numerical coefficient 1.4 requires the n = 3 polytrope (Lane-Emden) constant or a memorised value; scaling reproduces only the order of magnitude"
+  - unit: U40
+    ancestry:
+      - what: "Surface tension and capillarity (surface energy sigma of a droplet interface, supersaturation and Kelvin relation); U09 has hydrostatics and viscosity but not surface tension"
+        where: "Must contain nucleation r* = 2 sigma/Delta g; P1"
+        severity: minor
+        declared_local: false
+      - what: "Heterogeneous nucleation on a wetted solid grain (spherical-cap geometry, contact angle)"
+        where: "P1 'dust grain that is already wet'"
+        severity: minor
+        declared_local: false
+      - what: "Dirac delta and Green's function of (-nabla^2 + xi^-2) to turn the Landau gradient free energy into the real-space Ornstein-Zernike correlation; U16 (delta function, Green's function) is not in section 2"
+        where: "Arc 5; Must contain Ornstein-Zernike; P4"
+        severity: minor
+        declared_local: false
+      - what: "Markov chains and detailed balance as a theory (U27 not an ancestor); only Monte Carlo sampling from U23"
+        where: "Must contain Metropolis rule and detailed balance"
+        severity: minor
+        declared_local: true
+      - what: "Functional derivative / minimising a free-energy functional of a field m(x) (calculus of variations is in U10, field version not)"
+        where: "Arc 5; Must contain Landau gradient term; P4"
+        severity: minor
+        declared_local: false
+      - what: "Binder cumulant definition and finite-size scaling collapse"
+        where: "Must contain Binder cumulant; P7"
+        severity: minor
+        declared_local: false
+      - what: "Vortices in a superfluid or XY order parameter: winding number and circulation quantisation (U09 gives Kelvin circulation only)"
+        where: "Arc 7; P6"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home:
+        - "Simulated annealing: in Teaches and Arc 8, but only a clause in P7; no Must-contain item, no definition of a schedule, no seed line"
+      extra:
+        - "Fractal dimension of the spanning cluster (P8) is not in Must contain"
+        - "Heterogeneous nucleation (P1) is not in Must contain"
+        - "Hand-off U43 'Landau theory with a complex order parameter': Must contain treats scalar and XY only"
+        - "Hand-off U45 'Landau expansions for liquid crystals, Ising language for the Hopfield model': neither present"
+    ambiguity:
+      - where: "P9"
+        issue: "Asks to derive nu = 1/y_t 'from the scaling form' but the seed card has no scaling form (it states only 'b^y, y>0 relevant, nu = 1/y_t'); a seed-only rebuild is impossible as stated."
+      - where: "P5"
+        issue: "Migdal-Kadanoff recursion for the square lattice is not given; builder must derive bond-moving then decimation (K' = tanh^-1 tanh^2(2K)) and the resulting nu (about 1.34, not 1); the pack says only 'compare with nu = 1'."
+      - where: "P7"
+        issue: "L = 8, 16, 32 is too small for a trustworthy nu from the susceptibility-peak shift; number of sweeps, equilibration, how to define the peak not given; 'compare quench with anneal' has no quantitative target."
+      - where: "P1"
+        issue: "'dust grain already wet' - contact angle and film thickness absent; barrier on a wet grain could be zero or reduced by a geometric factor; builder cannot tell."
+      - where: "Arc 6 / Must contain"
+        issue: "Power counting y_r = 2, y_u = 4 - d needs field rescaling phi -> b^{(2-d)/2} phi; not in a problem or seed line."
+      - where: "P6"
+        issue: "T_KT from one vortex gives k_B T = pi J / 2 only if the vortex-core entropy is 2 ln(L/a); the pack does not tell the builder to count the entropy that way, and the Must-contain formula (pi J - 2 k T) ln(L/a) is given without derivation level."
+      - where: "Must contain Rushbrooke and Widom"
+        issue: "No problem exercises the scaling relations; both are bullets only."
+      - where: "Hand-offs U43, U45"
+        issue: "Complex order parameter, liquid crystals and Hopfield-model Ising language are promised but not contained."
+    seeds:
+      must_contain: 9
+      rebuildable: 7
+      not_rebuildable:
+        - item: "Scaling form f(t,h) = b^-d f(b^{y_t} t, b^{y_h} h); nu = 1/y_t; Rushbrooke and Widom"
+          missing: "The scaling (homogeneity) hypothesis itself and the derivatives that give alpha, beta, gamma, delta; seed 6 states only the eigenvalue rule"
+        - item: "Metropolis rule, Binder cumulant, site percolation p_c ~ 0.593"
+          missing: "The cumulant definition U = 1 - <m^4>/(3<m^2>^2) and the numerical threshold; no seed line"
+  - unit: U41
+    ancestry:
+      - what: "Stress and strain tensors, Hooke's law in three dimensions with Lame constants, and the elastic wave equation giving c_L and c_T (U13 gives tensors only as a first look and the inertia tensor)"
+        where: "Must contain isotropic elasticity; Arc 4"
+        severity: minor
+        declared_local: true
+      - what: "Bravais lattice classification, point-group and space-group symmetry of crystals, conventional versus primitive cells, Miller indices"
+        where: "Arc 2; P2 indexing; Must contain extinctions"
+        severity: minor
+        declared_local: false
+      - what: "Powder diffraction method and Cu K-alpha wavelength 1.54 A (U35 gives K-alpha energy scaling only)"
+        where: "P2"
+        severity: minor
+        declared_local: false
+      - what: "Semiconductor device physics data (intrinsic carrier density of Si, band gap 1.12 eV, mobilities, minority-carrier lifetime, solar spectrum and photon flux above the gap)"
+        where: "P7; Must contain n_i, diode law"
+        severity: minor
+        declared_local: false
+      - what: "Bonding types and cohesive-energy scales (ionic, covalent, metallic, van der Waals, hydrogen)"
+        where: "Arc 2"
+        severity: minor
+        declared_local: false
+      - what: "Neutron scattering lengths, isotopes and magnetic scattering; section 2 has scattering length (U37) and spin (U32) but not neutron cross-section data"
+        where: "Must contain 'what neutrons see that X-rays miss'"
+        severity: minor
+        declared_local: false
+      - what: "Minority-carrier diffusion equation and recombination lifetime"
+        where: "P7"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Types of bonding in solids: in Teaches and Arc 2 only; no Must-contain item, problem or seed line"
+        - "Transistor: in Teaches and Arc 7 ('transistor, LED and solar cell from one junction') but no Must-contain item, no problem, no seed line; bipolar or field-effect operation is never specified (a transistor needs two junctions or a gate)"
+        - "LED and solar cell as devices: only P8 (LED colours) and the V_oc clause of P7; no Must-contain item on radiative recombination or photocurrent"
+        - "Stress and strain as concepts: Teaches lists them; Must contain gives only 'two moduli, c_L, c_T'"
+      extra:
+        - "Bloch oscillation (idea) is in Must contain but not Teaches"
+        - "Hand-off U44 'graphene' has no content (honeycomb lattice with two-site basis, Dirac points not in the unit)"
+        - "Hand-off U43 'exchange in band magnets' has no content (no Stoner or band-magnetism treatment)"
+        - "Hand-off U42 'phonons for electron-phonon coupling': no electron-phonon content"
+    ambiguity:
+      - where: "P7"
+        issue: "'silicon p-n junction with given doping' - doping, n_i, dielectric constant, lifetimes are not given; ideal diode I0 needs minority-carrier diffusion length; solar V_oc 'under sunlight' needs spectrum and photocurrent; builder must invent values."
+      - where: "P2"
+        issue: "'a given list of copper powder-diffraction angles' is not supplied; lattice constant and which radiation (Cu K-alpha wavelength) are not stated."
+      - where: "P3"
+        issue: "'match the acoustic slope to a Young's modulus' needs a mapping from the 1D chain (spring constant and mass) to a 3D modulus; the conversion is not specified."
+      - where: "P5"
+        issue: "'weak and strong potential' strengths, lattice and basis size not specified; comparison with P4 (2D square-lattice tight binding) is across dimensions (P5 is 1D)."
+      - where: "P8"
+        issue: "Phone camera and CD spectroscope cannot resolve LED widths of about 1.8 kT (about 40 meV) from instrument and alloy broadening; the comparison with k_B T may fail; no resolution requirement stated."
+      - where: "Arc 6"
+        issue: "Boltzmann equation 'introduced here' while U27's Boltzmann equation is an ancestor; builder must decide whether to re-derive the relaxation-time form or cite U27."
+      - where: "Hand-offs U43, U44"
+        issue: "Band magnetism and graphene are promised but absent."
+      - where: "Planned hours 22 / Teaches"
+        issue: "Teaches lists 13 clusters; the Must contain list covers about half in one line each; builder cannot tell the depth expected for bonding, elasticity, optical properties and probes."
+    seeds:
+      must_contain: 10
+      rebuildable: 9
+      not_rebuildable:
+        - item: "Diatomic-chain dispersion; isotropic elasticity with two moduli, c_L, c_T"
+          missing: "Three-dimensional stress-strain relation with two Lame constants and the elastic wave equation; none in the seed card or in section 2"
+  - unit: U42
+    ancestry:
+      - what: "Jordan-Wigner construction of fermion operators as matrices (needed to build the Hubbard Hamiltonian as code)"
+        where: "P4"
+        severity: minor
+        declared_local: false
+      - what: "Lindhard function / density-response Pi_0 (static limit gives Thomas-Fermi) needed to define the RPA dielectric function"
+        where: "Must contain RPA eps = 1 - V_q Pi_0; Arc 5"
+        severity: minor
+        declared_local: true
+      - what: "Thermal expectation values in the Kubo formula (grand-canonical average of operators, trace of e^{-beta(H - mu N)}); U38 density matrix is not an ancestor, only U29 first look"
+        where: "Must contain Kubo; Lehmann form"
+        severity: minor
+        declared_local: false
+      - what: "Fourier transform of the Heaviside function and the +i eta prescription for the retarded Green's function in energy space"
+        where: "Must contain G^R, Lehmann form, spectral function"
+        severity: minor
+        declared_local: false
+      - what: "Delta-function (contact) interaction g = 4 pi hbar^2 a / m linking the Bose gas to the scattering length of U37"
+        where: "Must contain Bogoliubov E_k with g n; P7"
+        severity: minor
+        declared_local: false
+      - what: "Deformation-potential model coupling electrons to lattice displacement (origin of g_q in the electron-phonon Hamiltonian)"
+        where: "Must contain electron-phonon; Arc 8"
+        severity: minor
+        declared_local: false
+      - what: "Fermionic Bogoliubov transformation and Holstein-Primakoff spin waves, promised to U43 but absent"
+        where: "Hand-offs U43"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Electron-phonon mass enhancement (Arc 8): no Must-contain item, no problem, only the phrase"
+        - "Mott insulator and charge gap in a ring beyond two sites (hand-off U44): only P4 numerics, no concept in Must contain"
+      extra:
+        - "Zero-point divergence of a 1D chain (P2) links to Mermin-Wagner, which is in U40"
+        - "Hand-off U43 'spin-wave operators' and 'fermionic Bogoliubov transformation for BCS': neither is in the unit (Bogoliubov is bosonic only)"
+        - "Hand-off U44 'Mott insulators': not developed"
+    ambiguity:
+      - where: "P4"
+        issue: "Jordan-Wigner is not taught anywhere in the path; ring of 2 to 6 sites: for N = 2 the periodic ring double counts the bond, for odd N 'half filling' and 'charge gap' (needs E(N+1) + E(N-1) - 2E(N) in specified sectors) are undefined; boundary conditions and fermion-sign across the ring boundary are not stated."
+      - where: "Must contain Kubo: 'sum rule'"
+        issue: "Which sum rule (spectral weight integral = 1, f-sum) is not specified."
+      - where: "P5"
+        issue: "Hartree-Fock exchange energy of jellium needs a double Fermi-sphere integral not covered by any listed technique; the unit says the answer -0.916/r_s Ry but not the route; plasma frequency of copper needs n, not given; r_s is not defined in section 2."
+      - where: "P1"
+        issue: "Densities of sodium and copper not given; r_s a_0 and the 'typical Coulomb energy between neighbours' definition (e^2/4 pi eps0 r_s a_0?) are not fixed."
+      - where: "Must contain: operator forms"
+        issue: "Index ordering of the two-body operator (alpha beta gamma delta and c_delta c_gamma) and the matrix element convention V_{alpha beta gamma delta} are stated but not defined; a wrong ordering gives wrong signs."
+      - where: "P7"
+        issue: "'Landau's criterion ... through an ideal Bose gas' gives zero critical velocity; the unit does not say the builder must also note the role of condensate and interactions."
+      - where: "Hand-offs U43, U44"
+        issue: "Spin-wave operators, fermionic Bogoliubov and Mott physics are promised but not present."
+      - where: "Arc 3"
+        issue: "'A matter field contains only c_k, an oscillator field both a_k and a_k-dagger; U46 needs only that distinction' - the claim is stated without a worked example in a problem, so the builder may skip it."
+    seeds:
+      must_contain: 10
+      rebuildable: 7
+      not_rebuildable:
+        - item: "Field commutator; one-body sum <alpha|h|beta> c-dagger c; two-body half sum V_{alpha beta gamma delta} c-dagger c-dagger c c; Coulomb in momentum space"
+          missing: "The normal-ordered one- and two-body operator forms and their index order; seed card gives only the field operator"
+        - item: "Jellium Hartree-Fock E/N = 2.21/r_s^2 - 0.916/r_s Ry"
+          missing: "The exchange integral over the Fermi sphere; seed 5 is only the slogan about screening"
+        - item: "Electron-phonon Hamiltonian H = sum g_q c-dagger c (b + b-dagger) and attraction below Debye frequency"
+          missing: "The coupling model (deformation potential) for g_q and the second-order perturbation algebra; no seed line"
+  - unit: U43
+    ancestry:
+      - what: "Holstein-Primakoff transformation (spin operators to bosons: S^z = S - a-dagger a, S^+ ~ sqrt(2S) a); section 2 has spin algebra (U32) and boson operators (U42) but not this map, and the spec never says it is introduced here"
+        where: "Arc 2; P2"
+        severity: minor
+        declared_local: false
+      - what: "The reduced BCS interaction Hamiltonian (attractive pair-scattering term -V sum c-dagger c-dagger c c, cutoff at omega_D) and the Cooper instability; U42 gives phonon-mediated attraction qualitatively"
+        where: "Arc 5; P5; Must contain BCS gap equation"
+        severity: minor
+        declared_local: false
+      - what: "Roton spectrum of helium and Landau's roton minimum (data)"
+        where: "Arc 3"
+        severity: minor
+        declared_local: false
+      - what: "Domain-wall energy and width (exchange versus anisotropy) and magnetic domains"
+        where: "Must contain Neel order; domain walls"
+        severity: minor
+        declared_local: false
+      - what: "Resistively and capacitively shunted junction (RCSJ) model and the Stewart-McCumber parameter"
+        where: "P8"
+        severity: minor
+        declared_local: false
+      - what: "Finite-temperature BCS gap equation and the constant 3.53 = 2 pi e^{-gamma}"
+        where: "Must contain 2 Delta(0) = 3.53 k_B T_c; P5 'state the corresponding T_c result'"
+        severity: minor
+        declared_local: true
+      - what: "Surface energy of a normal-superconducting interface, giving the type-I/II boundary kappa = 1/sqrt 2"
+        where: "Must contain GL kappa boundary; Arc 6"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Cooper pairs: Teaches and Arc 5 name them; Must contain has the gap equation only, with no Cooper-instability argument, no problem and no seed line"
+        - "Isotope effect: in Arc 5 only"
+        - "Two-fluid model (Teaches): Must contain names it but gives no formula for normal and superfluid fractions"
+        - "Type I and II distinction beyond the boundary value: no problem derives it"
+      extra:
+        - "Voltile frontier items (hydride claims, retraction, nickelate record) have no beat assignment in the Arc, unlike other units"
+        - "Josephson plasma frequency and RCSJ hysteresis (P8) appear in Must contain / problems but not in Teaches"
+    ambiguity:
+      - where: "P5"
+        issue: "The pack never gives the BCS Hamiltonian or defines V, N(0), the pseudospin mapping; the builder must introduce them. 'state the corresponding T_c result' is stated, not derived, but the finite-T gap equation is not in Must contain."
+      - where: "P8"
+        issue: "RCSJ parameters (capacitance, shunt resistance, Stewart-McCumber beta_c) not given; hysteresis appears only for beta_c > 1; unspecified units of time and current."
+      - where: "P1"
+        issue: "'estimate J from the mean-field T_c' needs z (bcc coordination 8) and S for iron (about 1 or 2.2/2); quantum Weiss formula k_B T_c = zJS(S+1)/3 not in Must contain."
+      - where: "P2"
+        issue: "Holstein-Primakoff expansion order and the 3D T^{3/2} integral (zeta(3/2) factor) are left to the builder; antiferromagnet 'say why linear' has no derivation route given."
+      - where: "Arc 5 / Must contain"
+        issue: "Gap equation 'Delta(0) = 2 hbar omega_D e^{-1/N(0)V}' requires weak-coupling assumption N(0)V << 1; unstated."
+      - where: "Volatile references"
+        issue: "Six frontier items are listed with no beat or sentence slot; builder cannot tell where each belongs or whether the retraction is a Problem or a narrative aside."
+      - where: "P7"
+        issue: "'Count field degrees of freedom before and after' - which fields (complex psi: 2, A: 2 transverse in a medium) is not stated; the counting 2+2 = 4 versus 3 massive + 1 amplitude mode needs the Arc's bookkeeping to be spelled out."
+    seeds:
+      must_contain: 10
+      rebuildable: 7
+      not_rebuildable:
+        - item: "BCS gap equation; Delta(0) approx 2 hbar omega_D e^{-1/N(0)V}; 2 Delta(0) = 3.53 k_B T_c"
+          missing: "The finite-temperature gap equation and the integral giving 3.53 (2 pi e^{-gamma}); seed 4 supplies only the scaling of Delta"
+        - item: "GL functional; kappa = 1/sqrt 2 boundary; Phi_0; mu_0 H_c2 = Phi_0/(2 pi xi^2)"
+          missing: "The surface-energy argument giving kappa = 1/sqrt 2; seed 5 only says kappa = lambda/xi"
+        - item: "Map: cuprates, iron-based, heavy-fermion, nickelates, hydrides"
+          missing: "Facts about these families (structure, T_c scale) cannot be derived from the seed card; they come only from the volatile registry"
+  - unit: U44
+    ancestry:
+      - what: "Haldane model or a second term giving integer Chern number on a lattice (P4 asks why a lattice needs one); fermion doubling is not taught"
+        where: "P4 final clause; Arc 5"
+        severity: minor
+        declared_local: false
+      - what: "Honeycomb lattice geometry, K-point location and the structure factor f(k) = 1 + e^{ik.a1} + e^{ik.a2}; U41 has lattices with a basis and tight binding but not the honeycomb or the Dirac-point derivation"
+        where: "Must contain graphene; Arc 5"
+        severity: minor
+        declared_local: false
+      - what: "Weyl equation, chirality and Weyl fermions in solids"
+        where: "Must contain Weyl semimetals; Arc 5"
+        severity: minor
+        declared_local: true
+      - what: "Perturbative localisation length xi ~ W^-2 (Thouless) and Kappus-Wegner anomaly at band centre; Lyapunov exponent of a random matrix product (U14 has Lyapunov exponents of flows)"
+        where: "P5"
+        severity: minor
+        declared_local: false
+      - what: "Laughlin wavefunction in the lowest Landau level (symmetric gauge z^m e^{-|z|^2/4 l^2}) and the 2D exchange statistics (braiding)"
+        where: "Must contain Laughlin; P7"
+        severity: minor
+        declared_local: true
+      - what: "Hohenberg-Kohn theorem, Kohn-Sham equations, matrix-product states and the fermion sign problem (ideas only)"
+        where: "Must contain last bullet; Arc 8"
+        severity: minor
+        declared_local: true
+      - what: "Magnetoresistance of weak localisation and the dephasing time"
+        where: "Arc 6; Must contain localisation"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Chiral anomaly as charge pumped between Weyl points (hand-off to U49): Weyl points and Fermi arcs are named, but no pumping argument is in the unit"
+      extra:
+        - "Stoner-like 'Mott insulator from band theory predicts metal' (Trap) is not developed"
+        - "Entanglement entropy is claimed 'not otherwise in the ledger' in Must contain, but U38 (an ancestor) teaches it; the spec is out of date"
+        - "Superexchange (P6, Arc 7) duplicates U42's two-site Hubbard result (U42-P3, J = 4t^2/U), so it is neither new nor listed in Teaches as new content"
+    ambiguity:
+      - where: "Must contain, entanglement bullet"
+        issue: "Says entanglement entropy is defined here 'from the Schmidt decomposition of U29's tensor products (not otherwise in the ledger)'; section 2 shows U38 already teaches von Neumann and entanglement entropy and Schmidt decomposition. Builder will either re-teach or skip."
+      - where: "P6"
+        issue: "Identical to U42-P3 (two-site Hubbard to 4t^2/U); no new angle (e.g. the effective Heisenberg Hamiltonian, sign of J, or Pauli blocking) is given."
+      - where: "P4"
+        issue: "'explain why a lattice model needs an even number of such contributions or a second term' needs the Nielsen-Ninomiya argument or the Haldane model; neither is in the unit."
+      - where: "P5"
+        issue: "Which predicted scaling is to be checked (xi ~ 1/W^2 with coefficient 105 or 96, anomaly at E = 0) is not stated; sample sizes and number of realisations not given."
+      - where: "P3"
+        issue: "'on-site disorder that does not' keep chiral symmetry: effect on zero modes (they move off zero energy, remain exponentially localised) has to be described; the expected observation is not stated."
+      - where: "Arc 5"
+        issue: "'a sublattice mass gaps each into half a Chern unit' with no problem or computation of the Haldane mass versus sublattice mass; two valleys give C = 0 or +-1 depending on the sign pairing; not stated."
+      - where: "Volatile references"
+        issue: "Five frontier items given in a bullet list without {{R:}} slot or beat assignment, in a different format from other units' volatile sections; no beat tells where each sits."
+      - where: "Hand-off U49"
+        issue: "'chiral anomaly is charge pumped between Weyl points' promised, but the unit does not derive it."
+    seeds:
+      must_contain: 9
+      rebuildable: 6
+      not_rebuildable:
+        - item: "Graphene: cones at K, K', v_F = 3ta/2hbar, Berry phase pi; Weyl semimetals"
+          missing: "Honeycomb tight-binding structure factor and K-point location; Weyl semimetal facts; no seed line covers graphene or Weyl"
+        - item: "Laughlin wavefunction, charge e/m, exchange phase pi/m"
+          missing: "Lowest-Landau-level wavefunction and the Jastrow ansatz; seed 7 says only 'anyons, degeneracy'"
+        - item: "Hohenberg-Kohn and Kohn-Sham; matrix-product states and area law; sign problem (ideas)"
+          missing: "Statements of the HK theorem, Kohn-Sham equations, MPS bond dimension and the sign-problem origin; no seed line"
+  - unit: U45
+    ancestry:
+      - what: "Stokes drag coefficient 6 pi eta a v and the Stokes-flow solution (U09 has viscosity and Navier-Stokes but the drag formula for a sphere is only stated)"
+        where: "Must contain Stokes drag; P2"
+        severity: minor
+        declared_local: false
+      - what: "Helfrich bending energy of membranes and the critical packing parameter of amphiphiles"
+        where: "Must contain micelles, packing shape, membrane bending energy; Arc 4"
+        severity: minor
+        declared_local: false
+      - what: "Microscopic reversibility / time-reversed trajectories for Crooks' theorem; Markov path probabilities (U27 has Fokker-Planck but no path probabilities)"
+        where: "Must contain Crooks"
+        severity: minor
+        declared_local: false
+      - what: "Entropy production for stochastic trajectories, and Purcell's scallop theorem (low-Reynolds kinematic reversibility)"
+        where: "Teaches 'entropy production'; Arc 2, 6"
+        severity: minor
+        declared_local: true
+      - what: "Hebbian learning and replica-theory result for Hopfield capacity 0.14 N (quoted)"
+        where: "Must contain Hopfield; P7"
+        severity: minor
+        declared_local: true
+      - what: "Dielectric constant of water (80), ionic strength of blood plasma and aqueous data"
+        where: "P4"
+        severity: minor
+        declared_local: false
+      - what: "Vicsek model and the idea of long-range order in an active system violating Mermin-Wagner (U40 Mermin-Wagner is an ancestor, but Vicsek is not defined anywhere)"
+        where: "Arc 7; S1"
+        severity: minor
+        declared_local: true
+    contract:
+      no_home:
+        - "Active matter and flocking (Teaches): Vicsek appears in Arc 7 and artifact S1 only; no Must-contain item, no problem, no seed line"
+        - "Entropy production (Teaches 'stochastic thermodynamics: entropy production'): only the clause 'hence <W> >= Delta F' in Must contain; no definition or derivation"
+        - "Rubber network modulus n k_BT and rubber elasticity beyond the heating argument: Arc 3 only, not in Must contain or a problem"
+        - "Self-assembly and membranes: Must contain gives one line (mass action, packing shape, bending energy) with no problem"
+      extra:
+        - "Must contain says electrostatics is 'not in this reader's ledger' and Coulomb and Poisson are 'stated as given', but U16 (Coulomb, Poisson) is in section 2 as a prerequisite; the instruction is stale"
+    ambiguity:
+      - where: "Must contain, Coulomb/Poisson bullet"
+        issue: "Contradicts section 2 (U16 is a prerequisite): the builder will either re-teach electrostatics or treat it as undefined."
+      - where: "P5"
+        issue: "For a harmonic trap dragged at constant speed Delta F = 0, so the Jarzynski average should give -k_BT ln<e^{-beta W}> = 0; the task does not say Delta F = 0 nor give trap stiffness, friction, pull speeds, temperature, time step, number of runs."
+      - where: "P7"
+        issue: "Synchronous versus asynchronous zero-temperature updates, definition of overlap, and number of corrupted bits are unspecified; capacity 0.14 N appears only for large N and N = 200 gives a smeared threshold."
+      - where: "P4"
+        issue: "Debye length for blood plasma needs ionic strength (about 0.15 M) and dielectric constant, neither supplied; the unit assumes a 1:1 salt but plasma is mixed."
+      - where: "P1"
+        issue: "Experiment (rubber band against lip, hair dryer, phone photos) cannot be verified by a builder; the 'main error' is not specified, and the safety of heating a band is not mentioned."
+      - where: "Must contain: glass and jamming"
+        issue: "Vogel-Fulcher form and isostatic contact number 2d stated as 'a map only' with no beat telling where they appear; volatile references listed in a non-standard bullet format without beat slots."
+      - where: "Arc 7"
+        issue: "'Vicsek's particles order in two dimensions despite Mermin-Wagner' is claimed with no mechanism (non-equilibrium, long-range alignment through advection); builder must either explain or leave as map."
+      - where: "Must contain Turing"
+        issue: "Condition D_v f_u + D_u g_v > 2 sqrt(D_u D_v det J) is stated; sign convention for J = [[f_u, f_v],[g_u, g_v]] and activator/inhibitor assignment are not given."
+    seeds:
+      must_contain: 12
+      rebuildable: 7
+      not_rebuildable:
+        - item: "Micelles by mass action; packing shape; membrane bending energy"
+          missing: "Critical micelle concentration formula, the packing parameter v/(a l) and the Helfrich energy; no seed line"
+        - item: "Stokes drag 6 pi eta a v; time-reversible Stokes flow; scallop theorem"
+          missing: "The coefficient 6 pi (requires solving Stokes flow around a sphere); seed 5 gives only the slogan"
+        - item: "Jarzynski and Crooks: <e^{-beta W}> = e^{-beta Delta F}, Crooks ratio"
+          missing: "Crooks' relation needs microscopic reversibility; seed 6 gives only Jarzynski"
+        - item: "Glass slowdown (Vogel-Fulcher) and isostatic jamming (contact number 2d): a map"
+          missing: "Vogel-Fulcher law and the Maxwell counting argument for z = 2d; neither in seed"
+        - item: "Hopfield J_ij = (1/N) sum xi_i xi_j; spurious states; capacity 0.14 N"
+          missing: "The Hebbian rule and the capacity value; no seed line for the Hopfield model"
+  - unit: U46
+    ancestry:
+      - what: "General relativity / gravitational coupling of vacuum energy ('gravity feels it') and the measured dark-energy density behind 'about 120 powers of ten'; neither is in section 2 (U59 and U50 come later), and a measured cosmological value is not durable"
+        where: "Arc 8; Must contain rho_vac"
+        severity: minor
+        declared_local: true
+      - what: "Modified Bessel function K_1(mr) asymptotics giving the spacelike amplitude e^{-mr}; U17 teaches Bessel functions"
+        where: "Must contain spacelike amplitude"
+        severity: minor
+        declared_local: false
+      - what: "Quantisation of the electromagnetic field in Coulomb gauge: transverse mode expansion A(x) = sum (a e e^{ikx} + h.c.), polarisation sum, E-field operator amplitude sqrt(hbar omega / 2 eps0 V); no Must-contain bullet gives it"
+        where: "Arc 6; P6; Teaches 'quantised electromagnetic field, photons'"
+        severity: minor
+        declared_local: true
+      - what: "Dipole approximation in the quantum interaction H' = -d.E (U36 teaches it but is not an ancestor; section 2 has only the classical dipole radiation of U22 and the Stark term eEz of U34)"
+        where: "P6"
+        severity: minor
+        declared_local: false
+      - what: "Time-ordered product and operator-valued distributions / normal ordering (for the zero-point constant)"
+        where: "Must contain Feynman propagator; P3"
+        severity: minor
+        declared_local: true
+      - what: "Zeta-function or Euler-Maclaurin treatment of sum n (giving -1/12) used to extract -pi/24d"
+        where: "P7; Must contain Casimir"
+        severity: minor
+        declared_local: false
+    contract:
+      no_home:
+        - "Quantised electromagnetic field and photons (Teaches): appears in Arc 6, seed 6 and P6 only; Must contain has no bullet for the photon field operator, polarisation sum or Coulomb-gauge quantisation"
+        - "Fock space of a relativistic field (Teaches): Arc 4 only; no Must-contain bullet for |k1, k2...>, normalisation or the number operator"
+      extra:
+        - "Hand-off U60 'a scalar field's zero-point fluctuations seed structure': needs an expanding background; nothing in the unit"
+        - "Vacuum-energy coefficient Lambda^4/16 pi^2 and '120 powers of ten' go beyond Teaches' 'vacuum-energy problem' as a measured claim"
+    ambiguity:
+      - where: "P6"
+        issue: "Requires the electric-field operator of the quantised EM field in a box and the photon density of states, neither given in Must contain; 'dipole approximation' is not defined in section 2; the matrix element is 'given' but its numerical value (0.745 a_0 in appropriate units) is not."
+      - where: "P7"
+        issue: "Exponential cutoff on frequency versus on mode number changes the finite remainder only if done carelessly; the task does not state which; the numerical split into bulk (proportional to d) and constant terms needs a fitting procedure not described."
+      - where: "Arc 5 / Must contain commutator"
+        issue: "'The amplitude outside the light cone is not zero' needs the Wightman function value (K_1 Bessel) which the pack states as e^{-mr} without a derivation level."
+      - where: "Must contain: units"
+        issue: "Metric signature (-,+,+,+) is used (Traps, T^{00} sign) but section 2 (U15, U19) conventions may differ; pack does not state that the builder must match them or say which U15 used."
+      - where: "Arc 8"
+        issue: "'overshoots by about 120 powers of ten' - the number depends on the cutoff (Planck scale) and the measured dark-energy density; not in a Must-contain bullet and not volatile-registered."
+      - where: "Hand-off U47"
+        issue: "'canonical quantisation applied to spinors' presumes anticommutators; the unit has only commutators and a complex scalar; no pointer to fermionic quantisation (U42 has {c, c-dagger} so acceptable)."
+      - where: "P1"
+        issue: "Casimir pressure estimate by dimensional analysis gives hbar c/d^4 = 3 x 10^-2 Pa for 1 um; the exact value is about 1.3 mPa (factor pi^2/240); the task does not say what accuracy to expect."
+    seeds:
+      must_contain: 10
+      rebuildable: 10
+      not_rebuildable: []

@@ -1,0 +1,2224 @@
+compiled: '2026-12-20'
+sources:
+- name: Univ. of Washington PhD qual topics
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qual_topics.pdf
+- name: Yale physics qualifying exam topics (2018)
+  url: https://physics.yale.edu/sites/default/files/files/Topics%20for%20the%20Qualifying%20ExaminationForAugust2018%20%281%29.pdf
+- name: Univ. of Alabama qualifying exam topics and textbooks
+  url: https://physics.ua.edu/graduate-program/qualifying-exams/topics-and-textbooks/
+- name: UC Berkeley physics prelim description
+  url: https://physics.berkeley.edu/sites/default/files/archive_0/prelim-description.pdf
+- name: Northern Illinois Univ. PhD exam syllabus
+  url: https://physics.niu.edu/physics/academics/graduate/phd-exam-syllabus.pdf
+- name: MIT physics general exam guidelines (book lists only)
+  url: https://web.mit.edu/physics/wphys/generals.html
+- name: Stony Brook comprehensive exam topics
+  url: https://stonybrook.edu/__academic-units/physics-new/_media/comps-topics.docx
+- name: ETS GRE Physics content structure
+  url: https://www.ets.org/gre/test-takers/subject-tests/about/content-structure.html
+items:
+- id: BC-001
+  area: mechanics
+  name: Newton's laws
+  type: law
+  level: UG
+- id: BC-002
+  area: mechanics
+  name: Inertial frames and Galilean relativity
+  type: concept
+  level: UG
+- id: BC-003
+  area: mechanics
+  name: Projectile motion with air resistance
+  type: problem_type
+  level: UG
+- id: BC-004
+  area: mechanics
+  name: Work-energy theorem
+  type: law
+  level: UG
+- id: BC-005
+  area: mechanics
+  name: Conservative forces and potential energy
+  type: concept
+  level: UG
+- id: BC-006
+  area: mechanics
+  name: Energy conservation in one dimension
+  type: method
+  level: UG
+- id: BC-007
+  area: mechanics
+  name: Momentum conservation and collisions
+  type: law
+  level: UG
+- id: BC-008
+  area: mechanics
+  name: Elastic and inelastic collisions
+  type: problem_type
+  level: UG
+- id: BC-009
+  area: mechanics
+  name: Center of mass and two-body reduction
+  type: method
+  level: UG
+- id: BC-010
+  area: mechanics
+  name: Variable-mass systems and rocket equation
+  type: problem_type
+  level: UG
+- id: BC-011
+  area: mechanics
+  name: Angular momentum and torque
+  type: law
+  level: UG
+- id: BC-012
+  area: mechanics
+  name: Central force motion
+  type: concept
+  level: UG
+- id: BC-013
+  area: mechanics
+  name: Effective potential for radial motion
+  type: method
+  level: UG
+- id: BC-014
+  area: mechanics
+  name: Kepler's laws
+  type: law
+  level: UG
+- id: BC-015
+  area: mechanics
+  name: Orbit equation and conic sections
+  type: method
+  level: UG
+- id: BC-016
+  area: mechanics
+  name: Kepler problem and Laplace-Runge-Lenz vector
+  type: method
+  level: G
+- id: BC-017
+  area: mechanics
+  name: Rutherford scattering and cross section
+  type: problem_type
+  level: G
+- id: BC-018
+  area: mechanics
+  name: Classical scattering by central potentials
+  type: problem_type
+  level: G
+- id: BC-019
+  area: mechanics
+  name: Non-inertial frames and fictitious forces
+  type: concept
+  level: UG
+- id: BC-020
+  area: mechanics
+  name: Coriolis force and Foucault pendulum
+  type: problem_type
+  level: UG
+- id: BC-021
+  area: mechanics
+  name: Simple harmonic oscillator
+  type: concept
+  level: UG
+- id: BC-022
+  area: mechanics
+  name: Damped oscillator
+  type: problem_type
+  level: UG
+- id: BC-023
+  area: mechanics
+  name: Driven oscillator and resonance
+  type: problem_type
+  level: UG
+- id: BC-024
+  area: mechanics
+  name: Quality factor
+  type: concept
+  level: UG
+- id: BC-025
+  area: mechanics
+  name: Coupled oscillators and normal modes
+  type: method
+  level: UG
+- id: BC-026
+  area: mechanics
+  name: Small oscillations about equilibrium
+  type: method
+  level: G
+- id: BC-027
+  area: mechanics
+  name: Waves on a string and normal modes of continuous systems
+  type: problem_type
+  level: UG
+- id: BC-028
+  area: mechanics
+  name: Constraints and generalized coordinates
+  type: concept
+  level: G
+- id: BC-029
+  area: mechanics
+  name: D'Alembert's principle
+  type: law
+  level: G
+- id: BC-030
+  area: mechanics
+  name: Principle of least action
+  type: law
+  level: G
+- id: BC-031
+  area: mechanics
+  name: Calculus of variations and Euler-Lagrange equation
+  type: method
+  level: G
+- id: BC-032
+  area: mechanics
+  name: Lagrange's equations
+  type: method
+  level: G
+- id: BC-033
+  area: mechanics
+  name: Lagrange multipliers for constraints
+  type: method
+  level: G
+- id: BC-034
+  area: mechanics
+  name: Cyclic coordinates and conserved momenta
+  type: concept
+  level: G
+- id: BC-035
+  area: mechanics
+  name: Noether's theorem
+  type: law
+  level: G
+- id: BC-036
+  area: mechanics
+  name: Lagrangian for charged particle in EM field
+  type: problem_type
+  level: G
+- id: BC-037
+  area: mechanics
+  name: Hamilton's equations
+  type: method
+  level: G
+- id: BC-038
+  area: mechanics
+  name: Legendre transformation
+  type: method
+  level: G
+- id: BC-039
+  area: mechanics
+  name: Phase space and Liouville's theorem
+  type: concept
+  level: G
+- id: BC-040
+  area: mechanics
+  name: Poisson brackets
+  type: method
+  level: G
+- id: BC-041
+  area: mechanics
+  name: Canonical transformations
+  type: method
+  level: G
+- id: BC-042
+  area: mechanics
+  name: Generating functions
+  type: method
+  level: G
+- id: BC-043
+  area: mechanics
+  name: Hamilton-Jacobi equation
+  type: method
+  level: G
+- id: BC-044
+  area: mechanics
+  name: Action-angle variables
+  type: method
+  level: G
+- id: BC-045
+  area: mechanics
+  name: Adiabatic invariants
+  type: concept
+  level: G
+- id: BC-046
+  area: mechanics
+  name: Canonical perturbation theory
+  type: method
+  level: G
+- id: BC-047
+  area: mechanics
+  name: Integrability and chaos basics
+  type: concept
+  level: G
+- id: BC-048
+  area: mechanics
+  name: Rigid body kinematics and rotation matrices
+  type: concept
+  level: G
+- id: BC-049
+  area: mechanics
+  name: Inertia tensor and principal axes
+  type: method
+  level: G
+- id: BC-050
+  area: mechanics
+  name: Euler's equations for rigid body
+  type: law
+  level: G
+- id: BC-051
+  area: mechanics
+  name: Euler angles
+  type: method
+  level: G
+- id: BC-052
+  area: mechanics
+  name: Free rotation of symmetric top
+  type: problem_type
+  level: G
+- id: BC-053
+  area: mechanics
+  name: Heavy symmetric top and precession
+  type: problem_type
+  level: G
+- id: BC-054
+  area: mechanics
+  name: Stress and strain in elastic media
+  type: concept
+  level: G
+- id: BC-055
+  area: mechanics
+  name: Fluid statics and Bernoulli's equation
+  type: law
+  level: UG
+- id: BC-056
+  area: mechanics
+  name: Euler equation for ideal fluids
+  type: law
+  level: G
+- id: BC-057
+  area: mechanics
+  name: Continuity equation and incompressible flow
+  type: law
+  level: UG
+- id: BC-058
+  area: mechanics
+  name: Viscosity and Navier-Stokes equation
+  type: law
+  level: G
+- id: BC-059
+  area: mechanics
+  name: Moment of inertia and parallel-axis theorem
+  type: method
+  level: UG
+- id: BC-060
+  area: mechanics
+  name: Rolling motion
+  type: problem_type
+  level: UG
+- id: BC-061
+  area: em
+  name: Coulomb's law
+  type: law
+  level: UG
+- id: BC-062
+  area: em
+  name: Electric field and superposition
+  type: concept
+  level: UG
+- id: BC-063
+  area: em
+  name: Gauss's law
+  type: law
+  level: UG
+- id: BC-064
+  area: em
+  name: Electric potential
+  type: concept
+  level: UG
+- id: BC-065
+  area: em
+  name: Poisson and Laplace equations
+  type: law
+  level: UG
+- id: BC-066
+  area: em
+  name: Uniqueness theorems
+  type: concept
+  level: UG
+- id: BC-067
+  area: em
+  name: Electrostatic energy and field energy density
+  type: concept
+  level: UG
+- id: BC-068
+  area: em
+  name: Conductors and induced charge
+  type: problem_type
+  level: UG
+- id: BC-069
+  area: em
+  name: Capacitance and capacitors
+  type: problem_type
+  level: UG
+- id: BC-070
+  area: em
+  name: Method of images
+  type: method
+  level: UG
+- id: BC-071
+  area: em
+  name: Separation of variables in Cartesian coordinates
+  type: method
+  level: UG
+- id: BC-072
+  area: em
+  name: Separation of variables in spherical coordinates
+  type: method
+  level: G
+- id: BC-073
+  area: em
+  name: Separation of variables in cylindrical coordinates
+  type: method
+  level: G
+- id: BC-074
+  area: em
+  name: Legendre polynomials in potential problems
+  type: method
+  level: G
+- id: BC-075
+  area: em
+  name: Green's functions for electrostatics
+  type: method
+  level: G
+- id: BC-076
+  area: em
+  name: Multipole expansion
+  type: method
+  level: G
+- id: BC-077
+  area: em
+  name: Electric dipole fields and torque
+  type: concept
+  level: UG
+- id: BC-078
+  area: em
+  name: Polarization and bound charge
+  type: concept
+  level: UG
+- id: BC-079
+  area: em
+  name: Electric displacement field D
+  type: concept
+  level: UG
+- id: BC-080
+  area: em
+  name: Linear dielectrics and boundary conditions
+  type: problem_type
+  level: UG
+- id: BC-081
+  area: em
+  name: Dielectric sphere in uniform field
+  type: problem_type
+  level: G
+- id: BC-082
+  area: em
+  name: Ohm's law and resistivity
+  type: law
+  level: UG
+- id: BC-083
+  area: em
+  name: Kirchhoff's rules
+  type: law
+  level: UG
+- id: BC-084
+  area: em
+  name: RC RL and RLC circuits
+  type: problem_type
+  level: UG
+- id: BC-085
+  area: em
+  name: AC circuits and impedance
+  type: method
+  level: UG
+- id: BC-086
+  area: em
+  name: Resonance and power in AC circuits
+  type: problem_type
+  level: UG
+- id: BC-087
+  area: em
+  name: Biot-Savart law
+  type: law
+  level: UG
+- id: BC-088
+  area: em
+  name: Ampere's law
+  type: law
+  level: UG
+- id: BC-089
+  area: em
+  name: Magnetic vector potential
+  type: concept
+  level: UG
+- id: BC-090
+  area: em
+  name: Magnetic dipole and multipole expansion
+  type: concept
+  level: UG
+- id: BC-091
+  area: em
+  name: Lorentz force
+  type: law
+  level: UG
+- id: BC-092
+  area: em
+  name: Charged particle motion in uniform fields
+  type: problem_type
+  level: UG
+- id: BC-093
+  area: em
+  name: Magnetization and H field
+  type: concept
+  level: UG
+- id: BC-094
+  area: em
+  name: Boundary conditions for B and H
+  type: concept
+  level: UG
+- id: BC-095
+  area: em
+  name: Faraday's law of induction
+  type: law
+  level: UG
+- id: BC-096
+  area: em
+  name: Lenz's law
+  type: law
+  level: UG
+- id: BC-097
+  area: em
+  name: Self and mutual inductance
+  type: concept
+  level: UG
+- id: BC-098
+  area: em
+  name: Magnetic energy
+  type: concept
+  level: UG
+- id: BC-099
+  area: em
+  name: Displacement current
+  type: concept
+  level: UG
+- id: BC-100
+  area: em
+  name: Maxwell's equations in vacuum
+  type: law
+  level: UG
+- id: BC-101
+  area: em
+  name: Maxwell's equations in matter
+  type: law
+  level: G
+- id: BC-102
+  area: em
+  name: Electromagnetic potentials and gauge freedom
+  type: concept
+  level: G
+- id: BC-103
+  area: em
+  name: Lorenz and Coulomb gauges
+  type: method
+  level: G
+- id: BC-104
+  area: em
+  name: Retarded potentials
+  type: method
+  level: G
+- id: BC-105
+  area: em
+  name: Liénard-Wiechert potentials
+  type: method
+  level: G
+- id: BC-106
+  area: em
+  name: Poynting theorem and Poynting vector
+  type: law
+  level: UG
+- id: BC-107
+  area: em
+  name: Maxwell stress tensor
+  type: concept
+  level: G
+- id: BC-108
+  area: em
+  name: Electromagnetic momentum and radiation pressure
+  type: concept
+  level: G
+- id: BC-109
+  area: em
+  name: Conservation laws of electrodynamics
+  type: law
+  level: G
+- id: BC-110
+  area: em
+  name: Plane electromagnetic waves
+  type: concept
+  level: UG
+- id: BC-111
+  area: em
+  name: Wave polarization
+  type: concept
+  level: UG
+- id: BC-112
+  area: em
+  name: Stokes parameters and Jones calculus
+  type: method
+  level: G
+- id: BC-113
+  area: em
+  name: Reflection and refraction at interfaces
+  type: problem_type
+  level: UG
+- id: BC-114
+  area: em
+  name: Fresnel equations
+  type: law
+  level: UG
+- id: BC-115
+  area: em
+  name: Brewster angle and total internal reflection
+  type: concept
+  level: UG
+- id: BC-116
+  area: em
+  name: Dispersion in dielectrics and Drude-Lorentz model
+  type: concept
+  level: G
+- id: BC-117
+  area: em
+  name: Waveguides and cavity resonators
+  type: problem_type
+  level: G
+- id: BC-118
+  area: em
+  name: Electric dipole radiation
+  type: concept
+  level: G
+- id: BC-119
+  area: em
+  name: Larmor formula
+  type: law
+  level: G
+- id: BC-120
+  area: em
+  name: Antenna radiation patterns
+  type: problem_type
+  level: G
+- id: BC-121
+  area: em
+  name: Radiation from relativistic charges
+  type: concept
+  level: G
+- id: BC-122
+  area: em
+  name: Synchrotron radiation
+  type: concept
+  level: G
+- id: BC-123
+  area: em
+  name: Thomson and Rayleigh scattering
+  type: problem_type
+  level: G
+- id: BC-124
+  area: em
+  name: Scattering of waves by small particles
+  type: problem_type
+  level: G
+- id: BC-125
+  area: em
+  name: Geometrical optics and Fermat's principle
+  type: law
+  level: UG
+- id: BC-126
+  area: em
+  name: Thin lenses and mirrors
+  type: problem_type
+  level: UG
+- id: BC-127
+  area: em
+  name: Young's double slit interference
+  type: problem_type
+  level: UG
+- id: BC-128
+  area: em
+  name: Thin-film interference
+  type: problem_type
+  level: UG
+- id: BC-129
+  area: em
+  name: Michelson interferometer
+  type: problem_type
+  level: UG
+- id: BC-130
+  area: em
+  name: Fabry-Perot interferometer
+  type: problem_type
+  level: UG
+- id: BC-131
+  area: em
+  name: Fraunhofer diffraction by a slit
+  type: problem_type
+  level: UG
+- id: BC-132
+  area: em
+  name: Diffraction grating
+  type: problem_type
+  level: UG
+- id: BC-133
+  area: em
+  name: Fresnel diffraction and zone plates
+  type: problem_type
+  level: G
+- id: BC-134
+  area: em
+  name: Huygens-Fresnel principle and Kirchhoff diffraction
+  type: concept
+  level: G
+- id: BC-135
+  area: em
+  name: Rayleigh resolution criterion
+  type: concept
+  level: UG
+- id: BC-136
+  area: quantum
+  name: Photoelectric effect
+  type: experimental
+  level: UG
+- id: BC-137
+  area: quantum
+  name: Blackbody radiation and Planck's law
+  type: concept
+  level: UG
+- id: BC-138
+  area: quantum
+  name: Compton scattering
+  type: problem_type
+  level: UG
+- id: BC-139
+  area: quantum
+  name: de Broglie waves and wave-particle duality
+  type: concept
+  level: UG
+- id: BC-140
+  area: quantum
+  name: Wave function and Born interpretation
+  type: concept
+  level: UG
+- id: BC-141
+  area: quantum
+  name: Time-dependent Schrödinger equation
+  type: law
+  level: UG
+- id: BC-142
+  area: quantum
+  name: Time-independent Schrödinger equation
+  type: law
+  level: UG
+- id: BC-143
+  area: quantum
+  name: Probability current and continuity
+  type: concept
+  level: UG
+- id: BC-144
+  area: quantum
+  name: Stationary states
+  type: concept
+  level: UG
+- id: BC-145
+  area: quantum
+  name: Infinite square well
+  type: problem_type
+  level: UG
+- id: BC-146
+  area: quantum
+  name: Finite square well
+  type: problem_type
+  level: UG
+- id: BC-147
+  area: quantum
+  name: Delta-function potential
+  type: problem_type
+  level: UG
+- id: BC-148
+  area: quantum
+  name: Potential step and barrier tunneling
+  type: problem_type
+  level: UG
+- id: BC-149
+  area: quantum
+  name: Transmission and reflection coefficients
+  type: concept
+  level: UG
+- id: BC-150
+  area: quantum
+  name: Double well and tunneling splitting
+  type: problem_type
+  level: G
+- id: BC-151
+  area: quantum
+  name: Bloch's theorem and Kronig-Penney model
+  type: problem_type
+  level: G
+- id: BC-152
+  area: quantum
+  name: Harmonic oscillator by analytic method
+  type: problem_type
+  level: UG
+- id: BC-153
+  area: quantum
+  name: Ladder operators for harmonic oscillator
+  type: method
+  level: UG
+- id: BC-154
+  area: quantum
+  name: Hilbert space and Dirac notation
+  type: math
+  level: G
+- id: BC-155
+  area: quantum
+  name: Observables as Hermitian operators
+  type: concept
+  level: UG
+- id: BC-156
+  area: quantum
+  name: Commutators and compatible observables
+  type: concept
+  level: UG
+- id: BC-157
+  area: quantum
+  name: Heisenberg uncertainty principle
+  type: law
+  level: UG
+- id: BC-158
+  area: quantum
+  name: Generalized uncertainty relation
+  type: law
+  level: G
+- id: BC-159
+  area: quantum
+  name: Position and momentum representations
+  type: concept
+  level: UG
+- id: BC-160
+  area: quantum
+  name: Expectation values and Ehrenfest's theorem
+  type: law
+  level: UG
+- id: BC-161
+  area: quantum
+  name: Measurement and collapse postulate
+  type: concept
+  level: G
+- id: BC-162
+  area: quantum
+  name: Schrödinger Heisenberg and interaction pictures
+  type: concept
+  level: G
+- id: BC-163
+  area: quantum
+  name: Unitary time evolution
+  type: concept
+  level: G
+- id: BC-164
+  area: quantum
+  name: Two-level systems
+  type: problem_type
+  level: UG
+- id: BC-165
+  area: quantum
+  name: Spin-1/2 and Pauli matrices
+  type: concept
+  level: UG
+- id: BC-166
+  area: quantum
+  name: Stern-Gerlach experiment
+  type: experimental
+  level: UG
+- id: BC-167
+  area: quantum
+  name: Spin precession in magnetic field
+  type: problem_type
+  level: UG
+- id: BC-168
+  area: quantum
+  name: Orbital angular momentum operators
+  type: concept
+  level: UG
+- id: BC-169
+  area: quantum
+  name: Angular momentum commutation relations
+  type: law
+  level: UG
+- id: BC-170
+  area: quantum
+  name: Spherical harmonics
+  type: math
+  level: UG
+- id: BC-171
+  area: quantum
+  name: Angular momentum eigenvalue algebra
+  type: method
+  level: G
+- id: BC-172
+  area: quantum
+  name: Addition of angular momenta
+  type: method
+  level: G
+- id: BC-173
+  area: quantum
+  name: Clebsch-Gordan coefficients
+  type: method
+  level: G
+- id: BC-174
+  area: quantum
+  name: Wigner-Eckart theorem
+  type: law
+  level: G
+- id: BC-175
+  area: quantum
+  name: Tensor operators
+  type: concept
+  level: G
+- id: BC-176
+  area: quantum
+  name: Rotation operators and Wigner D-matrices
+  type: method
+  level: G
+- id: BC-177
+  area: quantum
+  name: Central potentials and radial equation
+  type: method
+  level: UG
+- id: BC-178
+  area: quantum
+  name: Hydrogen atom spectrum and wave functions
+  type: problem_type
+  level: UG
+- id: BC-179
+  area: quantum
+  name: Degeneracy of hydrogen levels and hidden symmetry
+  type: concept
+  level: G
+- id: BC-180
+  area: quantum
+  name: Three-dimensional harmonic oscillator
+  type: problem_type
+  level: UG
+- id: BC-181
+  area: quantum
+  name: Charged particle in magnetic field and Landau levels
+  type: problem_type
+  level: G
+- id: BC-182
+  area: quantum
+  name: Aharonov-Bohm effect
+  type: concept
+  level: G
+- id: BC-183
+  area: quantum
+  name: Gauge invariance in quantum mechanics
+  type: concept
+  level: G
+- id: BC-184
+  area: quantum
+  name: Parity
+  type: concept
+  level: G
+- id: BC-185
+  area: quantum
+  name: Time-reversal symmetry
+  type: concept
+  level: G
+- id: BC-186
+  area: quantum
+  name: Translational symmetry and momentum conservation
+  type: concept
+  level: G
+- id: BC-187
+  area: quantum
+  name: Symmetries and conservation laws
+  type: concept
+  level: G
+- id: BC-188
+  area: quantum
+  name: Nondegenerate perturbation theory
+  type: method
+  level: UG
+- id: BC-189
+  area: quantum
+  name: Degenerate perturbation theory
+  type: method
+  level: UG
+- id: BC-190
+  area: quantum
+  name: Fine structure of hydrogen
+  type: problem_type
+  level: G
+- id: BC-191
+  area: quantum
+  name: Hyperfine structure and 21 cm line
+  type: problem_type
+  level: G
+- id: BC-192
+  area: quantum
+  name: Zeeman effect
+  type: problem_type
+  level: UG
+- id: BC-193
+  area: quantum
+  name: Stark effect
+  type: problem_type
+  level: G
+- id: BC-194
+  area: quantum
+  name: Variational principle
+  type: method
+  level: UG
+- id: BC-195
+  area: quantum
+  name: Helium atom variational calculation
+  type: problem_type
+  level: G
+- id: BC-196
+  area: quantum
+  name: WKB approximation
+  type: method
+  level: G
+- id: BC-197
+  area: quantum
+  name: Bohr-Sommerfeld quantization
+  type: method
+  level: G
+- id: BC-198
+  area: quantum
+  name: Time-dependent perturbation theory
+  type: method
+  level: G
+- id: BC-199
+  area: quantum
+  name: Fermi's golden rule
+  type: law
+  level: G
+- id: BC-200
+  area: quantum
+  name: Sudden and adiabatic approximations
+  type: method
+  level: G
+- id: BC-201
+  area: quantum
+  name: Harmonic perturbation and absorption emission
+  type: problem_type
+  level: G
+- id: BC-202
+  area: quantum
+  name: Selection rules for dipole transitions
+  type: law
+  level: G
+- id: BC-203
+  area: quantum
+  name: Einstein A and B coefficients
+  type: concept
+  level: G
+- id: BC-204
+  area: quantum
+  name: Rabi oscillations
+  type: problem_type
+  level: G
+- id: BC-205
+  area: quantum
+  name: Scattering amplitude and cross section
+  type: concept
+  level: G
+- id: BC-206
+  area: quantum
+  name: Partial wave analysis
+  type: method
+  level: G
+- id: BC-207
+  area: quantum
+  name: Optical theorem
+  type: law
+  level: G
+- id: BC-208
+  area: quantum
+  name: Born approximation
+  type: method
+  level: G
+- id: BC-209
+  area: quantum
+  name: Scattering length and low-energy scattering
+  type: concept
+  level: G
+- id: BC-210
+  area: quantum
+  name: Resonance scattering and Breit-Wigner
+  type: concept
+  level: G
+- id: BC-211
+  area: quantum
+  name: Identical particles and exchange symmetry
+  type: concept
+  level: UG
+- id: BC-212
+  area: quantum
+  name: Pauli exclusion principle
+  type: law
+  level: UG
+- id: BC-213
+  area: quantum
+  name: Slater determinants
+  type: method
+  level: G
+- id: BC-214
+  area: quantum
+  name: Atomic structure and Hund's rules
+  type: concept
+  level: G
+- id: BC-215
+  area: quantum
+  name: LS and jj coupling
+  type: concept
+  level: G
+- id: BC-216
+  area: quantum
+  name: Born-Oppenheimer approximation
+  type: method
+  level: G
+- id: BC-217
+  area: quantum
+  name: Density matrix
+  type: concept
+  level: G
+- id: BC-218
+  area: quantum
+  name: Pure and mixed states
+  type: concept
+  level: G
+- id: BC-219
+  area: quantum
+  name: Entanglement and Bell inequalities
+  type: concept
+  level: G
+- id: BC-220
+  area: quantum
+  name: EPR paradox
+  type: concept
+  level: UG
+- id: BC-221
+  area: quantum
+  name: Decoherence and open systems
+  type: concept
+  level: G
+- id: BC-222
+  area: quantum
+  name: Quantization of the EM field
+  type: method
+  level: G
+- id: BC-223
+  area: quantum
+  name: Spontaneous emission
+  type: problem_type
+  level: G
+- id: BC-224
+  area: quantum
+  name: Second quantization
+  type: method
+  level: G
+- id: BC-225
+  area: quantum
+  name: Creation and annihilation operators for fermions
+  type: method
+  level: G
+- id: BC-226
+  area: thermal
+  name: Temperature and zeroth law
+  type: law
+  level: UG
+- id: BC-227
+  area: thermal
+  name: Equations of state of ideal gas
+  type: concept
+  level: UG
+- id: BC-228
+  area: thermal
+  name: van der Waals equation
+  type: concept
+  level: UG
+- id: BC-229
+  area: thermal
+  name: Virial expansion
+  type: method
+  level: G
+- id: BC-230
+  area: thermal
+  name: First law of thermodynamics
+  type: law
+  level: UG
+- id: BC-231
+  area: thermal
+  name: Heat capacity
+  type: concept
+  level: UG
+- id: BC-232
+  area: thermal
+  name: Adiabatic and isothermal processes
+  type: problem_type
+  level: UG
+- id: BC-233
+  area: thermal
+  name: Enthalpy
+  type: concept
+  level: UG
+- id: BC-234
+  area: thermal
+  name: Second law of thermodynamics
+  type: law
+  level: UG
+- id: BC-235
+  area: thermal
+  name: Carnot cycle and efficiency
+  type: problem_type
+  level: UG
+- id: BC-236
+  area: thermal
+  name: Heat engines and refrigerators
+  type: problem_type
+  level: UG
+- id: BC-237
+  area: thermal
+  name: Entropy as state function
+  type: concept
+  level: UG
+- id: BC-238
+  area: thermal
+  name: Clausius inequality
+  type: law
+  level: UG
+- id: BC-239
+  area: thermal
+  name: Third law of thermodynamics
+  type: law
+  level: UG
+- id: BC-240
+  area: thermal
+  name: Thermodynamic potentials
+  type: concept
+  level: UG
+- id: BC-241
+  area: thermal
+  name: Helmholtz and Gibbs free energy
+  type: concept
+  level: UG
+- id: BC-242
+  area: thermal
+  name: Maxwell relations
+  type: method
+  level: UG
+- id: BC-243
+  area: thermal
+  name: Joule-Thomson effect
+  type: problem_type
+  level: UG
+- id: BC-244
+  area: thermal
+  name: Chemical potential
+  type: concept
+  level: UG
+- id: BC-245
+  area: thermal
+  name: Phase equilibrium and Clausius-Clapeyron equation
+  type: law
+  level: UG
+- id: BC-246
+  area: thermal
+  name: Gibbs phase rule
+  type: law
+  level: UG
+- id: BC-247
+  area: thermal
+  name: Le Chatelier principle
+  type: concept
+  level: UG
+- id: BC-248
+  area: thermal
+  name: Microstates and macrostates
+  type: concept
+  level: UG
+- id: BC-249
+  area: thermal
+  name: Microcanonical ensemble
+  type: concept
+  level: UG
+- id: BC-250
+  area: thermal
+  name: Boltzmann entropy formula
+  type: law
+  level: UG
+- id: BC-251
+  area: thermal
+  name: Canonical ensemble and partition function
+  type: concept
+  level: UG
+- id: BC-252
+  area: thermal
+  name: Two-level system thermodynamics
+  type: problem_type
+  level: UG
+- id: BC-253
+  area: thermal
+  name: Paramagnet in canonical ensemble
+  type: problem_type
+  level: UG
+- id: BC-254
+  area: thermal
+  name: Grand canonical ensemble
+  type: concept
+  level: G
+- id: BC-255
+  area: thermal
+  name: Gibbs paradox and indistinguishability
+  type: concept
+  level: G
+- id: BC-256
+  area: thermal
+  name: Ideal gas partition function
+  type: problem_type
+  level: UG
+- id: BC-257
+  area: thermal
+  name: Maxwell-Boltzmann velocity distribution
+  type: law
+  level: UG
+- id: BC-258
+  area: thermal
+  name: Density of states
+  type: concept
+  level: UG
+- id: BC-259
+  area: thermal
+  name: Fluctuations and response functions
+  type: concept
+  level: G
+- id: BC-260
+  area: thermal
+  name: Energy fluctuations and heat capacity
+  type: concept
+  level: G
+- id: BC-261
+  area: thermal
+  name: Liouville theorem in statistical mechanics
+  type: law
+  level: G
+- id: BC-262
+  area: thermal
+  name: Ergodic hypothesis
+  type: concept
+  level: G
+- id: BC-263
+  area: thermal
+  name: Density matrix in statistical mechanics
+  type: concept
+  level: G
+- id: BC-264
+  area: thermal
+  name: 'Quantum statistics: Fermi-Dirac and Bose-Einstein'
+  type: concept
+  level: UG
+- id: BC-265
+  area: thermal
+  name: Ideal Fermi gas at zero temperature
+  type: problem_type
+  level: UG
+- id: BC-266
+  area: thermal
+  name: Sommerfeld expansion
+  type: method
+  level: G
+- id: BC-267
+  area: thermal
+  name: Electronic heat capacity of metals
+  type: problem_type
+  level: G
+- id: BC-268
+  area: thermal
+  name: Ideal Bose gas
+  type: problem_type
+  level: G
+- id: BC-269
+  area: thermal
+  name: Bose-Einstein condensation
+  type: concept
+  level: UG
+- id: BC-270
+  area: thermal
+  name: Photon gas and Planck distribution
+  type: problem_type
+  level: UG
+- id: BC-271
+  area: thermal
+  name: Stefan-Boltzmann law
+  type: law
+  level: UG
+- id: BC-272
+  area: thermal
+  name: Wien displacement law
+  type: law
+  level: UG
+- id: BC-273
+  area: thermal
+  name: Einstein model of heat capacity
+  type: problem_type
+  level: UG
+- id: BC-274
+  area: thermal
+  name: Debye model of heat capacity
+  type: problem_type
+  level: UG
+- id: BC-275
+  area: thermal
+  name: Rotational and vibrational heat capacity of diatomics
+  type: problem_type
+  level: UG
+- id: BC-276
+  area: thermal
+  name: Kinetic theory of gases
+  type: concept
+  level: UG
+- id: BC-277
+  area: thermal
+  name: Mean free path and collision rate
+  type: concept
+  level: UG
+- id: BC-278
+  area: thermal
+  name: 'Transport coefficients: viscosity and thermal conductivity'
+  type: concept
+  level: G
+- id: BC-279
+  area: thermal
+  name: Boltzmann transport equation
+  type: method
+  level: G
+- id: BC-280
+  area: thermal
+  name: H-theorem
+  type: law
+  level: G
+- id: BC-281
+  area: thermal
+  name: Diffusion equation and Fick's law
+  type: law
+  level: UG
+- id: BC-282
+  area: thermal
+  name: Brownian motion and Einstein relation
+  type: concept
+  level: G
+- id: BC-283
+  area: thermal
+  name: Langevin equation
+  type: method
+  level: G
+- id: BC-284
+  area: thermal
+  name: Fluctuation-dissipation theorem
+  type: law
+  level: G
+- id: BC-285
+  area: thermal
+  name: Onsager reciprocal relations
+  type: law
+  level: G
+- id: BC-286
+  area: thermal
+  name: Ising model
+  type: concept
+  level: G
+- id: BC-287
+  area: thermal
+  name: Mean-field theory
+  type: method
+  level: G
+- id: BC-288
+  area: thermal
+  name: Landau theory of phase transitions
+  type: method
+  level: G
+- id: BC-289
+  area: thermal
+  name: Critical exponents and universality
+  type: concept
+  level: G
+- id: BC-290
+  area: thermal
+  name: Renormalization group basics
+  type: method
+  level: G
+- id: BC-291
+  area: thermal
+  name: Spontaneous symmetry breaking
+  type: concept
+  level: G
+- id: BC-292
+  area: thermal
+  name: Transfer matrix method
+  type: method
+  level: G
+- id: BC-293
+  area: relativity
+  name: Postulates of special relativity
+  type: law
+  level: UG
+- id: BC-294
+  area: relativity
+  name: Time dilation
+  type: concept
+  level: UG
+- id: BC-295
+  area: relativity
+  name: Length contraction
+  type: concept
+  level: UG
+- id: BC-296
+  area: relativity
+  name: Relativity of simultaneity
+  type: concept
+  level: UG
+- id: BC-297
+  area: relativity
+  name: Lorentz transformation
+  type: method
+  level: UG
+- id: BC-298
+  area: relativity
+  name: Velocity addition
+  type: law
+  level: UG
+- id: BC-299
+  area: relativity
+  name: Spacetime diagrams
+  type: method
+  level: UG
+- id: BC-300
+  area: relativity
+  name: Spacetime interval and causality
+  type: concept
+  level: UG
+- id: BC-301
+  area: relativity
+  name: Four-vectors
+  type: concept
+  level: UG
+- id: BC-302
+  area: relativity
+  name: Proper time and four-velocity
+  type: concept
+  level: UG
+- id: BC-303
+  area: relativity
+  name: Relativistic momentum and energy
+  type: law
+  level: UG
+- id: BC-304
+  area: relativity
+  name: Energy-momentum invariant and mass shell
+  type: law
+  level: UG
+- id: BC-305
+  area: relativity
+  name: Relativistic collisions and threshold energy
+  type: problem_type
+  level: UG
+- id: BC-306
+  area: relativity
+  name: Relativistic Doppler effect
+  type: concept
+  level: UG
+- id: BC-307
+  area: relativity
+  name: Twin paradox
+  type: problem_type
+  level: UG
+- id: BC-308
+  area: relativity
+  name: Lorentz transformation of electromagnetic fields
+  type: method
+  level: G
+- id: BC-309
+  area: relativity
+  name: Covariant formulation of electrodynamics
+  type: method
+  level: G
+- id: BC-310
+  area: relativity
+  name: Field tensor F_mu_nu
+  type: concept
+  level: G
+- id: BC-311
+  area: math
+  name: Vector algebra and dot and cross products
+  type: math
+  level: UG
+- id: BC-312
+  area: math
+  name: Gradient divergence and curl
+  type: math
+  level: UG
+- id: BC-313
+  area: math
+  name: Divergence theorem and Stokes' theorem
+  type: math
+  level: UG
+- id: BC-314
+  area: math
+  name: Curvilinear coordinates and scale factors
+  type: math
+  level: UG
+- id: BC-315
+  area: math
+  name: Tensors and index notation
+  type: math
+  level: G
+- id: BC-316
+  area: math
+  name: Levi-Civita symbol and Kronecker delta
+  type: math
+  level: G
+- id: BC-317
+  area: math
+  name: Matrices and determinants
+  type: math
+  level: UG
+- id: BC-318
+  area: math
+  name: Eigenvalues and eigenvectors
+  type: math
+  level: UG
+- id: BC-319
+  area: math
+  name: Diagonalization of matrices
+  type: math
+  level: UG
+- id: BC-320
+  area: math
+  name: Hermitian and unitary matrices
+  type: math
+  level: G
+- id: BC-321
+  area: math
+  name: Lie groups and Lie algebras
+  type: math
+  level: G
+- id: BC-322
+  area: math
+  name: Group representations basics
+  type: math
+  level: G
+- id: BC-323
+  area: math
+  name: SU(2) and SO(3)
+  type: math
+  level: G
+- id: BC-324
+  area: math
+  name: Taylor series and convergence
+  type: math
+  level: UG
+- id: BC-325
+  area: math
+  name: Asymptotic series and Stirling's approximation
+  type: math
+  level: G
+- id: BC-326
+  area: math
+  name: Multiple integrals and Jacobians
+  type: math
+  level: UG
+- id: BC-327
+  area: math
+  name: Gaussian integrals
+  type: math
+  level: UG
+- id: BC-328
+  area: math
+  name: Dirac delta function
+  type: math
+  level: UG
+- id: BC-329
+  area: math
+  name: Gamma function
+  type: math
+  level: UG
+- id: BC-330
+  area: math
+  name: Complex numbers and Euler's formula
+  type: math
+  level: UG
+- id: BC-331
+  area: math
+  name: Analytic functions and Cauchy-Riemann equations
+  type: math
+  level: G
+- id: BC-332
+  area: math
+  name: Contour integration and residue theorem
+  type: math
+  level: G
+- id: BC-333
+  area: math
+  name: Laurent series and singularities
+  type: math
+  level: G
+- id: BC-334
+  area: math
+  name: Branch cuts
+  type: math
+  level: G
+- id: BC-335
+  area: math
+  name: Jordan's lemma and principal value integrals
+  type: math
+  level: G
+- id: BC-336
+  area: math
+  name: Conformal mapping
+  type: math
+  level: G
+- id: BC-337
+  area: math
+  name: Method of steepest descent
+  type: math
+  level: G
+- id: BC-338
+  area: math
+  name: Analytic continuation
+  type: math
+  level: G
+- id: BC-339
+  area: math
+  name: Fourier series
+  type: math
+  level: UG
+- id: BC-340
+  area: math
+  name: Fourier transform
+  type: math
+  level: UG
+- id: BC-341
+  area: math
+  name: Laplace transform
+  type: math
+  level: UG
+- id: BC-342
+  area: math
+  name: Convolution theorem
+  type: math
+  level: G
+- id: BC-343
+  area: math
+  name: Parseval's theorem
+  type: math
+  level: G
+- id: BC-344
+  area: math
+  name: First-order ordinary differential equations
+  type: math
+  level: UG
+- id: BC-345
+  area: math
+  name: Second-order linear ODEs with constant coefficients
+  type: math
+  level: UG
+- id: BC-346
+  area: math
+  name: Series solutions and Frobenius method
+  type: math
+  level: G
+- id: BC-347
+  area: math
+  name: Sturm-Liouville theory
+  type: math
+  level: G
+- id: BC-348
+  area: math
+  name: Legendre polynomials
+  type: math
+  level: UG
+- id: BC-349
+  area: math
+  name: Associated Legendre functions
+  type: math
+  level: G
+- id: BC-350
+  area: math
+  name: Bessel functions
+  type: math
+  level: G
+- id: BC-351
+  area: math
+  name: Hermite and Laguerre polynomials
+  type: math
+  level: G
+- id: BC-352
+  area: math
+  name: Orthogonal function expansions and completeness
+  type: math
+  level: G
+- id: BC-353
+  area: math
+  name: Green's functions for ODEs
+  type: math
+  level: G
+- id: BC-354
+  area: math
+  name: Wave equation
+  type: math
+  level: UG
+- id: BC-355
+  area: math
+  name: Heat and diffusion equation
+  type: math
+  level: UG
+- id: BC-356
+  area: math
+  name: Laplace equation
+  type: math
+  level: UG
+- id: BC-357
+  area: math
+  name: Separation of variables for PDEs
+  type: math
+  level: UG
+- id: BC-358
+  area: math
+  name: Boundary and initial value problems
+  type: math
+  level: UG
+- id: BC-359
+  area: math
+  name: Calculus of variations
+  type: math
+  level: G
+- id: BC-360
+  area: math
+  name: Perturbation methods for ODEs
+  type: math
+  level: G
+- id: BC-361
+  area: math
+  name: Linear stability analysis
+  type: math
+  level: G
+- id: BC-362
+  area: math
+  name: Phase portraits and fixed points
+  type: math
+  level: G
+- id: BC-363
+  area: math
+  name: Probability distributions
+  type: math
+  level: UG
+- id: BC-364
+  area: math
+  name: Binomial Poisson and Gaussian distributions
+  type: math
+  level: UG
+- id: BC-365
+  area: math
+  name: Central limit theorem
+  type: math
+  level: UG
+- id: BC-366
+  area: math
+  name: Random walks
+  type: math
+  level: G
+- id: BC-367
+  area: math
+  name: Numerical integration
+  type: math
+  level: UG
+- id: BC-368
+  area: math
+  name: Numerical solution of ODEs
+  type: math
+  level: UG
+- id: BC-369
+  area: math
+  name: Monte Carlo methods
+  type: math
+  level: G
+- id: BC-370
+  area: math
+  name: Least squares fitting
+  type: math
+  level: UG
+- id: BC-371
+  area: math
+  name: 'Linear algebra: vector spaces and bases'
+  type: math
+  level: UG
+- id: BC-372
+  area: math
+  name: Dimensional analysis
+  type: math
+  level: UG
+- id: BC-373
+  area: general
+  name: Bohr model of hydrogen
+  type: concept
+  level: UG
+- id: BC-374
+  area: general
+  name: Rydberg formula and spectral series
+  type: law
+  level: UG
+- id: BC-375
+  area: general
+  name: Atomic spectra and electron configurations
+  type: concept
+  level: UG
+- id: BC-376
+  area: general
+  name: X-ray production and Moseley's law
+  type: law
+  level: UG
+- id: BC-377
+  area: general
+  name: Characteristic X-rays and Auger effect
+  type: concept
+  level: UG
+- id: BC-378
+  area: general
+  name: Lasers and population inversion
+  type: concept
+  level: UG
+- id: BC-379
+  area: general
+  name: Spectroscopic notation and term symbols
+  type: concept
+  level: G
+- id: BC-380
+  area: general
+  name: Nuclear binding energy and semi-empirical mass formula
+  type: law
+  level: UG
+- id: BC-381
+  area: general
+  name: Nuclear size and charge radius
+  type: concept
+  level: UG
+- id: BC-382
+  area: general
+  name: Radioactive decay law
+  type: law
+  level: UG
+- id: BC-383
+  area: general
+  name: Alpha decay and Gamow tunneling
+  type: concept
+  level: UG
+- id: BC-384
+  area: general
+  name: Beta decay and neutrino
+  type: concept
+  level: UG
+- id: BC-385
+  area: general
+  name: Gamma decay and internal conversion
+  type: concept
+  level: UG
+- id: BC-386
+  area: general
+  name: Nuclear shell model and magic numbers
+  type: concept
+  level: G
+- id: BC-387
+  area: general
+  name: Fission and fusion
+  type: concept
+  level: UG
+- id: BC-388
+  area: general
+  name: Nuclear reactions and Q-value
+  type: problem_type
+  level: UG
+- id: BC-389
+  area: general
+  name: Interaction of radiation with matter
+  type: concept
+  level: UG
+- id: BC-390
+  area: general
+  name: Standard Model particles and families
+  type: concept
+  level: UG
+- id: BC-391
+  area: general
+  name: Fundamental interactions
+  type: concept
+  level: UG
+- id: BC-392
+  area: general
+  name: 'Conservation laws: baryon lepton number'
+  type: law
+  level: UG
+- id: BC-393
+  area: general
+  name: Quark model and hadron classification
+  type: concept
+  level: G
+- id: BC-394
+  area: general
+  name: Feynman diagrams
+  type: method
+  level: G
+- id: BC-395
+  area: general
+  name: Weak interaction and parity violation
+  type: concept
+  level: G
+- id: BC-396
+  area: general
+  name: Mesons and baryons
+  type: concept
+  level: UG
+- id: BC-397
+  area: general
+  name: Particle detectors
+  type: experimental
+  level: UG
+- id: BC-398
+  area: general
+  name: Accelerators and colliders
+  type: concept
+  level: UG
+- id: BC-399
+  area: general
+  name: Crystal structure and Bravais lattices
+  type: concept
+  level: UG
+- id: BC-400
+  area: general
+  name: Reciprocal lattice and Brillouin zone
+  type: concept
+  level: G
+- id: BC-401
+  area: general
+  name: X-ray and neutron diffraction from crystals
+  type: concept
+  level: UG
+- id: BC-402
+  area: general
+  name: Bragg's law
+  type: law
+  level: UG
+- id: BC-403
+  area: general
+  name: Free electron model of metals
+  type: concept
+  level: UG
+- id: BC-404
+  area: general
+  name: Band theory and Bloch electrons
+  type: concept
+  level: G
+- id: BC-405
+  area: general
+  name: Metals insulators and semiconductors
+  type: concept
+  level: UG
+- id: BC-406
+  area: general
+  name: Doped semiconductors and p-n junction
+  type: concept
+  level: UG
+- id: BC-407
+  area: general
+  name: Effective mass and holes
+  type: concept
+  level: G
+- id: BC-408
+  area: general
+  name: Hall effect
+  type: concept
+  level: UG
+- id: BC-409
+  area: general
+  name: Lattice vibrations and phonons
+  type: concept
+  level: G
+- id: BC-410
+  area: general
+  name: Superconductivity and Meissner effect
+  type: concept
+  level: UG
+- id: BC-411
+  area: general
+  name: BCS theory basics
+  type: concept
+  level: G
+- id: BC-412
+  area: general
+  name: Magnetism in solids
+  type: concept
+  level: G
+- id: BC-413
+  area: general
+  name: Fermi surface
+  type: concept
+  level: G
+- id: BC-414
+  area: general
+  name: Stellar structure and hydrostatic equilibrium
+  type: concept
+  level: UG
+- id: BC-415
+  area: general
+  name: Hertzsprung-Russell diagram
+  type: concept
+  level: UG
+- id: BC-416
+  area: general
+  name: Stellar nucleosynthesis
+  type: concept
+  level: UG
+- id: BC-417
+  area: general
+  name: Virial theorem and Jeans mass
+  type: law
+  level: G
+- id: BC-418
+  area: general
+  name: Degenerate stars and Chandrasekhar limit
+  type: concept
+  level: UG
+- id: BC-419
+  area: general
+  name: Black holes and Schwarzschild radius
+  type: concept
+  level: UG
+- id: BC-420
+  area: general
+  name: Hubble's law and expanding universe
+  type: law
+  level: UG
+- id: BC-421
+  area: general
+  name: Cosmic microwave background
+  type: concept
+  level: UG
+- id: BC-422
+  area: general
+  name: Friedmann equations
+  type: law
+  level: G
+- id: BC-423
+  area: general
+  name: Dark matter evidence
+  type: concept
+  level: UG
+- id: BC-424
+  area: general
+  name: Oscilloscope and signal measurement
+  type: experimental
+  level: UG
+- id: BC-425
+  area: general
+  name: Counting statistics and Poisson noise
+  type: experimental
+  level: UG
+- id: BC-426
+  area: general
+  name: Propagation of uncertainty
+  type: experimental
+  level: UG
+- id: BC-427
+  area: general
+  name: Systematic versus statistical errors
+  type: experimental
+  level: UG
+- id: BC-428
+  area: general
+  name: Chi-squared fitting and goodness of fit
+  type: experimental
+  level: UG
+- id: BC-429
+  area: general
+  name: Signal-to-noise ratio and noise sources
+  type: experimental
+  level: UG
+- id: BC-430
+  area: general
+  name: Operational amplifiers
+  type: experimental
+  level: UG
+- id: BC-431
+  area: general
+  name: Diodes and transistors
+  type: experimental
+  level: UG
+- id: BC-432
+  area: general
+  name: Photodetectors and PMTs
+  type: experimental
+  level: UG
+- id: BC-433
+  area: general
+  name: Spectrometers and monochromators
+  type: experimental
+  level: UG
+- id: BC-434
+  area: general
+  name: Interferometry in the laboratory
+  type: experimental
+  level: UG
+- id: BC-435
+  area: general
+  name: Fourier transforms of data and aliasing
+  type: experimental
+  level: UG
+- id: BC-436
+  area: general
+  name: Significant figures and uncertainty reporting
+  type: experimental
+  level: UG
+- id: BC-437
+  area: general
+  name: Order-of-magnitude estimation
+  type: method
+  level: UG
+- id: BC-438
+  area: general
+  name: Fermi problems
+  type: problem_type
+  level: UG
+- id: BC-439
+  area: general
+  name: Dimensional analysis for estimates
+  type: method
+  level: UG
+- id: BC-440
+  area: general
+  name: Scaling arguments
+  type: method
+  level: UG
+- id: BC-441
+  area: general
+  name: Fundamental constants and unit conversions
+  type: concept
+  level: UG

@@ -1,0 +1,326 @@
+{
+ "series": "All in Little",
+ "space": "Physics",
+ "title": "All Physics in Little",
+ "subtitle": "in ten books",
+ "books": [
+  {
+   "n": 0,
+   "title": "First tools",
+   "question": "how big is the world, how does it change, and what stays the same?",
+   "chapters": [
+    {
+     "id": "U01",
+     "title": "How big, how many, how sure"
+    },
+    {
+     "id": "U02",
+     "title": "Change"
+    },
+    {
+     "id": "U03",
+     "title": "Force and motion in space"
+    },
+    {
+     "id": "U04",
+     "title": "What is conserved"
+    },
+    {
+     "id": "U05",
+     "title": "The oscillator"
+    },
+    {
+     "id": "U06",
+     "title": "The orbit"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "The linear world",
+   "question": "what can be built from things that add?",
+   "chapters": [
+    {
+     "id": "U07",
+     "title": "Many oscillators: the eigen-idea"
+    },
+    {
+     "id": "U08",
+     "title": "Waves and Fourier"
+    },
+    {
+     "id": "U09",
+     "title": "Fields and flows"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The principle",
+   "question": "why does nature take the paths it takes?",
+   "chapters": [
+    {
+     "id": "U10",
+     "title": "Least action"
+    },
+    {
+     "id": "U11",
+     "title": "Symmetry and conservation"
+    },
+    {
+     "id": "U12",
+     "title": "Phase space and Hamilton"
+    },
+    {
+     "id": "U13",
+     "title": "Rotation"
+    },
+    {
+     "id": "U14",
+     "title": "When lines bend: nonlinearity and chaos"
+    },
+    {
+     "id": "U15",
+     "title": "Spacetime"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Fields and light",
+   "question": "what is light?",
+   "chapters": [
+    {
+     "id": "U16",
+     "title": "Charge and the static field"
+    },
+    {
+     "id": "U17",
+     "title": "The potential machine"
+    },
+    {
+     "id": "U18",
+     "title": "Magnetism from motion"
+    },
+    {
+     "id": "U19",
+     "title": "Maxwell's equations and light"
+    },
+    {
+     "id": "U20",
+     "title": "Light in matter"
+    },
+    {
+     "id": "U21",
+     "title": "Rays, images and coherence"
+    },
+    {
+     "id": "U22",
+     "title": "Guided waves and radiation"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Chance and heat",
+   "question": "why does heat flow one way?",
+   "chapters": [
+    {
+     "id": "U23",
+     "title": "Chance and inference"
+    },
+    {
+     "id": "U24",
+     "title": "Entropy and temperature"
+    },
+    {
+     "id": "U25",
+     "title": "Thermodynamics, the engine"
+    },
+    {
+     "id": "U26",
+     "title": "Ensembles"
+    },
+    {
+     "id": "U27",
+     "title": "Transport, noise and the road to equilibrium"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Quantum",
+   "question": "what are the rules for the very small?",
+   "chapters": [
+    {
+     "id": "U28",
+     "title": "The quantum scale"
+    },
+    {
+     "id": "U29",
+     "title": "Two states"
+    },
+    {
+     "id": "U30",
+     "title": "Wave mechanics"
+    },
+    {
+     "id": "U31",
+     "title": "The quantum oscillator and the sum over paths"
+    },
+    {
+     "id": "U32",
+     "title": "Symmetry, rotation and spin"
+    },
+    {
+     "id": "U33",
+     "title": "The atom solved"
+    },
+    {
+     "id": "U34",
+     "title": "Approximation as an art"
+    },
+    {
+     "id": "U35",
+     "title": "Identical particles, atoms and molecules"
+    },
+    {
+     "id": "U36",
+     "title": "Light meets atom"
+    },
+    {
+     "id": "U37",
+     "title": "Scattering"
+    },
+    {
+     "id": "U38",
+     "title": "Mixed states, entanglement and information"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Quantum matter",
+   "question": "what do many quantum particles do together?",
+   "chapters": [
+    {
+     "id": "U39",
+     "title": "Quantum gases"
+    },
+    {
+     "id": "U40",
+     "title": "Phase transitions and the renormalisation idea"
+    },
+    {
+     "id": "U41",
+     "title": "Crystals, bands and electrons"
+    },
+    {
+     "id": "U42",
+     "title": "The many-body language"
+    },
+    {
+     "id": "U43",
+     "title": "Order: magnets, superfluids, superconductors"
+    },
+    {
+     "id": "U44",
+     "title": "Topology and correlation"
+    },
+    {
+     "id": "U45",
+     "title": "Soft, living and driven matter"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Relativistic quanta",
+   "question": "what are the particles, and how do they interact?",
+   "chapters": [
+    {
+     "id": "U46",
+     "title": "Fields become particles"
+    },
+    {
+     "id": "U47",
+     "title": "Spin, Dirac and the Lorentz group"
+    },
+    {
+     "id": "U48",
+     "title": "Interactions: Feynman diagrams"
+    },
+    {
+     "id": "U49",
+     "title": "Renormalisation and effective field theory"
+    },
+    {
+     "id": "U50",
+     "title": "The strong force"
+    },
+    {
+     "id": "U51",
+     "title": "The electroweak theory and the Standard Model"
+    },
+    {
+     "id": "U52",
+     "title": "Nuclei"
+    },
+    {
+     "id": "U53",
+     "title": "How we know: instruments and discovery"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Gravity and the cosmos",
+   "question": "what is gravity, and what is the universe made of?",
+   "chapters": [
+    {
+     "id": "U54",
+     "title": "Gravity is geometry"
+    },
+    {
+     "id": "U55",
+     "title": "Einstein's equation and black holes"
+    },
+    {
+     "id": "U56",
+     "title": "Gravitational waves"
+    },
+    {
+     "id": "U57",
+     "title": "Flows, turbulence and plasmas"
+    },
+    {
+     "id": "U58",
+     "title": "Stars and their remnants"
+    },
+    {
+     "id": "U59",
+     "title": "The expanding universe"
+    },
+    {
+     "id": "U60",
+     "title": "Structure and the first instants"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The edge",
+   "question": "where does the map end, and how do you go past it?",
+   "chapters": [
+    {
+     "id": "U61",
+     "title": "Where the map ends"
+    },
+    {
+     "id": "U62",
+     "title": "Entering a field"
+    }
+   ]
+  }
+ ]
+}
