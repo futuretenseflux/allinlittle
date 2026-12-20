@@ -1,0 +1,555 @@
+units:
+- unit: U04
+  ancestry:
+  - what: Sun's surface gravity (28 g), mass and luminosity used in the contraction estimate; spec cites 'derived in The orbit', a descendant unit
+    where: Arc beat 5; P4
+    severity: minor
+    declared_local: true
+  - what: Derivative of a cross product / vector-valued function (product rule on r x p) for dL/dt = tau
+    where: 'Must contain: dL/dt = tau'
+    severity: minor
+    declared_local: false
+  - what: Rotational kinetic energy 1/2 I w^2 and energy accounting for rolling (K_trans + K_rot) needed for the can race
+    where: Arc beat 7; P7
+    severity: minor
+    declared_local: true
+  - what: Liquid in a can not co-rotating (fluid friction/viscosity), needed to explain why the thin-drink can beats the solid can
+    where: P7 second part
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Sun-contraction estimate (Sun question; not in Teaches)
+    - 90-degree rule for equal-mass elastic collisions (Must contain, not in Teaches)
+    - heat as the name for lost energy
+  ambiguity:
+  - where: P4 vs Arc beat 5
+    issue: The text already computes M g R = 4e41 J and 3e7 yr; P4 (a gate) asks for exactly that estimate. Conflicts with the convention that text must not work out the very thing a problem asks, especially
+      a gate.
+  - where: P6
+    issue: Single stage for 8 km/s at u=3 km/s needs m0/m1=e^(8/3)=14.4, i.e. propellant fraction 0.93; a tank of 10% of propellant mass is 0.093 of m0 > the final mass 0.069, so the single stage is impossible
+      even with zero payload. The task does not say whether the tank fraction applies to each stage, nor give a payload; builder must guess how the 'staging helps' comparison is set up.
+  - where: P8
+    issue: '''how far up a person of weight W can climb before it slips'' needs a stated ladder angle; the first part asks for the smallest angle (at which the climb distance is zero). Ladder length, wall/floor
+      geometry and the value of mu are unspecified; text beat 8 also introduces ''the ladder'' so the example is not distinct.'
+  - where: P7
+    issue: 'Thin-drink can: explanation (liquid slips, only the shell rotates, so effective I/mR^2 is small) requires fluid behaviour that no tool in the unit provides; no expected ratio is given for it.'
+  - where: Arc beat 3 / Must contain
+    issue: '''gradient by statement and example only'' conflicts with F = -dV/dx being derived from path independence in several variables; P2 asks which force has a potential energy but how to test path-independence
+      in 2D without curl (U09 is later) is unstated beyond closed-loop line integrals.'
+  - where: Arc beat 6
+    issue: Beat 6 names collisions, centre of mass, rocket and the F09 sentence, but centre of mass is never defined in the seed or tied to a problem; no problem on 2D collisions or the 90-degree rule.
+  - where: Length
+    issue: 18 h / 10,800 words for ~13 Teaches items, 7 problems and 3 artifacts; beats 6-7 each carry 4+ new topics with one problem; builder will compress arbitrarily.
+  seeds:
+    must_contain: 9
+    rebuildable: 7
+    not_rebuildable:
+    - item: Momentum conservation, elastic/inelastic collisions, 90-degree rule, centre of mass, rocket equation
+      missing: definition R = sum m r / M; the one-line derivation of the 90-degree rule from p and K conservation (seed 3 has only the no-external-force statement and the rocket formula)
+    - item: 'Sun: contraction gives about 3e7 yr, flagged as overestimate'
+      missing: Sun's mass, radius, surface gravity (or G), luminosity, and the estimate E ~ M g R; seed card has no Sun line
+- unit: U05
+  ancestry:
+  - what: Buoyancy / Archimedes' principle, density and pressure for the floating cylinder
+    where: P2 (gate, beat 3)
+    severity: minor
+    declared_local: false
+  - what: Leapfrog / symplectic integrator (U06) or any scheme better than Euler for large-angle pendulum over many periods
+    where: Arc beat 8; P7
+    severity: minor
+    declared_local: false
+  - what: Time averaging of products of sinusoids (<cos^2> = 1/2) for power absorbed
+    where: 'Must contain: power absorbed'
+    severity: minor
+    declared_local: false
+  - what: Quadratic formula with complex roots, complex division/conjugate
+    where: Beats 5-6
+    severity: minor
+    declared_local: true
+  - what: Derivation of the 1/16 amplitude correction (energy-conservation integral or series expansion of the period integral)
+    where: Arc beat 8; Must contain last bullet
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - power absorbed by the driven oscillator and the Lorentzian approximation (Must contain; not in Teaches)
+    - energy decay time (named in Must, only implicit in Teaches 'damping and quality factor')
+  ambiguity:
+  - where: P5 vs beat 6 / Must contain
+    issue: Text derives chi(w), amplitude, Lorentzian and width-lifetime relation; P5 (gate) asks the reader to derive amplitude, phase, FWHM = w0/Q and 90 degrees at resonance - the same content. Needs
+      a stated variant (e.g. a different observable such as velocity or power) or the text must stop short.
+  - where: P7 and Arc beat 8
+    issue: Spec prescribes U02's Euler stepping; explicit Euler gains energy on an oscillator, so periods measured to 170 degrees over many cycles are corrupted unless the step is tiny. Builder must guess
+      a fix (smaller step, semi-implicit Euler). Also 'compare with first correction' - the 1 + theta0^2/16 formula's origin is stated as 'computable' with no route at this level.
+  - where: P2
+    issue: Floating cylinder needs Archimedes' principle and the potential-energy function of a partly submerged body (and assumption of a wide tank); none is in section 2 and the task gives no cross-section,
+      density or draft.
+  - where: P4
+    issue: Over-/under-/critical damping for a 'car's suspension' and 'wine glass' requires numbers of swings the reader may not know; no table of values or expected answers supplied, only 'any answer within
+      factor of three' with no reference values.
+  - where: P1 vs Arc beat 1
+    issue: Ruler clamped at one edge is an oscillating beam whose restoring force is bending stiffness, not a Hooke spring; ball in a bowl only parabolic for small angle with rolling (factor 5/7). Neither
+      is explained until beat 3, and ruler/ball periods are not expected to be amplitude-independent at the large end - expected result unstated.
+  - where: P3
+    issue: '''Using e^{i theta} only'' derives cos(a+b) but the problem needs e^{i(a+b)} = e^{ia}e^{ib}, which presumes the exponent rule for complex arguments; the text only motivates Euler via z'' = i
+      w z.'
+  - where: 'Must contain: Q'
+    issue: Arc defines Q as radians of swing per energy decay time; Must/seed define Q = w0/gamma with amplitude e^{-gamma t/2}. Consistent only if the 'energy decay time' is 1/gamma, which is never stated;
+      builder may use 1/(gamma/2).
+  - where: Arc beat 7
+    issue: Phase-space portrait of the three regimes but the (x, p) plane for over/critical damping (straight-line approach to origin) is not mentioned in Must contain, which lists only ellipses and spirals.
+  seeds:
+    must_contain: 9
+    rebuildable: 8
+    not_rebuildable:
+    - item: Large-angle pendulum by simulation; period approx 2 pi sqrt(l/g)(1 + theta0^2/16)
+      missing: the 1/16 coefficient and the way to obtain it; seed 7 says only 'corrections grow with amplitude'
+- unit: U10
+  ancestry:
+  - what: Integration by parts and trigonometric/hyperbolic substitution in integrals (brachistochrone, catenary)
+    where: Arc beats 3-4; Must contain brachistochrone
+    severity: minor
+    declared_local: false
+  - what: Hyperbolic functions cosh, sinh (identities cosh^2 - sinh^2 = 1, derivatives, inverse)
+    where: 'Must contain: cosh and sinh introduced here'
+    severity: minor
+    declared_local: true
+  - what: Free-endpoint (transversality) condition for a functional with endpoints free on a line
+    where: P3 Dido's rope with ends on a shore
+    severity: minor
+    declared_local: false
+  - what: scipy.optimize.minimize and scipy.integrate.solve_ivp usage (tolerances, dense output)
+    where: P4, P6
+    severity: minor
+    declared_local: false
+  - what: Thin-lens geometry (sag of a spherical surface x^2/2R, lens-maker relation) for the optical-path derivation of 1/s + 1/s' = 1/f
+    where: P2
+    severity: minor
+    declared_local: false
+  - what: Time-dependent (rheonomic) constraint handled with a multiplier; Arc defines only holonomic time-independent constraints
+    where: P5
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - imaging by mirrors and thin lenses, 1/s+1/s'=1/f (P2; not in Teaches, and U21 later derives it again)
+    - hyperbolic functions as a mathematical topic
+    - numerical minimisation of the action / ODE integration with tolerance control
+  ambiguity:
+  - where: P3
+    issue: Ends 'on a straight shore' are not given as fixed points; with free ends the answer (semicircle) needs the transversality condition, with fixed ends a circular arc and no 'radius' identification
+      of lambda is unique. Spec says neither.
+  - where: P2
+    issue: '''Show a parabolic mirror focuses parallel rays exactly, spherical only near axis with f = R/2'' plus the thin-lens equation in one problem; the lens part needs surface shapes and index n, none
+      given; it is also the only imaging derivation, duplicating U21''s content.'
+  - where: P5
+    issue: Wire constraint phi = Omega t is time-dependent; the multiplier for the sideways force needs the constraint written as phi - Omega t = 0 with phi kept as a coordinate. Beat 5 only shows a pendulum
+      tension. 'Where does the energy come from' needs the wire's torque, not previously discussed.
+  - where: P6 (gate)
+    issue: One gate problem asks to derive a Lagrangian, find cyclic coordinate, small-oscillation frequency, and a numerical tolerance study; very large, and uses small-oscillation theory (U07) without
+      saying so. 'Drift of the energy function' for a time-independent system is just energy; wording invites confusion with h vs E.
+  - where: Arc beat 4 / P4
+    issue: P4 'bends the path numerically' needs the discretised action with a stated rule for kinetic term (finite differences) and endpoint conditions; the beat gives no discretisation and P4 sits in
+      beat 4 before generalised coordinates and numerical tools appear.
+  - where: Arc beat 3
+    issue: '''one substitution'' for the brachistochrone: the substitution y = a(1 - cos theta) is not derivable by the reader unaided (text must supply it); the first integral gives y(1 + y''^2) = const,
+      but the step to the substitution is unstated.'
+  - where: P7 vs seed
+    issue: Regenerate problem asks to derive the string wave equation from seed line 7 which already gives the Lagrangian density; the derivation of the density from the bead chain is not asked.
+  - where: Hand-off U21/U31
+    issue: Spec promises Fermat returns as stationary phase in U21/U31 but this unit contains no statement of why light takes a stationary path (waves); only a one-line Huygens link.
+  seeds:
+    must_contain: 10
+    rebuildable: 8
+    not_rebuildable:
+    - item: 'Brachistochrone: first integral, y = a(1 - cos theta), cycloid'
+      missing: v = sqrt(2 g y) from energy conservation and the substitution/parametrisation that integrates the first integral (seed gives only 'cycloid')
+    - item: Lagrange multipliers; cosh and sinh; catenary
+      missing: definition of cosh/sinh, their derivative and identity cosh^2 - sinh^2 = 1, and the integral of dy/sqrt(y^2 - a^2); seed only quotes y = a cosh(x/a)
+- unit: U21
+  ancestry:
+  - what: Paraxial wave equation (slowly varying envelope along z) and the Gaussian-beam solution
+    where: Arc beat 7; Must contain Gaussian beam; Rosetta F04
+    severity: blocking
+    declared_local: false
+  - what: Bessel functions / 2-D Fourier (Hankel) transform for the circular aperture
+    where: 'Arc beat 4: 1.22 lambda/D shown computed'
+    severity: minor
+    declared_local: false
+  - what: Dispersion of refractive index n(lambda) (needed for chromatic aberration); U20 not an ancestor
+    where: 'Must contain: chromatic aberration'
+    severity: minor
+    declared_local: false
+  - what: Retarder / birefringence physics (fast and slow axes)
+    where: 'Must contain: Jones matrix of a retarder'
+    severity: minor
+    declared_local: true
+  - what: Stokes parameter definitions Q, U, V in terms of Jones components, sign conventions
+    where: Must contain; P8
+    severity: minor
+    declared_local: false
+  - what: Fresnel integrals / Cornu spiral for Fresnel diffraction beyond zone counting
+    where: 'Teaches: Fresnel diffraction'
+    severity: minor
+    declared_local: false
+  - what: Phase change on reflection at normal incidence from impedance, applied to thin films
+    where: Must contain AR film; P6
+    severity: minor
+    declared_local: false
+  - what: van Cittert-Zernike / source-size to coherence width relation (Fourier duality on source)
+    where: Arc beat 7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Paraxial wave equation (Rosetta F04 relies on it; appears in neither Arc nor Must contain)
+    - Fresnel diffraction beyond zone radii and zone plate (edge/aperture patterns)
+    extra:
+    - Helmholtz equation (supports eikonal)
+    - fringe visibility definition
+    - degree of polarisation
+  ambiguity:
+  - where: P2
+    issue: Object distance is not given, so 'the intermediate image' and overall angular magnification are undetermined; builder must assume final image at infinity and L = 180 - 4 - 25 = 151 mm. Also depends
+      on the near point 25 cm, which the spec lists but P2 omits.
+  - where: P6
+    issue: '''Anti-reflection coating for its window'' gives no window index or wavelength; also reflectance 0.99 may be intensity or amplitude. Expected numbers: spacing 500 MHz, finesse ~310, width ~1.6
+      MHz, 3 modes under 1.5 GHz.'
+  - where: P8
+    issue: '''Jones vector and Stokes parameters after each element'' for unpolarised input: unpolarised light has no Jones vector. The first element''s output only is defined; builder must switch to Stokes/Mueller
+      for the input without having Mueller matrices in the spec.'
+  - where: IDs and placement
+    issue: Problem ids jump P3 to P5 (P4 missing); beat 4 cites [P5] only; beat 3 (imaging, eye, magnifier, telescope) and beat 2 have no problem and exceed 600 words without an activity unless the builder
+      invents checks.
+  - where: Arc beat 7
+    issue: 'Gaussian beam: result of the beam parameters is listed but no derivation route (complex q, ABCD law, or paraxial equation) is specified; ''Gaussian beams as the most coherent light'' is not
+      an argument the reader can follow without it.'
+  - where: P5
+    issue: 'Experiment geometry: a card with a small hole and a torch in the same position gives first-order light at the same angle on the way back; expected ''within 10%'' needs the green band wavelength
+      (~530 nm) stated; the spec says ''green part'' without a wavelength.'
+  - where: P1 vs beat 2
+    issue: Optimal pinhole sqrt(L lambda) needs lambda for sunlight (~550 nm); tree-spot test needs Sun angular size 0.53 degrees, which is only introduced in P7.
+  - where: Beat 4 vs P9
+    issue: P9 'blank page' asks for the Rayleigh criterion and zone-plate focal length, neither derived from an explicit seed line for the criterion (seed gives 1.22 lambda/D as a fact).
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Ray matrices; lens equation; aberrations; near point, magnifier, telescope, microscope formulae
+      missing: the matrix entries themselves (propagation, thin lens, interface with n1/n2, mirror), the 25 cm near-point convention, and the definition of angular magnification
+    - item: Rayleigh criterion; Abbe limit lambda/(2 NA); grating mN
+      missing: Abbe limit and numerical aperture NA = n sin(alpha) are not in the seed
+    - item: Jones matrices, Stokes from Jones, degree of polarisation, Malus
+      missing: definitions and signs of Q, U, V; the retarder matrix diag(1, e^{i phi})
+- unit: U26
+  ancestry:
+  - what: Planck's constant h as the phase-space cell size and in lambda = h/sqrt(2 pi m k T); Planck's constant is taught in U28, a descendant
+    where: Arc beat 3; Must contain; seed 2; F14
+    severity: minor
+    declared_local: false
+  - what: Rotor and vibrator energy levels (hbar, l(l+1)hbar^2/2I, n hbar w)
+    where: Arc beat 5; Must contain
+    severity: minor
+    declared_local: true
+  - what: tanh and hyperbolic functions (U10 Teaches does not list them)
+    where: 'Arc beat 5: paramagnet gives tanh'
+    severity: minor
+    declared_local: false
+  - what: Mayer f-function / cluster expansion to derive the virial coefficient from Z
+    where: Arc beat 7; Must contain B2 = -1/2 integral(e^{-beta u} - 1)
+    severity: minor
+    declared_local: false
+  - what: Periodic boundary conditions and minimum-image convention
+    where: 'Must contain: molecular dynamics'
+    severity: minor
+    declared_local: true
+  - what: Magnetic moment value (Bohr magneton / nuclear) and the idea of internal fields limiting cooling
+    where: P3
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'derivation (not just statement) of the virial expansion from the partition function: Teaches ''interacting gases and the virial expansion'' has only the result in Must contain'
+    extra:
+    - adiabatic demagnetisation / magnetic refrigeration cycle (P3; Teaches lists only paramagnetism and Curie's law)
+    - Boyle temperature
+    - hydrogen ortho-para anomaly (named only)
+    - two-dimensional Maxwell-Boltzmann form
+  ambiguity:
+  - where: P3
+    issue: No magnetic moment is given (electron or nuclear), nor the starting field; 'heat released in step one' from B=0? to 1 T at 1 K depends on mu (beta mu B = 0.67 for electrons at 1 T, 1 K; ~10^-3
+      for nuclei). 'What sets the lowest temperature' needs interactions between moments, which the unit never treats.
+  - where: P2 vs beat 4
+    issue: Text states <dE^2> = k T^2 C_V in beat 4; P2 (gate) asks to 'show' it. Same with P3 vs beat 5 (text states S depends only on B/T). Conflicts with the rule that the text must not do the problem's
+      work first.
+  - where: P2
+    issue: '''Helium in a cube 10 nm on a side at room conditions'' has about 25 atoms; the 1/sqrt(N) fluctuation estimate and the canonical-ensemble treatment of a few-atom open region are not distinguished
+      (closed vs open volume).'
+  - where: Arc beat 7
+    issue: B2 'recovers van der Waals a and b' is stated, but the route (high-T expansion of the integral, hard-core b = 2 pi sigma^3/3 and a from the attractive tail) is not given; P6 asks to compare,
+      so the text may not have derived it.
+  - where: P7
+    issue: '100 LJ atoms in 2-D at density 0.3: the force law, minimum-image rule, how to initialise ''all at one speed'' (random directions? zero total momentum?), and ''after equilibration'' length are
+      unspecified; the speed histogram of 100 atoms is noisy without averaging over many frames.'
+  - where: P4
+    issue: Bond lengths and quanta are given but atomic masses are not; the rotational temperature needs I = mu r^2 with mu = m/2; nuclear-spin 'ignore' leaves H2's C_V(T) at 100 K wrong by design with
+      no expected value.
+  - where: Arc beat 2 vs Must contain
+    issue: Equipartition is introduced in beat 2 'from the Gaussian integral' before the canonical ensemble exists (beat 3); the Boltzmann weight is used without derivation here (U24 gives it, but beat
+      2 must say so).
+  - where: P8
+    issue: Regenerate asks for the heat capacity of N2 at 300 K from the seed; seed gives only freeze-out temperatures, so the answer (5/2 R plus small vibrational part) depends on the reader recalling
+      that rotation is classical and vibration frozen.
+  seeds:
+    must_contain: 9
+    rebuildable: 8
+    not_rebuildable:
+    - item: 'Molecular dynamics: periodic box, velocity Verlet, shifted cut-off, temperature from equipartition'
+      missing: periodic boundaries and minimum-image convention, force from the LJ potential, the value of the shift u(r_c), kinetic temperature formula; seed card has no MD content
+- unit: U42
+  ancestry:
+  - what: 'Condensate as a c-number: replacing a_0 by sqrt(N_0) (Bogoliubov prescription), Gross-Pitaevskii mean field'
+    where: Arc beat 7; Must contain Bogoliubov
+    severity: minor
+    declared_local: false
+  - what: Lindhard function / dielectric function epsilon(q, w) of a quantum electron gas
+    where: 'Must contain RPA: ''stated'''
+    severity: minor
+    declared_local: true
+  - what: Debye temperature of solid helium and helium's density/mass (data for Lindemann test)
+    where: P2
+    severity: minor
+    declared_local: false
+  - what: Time-ordering, retarded functions and analytic structure (w + i0+) and Lehmann sums
+    where: Arc beat 6; Must contain
+    severity: minor
+    declared_local: false
+  - what: Deformation-potential coupling constant and definition of lambda in m*/m = 1 + lambda (self-energy calculation)
+    where: Arc beat 8; Must contain
+    severity: minor
+    declared_local: false
+  - what: Jordan-Wigner string of sigma^z operators
+    where: Must contain; P4
+    severity: minor
+    declared_local: true
+  - what: Fermi-liquid phase-space argument for lifetime proportional to (E - E_F)^-2
+    where: Must contain
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Jordan-Wigner map (Must contain; not in Teaches)
+    - Mott insulator and charge gap (not in Teaches)
+    - Lindemann melting rule and zero-point displacement (P2)
+    - mass enhancement m*/m = 1 + lambda
+    - exact diagonalisation (P4)
+  ambiguity:
+  - where: Arc beat 5 / problem list
+    issue: Beat 5 (Hartree-Fock for jellium, Thomas-Fermi, RPA, plasmons, quasiparticles, Fermi liquid, about five Must-contain bullets) has no problem; id U42-P5 is missing; long stretch without reader
+      activity, and 'worked in the text' removes any reader practice on exchange energy.
+  - where: P2
+    issue: Debye-model displacement of an atom in 3-D needs Debye temperature and atomic mass of helium (and the spacing at zero-pressure solid helium needs pressure ~25 bar); none given, so the Lindemann
+      conclusion cannot be reached from the task. The 1-D divergence needs infrared cutoff by chain length N; stated only qualitatively.
+  - where: P4
+    issue: 'Uses N both as electron number in the gap formula E(N+1)+E(N-1)-2E(N) and as ''N = 2'' for the two-site check against P3; chain of 6 sites has 12 spin-orbitals (4096 states): dense diagonalisation
+      inside a minute and the number-sector restriction are not specified. Also no note on boundary conditions for a gap that would otherwise vanish for a finite metal.'
+  - where: P7
+    issue: Condensate depletion formula is quoted, not derived; the problem also asks the healing length without giving its definition (xi = hbar/sqrt(2 m g n) vs hbar/sqrt(m g n)). Obstacle speed 1 mm/s
+      versus c ~ 1.9 mm/s is below, so the answer is 'no drag' only if Landau's critical speed equals c.
+  - where: P8
+    issue: 'Task: attractive ''for energy transfers below hbar w_D'' but the Frohlich result is attractive for |e_k - e_k''| < hbar w_q (individual phonon frequency); relation to the Debye cutoff, the retardation
+      sign, and whether to use the Einstein or Debye phonon is unspecified. Mass enhancement lambda never derived.'
+  - where: Arc beat 3 / Must contain
+    issue: Must contain a Jordan-Wigner map 'introduced here' with no beat or problem step introducing it except P4; the algebra of the map (string operators) is not in the seed.
+  - where: Beat 6 vs P6
+    issue: P6 (gate) Kubo for a driven oscillator is also the 'F19 use' content; the text's own Kubo derivation with thermal averages Tr(rho ...) is unspecified in steps (time-dependent perturbation, interaction
+      picture of U34).
+  - where: Hand-offs
+    issue: U43 expects 'boson operators for spin waves' but beat 3-4 never discuss Holstein-Primakoff; only the oscillator/phonon case; hand-off promise not backed by Arc.
+  seeds:
+    must_contain: 10
+    rebuildable: 6
+    not_rebuildable:
+    - item: Fock states, algebras, basis change, Jordan-Wigner map
+      missing: the Jordan-Wigner construction itself (strings of sigma^z, c_j = prod sigma^z sigma^-)
+    - item: Thomas-Fermi, RPA epsilon = 1 - V_q Pi_0, Lindhard function, plasma frequency
+      missing: the Lindhard function and the RPA structure (seed has no line on screening or plasmons)
+    - item: Quasiparticle residue Z and lifetime proportional to (E - E_F)^-2
+      missing: definition of Z through the spectral function and the Pauli phase-space counting for lifetime
+    - item: Electron-phonon H, m*/m = 1 + lambda, attraction below hbar w_D
+      missing: the g_q form of the coupling, the definition of lambda and m*/m = 1 + lambda; seed has only 'phonon exchange attracts below hbar w_D'
+- unit: U53
+  ancestry:
+  - what: Semiconductors, doping, p-n junction, band gap (photodiode, silicon detector, photomultiplier photocathode); U41 is not an ancestor
+    where: Arc beat 3; Must contain photodetector gain and QE; P3 photodiode
+    severity: minor
+    declared_local: false
+  - what: Critical energy E_c and radiation length definition for showers; pair production
+    where: Arc beat 2; Must contain shower maximum
+    severity: minor
+    declared_local: true
+  - what: Luminosity as a concept (rate per cross-section); beam focusing by quadrupoles
+    where: Arc beat 3; Must contain N = sigma integral(L dt)
+    severity: minor
+    declared_local: false
+  - what: Definitions of CL_{s+b} and CL_b, Wilks theorem / asymptotic likelihood-ratio distribution behind Z
+    where: Arc beat 7; Must contain Z formula and CLs
+    severity: minor
+    declared_local: false
+  - what: Pseudorapidity eta = -ln tan(theta/2) from rapidity (U15)
+    where: Must contain collider variables
+    severity: minor
+    declared_local: true
+  - what: Gain-bandwidth, feedback and analogue circuit basics beyond RC and Kirchhoff (U18)
+    where: Arc beat 5; Must contain op-amp
+    severity: minor
+    declared_local: true
+  - what: Generating 1/f noise (spectral shaping) and PSD normalisation
+    where: P4
+    severity: minor
+    declared_local: false
+  - what: 'Muon and electron physics beyond U28: radiation at high energy (bremsstrahlung from U22) assumed for ''electron would not get through'''
+    where: P1 (beat 1) before beat 2 supplies showers
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Cherenkov light (Arc beat 2; not in Teaches)
+    - multiple scattering as a random walk
+    - collider variables p_T, eta, phi
+    - vacuum mean free path (a paragraph)
+    - pair production
+  ambiguity:
+  - where: P7
+    issue: Gate data problem says 'fallback histogram supplied' but the task needs four-momenta (pT, eta, phi) per event to build invariant masses; a mass histogram cannot replace that, and a fit of natural
+      width versus resolution needs the fine histogram near 91 GeV. Fallback inadequate by the convention that a few numbers suffice.
+  - where: P1 and Arc beat 1
+    issue: P1 (beat 1) asks why an electron of the same energy does not get through iron; showers, radiation length and E_c are only taught in beat 2, and iron's X0 is not given. Problem sits before its
+      tools.
+  - where: P4
+    issue: '''1/f noise with a 100 Hz corner'' is undefined for simulation (PSD normalisation relative to the 100 mV white noise, generation method); at 10 Hz modulation expected result and integration-time
+      range are not stated; run must fit ''under a minute'' with 100 kHz sampling over long records.'
+  - where: P6
+    issue: '''95% CLs upper limit in the Gaussian approximation'' for 100 observed on 100 expected: variance sqrt(b) or sqrt(s+b)? Answers differ (about 20 vs 21 events); local-to-global conversion of 2.9
+      sigma with 50 bins (p_global about 0.1, Z about 1.3) requires one-sided convention, not stated.'
+  - where: IDs and beats
+    issue: Problem id P2 missing; beats 2, 3 and 6 (Bethe-Bloch, showers, detectors, accelerators, vacuum, systematics) have no problem; Must contain has ten dense bullets and builder will exceed 600 words
+      without activity.
+  - where: Arc beat 6
+    issue: '''Two methods that disagree, from the register'' relies on volatile references (neutron lifetime, proton radius) with no Must-contain content or problem tying them to blinding and systematics.'
+  - where: P3
+    issue: Photodiode amplifier problem omits the amplifier's own voltage and current noise although the title and seed speak of the 'photodiode amplifier' noise budget; 'cooling the resistor or raising
+      the load' answer depends on which source dominates at 1 MOhm (shot) and is not stated.
+  - where: P8 and drill
+    issue: Drill asks for the modulation frequency and integration time that maximise SNR; no objective function (given 1/f corner and bandwidth) is specified, and the lock-in time-constant/equivalent noise
+      bandwidth relation is not in Must contain.
+  seeds:
+    must_contain: 10
+    rebuildable: 5
+    not_rebuildable:
+    - item: Bohr loss, Bethe-Bloch, X0, shower maximum, multiple scattering
+      missing: the log argument b_max/b_min, definition of X0 and E_c and the shower-maximum counting, and the multiple-scattering law proportional to sqrt(x/X0)/p
+    - item: p = qBR, calorimeter 1/sqrt(E), photodetector gain and QE, acceleration, focusing, synchrotron loss proportional to E^4/R
+      missing: synchrotron loss scaling, calorimeter resolution, definitions of gain and QE, RF acceleration and focusing roles
+    - item: Op-amp rules and gains, oscilloscope bandwidth and rise time 0.35/BW, triggering, 10x probe, lock-in, Nyquist, anti-aliasing
+      missing: 10x probe divider values and compensation, triggering, 0.35/BW constant, anti-alias filter design
+    - item: 'Machine learning: classifier as a cut, overtraining and validation'
+      missing: nothing in the seed card; train/validation split and overtraining must be remembered
+    - item: Collider variables p_T, eta, phi; invariant mass
+      missing: eta definition and p_T/eta/phi to four-momentum map; seed card has none
+- unit: U61
+  ancestry:
+  - what: 'Linearised gravity: metric perturbation h_{mu nu}, its wave equation and the graviton as its spin-2 quantum'
+    where: 'Must contain: graviton; Arc beat 3'
+    severity: minor
+    declared_local: true
+  - what: 'SU(5) group theory: fundamental, antisymmetric tensor 10, embedding of the Standard Model, 5/3 normalisation of the hypercharge coupling'
+    where: Arc beat 6; Must contain SU(5)
+    severity: minor
+    declared_local: false
+  - what: Anti-de Sitter space, supersymmetry and N=4 super-Yang-Mills
+    where: Must contain AdS/CFT
+    severity: minor
+    declared_local: true
+  - what: 'Entanglement entropy: reduced density matrix, partial trace'
+    where: Must contain; Arc beat 4
+    severity: minor
+    declared_local: true
+  - what: Euclidean gravitational path integral / conical-singularity regularity argument for T_H
+    where: Arc beat 2; P3
+    severity: minor
+    declared_local: true
+  - what: Islands, Page curve, Page time (island formula)
+    where: Arc beat 2; P7
+    severity: minor
+    declared_local: false
+  - what: Conformal bootstrap
+    where: 'Must contain: CFT'
+    severity: minor
+    declared_local: false
+  - what: Measured H_0 and dark-energy density as inputs; scale of inflation H_inf (no register key)
+    where: P3, P6
+    severity: minor
+    declared_local: false
+  - what: Beta-function coefficients b_i from the particle content (one-loop group theory)
+    where: Must contain b = (41/10, -19/6, -7) and (33/5, 1, -3)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'other approaches to quantum gravity (loop quantum gravity, asymptotic safety, causal sets, emergent gravity, tabletop tests): in Arc beat 5 and Teaches but with no Must-contain content'
+    - 'islands and the Page curve: named in Arc beat 2 and P7 with no Must-contain content (only Page time)'
+    extra:
+    - Ryu-Takayanagi minimal-area entanglement entropy
+    - string landscape
+    - tabletop tests of gravity-mediated entanglement
+    - de Sitter temperature (P3)
+  ambiguity:
+  - where: P2
+    issue: Asks why the one-loop correction to Newton's potential is trustworthy, but Must contain only 'states' it as reliable; the argument (non-analytic log terms cannot be changed by counterterms) is
+      not in the spec. Gate problem with no tool in the text.
+  - where: P3 (gate)
+    issue: Needs H for today and for inflation; no register key is given for inflation scale or H_0 and conventions forbid typing moving constants. Also de Sitter temperature T = H/2 pi presupposes the
+      Euclidean cone argument for a cosmological (observer-inside) horizon and the sign of the redshift factor, not covered.
+  - where: P7
+    issue: '''Assign prior odds and the Bayes factor the evidence gives'' with register claims (islands, evolving dark energy, asymptotic safety, BMV): evidence for any of these is not numerical; builder
+      cannot write a solution with checkable Bayes factors; kind ''open'' conflicts with the gate/solution convention.'
+  - where: Arc beats 2 and 4
+    issue: Beat 2 holds Unruh, Hawking, entropy, evaporation, Page curve, information problem and islands in one beat with one problem; beat 4 (holography, AdS/CFT, CFT bootstrap) has no problem and states
+      evidence (symmetry matching, entropy counting, area law) without any derivation; risks being a list of names.
+  - where: Must contain
+    issue: '''Strings on AdS5 x S5 <-> N=4 SU(N) SYM'' with anti-de Sitter and supersymmetry ''each introduced in a paragraph'': no instruction on how to present the dictionary (radius as energy scale)
+      or which numerical checks; reader cannot verify anything.'
+  - where: P5
+    issue: Proton lifetime formula carries unspecified alpha_GUT and omits the dimension-6 operator coefficient; the estimate 'mass of water for one decay per year' needs a free-nucleon fraction (10 per
+      water molecule vs 2 free protons) and detector efficiency; neither stated.
+  - where: P4
+    issue: Initial couplings 'supplied' but the SM and MSSM b-coefficients are in Must contain with alpha_1 in GUT normalisation; the MSSM threshold (SUSY scale around TeV) is not specified, so the 'mismatch'
+      depends on the assumption; run-time fine.
+  - where: Hand-offs
+    issue: Ladders L11 and L05 are promised starting rungs for EFT of gravity, AdS/CFT, unification, supersymmetry but the unit's depth on SUSY and extra dimensions is one idea-level bullet; supersymmetry
+      hierarchy protection is stated without computation.
+  seeds:
+    must_contain: 11
+    rebuildable: 4
+    not_rebuildable:
+    - item: Graviton, [G] = -2, amplitude GE^2, unitarity loss, one-loop Newton correction
+      missing: the one-loop correction and why it is reliable (non-analytic terms); seed gives only power counting
+    - item: 'AdS/CFT: AdS5 x S5 <-> N=4 SYM, black hole <-> thermal state, entanglement entropy as minimal area'
+      missing: the specific dual pair, thermal-state dictionary, and Ryu-Takayanagi area formula
+    - item: 'CFT: conformal invariance, operator dimensions as critical exponents, bootstrap'
+      missing: the bootstrap idea; seed names CFT only as the boundary theory
+    - item: 'String: worldsheet-area action, graviton in spectrum, ten dimensions, compactification'
+      missing: 'everything: seed card has no string line'
+    - item: 'SU(5): 5bar + 10, b_i coefficients, 5/3 normalisation'
+      missing: particle content, b_i values (41/10, -19/6, -7) and (33/5, 1, -3), the 5/3 factor
+    - item: Supersymmetry cancels quadratic corrections; Kaluza-Klein modes; modified inverse-square law
+      missing: no seed line at all
+    - item: 'Foundations: measurement problem and its tests'
+      missing: no seed line at all

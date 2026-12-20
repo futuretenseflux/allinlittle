@@ -1,0 +1,919 @@
+units:
+- unit: U01
+  ancestry:
+  - what: Acceleration and the value/meaning of g (m/s², L/T²) as a known quantity; the unit only says 'from length, mass and g'
+    where: Arc 4; P4; Must contain (dimensional analysis)
+    severity: minor
+    declared_local: false
+  - what: Square roots and powers beyond 10^n (√(ℓ/g), L², L³) assumed as arithmetic
+    where: Arc 4, Must contain
+    severity: minor
+    declared_local: false
+  - what: Area of a sphere 4πd² and the number π as a formula; sphere area is never taught
+    where: Arc 7; Must contain (Sun bullet)
+    severity: minor
+    declared_local: false
+  - what: Energy and power (joule, watt), specific heat of water, heat = m c ΔT, and the idea that sunlight carries power per area
+    where: Arc 7; P7; P8
+    severity: minor
+    declared_local: false
+  - what: Mass, weight, density and speed as quantities (school-level) and the concept of strength ∝ cross-section area, weight ∝ volume of an animal
+    where: Arc 3; P3
+    severity: minor
+    declared_local: true
+  - what: Standard deviation formula and the idea of uncertainty of a mean; used by P1 in beat 1 before beat 6 introduces them
+    where: P1 (beat 1) vs Arc 6
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Energy, power, heat capacity of water (needed for P7 and the Sun lifetime) are not in Teaches
+    - The area of a sphere and the Sun's luminosity/coal-lifetime chain (Sun question) are not in Teaches
+    - Avogadro's number and number of molecules in a room (Box of gas) not in Teaches
+  ambiguity:
+  - where: P1 (beat 1)
+    issue: Asks for the angle in radians and for 'mean ± spread' before radians (beat 2) and mean/spread (beat 6) are taught; either P1 must be a record-only task or its analysis must be deferred.
+  - where: P5 (beat 5)
+    issue: Number of air molecules needs the molar volume of air (≈ 24 L/mol) or air density with Avogadro; Arc gives only Avogadro's number. Number of breaths ever taken needs the number of humans who ever lived and a lifespan; none is supplied.
+  - where: P7 (beat 7)
+    issue: '''Given heat needed to warm water'' (4200 J/kg/K) is not in Must contain or the Seed card; the bottle''s illuminated cross-section area (needed for W/m²) is not mentioned; expected ''few hundred W/m²'' conflicts with the ≈1 kW/m² the Must contain quotes.'
+  - where: P8 (beat 7)
+    issue: 'Regenerate ''from the seed card alone'' but the seed card has none of the data: flux 1.4 kW/m², Earth–Sun distance, 4πd², coal 3e7 J/kg, Sun mass.'
+  - where: P6 (beat 6)
+    issue: 'Depends on the NASA Planetary Fact Sheet while the spec says Volatile references: none; only a fallback table is mentioned, with no statement of which source is canonical.'
+  - where: P4 (beat 4)
+    issue: g is never given a value or introduced; 'find the missing pure number and compare with 2π' needs g = 9.8 m/s² and the measured ℓ and T from P1.
+  - where: Hand-offs (U02)
+    issue: Promises that the pendulum's √ℓ dependence 'seeds (1+x)^n'; the unit never expands or perturbs the pendulum length, so no seed exists.
+  - where: Arc 7 / Seed card
+    issue: '''Rearranging relations'' is a Teaches item with no seed line and no problem that isolates it; d = vt example is only in Must contain.'
+  seeds:
+    must_contain: 8
+    rebuildable: 2
+    not_rebuildable:
+    - item: Scientific notation; prefixes nano to giga; log(ab)=log a+log b
+      missing: The names and values of the SI prefixes, and the product rule for logs (seed says only 'logs turn multiplying into adding')
+    - item: Rearranging by doing the same to both sides, d=vt
+      missing: No seed line on rearranging at all
+    - item: Radians defined as arc/radius; small-angle rule; 1 rad≈57°
+      missing: Definition arc/radius and the value 57° (needs 2π rad = 360°); seed has only the small-angle rule
+    - item: SI base units; dimensions [M],[L],[T]; pendulum and fall time
+      missing: List of SI base units and the dimension of g (L/T²); fall time not in seed
+    - item: 'Sun: ≈1 kW/m², L = 4πd²×flux ≈ 4e26 W, coal 3e7 J/kg, Sun mass, 5,000 years'
+      missing: 'Every datum: the 1.4 kW/m² flux, Earth–Sun distance, coal energy density, Sun mass; also the sphere-area formula'
+    - item: Fermi estimation; mean, sd, 1/√N, significant figures
+      missing: Formula for standard deviation and the rules for significant figures
+- unit: U02
+  ancestry:
+  - what: Programming in Python (variables, loops, lists, plotting libraries) assumed available to the reader
+    where: Arc 6; P4 (beat 5, plot/fit) and P5
+    severity: minor
+    declared_local: true
+  - what: Factorial notation n! and second derivative f″ used in the Taylor series
+    where: Seed card line 7; Arc 8
+    severity: minor
+    declared_local: false
+  - what: Volume of a sphere (4/3)πr³ for the balloon problem
+    where: Arc 3; P2
+    severity: minor
+    declared_local: false
+  - what: Poisson-type scatter √N of counts
+    where: P4 ('scatter of order √N'); U01 teaches only 1/√N for the mean
+    severity: minor
+    declared_local: false
+  - what: Angular frequency ω for 'acceleration = −ω² × position'; never defined for the reader
+    where: Arc 6; P5
+    severity: minor
+    declared_local: false
+  - what: Antiderivative rules (integrating powers, exponentials, sin, cos) are needed for 'integrate powers, products..., sines and cosines' but only the definition and FTC are taught
+    where: Reader can afterwards; P3
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Poisson/√N counting scatter (P4)
+    - Solving a second-order rule as two first-order steps (position and velocity) for Euler (P5)
+    - Binary representation of floating-point numbers and machine epsilon is in Must but Teaches names only 'floating-point numbers and rounding error' (covered)
+  ambiguity:
+  - where: P4 (beat 5) vs Python placement
+    issue: P4 asks to plot on linear and log axes and fit a half-life in beat 5; Python and plotting are first introduced in beat 6. Tool (spreadsheet vs Python) is unspecified.
+  - where: P5 (beat 6)
+    issue: Task says 'Euler stepper for acceleration = −ω² × position' without saying how a second-order rule becomes two coupled first-order updates (x and v); the first-ever program is a gated problem with no stated programming scaffold.
+  - where: 'Must contain: ''First Python'''
+    issue: No beat says where or how Python syntax is taught; Arc beat 6 only says 'the first program'.
+  - where: P7 (beat 7)
+    issue: '''2^t overtakes 10 + 5t'' has two roots (t≈−1.9 and t≈5.2); the task does not say which. Newton''s method is named but its tangent-line derivation is not in Arc.'
+  - where: P2 (beat 3)
+    issue: Needs V = (4/3)πr³, which is never given.
+  - where: P4 (beat 5)
+    issue: '''Fit the half-life'' has no stated method; log-axis straight-line fit from U01 is implicit.'
+  - where: Hand-offs (U03/U05)
+    issue: U05 is promised 'the outward Euler spiral explained' and 'the sine solution of the spring rule derived'; the spec only shows the spiral (P5) and says sine/cosine satisfy the rule; the explanation is deferred to U05, which does not contain it (see U05).
+  - where: Hand-offs (U03)
+    issue: Promises 'derivatives of vectors' to U03 only as a hand-off; fine, but U02 does not state the vector form of the Euler step either.
+  - where: Seed card / P9
+    issue: P9 asks to rebuild e^x, sin, cos series 'from the seed card alone'; the card has the general Taylor line and sin′=cos but not d(e^x)/dx = e^x as a separate line (it is in line 4 only implicitly)
+  seeds:
+    must_contain: 9
+    rebuildable: 7
+    not_rebuildable:
+    - item: 'First Python: variables, loops, lists, plotting'
+      missing: Python syntax and a plotting library; nothing in the seed card or in section 2
+    - item: Trapezoid and Simpson rules; bisection and Newton's method; floating-point numbers, machine epsilon ≈ 1e-16, rounding vs truncation
+      missing: Simpson weights (1,4,1)/3, Newton update x − f/f′, bisection procedure, binary floating point and ε≈1e-16; seed line 6 mentions only a rounding floor
+- unit: U03
+  ancestry:
+  - what: Pythagoras' theorem (vector magnitude, sin²+cos²=1 'from Pythagoras') is not school arithmetic as defined in section 2 and not in any ancestor Teaches
+    where: Arc 2; Must contain (vectors)
+    severity: minor
+    declared_local: false
+  - what: Inverse trigonometric functions (arcsin for the ferry heading, arctan for slope and banking angle)
+    where: P2; P8; Arc 6
+    severity: minor
+    declared_local: false
+  - what: Angle-addition identities for sin and cos (needed for a·b component form and range v² sin2θ/g); said to be 'stated and checked numerically'
+    where: Must contain (vectors); P5
+    severity: minor
+    declared_local: true
+  - what: Solving dimensional-analysis problems with more than two variables (ρ, A, v for drag) by matching exponents; U01 only showed unique combinations of ℓ and g
+    where: Arc 4; Must contain (drag from dimensions)
+    severity: minor
+    declared_local: false
+  - what: Angular velocity ω and rad/s (a = ω²r)
+    where: Must contain (circular motion)
+    severity: minor
+    declared_local: false
+  - what: The newton as a unit and force defined operationally ('by what it does')
+    where: Arc 3
+    severity: minor
+    declared_local: false
+  - what: Earth radius (6.4e6 m) needed to express the Moon distance in Earth radii
+    where: Arc 6; P6
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Derivatives of vector-valued functions (velocity and acceleration vectors) are in Must contain but not Teaches
+    - Sine/cosine of a sum identities
+    - Terminal speed and the quadratic-drag dimensional argument
+    - Conservation of momentum for isolated systems is used (skaters, Hand-off to U04) but is not a stated Must contain item
+  ambiguity:
+  - where: P3 (beat 3)
+    issue: Masses of the block and the hanging mass are not given (nor which way it moves); answer is symbolic only if the builder decides so. 'Vertical slope' limit also needs the block's friction to vanish.
+  - where: P7 (beat 8)
+    issue: Baseball range 'at 40 m/s' needs mass, cross-section area, drag coefficient and air density; none is given in the spec or the seed card.
+  - where: P2 (beat 2)
+    issue: Heading to cross straight needs an inverse trig function not taught; the dot-product part is introduced in the same beat as its first use.
+  - where: P6 (beat 6)
+    issue: Earth radius not supplied; ratio 1/3600 vs (60)² requires it.
+  - where: Arc 4
+    issue: '''Estimate drag dimensionally as ∼ρAv²'' with three quantities requires exponent matching; U01''s method (unique combination of two quantities) does not obviously extend, and Must contain''s ½C_DρAv² is given as formula.'
+  - where: Hand-offs (U04)
+    issue: '''Newton''s third law becomes momentum conservation'' is promised; the unit teaches momentum p = mv and F = dp/dt but never states conservation of momentum as a result, and no problem exercises it.'
+  - where: Beat 7 / Must contain
+    issue: Galilean transformation and velocity addition have no problem; the whole beat is untested by P1–P8.
+  - where: P8 (beat 8)
+    issue: Banking angle needs v and r; task gives neither (symbolic answer tan θ = v²/(rg) implied).
+  - where: Arc 3 / Must contain
+    issue: '''Force defined by what it does'' is not operational: no definition of the newton or of how force is measured, so the three laws risk circularity.'
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Vectors ... sine and cosine of a sum stated and checked
+      missing: Angle-sum identities for sin and cos are not on the seed card
+    - item: Dot product a·b = |a||b|cosθ = aₓbₓ+a_yb_y+a_zb_z, derivatives of position vectors
+      missing: Equivalence of the component form to |a||b|cosθ (needs cos(a−b) identity); seed gives only the projection form
+    - item: Uniform circular motion ... the Moon's v²/r versus g
+      missing: The Moon's period 27.3 days and the Earth's radius 6.4e6 m; seed has only a = v²/r
+- unit: U04
+  ancestry:
+  - what: Partial derivatives and the gradient ∇V
+    where: Seed card 2; Arc 3; Must contain (F = −∇V)
+    severity: minor
+    declared_local: true
+  - what: Heat / thermal energy as where lost mechanical energy goes
+    where: Arc 1 ('something slowly lost'); Traps
+    severity: minor
+    declared_local: false
+  - what: The Sun's radius (7e8 m), the age of the oldest rocks (4 Gyr) and the Sun's power 4e26 W come from U01 only for the last; radius and rock age are not taught anywhere
+    where: Arc 5; P4; Must contain (Sun)
+    severity: minor
+    declared_local: false
+  - what: Determinant/component form of the cross product and orientation (right-hand rule); 3D vector geometry beyond U03's components
+    where: Must contain (cross product)
+    severity: minor
+    declared_local: true
+  - what: Solving inequalities for friction (ladder slipping) and quadratic collision algebra
+    where: P5; P8
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Rotation about a fixed axis: Teaches lists it, but Arc/Must give I and ½Iω² only; L = Iω and τ = Iα (fixed-axis dynamics) are not stated anywhere'
+    extra:
+    - Equal-area (Kepler-II) sweeping by a central force (Arc 7) is not in Teaches
+    - Sun's gravitational-contraction estimate (Sun question) is not in Teaches
+    - Symmetry/conservation pairing (F09) is noticed only; not in Teaches
+  ambiguity:
+  - where: Must contain / Reader can afterwards
+    issue: '''Tell whether a force is conservative'' is promised but the only test given is path independence or zero work on closed loops; no curl or component test is offered, so the reader can only test on chosen paths.'
+  - where: P2 (beat 3)
+    issue: Points, ramp length and arc radius are not specified, so 'between two points along a straight ramp and along a quarter-circle' is underdetermined; friction on a curved path needs a normal-force model.
+  - where: P7 (beat 7)
+    issue: Predicting the liquid can's order cannot be done from I/(mR²) since the liquid does not rotate rigidly with the can; the task asks to 'predict the order from I/(mR²)' for all three cans.
+  - where: P8 (beat 8)
+    issue: Weights of ladder and person are not stated; 'where a person can climb' needs the ratio of person to ladder weight.
+  - where: P1 (beat 2)
+    issue: '''Compare with a kettle'' gives no kettle power (≈2 kW) and the reader has no ancestor providing it.'
+  - where: Arc 5 / Must contain (Sun)
+    issue: Energy 'M g_⊙ R_⊙' treats g as uniform across the contraction, an order-one error; the spec says the factor is left but does not tell the builder how to flag it.
+  - where: Hand-offs (U10)
+    issue: '''Energy as a function of positions and velocities before the Lagrangian'' is promised; no beat or Must item states E(x, v) in general.'
+  - where: Beat 6 / Rosetta F09
+    issue: '''Noticed and left'': spec does not say how the pairing translation↔momentum, time shift↔energy is to be worded without being named.'
+  - where: Needed by (U06)
+    issue: Sun's contraction energy is to be 'made exact with GM²/R' in U06, but here the estimate uses the surface gravity 28 g as a given; a later builder must know that value was given, not derived.
+  seeds:
+    must_contain: 9
+    rebuildable: 7
+    not_rebuildable:
+    - item: Cross product a×b (magnitude, right-hand rule, components); τ=r×F; L=r×p
+      missing: Component (determinant) formula and handedness convention; seed line gives only symbols
+    - item: 'Sun: contraction gives ≈3e7 yr'
+      missing: Sun's radius 7e8 m, surface gravity 28 g (270 m/s²), and the age of the oldest rocks; none is on the seed card or in section 2
+- unit: U05
+  ancestry:
+  - what: Quadratic formula / completing the square for the damping characteristic equation (complex roots)
+    where: Arc 5; Must contain (three regimes)
+    severity: minor
+    declared_local: false
+  - what: Buoyancy / Archimedes' principle for the floating cylinder
+    where: P2 (gated)
+    severity: minor
+    declared_local: false
+  - what: Time average of a product of sinusoids (average of cos² = ½) for power absorbed
+    where: Must contain (power absorbed)
+    severity: minor
+    declared_local: false
+  - what: Dot-over notation ẋ, ẍ and Newton's 'm ẍ = −kx' as an equation of motion with initial conditions
+    where: Arc 4
+    severity: minor
+    declared_local: false
+  - what: Complex numbers (i, plane, modulus, argument, Euler's formula)
+    where: Arc 4; Must contain
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Lorentzian line shape and power absorbed are in Must contain but not Teaches
+    - Buoyancy and floating-cylinder potential (P2) are not in Teaches
+    - Complex-number arithmetic (modulus/argument, rotation-and-stretch) is Teaches' 'complex numbers and Euler's formula' (ok)
+    - Trig identities from Euler's formula (P3)
+  ambiguity:
+  - where: Seed card line 2/6 vs Reader can afterwards vs Arc 4
+    issue: Reader can afterwards says 'e^{iωt}' and Arc 4 introduces ż = iωz (positive sign), while the seed card and χ(ω) = 1/[m(ω₀²−ω²−iγω)] use e^{−iωt}. Section 6 fixes e^{−iωt}, so the spec text must be read against it; with e^{+iωt} the sign of iγω and of the phase lag flips. Spec lines should be made consistent.
+  - where: P5 (beat 6)
+    issue: '''Show the full width at half maximum power is ω₀/Q'' is exact only for Q ≫ 1 (Lorentzian approximation); the task does not state the approximation.'
+  - where: P2 (beat 3)
+    issue: Cylinder dimensions, density and the buoyancy law are not specified, so the potential energy curvature cannot be computed from the pack.
+  - where: Hand-offs from U02
+    issue: U02 promises U05 will explain the outward Euler spiral and derive the sine solution; the unit contains neither an explanation of why Euler pumps energy into an oscillator nor a statement of how P7's Euler pendulum errs (period error vs method error).
+  - where: P7 (beat 8)
+    issue: 'Compare with first correction up to 170°: the correction (1+θ₀²/16) is stated but never derived; at 170° it is badly wrong (≈1.55 vs ≈2.2), and the task does not say what ''compare'' should conclude.'
+  - where: Beat 7
+    issue: Beats and phase-space portraits are in the Arc and Teaches but no problem exercises them; beats' formula (cos A + cos B) relies on P3.
+  - where: P4 (beat 5)
+    issue: Estimating Q for a car suspension from 'swings until it dies' and judging under/over/critical damping has no stated criterion for the reader's data.
+  - where: Arc 5
+    issue: Q defined as 'radians of swing in one energy decay time' vs Q = ω₀/γ in Must contain; equivalent but the factor 2π/(2π) and energy-vs-amplitude time (γ vs γ/2) are not spelled out.
+  - where: P1 (beat 1)
+    issue: Ruler on a table and ball in a bowl are not both small-amplitude isochronous in the reader's range (bowl is not parabolic); expected finding 'period does not depend on amplitude' may fail.
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: 'Complex numbers from scratch: i, the plane, modulus and argument, multiplication as rotation-and-stretch'
+      missing: Definition i² = −1, modulus/argument, and polar multiplication; seed gives only Euler's formula
+    - item: 'Driven oscillator: χ(ω), amplitude and phase, Lorentzian, power absorbed, width–lifetime'
+      missing: How to compute power absorbed (cycle average of F·v) and the Lorentzian approximation step; seed gives only χ
+    - item: Large-angle pendulum by simulation; T ≈ 2π√(ℓ/g)(1+θ₀²/16)
+      missing: The coefficient 1/16 is not derivable from the seed card; seed says only 'corrections grow'
+- unit: U06
+  ancestry:
+  - what: 'Geometry of conics: ellipse semi-axes, area πab, a = p/(1−e²), b = a√(1−e²), hyperbola asymptotes'
+    where: Arc 5; Must contain (Kepler's laws); P4 (gated), P7
+    severity: minor
+    declared_local: true
+  - what: Specific angular momentum h = L/m (seed card line 5)
+    where: Seed card 5; Arc 5
+    severity: minor
+    declared_local: false
+  - what: 'Relation of eccentricity to E and L: e² = 1 + 2EL²/(G²M²m³)'
+    where: Must contain (classification by E and e); P7
+    severity: minor
+    declared_local: false
+  - what: Spherical coordinates and area element r² sinθ dθ dφ
+    where: Arc 2; Must contain
+    severity: minor
+    declared_local: true
+  - what: Moon mass, Moon distance, Earth radius, G, Rutherford's foil number density (data) needed for P1, P6, P7
+    where: P1; P6; P7
+    severity: minor
+    declared_local: false
+  - what: Gravitational self-energy of a uniform sphere −(3/5)GM²/R via integral over shells
+    where: Must contain
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Sun's gravitational self-energy −(3/5)GM²/R is in Must contain and promised by U04's hand-off but is in no beat and no problem
+    - Equilibrium-tide bulge height (P6)
+    - Fraction scattered nσt and Rutherford foil estimate (beat 7)
+    - Moon test (1/3600) is an extension of U03 not in Teaches
+  ambiguity:
+  - where: Arc 2 / Must contain (Sun)
+    issue: −(3/5)GM²/R is in Must contain and U04's Hand-off promises it here, but no beat or problem derives or uses it; builder will either skip or guess.
+  - where: Arc 3 (Polar coordinates)
+    issue: The technical heart (v = ṙr̂ + rθ̇θ̂, a_r = r̈ − rθ̇²) has no problem, and the derivation of the rotating-unit-vector derivatives is not described in Must contain.
+  - where: P7 (beat 7)
+    issue: '''Find the deflection angle as a function of impact parameter'' requires e(E, L) and the asymptote angle (cos θ∞ = −1/e); neither relation is in Arc or Must contain, so the path to tan(χ/2) = GM/(bv²) is not given at this level.'
+  - where: P6 (beat 6)
+    issue: '''The height of the bulge from a balance with gravity'' does not say which balance (equilibrium tide: tidal potential difference over g); the Moon''s mass and distance are not given.'
+  - where: P5 (beat 5)
+    issue: Fallback numbers for Jupiter's moons are 'supplied' but the live JPL table makes this a volatile reference while Volatile references says none.
+  - where: P9 (beat 8)
+    issue: '''The classification of orbits by energy'' needs E = −GMm/2a and the E–e relation; the seed card does not provide them.'
+  - where: Hand-offs
+    issue: Needed by lists U10 and U16, but Hand-offs list U11, U16, U55, U58 and not U10; U10 is said to lose 'main worked system' in Removal test. What U10 may assume is unstated.
+  - where: Arc 8 / P8
+    issue: Leapfrog is introduced only in a one-line description; its kick–drift–kick form and the time step to use for '100 years' are not specified.
+  - where: P2 (beat 2)
+    issue: Solid angle is a Must contain item but P2 uses rings on a shell (a single integral); the double integral and solid angle are not exercised.
+  seeds:
+    must_contain: 8
+    rebuildable: 1
+    not_rebuildable:
+    - item: Multiple integrals; area element on sphere; solid angle 4π
+      missing: Area element r² sinθ dθ dφ and the definition of solid angle; seed has none
+    - item: Shell theorem by integrating the potential; field/potential; escape speed; −(3/5)GM²/R
+      missing: The integration itself (ring decomposition, law-of-cosines distance); seed card gives only the shell's result
+    - item: Polar coordinates; Kepler's three laws; T² = 4π²a³/GM
+      missing: Ellipse geometry (area πab, p = a(1−e²), b); seed gives T²/a³ only as a statement
+    - item: Effective potential; E = −GMm/2a; classification by E and e
+      missing: E = −GMm/2a for ellipses and the relation e(E, L)
+    - item: Reduced mass; tides; Moon-to-Sun ratio ≈ 2
+      missing: Moon's mass and distance (for the ratio)
+    - item: Hyperbolic deflection; Rutherford; σ=πb²; nσt
+      missing: tan(χ/2) = GM/(bv²) derivation (e(E,L), asymptote angle), n and t definitions
+    - item: Euler versus leapfrog; energy drift
+      missing: Leapfrog kick–drift–kick scheme; nothing in the seed card or ancestors
+- unit: U07
+  ancestry:
+  - what: numpy functions solve and eigh (and the numpy library itself) are not taught in U02 beyond 'first Python'
+    where: Must contain (numerical linear algebra); P6
+    severity: minor
+    declared_local: true
+  - what: Wavelength, wavenumber k and wave speed ('long waves travel at a fixed speed', 'each mode is a sine wave along the chain') before waves are taught in U08
+    where: Arc 6; Must contain (N-bead chain); P5
+    severity: minor
+    declared_local: false
+  - what: Half-angle identity 1 − cos ka = 2 sin²(ka/2) used to reach ω = 2√(κ/m)|sin(ka/2)|
+    where: Arc 6; Seed card 7
+    severity: minor
+    declared_local: false
+  - what: Frequency of infrared light for the comparison in P5 is not given and not in ancestors
+    where: P5
+    severity: minor
+    declared_local: false
+  - what: Coupling constant κ of bottles hung on a slack string (how a slack string couples two pendulums)
+    where: Arc 1; Must contain (coupled pendulums)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Wave concepts (wavelength, wave speed) used in beat 6
+    - Static response of a chain to load (P6 'static sag') is a boundary-value problem not in Teaches
+    - Matrix transpose and inverse (Must contain) are not named in Teaches
+  ambiguity:
+  - where: Reader can afterwards / P3
+    issue: '''Explain why a symmetric matrix ... can be diagonalised'' is promised, but only distinct-eigenvalue orthogonality is proved; degenerate eigenvalues (e.g. the symmetric three-mass chain) are not treated, and real eigenvalues are stated, not proved.'
+  - where: P5 (beat 6)
+    issue: Needs the long-wave speed c = a√(κ/m) from the dispersion relation and an infrared frequency for comparison; neither is in the pack. Estimate to 'the highest frequency' gives ≈ 6 THz; comparison target is unspecified.
+  - where: P4 (beat 5)
+    issue: '''Find all three modes'' of CO₂ requires a 3×3 determinant by hand and atomic masses (16, 12); masses are not given in the spec.'
+  - where: P1 (beat 1)
+    issue: Slack-string coupling strength κ is not modelled; 'Expect agreement within 10%' of exchange time and beat needs mode frequencies measured separately, with no instruction on how to excite a pure mode.
+  - where: Hand-offs (U29, U30)
+    issue: Promises 'observables as symmetric (Hermitian) matrices'; the unit treats only real symmetric matrices and never mentions complex-valued matrices or conjugation.
+  - where: Arc 7 / Must contain
+    issue: SVD is 'named and pictured, not developed' with no problem and no picture specification beyond Reader can afterwards ('say in one sentence what an SVD does'); the one-sentence target is not provided.
+  - where: Beat 2 (Estimate)
+    issue: Beat 2 has no problem; the exchange claim 'starting one bottle alone is their sum' is used before sum-of-modes (superposition) is connected to matrices.
+  - where: 'Registry ''Entry point: B'''
+    issue: Spec marks an entry point B, implying a reader may start here, but section 2 lists U01–U05 as required; what a mid-path entrant may assume is not stated.
+  seeds:
+    must_contain: 10
+    rebuildable: 5
+    not_rebuildable:
+    - item: Matrices as linear maps on column vectors; multiplication, transpose, identity, inverse
+      missing: Definitions and rules for matrix multiplication, transpose, identity and inverse; seed card only writes Mẍ = −Kx
+    - item: Determinants of 2×2 and 3×3 as area/volume scale factors; solving Ax = b and when it fails
+      missing: The determinant formulas and the area/volume interpretation; seed gives only 'det = 0 for a non-zero a'
+    - item: 'Symmetric matrices: real eigenvalues, orthogonal eigenvectors (proved), A = RDRᵀ'
+      missing: The proof (xᵀAy = (Ax)ᵀy) and the construction of R from eigenvectors
+    - item: Linear CO₂ ratio ≈ 1.9 against measured ≈ 1.7
+      missing: Atomic masses (O = 16, C = 12) and the measured ratio ≈ 1.7
+    - item: 'Numerical linear algebra in numpy: solve, eigh; SVD stated with a picture'
+      missing: numpy call signatures and the SVD statement; none on the seed card
+- unit: U08
+  ancestry:
+  - what: Bulk modulus B and pressure for c = √(B/ρ) (sound); pressure is never defined in an ancestor
+    where: Must contain (sound); Arc 6
+    severity: minor
+    declared_local: false
+  - what: Gaussian integral ∫e^{−x²}dx = √π and the Fourier transform of a Gaussian (for the equality case Δx Δk = ½)
+    where: Must contain (Fourier transform)
+    severity: minor
+    declared_local: false
+  - what: Light as a wave with a wavelength λ (laser pointer, CD) before light is taught in U19–U21
+    where: Arc 7; P7; Must contain (double slit, grating)
+    severity: minor
+    declared_local: false
+  - what: numpy.fft and sampling theory (Nyquist, aliasing)
+    where: P3; Must contain (FFT)
+    severity: minor
+    declared_local: true
+  - what: Delta function / limits of integration at infinity for the Fourier transform of a pulse
+    where: Arc 4
+    severity: minor
+    declared_local: false
+  - what: Babinet's principle (a hair behaves like a slit of the same width)
+    where: P7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Helioseismology and the sound-crossing-time formula (Sun question) are not in Teaches
+    - Deep-water surface waves ω = √(gk) are not in Teaches
+    - Sampling, Nyquist and aliasing (Must contain) are not named in Teaches beyond 'the FFT in code'
+    - d'Alembert's solution and free-end boundary condition are not named in Teaches
+  ambiguity:
+  - where: P7 (beat 7)
+    issue: Laser wavelength is not given and a hair is an obstacle, not a slit (Babinet not taught); CD is a reflection grating with an unspecified geometry. Expected track spacing 1.6 µm needs λ.
+  - where: P4 (beat 5)
+    issue: Title 'Why ship wakes fall behind' does not match the task (swell arrival time); the task asks for 'days' but v_g = gT/4π ≈ 8 m/s gives ≈ 3 days vs ≈ 1.5 for v_p, and the packet-observer explanation is unspecified.
+  - where: P5 (beat 6)
+    issue: The formula Δν ≈ [2∫dr/c]⁻¹ is quoted, so the task gives only the mean sound speed 2RΔν ≈ 190 km/s; the problem should say it is a harmonic mean.
+  - where: P8 (beat 8)
+    issue: Asks for 'the chain's dispersion relation' from the seed card, whose item 1 only quotes the continuum limit; the chain's ω = 2√(κ/m)|sin(ka/2)| comes from section 2, not the seed.
+  - where: Arc 2
+    issue: The wave equation and partial derivatives are introduced in an 'Estimate' beat with no problem; derivation and the new notation share one beat.
+  - where: Beats 5–6, Must contain
+    issue: Doppler, sound, plane/spherical waves and gratings' resolving power have no problem; only P1–P8 listed.
+  - where: Hand-offs (U10, U17, U30)
+    issue: '''The string gets a Lagrangian'' and ''Fourier series as the first orthogonal expansion'' are promised; the pack does not say that orthogonality of sin(nπx/L) must be shown as an inner product (Must contain says it).'
+  - where: Arc 6 / Rosetta
+    issue: Δx Δk ≥ ½ 'for rms widths' needs a definition of rms width of |f|²; not given and the proof for general f is not intended.
+  seeds:
+    must_contain: 12
+    rebuildable: 5
+    not_rebuildable:
+    - item: d'Alembert; standing waves; fixed and free ends; fₙ = nc/2L
+      missing: d'Alembert's f(x−ct)+g(x+ct) and the free-end condition ∂y/∂x = 0; seed gives only kₙ = nπ/L
+    - item: Energy and power on a string; Z = μc; r and t
+      missing: Energy flux formula and t = 2Z₁/(Z₁+Z₂); seed has only Z and r
+    - item: Fourier transform; Δx Δk ≥ ½; convolution theorem; Parseval
+      missing: Forward transform, convolution theorem, Parseval and Gaussian equality case; seed gives only the inverse transform and the inequality
+    - item: v_p, v_g; deep water ω = √(gk); packet spreading
+      missing: The deep-water dispersion relation ω = √(gk)
+    - item: Sound c = √(B/ρ); air ≈ 340 m/s
+      missing: Bulk modulus definition and the formula
+    - item: 'Helioseismology: modes near 3 mHz, Δν ≈ [2∫dr/c]⁻¹'
+      missing: The 3 mHz figure and the mode-spacing formula; seed says only 'mode spacings measure sound-crossing time'
+    - item: 'FFT: sampling, resolution 1/(record length), aliasing'
+      missing: numpy.fft usage and sampling theory; none on seed card
+- unit: U09
+  ancestry:
+  - what: Multivariable chain rule / material derivative Dv/Dt = ∂v/∂t + (v·∇)v
+    where: Seed card 3; Must contain (Euler's equation); Arc 5
+    severity: minor
+    declared_local: false
+  - what: Pressure as force per area, stress and shear stress
+    where: Arc 2; Arc 6; Must contain (viscous stress)
+    severity: minor
+    declared_local: false
+  - what: Froude number and why engineers match it for ship models
+    where: P6
+    severity: minor
+    declared_local: false
+  - what: Heat, temperature, heat capacity per unit volume, thermal conductivity κ
+    where: Arc 7; Traps
+    severity: minor
+    declared_local: true
+  - what: Viscosities of air and water and speeds/sizes for Re estimates
+    where: P6
+    severity: minor
+    declared_local: false
+  - what: Polar coordinates and double/volume integrals (U06 is not an ancestor of U09 though it teaches them)
+    where: Must contain (cylindrical, spherical); Arc 3
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Material derivative / convective term (v·∇)v is used but not in Teaches
+    - Vortex rings and Torricelli's law are in Must contain, not Teaches
+    - Froude number (P6) is not in Teaches
+  ambiguity:
+  - where: Arc 5 vs Must contain vs Rosetta F05
+    issue: Arc 5 and F05 say 'a point source's flow falls as 1/r²' (three dimensions) but flow past a cylinder is two-dimensional, φ = U(r + a²/r) cos θ, with a line source/doublet falling as 1/r; the geometry is inconsistent and a builder will mix 2D and 3D.
+  - where: Arc 3 / Must contain (curvilinear)
+    issue: Cylindrical and spherical coordinates (elements, gradient, divergence, Laplacian) appear in Must contain but in no beat and in no problem; P4 needs polar Laplacian at beat 5.
+  - where: Arc 5 / Must contain
+    issue: Euler's equation is stated as 'Newton per parcel' with the convective term (v·∇)v and no derivation of why it appears; the unit never teaches the material derivative.
+  - where: P6 (beat 6)
+    issue: Needs Froude number ('engineers match a different number') and viscosities; neither is in the pack.
+  - where: P8 (beat 8)
+    issue: '''The time for heat to cross a 3 cm steak'' needs D (≈ 1.4e-7 m²/s) which is on neither the seed card nor in the spec.'
+  - where: P1 (beat 1)
+    issue: 'Exit speed vs √(2gh): hole size, bottle cross-section and when the jet range is measured relative to a moving water level are unspecified; draining (''slows as the bottle drains'') is claimed but no problem asks for the level law.'
+  - where: Hand-offs (U10)
+    issue: Needed-by lists U10 but no hand-off to U10 is listed; what U10 can assume (partial derivatives, ∇) is unstated.
+  - where: Time budget
+    issue: 20 h covers vector calculus, fluids and heat; no beat or problem exercises Stokes' theorem numerically, only Kelvin's circulation (P5, an explain problem).
+  - where: P3 (beat 3)
+    issue: '''Check the last on v = (−y, x, 0)'' is trivial (both sides are zero) and does not test the identity; the task should name a field where ∇(∇·v) − ∇²v is non-zero.'
+  seeds:
+    must_contain: 11
+    rebuildable: 7
+    not_rebuildable:
+    - item: 'Cylindrical and spherical coordinates: elements, gradient, divergence, Laplacian'
+      missing: Scale factors and component formulas; none on seed card
+    - item: 'Index notation: δᵢⱼ, εᵢⱼₖ, εᵢⱼₖεᵢₗₘ = δⱼₗδₖₘ − δⱼₘδₖₗ; proofs'
+      missing: Definitions and the ε–δ identity; no seed line on index notation
+    - item: Potential flow; point source; flow past a cylinder; d'Alembert's paradox
+      missing: Cylinder solution φ = U(r + a²/r) cos θ and 2D Laplacian; seed gives only ∇²φ = 0
+    - item: Vorticity; Kelvin's circulation theorem; vortex rings
+      missing: No seed line on vorticity, Kelvin's theorem or vortex rings
+- unit: U10
+  ancestry:
+  - what: Hyperbolic functions cosh, sinh (catenary y = a cosh(x/a))
+    where: Must contain; P3
+    severity: minor
+    declared_local: false
+  - what: Integration techniques (substitution, trig substitution) to solve brachistochrone and catenary first integrals
+    where: Arc 3; Must contain; P3
+    severity: minor
+    declared_local: false
+  - what: scipy.optimize (minimise) used for P4
+    where: P4
+    severity: minor
+    declared_local: false
+  - what: Refractive index n and the speed of light c/n in media
+    where: Arc 2; Must contain (Snell's law)
+    severity: minor
+    declared_local: true
+  - what: Rolling-ball speed from energy conservation for marbles (rotational energy ignored)
+    where: P1
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Numerical minimisation of the action (P4) and chaos sensitivity (P6) are not in Teaches
+    - Rotating-hoop bifurcation (Ω² = g/R) is in Must contain but not in Teaches
+    - Pendulum on a sliding cart (Arc 5) has no Must contain item or problem
+    - Hyperbolic functions are used but not in Teaches
+  ambiguity:
+  - where: P6 (beat 7)
+    issue: Asks to integrate the double pendulum with 'the leapfrog method of The orbit', but the equations contain velocity-dependent terms and a coupled mass matrix; kick-drift-kick leapfrog applies to ẍ = a(x). The builder must guess a different integrator.
+  - where: Arc 3 / P3
+    issue: How to get from the Euler–Lagrange equation to the cycloid and cosh solutions (first integral, substitution) is not stated; the pack gives only the answers in Must contain.
+  - where: Arc 5
+    issue: '''To find a constraint force, keep the coordinate and add a multiplier'' has no worked example, no Must contain example and no problem; Reader can afterwards promises ''finding the constraint force''.'
+  - where: Arc 4
+    issue: Step from d'Alembert's Σ(F − ma)·δr = 0 to δ∫(T − V)dt = 0 is stated as 'rewritten' with no indication of how, at this level.
+  - where: P1 (beat 1)
+    issue: Segment geometry (corner position, steepness) is not specified, and 'energy conservation' ignores a rolling marble's rotational energy; the 'bent track wins' claim is geometry-dependent.
+  - where: P4 (beat 4)
+    issue: Mass of the ball, g and the optimiser variant are unspecified; 'minimise with scipy.optimize' over 49 variables needs a gradient or a tolerance.
+  - where: Hand-offs (U13, U15, U21, U31)
+    issue: Promised 'Lagrangian of the heavy top in Euler angles', 'relativistic and field actions' and 'Fermat returns as stationary phase' have no corresponding content or seed here; they are pointers only.
+  - where: P7 (beat 7)
+    issue: Asks to derive Euler–Lagrange 'from the seed card alone' but seed line 2 already gives the equation; the derivation steps (integration by parts with fixed ends) are not on the card.
+  - where: 'Registry ''Entry point: C'''
+    issue: Unexplained entry point; section 2 requires U01–U09.
+  seeds:
+    must_contain: 10
+    rebuildable: 7
+    not_rebuildable:
+    - item: 'Brachistochrone: cycloid x = a(θ − sin θ), y = a(1 − cos θ)'
+      missing: The solution of the first-integral ODE (substitution y = a(1 − cos θ)) is not on the card
+    - item: Lagrange multipliers for functions then functionals; catenary y = a cosh(x/a) + constant
+      missing: Hyperbolic functions and the integration of the catenary ODE; seed gives only F − λG stationary
+    - item: d'Alembert's principle and virtual work; Hamilton; recovery of Newton's second law
+      missing: d'Alembert's principle Σ(F − ma)·δr = 0 and virtual work; seed card begins at Hamilton's principle
+- unit: U11
+  ancestry:
+  - what: Orbit averaging / first-order perturbation theory for the precession of the LRL vector under a small extra force
+    where: Arc 6; Must contain (precession); P6
+    severity: minor
+    declared_local: false
+  - what: Group axioms and rotations as matrices (SO(2), SO(3)) and infinitesimal generators
+    where: Arc 4; Must contain (groups)
+    severity: minor
+    declared_local: true
+  - what: Angle-addition and half-angle trigonometry for b = (k/2E) cot(θ/2), tan θ_lab formula
+    where: Must contain (scattering, lab frame)
+    severity: minor
+    declared_local: false
+  - what: Galaxy-cluster data (velocities, radius) and solar mass unit; 'missing mass' concept
+    where: P3
+    severity: minor
+    declared_local: false
+  - what: Definition of time average ⟨·⟩ over a bounded motion and the argument that d(p·r)/dt averages to zero
+    where: Arc 2; Must contain (virial theorem)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Total Rutherford cross-section being infinite (Traps) is not in Teaches
+    - Galaxy-cluster missing mass (P3) is a cosmology application not in Teaches
+    - Time to fall into the Sun by similarity (P2) is an application not in Teaches
+  ambiguity:
+  - where: P4 (beat 3)
+    issue: 'The ''potential of an infinite uniform helix of pitch h'' is not specified: V must be given as a function of the distance from the helix, e.g. V(ρ, φ − 2πz/h), and which sign convention for the conserved combination L_z + (h/2π)p_z is intended.'
+  - where: P6 (beat 6)
+    issue: Compares with 'first-order perturbation theory' of the precession; the unit never supplies the perturbation formula (e.g. from the apsidal-angle result for F ∝ −rⁿ or the orbit-averaged dA/dt), and the force's coefficient and exponent are unspecified.
+  - where: Arc 4 / Seed card 2
+    issue: '''A conserved quantity generates its own symmetry'' is stated; at Lagrangian level it can be shown only for momentum and angular momentum. The general statement needs Poisson brackets from U12 (the hand-off to U12 says generators become brackets); builder will not know how far to take it.'
+  - where: Arc 4 / Must contain (groups)
+    issue: Groups, SO(2), SO(3) and generators have no problem and no worked example; Hand-off U13 expects SO(3) 'made concrete' there, but the unit gives no matrix form of rotation to build on.
+  - where: P2 (beat 2)
+    issue: Needs Kepler's third law applied to a degenerate ellipse (a = r/2) and halving the period to obtain ≈ 65 days; the step 'degenerate ellipse' is not in Must contain.
+  - where: Arc 5 / P5
+    issue: 'Precession for a nearly circular orbit: apsidal angle π/√(n+3) is quoted; the unit never says how to turn it into a precession rate for a 1/r³ perturbation of the inverse-square force.'
+  - where: P3 (beat 2)
+    issue: Virial estimate gives ≈ 2×10¹⁴ M☉, a factor ≈ 20 above the stated 10¹³ M☉ in stars; the 'order-one' factors (2⟨T⟩ = −⟨V⟩ with potential ∼ GM²/R) are not given, so the builder may get a result that looks like an error.
+  - where: Hand-offs (U12)
+    issue: '''Generators become Poisson brackets'' and U13 ''rotations as a group, made concrete as SO(3)'': the unit does not give rotation matrices or generator matrices, only the concept.'
+  seeds:
+    must_contain: 9
+    rebuildable: 7
+    not_rebuildable:
+    - item: 'Groups: closure, inverse, identity; SO(2) and non-commuting 3D rotations; generators'
+      missing: Group axioms and rotation matrices; seed card has only 'a conserved quantity generates its own symmetry'
+    - item: LRL vector A = p × ℓ − μk r̂, |A| = μke; precession under a small extra force
+      missing: Derivation of |A| = μke and the method of orbit-averaging for precession; seed gives only the vector and 'orbits close'
+- unit: U12
+  ancestry:
+  - what: Shoelace formula for the area of a polygon (P3)
+    where: P3
+    severity: minor
+    declared_local: false
+  - what: Separation of variables for a partial differential equation (Hamilton–Jacobi in x and z)
+    where: P7; Arc 7
+    severity: minor
+    declared_local: false
+  - what: Jacobian of a map as an area scale factor (determinant of the matrix of partial derivatives) for Liouville
+    where: Arc 4; Must contain
+    severity: minor
+    declared_local: false
+  - what: cot and trigonometric inversions to find q, p from F₁ = ½mωq² cot Q
+    where: P5; Must contain
+    severity: minor
+    declared_local: false
+  - what: Fast-cycle averaging argument for adiabatic invariance
+    where: Arc 6; Must contain (adiabatic invariance of J)
+    severity: minor
+    declared_local: true
+  - what: Mass loss of the Sun by radiation (E = mc², U15 teaches it later) for P6's rate 'a few billion kg/s'
+    where: P6
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Phase portraits including the separatrix of the pendulum are in Must contain but not in Teaches
+    - Earth's orbit under solar mass loss (P6) is an application not in Teaches
+    - Symplectic integrators (leapfrog preserves area) is in Arc 4/Reader can afterwards but not in Teaches
+  ambiguity:
+  - where: P6 (beat 6) / Must contain
+    issue: 'Earth''s orbit under solar mass loss: the quantity that stays fixed is the angular momentum (exactly, since the force is central), giving a ∝ 1/M; this is not an adiabatic-invariant J argument as the unit''s framing suggests. A builder may misapply J = (1/2π)∮p dq.'
+  - where: P3 (beat 4)
+    issue: '400 points on a small disc near the separatrix: the evolved boundary stretches into a long filament, and a shoelace area over 400 points becomes inaccurate (resolution) well before the stretching is interesting; the number of points or the time range is not specified.'
+  - where: P4 (beat 5)
+    issue: Showing LRL is conserved by brackets requires {A, H} with A containing p × L and r̂; the unit supplies only {q, p}, {L_x, L_y} and the time-derivative rule, no table of brackets for the LRL components.
+  - where: 'Must contain: Legendre transform ''a quadratic and a non-quadratic example'''
+    issue: No problem has a non-quadratic convex f (P2 uses L = ½m(…) − V); the non-quadratic example has no home.
+  - where: Arc 6 / Must contain (action-angle)
+    issue: Action-angle variables are built only for the oscillator via F₁; Hand-off U14 promises 'action-angle variables' for general systems (H = H(J), ω = dH/dJ appears only on the seed card).
+  - where: Hand-offs (U28, U31)
+    issue: '''J = nħ in the old quantum theory'' and ''S becomes the phase of the wavefunction'' are promised; the unit mentions them only as a remark in Arc 7 (wave with phase S over a constant with units of action).'
+  - where: Hand-offs (U14)
+    issue: '''Symplectic integrators'' are promised; the unit shows leapfrog preserves area (P3) but does not state that leapfrog is symplectic or give its map.'
+  - where: P7 (beat 7)
+    issue: Which separated ansatz (S = −Et + p_x x + W(z)) to use is not given; 'perpendicular to surfaces of constant S' requires the relation p = ∇S which is only on the seed card as a statement.
+  - where: Arc 2 vs P1
+    issue: 'Arc 2 gives swing angle ∝ ℓ^{−3/4}; P1 measures ''amplitude'' against length: amplitude of angle, not displacement, must be specified, as a displacement amplitude gives ℓ^{+1/4}.'
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Canonical transformations; generating function F₁(q, Q, t) with K = H + ∂F₁/∂t
+      missing: The definition of 'canonical' (preserves Hamilton's form) and K = H + ∂F₁/∂t; seed gives only p = ∂F₁/∂q, P = −∂F₁/∂Q
+    - item: Oscillator action-angle variables from F₁ = ½mωq² cot Q, giving H = ωJ; J = E/ω
+      missing: The explicit F₁ (or the construction of the conjugate angle); seed gives only the general J = (1/2π)∮p dq
+    - item: Adiabatic invariance of J by averaging over a fast cycle; shortening pendulum; Earth's orbit
+      missing: The averaging argument itself and the pendulum energy/frequency relation; seed says only 'J survives slow change'
+- unit: U13
+  ancestry:
+  - what: Energy ellipsoid / geometry of ellipsoids and the unit sphere (artifact D2 and 'torque-free motion confined by energy and |L|')
+    where: Arc 6; Artifacts
+    severity: minor
+    declared_local: false
+  - what: Vector identities for ω × (ω × r) and triple products (available from U09 index notation, an ancestor)
+    where: Must contain (rotating frame)
+    severity: minor
+    declared_local: false
+  - what: Orthogonal diagonalisation when eigenvalues are repeated (the cube about a corner has a doubly degenerate principal moment); U07 proves orthogonality only for distinct eigenvalues
+    where: P4; Must contain (principal axes)
+    severity: minor
+    declared_local: false
+  - what: Latitude, Earth's rotation rate Ω and typical atmospheric data (hurricane radius and wind speed)
+    where: P2; P3
+    severity: minor
+    declared_local: false
+  - what: Linearising a nonlinear ODE system about a steady state and reading stability from growth rates (U14, a later unit, teaches it)
+    where: Arc 6; P7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Racket/tumbling-book stability and bathwater myth (P1, P2) are applications not in Teaches
+    - Effective gravity on a rotating Earth
+    - Energy-ellipsoid/polhode geometry (artifact D2)
+  ambiguity:
+  - where: Arc 3 / Must contain (rotation matrices; infinitesimal rotations)
+    issue: Beat 3 has no problem; nothing exercises composing rotation matrices, generators or ω × r (P1–P7 start at beats 1, 2, 4, 5, 6, 7, 8).
+  - where: P4 (beat 5)
+    issue: 'The cube about a corner has principal moments (1/6, 11/12, 11/12) in units of ma²: a doubly degenerate eigenvalue. The pack only proved orthogonal eigenvectors for distinct eigenvalues and the task says ''principal axes''; the builder must decide how to choose axes in the degenerate plane.'
+  - where: P2 (beat 2)
+    issue: '''Typical residual flows'' for a bath and hurricane wind speed/size are not given; the size at which Earth''s rotation wins (Rossby number = 1) needs a definition not in the pack.'
+  - where: P5 (beat 6)
+    issue: '''Match the flip period to the book of P1'' needs the book''s principal moments, which P1 does not ask to measure or compute; also initial ''near each axis'' perturbation size is unspecified.'
+  - where: P3 (beat 4)
+    issue: Latitude of Paris (≈ 49°) is assumed; the equator answer (no turn) needs the statement that the period diverges.
+  - where: 'Must contain: heavy top ''fast-top limit'' / Arc 7'
+    issue: Nutation frequency 'estimate' has no formula in the pack; the effective potential for θ has to be expanded about its minimum, which is not described.
+  - where: Hand-offs (U33, U35)
+    issue: '''Rigid rotor levels of molecules'' are promised; the unit never states the rotational energy L²/(2I) of a symmetric or linear rotor, only ½ωᵀIω.'
+  - where: P7 (beat 8)
+    issue: '''From the seed card alone, derive Euler''s equations'': seed line 5 already states them; what to derive (from L = Iω and (d/dt)_in = (d/dt)_rot + ω ×) is not specified.'
+  seeds:
+    must_contain: 8
+    rebuildable: 6
+    not_rebuildable:
+    - item: Euler angles (z-x-z); angular velocity in terms of their rates
+      missing: Definition of the three Euler angles and ω in terms of φ̇, θ̇, ψ̇; nothing in the seed card
+    - item: 'Heavy symmetric top: Lagrangian, conserved p_φ and p_ψ, effective potential, nutation, fast-top limit'
+      missing: The Lagrangian (needs the Euler-angle kinetic energy) and the nutation analysis; seed gives only the precession rate
+- unit: U14
+  ancestry:
+  - what: Floquet/ansatz method for the Mathieu equation tongue
+    where: Must contain (Mathieu)
+    severity: minor
+    declared_local: false
+  - what: Box-counting dimension and Cantor set construction
+    where: Must contain (Lorenz; Cantor set)
+    severity: minor
+    declared_local: true
+  - what: Averaging over a limit cycle (van der Pol)
+    where: P2
+    severity: minor
+    declared_local: false
+  - what: Lorenz equations themselves (never written in the pack)
+    where: Must contain; P9; Seed card drill
+    severity: minor
+    declared_local: false
+  - what: Orbital resonances with Jupiter and asteroid belt data (Kirkwood gaps)
+    where: P8
+    severity: minor
+    declared_local: false
+  - what: General (non-oscillator) action-angle variables H = H(J) and Fourier expansion in angles for canonical perturbation theory
+    where: Arc 7; Must contain
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Weather predictability horizon (P7) is an application not in Teaches
+    - Hopf limit-cycle amplitude by averaging (P2) beyond 'bifurcations and limit cycles'
+    - Cantor set dimension log 2/log 3
+  ambiguity:
+  - where: Must contain (Hopf, van der Pol, amplitude ∝ √r) vs P2
+    issue: For the van der Pol oscillator ẍ − μ(1−x²)ẋ + x = 0 the small-μ limit cycle has amplitude 2 independent of μ, not ∝ √μ; P2 asks to find the amplitude by averaging (which gives 2). The Must contain statement contradicts P2 and the builder will not know which to teach.
+  - where: P9 / Must contain (Lorenz)
+    issue: The Lorenz equations ẋ = σ(y − x), ẏ = x(r − z) − y, ż = xy − bz appear nowhere in the pack (only σ = 10, b = 8/3, r = 28), yet P9 requires its fixed points, the threshold of the origin (r = 1) and types 'from the seed card alone'; the Hopf value r ≈ 24.74 formula is not given.
+  - where: P9 (beat 8)
+    issue: Mixes two unrelated tasks (Lorenz fixed points and RK4 vs leapfrog over 10⁵ pendulum periods); the step size, the energy tolerance and the pendulum amplitude are unspecified.
+  - where: P5 (beat 5)
+    issue: Driven damped pendulum parameters (damping, drive amplitude, drive frequency) are unspecified, so the Poincaré sections, the chaotic range and the dimension estimate cannot be reproduced; a drive amplitude sweep is required.
+  - where: P4 (beat 4)
+    issue: '''The effective length changes by 5 per cent'' is ambiguous (amplitude or peak-to-peak) and fixes h differently; the growth rate hω₀/4 needs the relation between length modulation and h.'
+  - where: Arc 7 / P8
+    issue: Small denominators and KAM are 'qualitative'; no worked first-order canonical perturbation calculation is specified although Must contain asks for first-order canonical perturbation theory.
+  - where: 'Must contain: error control'
+    issue: Step doubling (error control) is listed but no problem uses it explicitly; P5 uses RK4 but not error control.
+  - where: Arc 8 / P9 vs Hand-offs (U40)
+    issue: 'Pitchfork as Landau''s transition and Feigenbaum as the first renormalisation: the unit shows universality only numerically (P6); the self-similar doubling sketch is not specified.'
+  - where: Planned hours
+    issue: Teaches lists 11 topics at 14 hours; likely over-packed (not a spec error but a risk for building to length).
+  seeds:
+    must_contain: 9
+    rebuildable: 4
+    not_rebuildable:
+    - item: 'Mathieu equation: growth rate hω₀/4; instability tongue'
+      missing: No seed line on parametric resonance
+    - item: 'Logistic map: stability, period doubling, δ ≈ 4.669'
+      missing: The definition of the logistic map and the period-doubling analysis; seed gives only δ
+    - item: Lorenz (σ = 10, b = 8/3, r = 28); box-counting dimension; Cantor set log 2/log 3
+      missing: Lorenz equations and parameters, box-counting definition and Cantor set
+    - item: First-order canonical perturbation theory; small denominators n·ω; KAM
+      missing: No seed line on canonical perturbation theory, small denominators or KAM
+    - item: RK4 (local error O(h⁵)), step doubling; leapfrog's bounded energy error
+      missing: RK4 coefficients, step-doubling procedure
+- unit: U15
+  ancestry:
+  - what: Hyperbolic functions cosh, sinh, tanh (declared 'defined here'), but U10 used cosh in the catenary earlier without definition
+    where: Must contain; Seed card 2
+    severity: minor
+    declared_local: true
+  - what: Eigenvalue problem of the Lorentz condition Λᵀ η Λ = η and matrix generators; uses matrices from U07
+    where: Arc 7; Must contain (Lorentz group)
+    severity: minor
+    declared_local: true
+  - what: Baryon-number/charge conservation to fix the final state p p p p̄ and the existence of antiprotons
+    where: P7; Must contain (antiproton threshold)
+    severity: minor
+    declared_local: false
+  - what: eV, MeV units and particle masses (π, μ, p)
+    where: P7
+    severity: minor
+    declared_local: false
+  - what: Photon as a massless particle with E = pc and E = hf (quantum not yet taught); two-photon invariant mass
+    where: P7
+    severity: minor
+    declared_local: false
+  - what: Proper acceleration (constant a in the instantaneous rest frame)
+    where: Must contain (hyperbolic motion); P8
+    severity: minor
+    declared_local: false
+  - what: Light-year as a unit
+    where: P3
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Transformation of the transverse force (promised to U18 in Hand-offs) is nowhere in Arc, Must contain or problems
+    extra:
+    - Hyperbolic functions (cosh, sinh, tanh) are used but are not in Teaches
+    - Headlight beaming (P4) is an application not in Teaches
+    - Group velocity dE/dp = pc²/E (Rosetta F04) has no Must contain item
+  ambiguity:
+  - where: Arc 3 / Must contain
+    issue: Invariance of the interval under changes of frame is asserted ('the same for all observers') but never derived from the two postulates; the light clock gives dilation and contraction only. Builder cannot tell how to justify linearity and invariance before P2.
+  - where: Hand-offs (U18)
+    issue: Promises 'transformation of transverse force'; no beat, Must contain item or problem provides it.
+  - where: P7 (beat 7)
+    issue: '''Find the beam energy needed to make an antiproton'' does not state the reaction (p p → p p p p̄) and gives no masses; the pion and muon masses for the decay momentum are also not supplied.'
+  - where: P8 (beat 7)
+    issue: '''From the seed card alone'' derive hyperbolic motion; the card has rapidity but not the definition of constant proper acceleration (dη/dτ = a/c) or the integration to x(τ).'
+  - where: Arc 7 / Must contain (Lorentz group)
+    issue: Boost and rotation generators and 'two boosts composing to a boost and a rotation' have no problem and no worked example; hand-offs to U46/U47 rely on it.
+  - where: P3 (beat 4)
+    issue: Turnaround of the travelling twin is instantaneous in the spacetime diagram; the pack does not say how to handle the 'where the asymmetry lies' for a non-inertial path with a three-event calculation.
+  - where: Arc 6
+    issue: The Lagrangian −mc²√(1 − v²/c²) is stated from S = −mc²∫dτ; the justification of the form of the action (invariance, proper time) is not in Must contain.
+  seeds:
+    must_contain: 8
+    rebuildable: 4
+    not_rebuildable:
+    - item: Boost; velocity addition; β = tanh η, γ = cosh η (hyperbolic functions defined here)
+      missing: Definitions of cosh, sinh, tanh; seed states the relation but defines no function
+    - item: Twin paradox by ∫dτ; hyperbolic motion x = (c²/a) cosh(aτ/c)
+      missing: Constant proper acceleration (η = aτ/c) and the integration; not on the card
+    - item: Two-body decay momentum; antiproton threshold E_lab = 7mc²; invariant mass of a pair
+      missing: The reaction content (p p → p p p p̄) and the particle masses; seed gives only the method
+    - item: 'Lorentz group: defining condition, boost and rotation generators'
+      missing: Λᵀ η Λ = η and the generators; nothing on the card

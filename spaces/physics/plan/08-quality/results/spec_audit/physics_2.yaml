@@ -1,0 +1,148 @@
+findings:
+  - unit: U34
+    section: "Problems (U34-P1), Arc beat 2, Seed card 3"
+    kind: ill_posed
+    quote: "fine `α²Ry`, hyperfine `(m_e/m_p)α²Ry`"
+    problem: >-
+      Taken literally, these dimensional scales are each wrong by more than a factor of ten. For n = 2 the fine-structure
+      splitting (2p3/2 − 2p1/2) is α²Ry/16 ≈ 4.5×10⁻⁵ eV, not α²Ry ≈ 7×10⁻⁴ eV. The 1s hyperfine splitting is
+      (8/3)g_p(m_e/m_p)α²Ry ≈ 5.9 μeV, about 15 times (m_e/m_p)α²Ry ≈ 4×10⁻⁷ eV, which would give a wavelength of about 3 m instead of 21 cm.
+      P1 asks the reader to order the effects for n = 2 by dimensions alone. The true n = 2 fine structure is smaller than both
+      the Stark shift at 10⁶ V/m (3ea₀E ≈ 1.6×10⁻⁴ eV) and the Zeeman shift at 1 T (≈ 5.8×10⁻⁵ eV), so the dimensional
+      ordering (fine structure first) is wrong. The plan's default factor-of-three tolerance cannot be met.
+    correction: >-
+      Keep the n-dependence and the known factors: fine structure ∼ α²Ry/n³, so α²Ry/16 for the n = 2 splitting;
+      hyperfine = (8/3)g_p(m_e/m_p)α²Ry/n³ with g_p ≈ 5.6. Alternatively, mark P1 as order-of-magnitude only and change the
+      expected ordering: at n = 2, Stark (10⁶ V/m) > Zeeman (1 T) ≳ fine structure ≫ hyperfine.
+  - unit: U35
+    section: Arc beat 1
+    quote: "first fifty elements: a sawtooth with peaks at 2, 10, 18, 36, 54"
+    kind: error
+    problem: "Xenon (Z = 54) is not among the first fifty elements. P1 itself uses Z = 1 to 56."
+    correction: "Say 'the first fifty-six elements' (to match P1), or drop 54 from the list of peaks."
+  - unit: U35
+    section: Problems (U35-P8)
+    kind: error
+    quote: "why vibrational absorption bands are broad in Franck-Condon envelopes"
+    problem: >-
+      Franck–Condon envelopes belong to electronic (vibronic) transitions, where the equilibrium separation changes between
+      electronic states. A pure vibrational (infrared) band such as CO's 2143 cm⁻¹ fundamental stays in one electronic
+      state. It obeys Δv = ±1 (plus weak overtones) and is broadened into P and R branches by rotation, not by Franck–Condon factors.
+    correction: >-
+      Ask why electronic absorption bands are broad: the shift in equilibrium separation spreads intensity over many
+      v′ (Franck–Condon envelope). Or ask why an infrared band shows rotational P and R branches spaced by ~2B.
+  - unit: U39
+    section: Must contain
+    kind: misleading
+    quote: "`M_Ch ∼ (ħc/G)^{3/2}/(μ_e m_p)²` ≈ 1.4 solar masses for `μ_e = 2`"
+    problem: >-
+      The combination as written gives (ħc/G)^{3/2}/(2m_p)² ≈ 0.47 M_☉. Getting 1.4 needs the Lane–Emden (n = 3)
+      prefactor ≈ 3.1. A reader asked in P5 to "evaluate it" from the scaling will get about a third of the stated value.
+    correction: >-
+      Write M_Ch ≈ 3.1 (ħc/G)^{3/2}/(μ_e m_p)² ≈ 1.44 M_☉ (μ_e = 2). Say the scaling argument fixes the combination and
+      the n = 3 polytrope supplies the factor 3.1.
+  - unit: U43
+    section: Arc beat 2
+    kind: misleading
+    quote: "Exchange from Pauli plus Coulomb (Hubbard's `4t²/U`)"
+    problem: >-
+      The beat answers why iron's moments are held parallel. But the Hubbard kinetic (super)exchange J = 4t²/U at half
+      filling is antiferromagnetic, with the singlet lower (as U42-P3 and U44-P6 derive). It cannot explain ferromagnetism.
+      Iron's ferromagnetism is itinerant (Stoner) and depends on intra-atomic Hund's exchange, i.e. direct Coulomb exchange (K > 0, as in U35-P4).
+    correction: >-
+      Present direct (Coulomb) exchange and Hund's coupling, with the Stoner criterion, as the source of ferromagnetic
+      alignment in iron. Give 4t²/U as the source of antiferromagnetism in Mott insulators.
+  - unit: U45
+    section: Rosetta lines (F18)
+    kind: error
+    quote: "chain length playing correlation length"
+    problem: >-
+      In the polymer–critical-point correspondence (de Gennes, n → 0), the chain size R plays the correlation length ξ and
+      1/N plays the reduced temperature t. So R ∼ N^ν matches ξ ∼ t^{−ν}. The chain length is not the analogue of ξ.
+    correction: "ν is a critical exponent: the coil size R plays the correlation length and 1/N the distance from the critical point, so R ∼ N^ν mirrors ξ ∼ t^{−ν}."
+  - unit: U46
+    section: Problems (U46-P1)
+    kind: ill_posed
+    quote: "use dimensional analysis in natural units to estimate the pressure between two plates 1 µm apart"
+    problem: >-
+      Dimensional analysis gives P ∼ ħc/d⁴ ≈ 3×10⁻² Pa at 1 µm. The true Casimir pressure, π²ħc/(240d⁴) ≈ 1.3×10⁻³ Pa,
+      is 24 times smaller. Under the plan's default factor-of-three tolerance for estimate problems, the expected answer
+      cannot be reached by the stated method.
+    correction: "State that only the order of magnitude and the d⁻⁴ scaling are expected, and compare with π²ħc/240d⁴ (a factor ≈ 1/24) in the solution."
+  - unit: U50
+    section: Arc beat 1
+    kind: error
+    quote: "just under a femtometre across"
+    problem: "The proton's charge radius is ≈ 0.84 fm, so it is about 1.7 fm across. 'Just under a femtometre' is the radius."
+    correction: "Say 'with a radius just under a femtometre' or 'about 1.7 fm across'."
+  - unit: U51
+    section: Problems (U51-P1)
+    kind: ill_posed
+    quote: "From the muon lifetime and mass alone, estimate G_F by dimensional analysis"
+    problem: >-
+      Pure dimensional analysis, Γ ∼ G_F²m_μ⁵, gives G_F ≈ 1.5×10⁻⁷ GeV⁻², about 80 times (√(192π³)) too small, and then
+      v = (√2G_F)^{−1/2} ≈ 2 TeV instead of 246 GeV. The intended comparison with the electroweak scale fails unless the
+      192π³ phase-space factor (listed under Must contain) is used.
+    correction: "Have the reader use Γ_μ = G_F²m_μ⁵/(192π³) (supplied), or warn that the bare dimensional estimate misses by ~10² in G_F and ~10 in v."
+  - unit: U52
+    section: Arc beat 2
+    kind: misleading
+    quote: "why iron sits at the top"
+    problem: >-
+      The nucleus with the highest binding energy per nucleon is ⁶²Ni (8.795 MeV), slightly above ⁵⁶Fe (8.790 MeV).
+      ⁵⁶Fe has the lowest mass per nucleon. P2's fit and D1 will show the peak at A ≈ 56–62, not at iron exactly.
+    correction: "Say 'why the iron-group nuclei (⁵⁶Fe, ⁶²Ni) sit at the top', noting that ⁶²Ni is most tightly bound per nucleon."
+  - unit: U55
+    section: Arc beat 2
+    kind: error
+    quote: "Its square times orbits per century gives Mercury's number in size"
+    problem: >-
+      Perihelion precession is first order in GM/(rc²): Δφ = 6πGM/[c²a(1−e²)] per orbit ≈ 5×10⁻⁷ rad. With ~415 orbits
+      per century this gives 43″. The square, (2.6×10⁻⁸)², would give ~10⁻¹³ rad per century, about 10⁹ times too small.
+      This also contradicts U55-P1, which correctly uses (GM/rc²) times the angle travelled.
+    correction: "Its first power times the angle swept per century (2π × ~415 orbits) gives Mercury's number in size (the exact factor is 3)."
+  - unit: U58
+    section: Rosetta lines (F16)
+    kind: error
+    quote: "its width sets the temperature exponent `ν`"
+    problem: >-
+      The temperature exponent comes mainly from the peak position through τ = 3E₀/k_BT: ν = (τ − 2)/3 (as in U52's
+      Must contain). The width only contributes a power-law prefactor (part of the −2/3).
+    correction: "The Gamow peak of Nuclei is a saddle point; its location, through τ = 3E₀/k_BT, sets the temperature exponent ν ≈ (τ − 2)/3."
+  - unit: U60
+    section: Must contain (slow roll)
+    kind: convention
+    quote: "In `ħ = c = 1`, `M_Pl = (8πG)^{−1/2}`"
+    problem: >-
+      conventions.md puts U60 under "c = 1 in derivations, G kept explicit". Natural units ħ = c = 1 with G absorbed into
+      the reduced Planck mass are reserved for U46–U51 and U61. (U55's seed card 6 likewise sets G = c = ħ = k_B = 1.)
+    correction: >-
+      Either add the inflation beat of U60 (and U55 seed 6) to the natural-units row of conventions.md, or keep G explicit
+      (ε = (1/16πG)(V′/V)², etc.) and restore ħ.
+  - unit: U61
+    section: Problems (U61-P1)
+    kind: misleading
+    quote: "An accelerator round the galaxy"
+    problem: >-
+      For an 8 T ring at the Planck energy, R = p/(eB) ≈ 1.2×10¹⁹ GeV/(0.3 × 8 GeV m⁻¹) ≈ 5×10¹⁸ m ≈ 170 pc (≈ 500 light
+      years). That is about a hundredth of the Milky Way's radius, not galactic scale. The title builds in a wrong expected answer.
+    correction: "Retitle, e.g. 'An accelerator 500 light years across', or state that the ring is about 1% of the Galaxy's radius."
+clean:
+  - U32
+  - U33
+  - U36
+  - U37
+  - U38
+  - U40
+  - U41
+  - U42
+  - U44
+  - U47
+  - U48
+  - U49
+  - U53
+  - U54
+  - U56
+  - U57
+  - U59
+  - U62

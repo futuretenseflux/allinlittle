@@ -1,0 +1,726 @@
+units:
+- unit: U47
+  ancestry:
+  - what: Charge-conjugate spinor (needed to state the Majorana condition) is used in beat 4 but C is only introduced in beat 8
+    where: Arc beat 4; Must (Majorana condition)
+    severity: minor
+    declared_local: false
+  - what: Small-component elimination / Foldy-Wouthuysen expansion to order 1/m^2 (and the Darwin term) is the tool for spin-orbit with Thomas factor; unnamed and not in section 2
+    where: Arc beat 6; Must (spin-orbit); P5
+    severity: minor
+    declared_local: false
+  - what: Nuclear size (about 1 fm to 7 fm) for 'a proton in a nucleus'; U52 is not an ancestor
+    where: P1
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - 'Fermion bilinears (scalar, pseudoscalar, vector, axial vector, tensor) and their parity: in Must, not in Teaches'
+  ambiguity:
+  - where: Arc beat 6; P5
+    issue: 'Non-relativistic limit: basis (Dirac vs the chiral basis fixed in Must) and method are not stated; spin-orbit with the Thomas factor needs the 1/m^2 order, which a builder will likely skip or
+      quote, leaving ''derive spin-orbit'' unmet'
+  - where: Arc beat 7; P6
+    issue: Writing H in mode operators needs spinor normalisation and orthogonality (u†u = 2E, u†(p)v(−p) = 0) and the mode expansion; none is in Must or the seed
+  - where: Hand-offs U51
+    issue: Hand-off promises Majorana masses; the unit gives only the Majorana condition, no Majorana mass term or lepton-number consequence
+  - where: P1
+    issue: '''Do the same for a proton in a nucleus'' gives no region size; confinement energy of tens of MeV against 2Mc² of about 1.9 GeV needs a stated size and a stated conclusion'
+  - where: Hand-offs U49
+    issue: '''Chirality for the chiral anomaly'': the unit has chirality projectors and the axial bilinear but no axial-current non-conservation statement; unclear what exactly is handed over'
+  seeds:
+    must_contain: 9
+    rebuildable: 5
+    not_rebuildable:
+    - item: Weyl equations; Majorana condition
+      missing: explicit Weyl-equation signs and the charge-conjugation matrix defining the Majorana condition
+    - item: Pauli equation and spin-orbit restored to SI
+      missing: the 1/m^2 expansion with Darwin term and the Thomas half; seed gives only the result
+    - item: Bilinears and their parity
+      missing: parity action on Ψ (Ψ→γ0Ψ(−x)) and the five bilinear types
+    - item: C, P, T on Dirac fields
+      missing: explicit transformation matrices and phases; seed has only the CPT consequence
+- unit: U48
+  ancestry:
+  - what: Luminosity and event rate = L·σ (U53 teaches it later)
+    where: Arc beat 2; P1
+    severity: minor
+    declared_local: false
+  - what: Barn and its multiples as the unit of cross-section
+    where: P1 (nanobarns)
+    severity: minor
+    declared_local: false
+  - what: Covariant (Feynman-gauge) photon propagator and gauge fixing in the path integral; section 2 has only Lorenz gauge and the quantised field
+    where: Must (Feynman-gauge photon propagator); Arc beat 7
+    severity: minor
+    declared_local: false
+  - what: Matching relativistic normalisation of ℳ (states normalised to 2E) to the non-relativistic Born amplitude, factor 1/(2m)^2 per particle
+    where: Arc beat 4; P3
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Coulomb potential from photon (vector) exchange, including the sign change for like charges: only massless scalar exchange is treated'
+    - 'Compton scattering amplitude and cross-section: only Klein-Nishina ''stated''; no calculation, no problem'
+    extra:
+    - Feynman-gauge photon propagator and gauge fixing (not in Teaches)
+    - Luminosity and event counting (P1)
+  ambiguity:
+  - where: Arc beat 4; Must; P3
+    issue: '''Massless exchange gives Coulomb'' is wrong for the scalar theory treated: massless scalar exchange attracts for every pair (−g²/4πr). Coulomb needs vector exchange; Must says ''scalar exchange
+      attracts'' and ''the Coulomb limit'' together'
+  - where: Arc beat 8
+    issue: '''Compton scattering by crossing'' names no source process; e+e−→μ+μ− is not related by crossing to Compton. The source e+e−→γγ is never computed'
+  - where: P3
+    issue: Relation between relativistic ℳ and the non-relativistic Born amplitude (factor 4m1m2 and sign convention) is not given anywhere, so the matching to V(r) is underdetermined
+  - where: P7
+    issue: Compared with 4πα²/3s at α = 1/137, real data differ by a few to ten per cent from running α and radiative corrections (U49, U51 come later); the verdict on 'does the 1/s law hold' has no stated
+      tolerance
+  - where: Must (Feynman-gauge photon propagator)
+    issue: No beat or problem shows how the photon propagator arises; Σuū sign and normalisation (ūu) are also stated without route
+  seeds:
+    must_contain: 11
+    rebuildable: 5
+    not_rebuildable:
+    - item: S-matrix and ℳ definition
+      missing: the convention ⟨f|S−1|i⟩ = i(2π)^4 δ^4 ℳ, not in seed
+    - item: Feynman rules for φ^4 and Yukawa; fermion exchange signs
+      missing: Dirac propagator form and relative minus signs for fermion lines
+    - item: Yukawa potential from exchange, sign, Coulomb limit
+      missing: normalisation 1/(4m1m2) and Fourier transform; vector exchange for Coulomb
+    - item: Local U(1) invariance, QED Lagrangian, Feynman-gauge propagator
+      missing: photon propagator −iη/k² and gauge-fixing
+    - item: Σuū, Σvv̄, traces
+      missing: spinor normalisation convention and the four-gamma trace
+    - item: 'Compton: Klein-Nishina stated'
+      missing: the Klein-Nishina formula itself
+- unit: U49
+  ancestry:
+  - what: Quarks, colour N_c = 3, quark charges, masses and thresholds, and the tau lepton; U50 introduces colour later
+    where: P4; Must (dα/dlnμ with ΣN_cQ_f²)
+    severity: minor
+    declared_local: false
+  - what: Pion as a quark bound state, f_π, and why N_c enters π0→γγ; U50 teaches pions and colour later
+    where: Arc beat 8; P7; Must (π0→γγ)
+    severity: blocking
+    declared_local: false
+  - what: Feynman parametrisation and Wick rotation for the loop integrals
+    where: Arc beats 3-4; P2; Must (times i after Wick rotation)
+    severity: minor
+    declared_local: false
+  - what: W boson and weak decay as the heavy exchanged particle in Fermi theory; U51 teaches it later
+    where: Arc beat 7; Must (G_F ~ g²/M_W²)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Landau pole, counterterms and superficial degree of divergence (not in Teaches)
+    - Wick rotation
+  ambiguity:
+  - where: Arc beat 5; Must
+    issue: The QED running (2α²/3π per charge) is only stated; no beat or problem computes vacuum polarisation, yet Reader-afterwards says 'derive a one-loop beta function'. Derive-or-state is unspecified
+  - where: Hand-offs U50
+    issue: '''Running couplings with the sign that gives asymptotic freedom'': the unit has only positive beta functions; no negative-sign example appears'
+  - where: P7; Must
+    issue: Rate formula is quoted for N_c = 3 only; the 'one colour' comparison needs the N_c² scaling and quark charges, neither stated
+  - where: Must (Bethe estimate)
+    issue: ⟨E⟩ (Bethe's mean excitation energy) is not defined, so the logarithm cannot be evaluated
+  - where: P4
+    issue: Lepton and quark thresholds and masses are not supplied; 'what the crude thresholds miss' has no expected answer
+  seeds:
+    must_contain: 10
+    rebuildable: 6
+    not_rebuildable:
+    - item: Schwinger a = α/2π; vertex calculation in outline
+      missing: value α/2π and the vertex correction structure; seed silent
+    - item: Bethe's estimate for s states
+      missing: coefficient 4α^5 mc²/3π n³ and the ⟨E⟩ logarithm
+    - item: G_F, Euler-Heisenberg, Rayleigh
+      missing: Euler-Heisenberg coefficients (2α²/45m⁴)[(E²−B²)²+7(E·B)²]
+    - item: Triangle anomaly and Γ(π0→γγ)
+      missing: anomaly coefficient and the formula α²m³/64π³f²
+- unit: U50
+  ancestry:
+  - what: Pion decay constant f_π used in the chiral-symmetry relation without definition
+    where: Must (m_π² f_π² = ...)
+    severity: minor
+    declared_local: false
+  - what: Quark masses of c and b and thresholds for running n_f
+    where: P5
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - Explicit three- and four-gluon vertex factors (Teaches says 'its Feynman rules'; Must only names the vertices)
+    extra:
+    - Gell-Mann-Okubo mass relation
+    - Casimirs and dimensional transmutation (not in Teaches)
+    - Wilson loops and the area law (beyond 'lattice gauge theory (idea)')
+  ambiguity:
+  - where: P6
+    issue: Z2 lattice gauge theory is never defined (link variables, plaquette action, β convention, Wilson loop); tanh(β)^area is exact only for free boundaries, not a 32×32 torus, and boundary conditions
+      are not stated
+  - where: Arc beat 6; P8
+    issue: β0 = 11 − 2n_f/3 is quoted, not derived; no screening/antiscreening argument supplies 11 or −2/3. P8 asks to rebuild the sign 'from its gluon and quark parts' but the seed gives only the total
+  - where: P8; Must (R)
+    issue: '''R at 10 GeV'': the b b̄ open threshold is about 10.6 GeV and the Υ resonances lie near 9.5-10 GeV, so the expected value (10/3 or 11/3) is undetermined'
+  - where: P7
+    issue: Kaon heavier than pion needs m_s and SU(3)_L×SU(3)_R; Must treats only SU(2)_L×SU(2)_R
+  - where: Arc beat 6; Must (DIS)
+    issue: Parton-model scaling is stated but no calculation (e-quark scattering, F2 = xΣe_q²q(x), Callan-Gross) or problem supports it; depth left to the builder
+  - where: Hand-offs U51
+    issue: '''CKM quarks of flavour SU(3)'': unit covers u, d, s flavour SU(3) and c, b only as R thresholds; no weak eigenstates or six flavours'
+  seeds:
+    must_contain: 8
+    rebuildable: 5
+    not_rebuildable:
+    - item: Isospin, flavour SU(3), quark model
+      missing: Gell-Mann-Okubo mass formula
+    - item: Deep inelastic scattering
+      missing: definitions of ν, Q², structure functions and the parton interpretation
+    - item: Chiral symmetry and pions
+      missing: coefficient in m_π² f_π² = (m_u+m_d)|⟨q̄q⟩| and definition of f_π
+- unit: U51
+  ancestry:
+  - what: Solar neutrino production (⁸B from the pp chain), solar electron-density profile and Sun's size scales; U52 is not an ancestor
+    where: Arc beat 6; P6
+    severity: minor
+    declared_local: false
+  - what: Nuclear and neutron beta decay phenomena used to introduce Fermi theory; U52 is not an ancestor
+    where: Arc beat 2; Teaches (beta decay)
+    severity: minor
+    declared_local: false
+  - what: Non-Hermitian effective Hamiltonian for decaying two-state systems
+    where: P5
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - Beta decay itself (Teaches names it; only muon decay and π→eν are worked)
+    extra:
+    - Jarlskog invariant, unitarity triangle (not in Teaches)
+    - Helicity suppression of π→eν
+    - Higgs production by gluon fusion
+  ambiguity:
+  - where: P1
+    issue: 'Dimensional estimate G_F ≈ sqrt(Γ/m⁵) omits 192π³: G_F comes out near 1.5e-7 GeV⁻² (about 80 times low) and v near 2 TeV, not 246 GeV; the intended verdict on the comparison is not stated'
+  - where: P6
+    issue: Δm², θ, electron-density profile (n_e(0), scale length) and production region are not given; solar parameters sit in a register entry that P6 does not cite
+  - where: Hand-offs U61
+    issue: '''Running couplings for unification'': U51 has no running of weak or hypercharge couplings; only U49/U50 run couplings'
+  - where: Hand-offs Sun
+    issue: '''U58 restates the result'': U58''s spec has no beat restating oscillation, and U58''s section 2 lacks U51 although its section 3 lists U51''s answer as already met'
+  - where: P4
+    issue: '''Why H→γγ is observed at all'' needs W and top loop discussion; Must says only ''through loops'', depth unspecified; ratio estimates depend on pole vs running quark masses'
+  seeds:
+    must_contain: 8
+    rebuildable: 3
+    not_rebuildable:
+    - item: Fermi theory; Γ_μ; V−A; π→eν
+      missing: prefactor 1/192π³, V−A structure, helicity suppression
+    - item: Yukawa; gluon fusion; H→γγ
+      missing: top loop for gluon fusion and W/top loops for γγ
+    - item: CKM, Jarlskog, GIM, K and B mixing
+      missing: Jarlskog invariant, GIM suppression mechanism, parameter counting for three generations
+    - item: Oscillation, MSW, PMNS, seesaw
+      missing: seesaw mass matrix and adiabaticity condition
+    - item: Particle content, parameter count, open problems
+      missing: parameter count (19 or 26) and the list of open problems
+- unit: U52
+  ancestry:
+  - what: Weak interaction, neutrino and lepton phase space for beta decay and the pp first step; U51 is not an ancestor
+    where: Arc beat 5; Must (beta decay); pp chain
+    severity: minor
+    declared_local: false
+  - what: Pion and its mass as Yukawa mediator; U50 is not an ancestor
+    where: Arc beat 3; Must (Yukawa range)
+    severity: minor
+    declared_local: false
+  - what: Astrophysical S-factor S(E) in the thermonuclear integral is undefined
+    where: Must (⟨σv⟩ formula)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra:
+    - Neutron-star radius estimate (P1) is outside Teaches
+  ambiguity:
+  - where: Must; P1
+    issue: r0 = 1.2 fm gives 0.138 fm⁻³, not the stated 0.16 fm⁻³ (that needs r0 ≈ 1.14 fm); P1 asks to estimate density from 1.2 A^(1/3)
+  - where: P2; Seed 2
+    issue: Pairing term form (A-dependence and sign convention) is given only as '± δ'; the five-coefficient fit needs it
+  - where: P4
+    issue: Oscillator plus −aL·S alone does not generally reproduce 50, 82 and 126 without an ℓ² (flattening) term or a realistic well; the spec names none
+  - where: Arc beat 5; Must
+    issue: Golden-rule beta spectrum needs a stated weak matrix element (contact coupling, constant matrix element, Fermi function); none is given
+  - where: P5
+    issue: Half-lives and energies for polonium-212 and uranium-238 are not supplied or registered
+  - where: Arc beat 6; Must
+    issue: Fission and criticality have no problem and no worked route; depth unspecified
+  seeds:
+    must_contain: 10
+    rebuildable: 6
+    not_rebuildable:
+    - item: Beta decay, gamma decay
+      missing: golden-rule spectrum, Fermi and Gamow-Teller selection rules, multipole rules
+    - item: Decay chains, dose units, background
+      missing: dose units (Gy, Sv) and natural-background figure
+    - item: Reactions, fission, criticality
+      missing: k, delayed neutrons, fission mechanics
+    - item: pp chain, CNO, triple-alpha
+      missing: pp branches, CNO sequence, Hoyle state energy
+- unit: U53
+  ancestry:
+  - what: Pair production and the positron (needed for shower development and radiation length)
+    where: Arc beat 2; Must (shower depth ∝ ln E)
+    severity: minor
+    declared_local: false
+  - what: Collider kinematics (pT, pseudorapidity, azimuth) to build four-momenta from open-data records
+    where: P7
+    severity: minor
+    declared_local: false
+  - what: Particle identities J/ψ, Υ, Z and their masses and widths
+    where: P7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Accelerators (acceleration, focusing, energy reach): only luminosity appears'
+    - 'Oscilloscopes and signal measurement: named in beat 5, no content in Must or problems'
+    extra:
+    - Multiple scattering as a random walk; Cherenkov light; mean free path in vacuum (not in Teaches)
+  ambiguity:
+  - where: P1 vs Must/Seed 1
+    issue: P1 uses 1.5 MeV cm²/g for iron; Must and seed say 'about 2 MeV cm²/g'; the two give 1.2 vs 1.6 GeV for one metre of iron
+  - where: Drill; Reader-afterwards; P3
+    issue: '''Bandwidth that maximises signal-to-noise'' needs a signal spectrum or 1/f corner; with white noise SNR rises monotonically as bandwidth narrows; P3 asks only a fixed 1 kHz'
+  - where: P6
+    issue: '''95% upper limit if the bump is ignored'' is undefined (what observed count?); CLs is named in Arc and Must but no recipe is given; trial factor of 50 bins not stated as the correction'
+  - where: P4
+    issue: '''A hundred times weaker than white plus 1/f noise'': per-sample amplitude vs spectral density, and the 1/f corner frequency, are unspecified'
+  - where: P7
+    issue: σ × BR from 'the stated luminosity' needs selection efficiency and acceptance; an open-data skim has no meaningful luminosity; fallback histogram's luminosity is unstated
+  seeds:
+    must_contain: 9
+    rebuildable: 5
+    not_rebuildable:
+    - item: Bohr loss, shower depth, multiple scattering
+      missing: radiation length, shower depth ∝ ln E, multiple-scattering formula
+    - item: Op-amp rules, feedback
+      missing: virtual-short rules, inverting and non-inverting gain, gain-bandwidth
+    - item: Systematic errors, calibration, blinding
+      missing: blinding procedure and calibration strategy
+    - item: Profile likelihood, limits
+      missing: CLs prescription and look-elsewhere (trial) correction
+- unit: U54
+  ancestry:
+  - what: Spherical-triangle angle excess (Girard) for 'rotated by enclosed area/a²'
+    where: Arc beat 5; P4
+    severity: minor
+    declared_local: false
+  - what: Spatial Killing vectors in expanding space (FRW has no timelike Killing vector); unit shows only the static case
+    where: Hand-offs U59; Arc beat 7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra: []
+  ambiguity:
+  - where: P1
+    issue: '''Accelerometer'' readings: Android raw accelerometer includes gravity, iOS userAcceleration and Android ''linear acceleration'' exclude it and would read zero always; the sensor type is not
+      specified'
+  - where: Hand-offs U59
+    issue: Cosmological redshift needs spatial Killing vectors (conserved a·p), but only a static time-translation Killing vector is worked (P6)
+  - where: Arc beat 4; Must
+    issue: Differential forms and general Stokes are a 'first look' with no problem and no stated depth; risk of an unmotivated detour in a 20-hour unit
+  seeds:
+    must_contain: 9
+    rebuildable: 7
+    not_rebuildable:
+    - item: Riemann in Carroll's convention, symmetries
+      missing: explicit index convention and symmetries of Riemann; seed gives meaning only
+    - item: Forms, exterior derivative, general Stokes
+      missing: exterior calculus is not in the seed
+- unit: U55
+  ancestry:
+  - what: Thermodynamic temperature and entropy (1/T = ∂S/∂E); U24 and U25 are not ancestors, yet Rosetta F13 cites U24
+    where: Arc beat 7; Must (T_H, S_BH); Rosetta F13
+    severity: minor
+    declared_local: false
+  - what: Blackbody emission power (Stefan-Boltzmann) for the evaporation time
+    where: Must (evaporation ∝ M³); P7
+    severity: minor
+    declared_local: false
+  - what: Gravitational waves (ringdown, binary-pulsar decay, merger area-law test); U56 comes later
+    where: Arc beat 8; Must (tests); volatile refs
+    severity: minor
+    declared_local: false
+  - what: White dwarf and neutron-star masses and radii for P1
+    where: P1
+    severity: minor
+    declared_local: false
+  - what: ħ and k_B
+    where: Must
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - 'Laws of black-hole mechanics (zeroth, first, third; surface gravity): only the area theorem and T, S appear'
+    extra:
+    - Hawking temperature, Bekenstein-Hawking entropy and evaporation (Arc 7, Must, P7) are not in Teaches and are Teaches of U61
+    - Photon sphere; Birkhoff's theorem
+  ambiguity:
+  - where: Arc beat 2 vs P1
+    issue: Arc says 'its square times orbits per century' gives Mercury's number; P1 says (GM/rc²) times angle. First power is right, and the P1 recipe gives about 14″, a factor 3 below 43″, not 'in size'
+      of the square
+  - where: Arc beat 4; Must
+    issue: Schwarzschild metric is listed with Birkhoff stated, but no derivation from R_{μν} = 0 is planned; derive-or-state is open
+  - where: Arc beat 3; Must
+    issue: 'Einstein-Hilbert action with ''variation outlined'': depth, boundary terms and normalisation 1/16πG route unspecified'
+  - where: Hand-offs U56
+    issue: '''Einstein''s equation linearised'' is handed over but only the weak-field 00 component (P2) is in the unit'
+  - where: Arc beat 6; Must
+    issue: 'Kerr: horizons, ergosphere, a ≤ GM/c are listed without the Kerr metric; builder must quote it'
+  - where: Must (ħ, k_B 'introduced here')
+    issue: Entropy and temperature are used as if known while only the constants are declared introduced
+  seeds:
+    must_contain: 9
+    rebuildable: 5
+    not_rebuildable:
+    - item: Einstein-Hilbert action, variation
+      missing: normalisation and variation steps
+    - item: Eddington-Finkelstein, Kruskal, Penrose
+      missing: tortoise coordinate, Kruskal construction, compactification
+    - item: Kerr features
+      missing: Kerr metric, horizons radii, ergosphere extent
+    - item: Tests list
+      missing: observational tests and numbers; register-based
+- unit: U56
+  ancestry:
+  - what: Spectral density, Gaussian noise and detector noise sources (thermal, shot, seismic); U23-U27 are not ancestors
+    where: Arc beat 5; Must (S_n, inner product)
+    severity: minor
+    declared_local: true
+  - what: Least-squares fitting of f^(-8/3) against time
+    where: P4
+    severity: minor
+    declared_local: false
+  - what: Parsec, Mpc and solar-mass units
+    where: P1; Must (standard siren)
+    severity: minor
+    declared_local: false
+  - what: Squeezed light (quantum noise), a register item cited in the noise budget
+    where: Volatile refs (opt_ligo_o4_squeezing)
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Energy carried by gravitational waves (Isaacson flux): Teaches ''quadrupole formula and energy loss'' but nothing justifies P = (G/5c⁵)⟨⃛Q⃛Q⟩ beyond quoting it'
+    extra:
+    - Pulsar-timing-array background and neutron-star radius measurement are register entries with no beat, Must or Teaches home
+  ambiguity:
+  - where: Hand-offs; header
+    issue: U56 is a leaf and U58, U59 and U61 do not list it in section 2, yet its hand-offs say U58 uses neutron stars, pulsars and Eddington, U59 the standard siren and the Hubble law
+  - where: P5
+    issue: '''Causal limit'' equation of state needs an anchor density (P = ρc² − const above ρ_s); polytrope parameters are ''supplied'' but not specified'
+  - where: P7
+    issue: '''Neutron star and white dwarf of the same mass'' needs a white-dwarf radius, not given'
+  - where: P4
+    issue: Distance from amplitude needs the coefficient 4(Gℳ)^(5/3)(πf)^(2/3)/(c⁴d) and a statement on inclination; seed gives only a proportionality, so P8 and P4 can be off by a factor of order 2
+  - where: Arc beat 4; Must
+    issue: No step derives the quadrupole formula h = 2GQ̈/(c⁴r) from the retarded solution (slow-motion limit), and GW energy flux is absent
+  seeds:
+    must_contain: 9
+    rebuildable: 6
+    not_rebuildable:
+    - item: Linearised equation, trace reversal, retarded solution
+      missing: sourced equation □h̄ = −16πG T and its retarded solution; seed has only the vacuum equation
+    - item: Chirp mass, f-dot, merger time, binary pulsar
+      missing: Peters-Mathews eccentricity function
+    - item: TOV, Buchdahl, causality
+      missing: TOV equation itself; seed says only 'pressure gravitates'
+- unit: U57
+  ancestry:
+  - what: Surface tension σ
+    where: Must (water-wave dispersion); Arc beat 3; P3
+    severity: minor
+    declared_local: false
+  - what: Boris integration scheme
+    where: P7
+    severity: minor
+    declared_local: false
+  - what: Fusion reactions (D-T), reactivity ⟨σv⟩ and energies; U52 is not an ancestor
+    where: Arc beat 8; Must (Lawson)
+    severity: minor
+    declared_local: false
+  - what: Ionosphere, solar-core, tokamak densities and temperatures for the table
+    where: P6
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Compressible flow beyond shocks (sound speed, Mach number, isentropic and nozzle flow): Teaches names it, only shocks appear'
+    extra: []
+  ambiguity:
+  - where: Arc beat 3; Must; Hand-offs U58
+    issue: Beat 3 says to linearise 'heating from below', but Rayleigh-Benard appears only as the stated number 1708 with no problem; the hand-off to U58 promises a convection criterion
+  - where: P3
+    issue: 'Which speed is measured is unspecified: crests of cm-wavelength ripples travel at about 23-30 cm/s independent of depth, so the 20-55 cm/s ''depth dependence'' holds only for the long-wave leading
+      front'
+  - where: P1
+    issue: Radius-time pairs are 'given' but not in the spec; builder must supply them
+  - where: Arc beat 8; Must
+    issue: Shock-acceleration index (r+2)/(r−1) and E^(−2) for r = 4 are stated with no derivation, problem or statement of which spectrum (momentum or energy) is meant
+  - where: P7
+    issue: Boris scheme is named, not described; section 2 has only Runge-Kutta and symplectic integrators in general
+  seeds:
+    must_contain: 10
+    rebuildable: 6
+    not_rebuildable:
+    - item: Rayleigh-Taylor, Kelvin-Helmholtz, Rayleigh-Benard
+      missing: critical Rayleigh number 1708 and Rayleigh-number definition
+    - item: Two-fluid to MHD; Sweet-Parker
+      missing: Sweet-Parker scaling and Lundquist number
+    - item: Lawson triple product
+      missing: power balance with fusion reactivity and alpha heating
+    - item: Shock acceleration
+      missing: index derivation (energy gain and escape probability)
+- unit: U58
+  ancestry:
+  - what: Black holes as stellar endpoints; U55 is not an ancestor
+    where: Arc beat 6; Must (endpoints); Teaches
+    severity: minor
+    declared_local: false
+  - what: Neutrino flavour conversion (MSW) needed to compare measured solar neutrino fluxes with the standard solar model; U51 is not an ancestor
+    where: Arc beat 7; Teaches (checked by neutrinos)
+    severity: minor
+    declared_local: false
+  - what: Mean molecular weight and ionisation state for central temperature from the n=3 polytrope
+    where: P3; Must (Eddington model)
+    severity: minor
+    declared_local: false
+  - what: Cepheid pulsation and type Ia supernova physics for the distance ladder
+    where: Must (distance ladder)
+    severity: minor
+    declared_local: true
+  contract:
+    no_home:
+    - 'Stellar evolution off the main sequence (red giant, shell burning, helium flash): Arc and Teaches name it, Must has no content'
+    - Standard solar model beyond a polytrope; helioseismology has no problem or derivation
+    extra:
+    - Bremsstrahlung (Must; Teaches lists thermal, synchrotron, inverse Compton, 21-cm)
+    - Lane-Emden polytropes and homology (not in Teaches)
+  ambiguity:
+  - where: Hand-offs; header
+    issue: U58 is a leaf, but its hand-offs say U59 uses the distance ladder and Saha and U60 the Jeans criterion; neither U59 nor U60 has U58 in section 2
+  - where: Section 3 Sun question vs section 2
+    issue: Section 3 lists U51's neutrino answer as 'already met', but U51 is not an ancestor; no beat restates the oscillation result although U51's hand-off promises it
+  - where: Must vs P2
+    issue: Must says lifetime ∝ M^(−2.5) (from L ∝ M^3.5) while P2 derives L ∝ M³, giving lifetime ∝ M^(−2); builder will mix
+  - where: P9; Seed 2
+    issue: Photon escape time needs the mean free path (about 1 cm, from κ and ρ); neither the opacity value nor the Sun's density profile is in the seed
+  - where: P4
+    issue: Balmer peak near 10⁴ K depends on electron pressure; none is specified
+  - where: P3
+    issue: Central T from the n=3 model needs μ, not specified
+  - where: Arc beat 7
+    issue: '''Then a red giant and a white dwarf'' has no supporting content'
+  seeds:
+    must_contain: 13
+    rebuildable: 7
+    not_rebuildable:
+    - item: Opacity laws
+      missing: Kramers opacity exponents and electron-scattering value
+    - item: Saha, Balmer peak, OBAFGKM
+      missing: spectral class letters and temperatures
+    - item: Magnitudes, colour, coordinates
+      missing: colour-index definition, RA/Dec conventions, parsec
+    - item: Endpoints
+      missing: core-collapse mechanism, mass thresholds
+    - item: Radiation processes
+      missing: synchrotron, inverse-Compton, bremsstrahlung, 21-cm diagnostics, no seed lines
+    - item: Distance ladder
+      missing: Cepheid period-luminosity law, Ia peak luminosity
+- unit: U59
+  ancestry:
+  - what: Saha ionisation equation; taught only in U58 (not an ancestor) and not in this unit's Teaches
+    where: Must (Saha with η); P7 (gate)
+    severity: minor
+    declared_local: false
+  - what: Type Ia supernovae and standard candles, Hubble-diagram basics (magnitudes declared local, supernovae not)
+    where: Arc beat 4; P4
+    severity: minor
+    declared_local: false
+  - what: Neutron-proton mass difference (1.29 MeV), neutron lifetime (880 s), nuclear binding and weak interactions; only deuterium binding is supplied
+    where: Must (n/p); P6
+    severity: minor
+    declared_local: false
+  - what: Neutrinos as relativistic species and their decoupling
+    where: Arc beat 6; Teaches
+    severity: minor
+    declared_local: false
+  - what: Parsec and Mpc
+    where: P1; Must (μ = 5 log10)
+    severity: minor
+    declared_local: false
+  - what: Weak coupling or G_F for a 100 GeV particle
+    where: P8
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Galaxies and large-scale structure overview (Teaches): only rotation curves appear'
+    - 'Neutrino decoupling consequences: e+e− annihilation heating, T_ν/T_γ = (4/11)^(1/3), g_*'
+    extra:
+    - Saha equation (U58 owns it)
+    - Magnitudes and distance modulus (also U58)
+  ambiguity:
+  - where: P6; Must
+    issue: Weak rate 'T⁵ stated as a given scaling' fixes no freeze-out temperature without a normalisation; τ_n and Δm also unsupplied
+  - where: P8
+    issue: '''Weak-interaction cross-section for a 100 GeV particle'' has no coupling supplied'
+  - where: Arc beat 2
+    issue: Route from FRW metric to Friedmann equations via Einstein's equations is not planned; only the Newtonian sphere (P2)
+  - where: Hand-offs U60; header
+    issue: Dark-matter freeze-out is handed to U60, but U60 has no freeze-out beat
+  seeds:
+    must_contain: 12
+    rebuildable: 7
+    not_rebuildable:
+    - item: Magnitudes
+      missing: μ = 5 log10(d_L/10 pc) sign convention and absolute-magnitude definition
+    - item: n/p freeze-out and BBN
+      missing: Δm = 1.29 MeV, neutron lifetime, weak-rate normalisation
+    - item: Relic abundance
+      missing: Ωh² ≈ 3e-27 cm³/s / ⟨σv⟩ and the freeze-out derivation
+    - item: Sakharov conditions
+      missing: the three conditions
+    - item: ΛCDM parameters
+      missing: the six parameters and what fixes each
+- unit: U60
+  ancestry:
+  - what: Photon-baryon fluid with radiation pressure in an expanding background with potentials (tight-coupling acoustic oscillator); section 2 has no relativistic fluid perturbation theory
+    where: Arc beat 4; Must (C_ℓ peaks)
+    severity: minor
+    declared_local: false
+  - what: Axion, WIMP and primordial black hole definitions; strong CP from U51 not an ancestor
+    where: Arc beat 7; Must
+    severity: minor
+    declared_local: false
+  - what: σ8 and S8 definitions
+    where: P3; Volatile refs
+    severity: minor
+    declared_local: false
+  - what: Dark-matter local density and velocity distribution
+    where: P7
+    severity: minor
+    declared_local: false
+  contract:
+    no_home:
+    - 'Galaxy formation and reionisation (overview): Arc names it, Must has no content'
+    - 'Dark-energy models: only the w(a) parametrisation appears'
+    extra: []
+  ambiguity:
+  - where: P4; Must
+    issue: Peaks at ℓ_n ≈ nπ d_A/r_s 'up to a phase' put the first peak near 300 for flat ΛCDM, not 220; the flatness test must use the peak spacing, but P4 says use the first peak
+  - where: P7
+    issue: Cross-section, local dark-matter density and velocity distribution are not given ('for a given cross-section')
+  - where: P9; Seed 5
+    issue: δϕ = H/2π is given by the seed; the rebuild has no stated derivation (mode function in de Sitter)
+  - where: Arc beat 4
+    issue: Baryon loading, Silk damping and polarisation are verbal only; builder has no equation to follow
+  - where: Hand-offs U61
+    issue: The cosmological-constant problem is listed as a hand-off but is not in this unit
+  seeds:
+    must_contain: 10
+    rebuildable: 6
+    not_rebuildable:
+    - item: Power spectrum, BAO
+      missing: r_s ≈ 150 Mpc and equality scale
+    - item: C_ℓ peaks, Sachs-Wolfe, damping, E/B
+      missing: ΔT/T = Φ/3 and peak formula; no seed lines
+    - item: Slow-roll equations
+      missing: definition of η = M_Pl² V″/V and reheating
+    - item: Searches; w(a)
+      missing: detection techniques and the CPL parametrisation
+- unit: U61
+  ancestry:
+  - what: Entanglement entropy and von Neumann entropy of a subsystem (Page curve, RT area law); only a first look in U29 and U38 is not an ancestor
+    where: Arc beats 3-4; Must (Page time; entanglement entropy as area)
+    severity: minor
+    declared_local: false
+  - what: Graviton as the quantum of a spin-2 field (U56 is not an ancestor)
+    where: Arc beat 2; P2
+    severity: minor
+    declared_local: false
+  - what: One-loop coefficients b_i for SM and MSSM, GUT normalisation 5/3, superpartner content
+    where: P4; Must (running formula)
+    severity: minor
+    declared_local: false
+  - what: AdS space geometry and 𝒩 = 4 supersymmetry
+    where: Arc beat 4; Must (AdS/CFT)
+    severity: minor
+    declared_local: true
+  contract:
+    no_home: []
+    extra:
+    - Page time; Kaluza-Klein modes; bootstrap (named in Must, not in Teaches)
+  ambiguity:
+  - where: P1
+    issue: 'Title ''round the galaxy'' vs result: E/(0.3 B) with 8 T gives about 5×10^18 m (≈170 pc), about 1% of the galactic radius'
+  - where: P4
+    issue: b_i for SM and MSSM, the 5/3 normalisation and superpartner content are not supplied; SUSY is only an 'idea'
+  - where: Arc beat 3; Must; header
+    issue: Hawking temperature, S = A/4 and evaporation are also built in U55 (Arc 7, Must, P7); U61 does not say whether it re-derives or quotes
+  - where: Arc beat 4; Must
+    issue: AdS/CFT says 'statement and evidence' but Must lists no evidence beyond symmetry matching; 𝒩 = 4 SYM named before supersymmetry (beat 6)
+  - where: Hand-offs U62
+    issue: U62's prerequisite is U53 only, so U62 cannot rely on U61's criteria
+  seeds:
+    must_contain: 11
+    rebuildable: 4
+    not_rebuildable:
+    - item: Power counting, one-loop Newton correction
+      missing: the one-loop correction to Newton's potential coefficient
+    - item: Unruh, T_H, S, Page time, information problem
+      missing: Page time and the statement of the information problem
+    - item: AdS/CFT
+      missing: AdS5×S5 ↔ N=4 SYM, matching symmetries, RT
+    - item: CFT and bootstrap
+      missing: operator-dimension statement and the bootstrap
+    - item: String
+      missing: Nambu-Goto action, tension, critical dimension 10
+    - item: SU(5), running, proton lifetime
+      missing: b_i, M_X⁴/(α²m⁵) formula
+    - item: Supersymmetry, Kaluza-Klein, short-range law
+      missing: no seed lines
+- unit: U62
+  ancestry:
+  - what: Standard Model Higgs, four-lepton channel, ZZ continuum background, trigger and lepton isolation; U51 is not an ancestor
+    where: P1; P2
+    severity: minor
+    declared_local: false
+  - what: Analysis tooling for CMS open data (ROOT, uproot, NanoAOD file formats)
+    where: P2
+    severity: minor
+    declared_local: false
+  contract:
+    no_home: []
+    extra: []
+  ambiguity:
+  - where: Must; Arc beat 5
+    issue: '''The fifteen Ladders by name'' are nowhere in this pack (no names, topics or prerequisites); ''Entry point G'' is also undefined; builder must invent them'
+  - where: P5
+    issue: Topic and planted error of the AI derivation are unspecified; builder must write a derivation within section-2 knowledge
+  - where: P2
+    issue: Open-data environment and the exact sample are unspecified; the published figure uses a larger data set than the open example
+  - where: Hand-offs
+    issue: Hand-off to Ladders is the only one; U61's hand-off to U62 has no landing
+  seeds:
+    must_contain: 8
+    rebuildable: 7
+    not_rebuildable:
+    - item: Ladder structure and the fifteen Ladders by name
+      missing: names, scopes and selection guidance

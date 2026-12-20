@@ -1,0 +1,1376 @@
+# The trunk: 62 units in canonical order. This file is the single source of truth for
+# order, prerequisites, hours, Forms and the reader-state ledger ("teaches").
+# Unit specs in 04-units/ elaborate these entries; scripts/validate.py checks them against it.
+# forms: forge = taught in full here (once per Form); use = recognised here; seed = foreshadowed before its forge.
+# Dated 2026-12-20.
+
+units:
+# ───────────── Book 0: First tools ─────────────
+- id: U01
+  title: "How big, how many, how sure"
+  book: B0
+  hours: 14
+  prereqs: []
+  forms: {seed: [F18]}
+  cast: [C1, C5]
+  principles: [P5]
+  sun: "Measure the sunlight falling on a square metre; scale up to the Sun's total power; show that a Sun made of coal would last only thousands of years."
+  volatility: durable
+  teaches:
+    - powers of ten and scientific notation
+    - logarithms and log scales
+    - algebra as rearranging relations
+    - proportionality and ratios
+    - angles in radians and small-angle estimates
+    - areas, volumes and how they scale with size
+    - physical quantities, SI units and dimensions
+    - dimensional analysis (pendulum period, falling time)
+    - order-of-magnitude (Fermi) estimation
+    - measurement, mean, spread and significant figures
+    - reading and making graphs
+- id: U02
+  title: "Change"
+  book: B0
+  hours: 26
+  prereqs: [U01]
+  forms: {seed: [F15]}
+  cast: [C1]
+  principles: [P7]
+  volatility: durable
+  teaches:
+    - functions and their graphs
+    - velocity and acceleration as rates of change
+    - the derivative and its rules (power, product, chain)
+    - the integral as accumulated change and the fundamental theorem
+    - exponential and logarithm functions, growth and decay, half-life
+    - differential equations as rules for the next step
+    - Euler's stepping method in Python (first programs)
+    - numerical integration (trapezoid, Simpson) and root finding (bisection, Newton)
+    - floating-point numbers and rounding error
+    - uniformly accelerated motion and free fall
+    - Taylor series and the approximation (1+x)^n ≈ 1+nx
+    - sine and cosine and their derivatives
+- id: U03
+  title: "Force and motion in space"
+  book: B0
+  hours: 18
+  prereqs: [U02]
+  forms: {}
+  cast: [C2]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - vectors, components, addition, dot product
+    - trigonometry for resolving vectors
+    - Newton's three laws and momentum
+    - free-body diagrams
+    - friction, tension, normal force, drag
+    - projectile motion
+    - uniform circular motion and centripetal acceleration
+    - inertial frames and Galilean relativity
+    - numerical trajectories with air resistance
+- id: U04
+  title: "What is conserved"
+  book: B0
+  hours: 18
+  prereqs: [U03]
+  forms: {seed: [F09, F25]}
+  cast: [C1, C2]
+  principles: [P2]
+  sun: "Could the Sun be powered by its own slow contraction? Gravitational energy gives tens of millions of years: longer than coal, shorter than the rocks."
+  volatility: durable
+  teaches:
+    - work, kinetic energy and the work-energy theorem
+    - potential energy and conservative forces
+    - energy diagrams, equilibrium and stability
+    - force as minus the gradient of potential energy
+    - power
+    - conservation of momentum, collisions, centre of mass
+    - rocket motion
+    - cross product, torque and angular momentum
+    - rotation about a fixed axis, moment of inertia, parallel-axis theorem
+    - rolling without slipping
+    - statics
+    - line integrals
+- id: U05
+  title: "The oscillator"
+  book: B0
+  hours: 16
+  prereqs: [U04]
+  forms: {forge: [F01, F19], seed: [F15]}
+  cast: [C1]
+  principles: [P3, P7]
+  volatility: durable
+  teaches:
+    - Hooke's law and simple harmonic motion
+    - every stable equilibrium is a spring (second-order Taylor expansion)
+    - the pendulum at small angles
+    - complex numbers and Euler's formula
+    - second-order linear differential equations
+    - damping and quality factor
+    - driven oscillation, resonance and phase lag
+    - superposition for linear equations
+    - beats
+    - phase-space picture of an oscillator
+    - pendulum period at large amplitude by simulation
+- id: U06
+  title: "The orbit"
+  book: B0
+  hours: 16
+  prereqs: [U04]
+  forms: {forge: [F12], seed: [F20, F05]}
+  cast: [C2]
+  principles: [P2, P5]
+  sun: "Weigh the Sun from the length of the year."
+  volatility: durable
+  teaches:
+    - Newton's law of gravitation
+    - shell theorem by integration
+    - polar coordinates
+    - Kepler's three laws from Newton's laws
+    - effective potential and orbit shapes (conic sections)
+    - orbital energy, escape speed
+    - gravitational field and potential
+    - reduced mass and the two-body problem
+    - tides
+    - multiple integrals and solid angle
+    - Rutherford scattering and the idea of a cross-section
+    - leapfrog integration and energy drift
+
+# ───────────── Book I: The linear world ─────────────
+- id: U07
+  title: "Many oscillators: the eigen-idea"
+  book: B1
+  hours: 18
+  prereqs: [U05]
+  entry: B
+  forms: {forge: [F02], use: [F01]}
+  cast: [C1, C3]
+  principles: [P3]
+  volatility: durable
+  teaches:
+    - coupled oscillators and normal modes
+    - matrices as linear maps, matrix multiplication
+    - determinants and linear systems
+    - eigenvalues and eigenvectors
+    - symmetric matrices, orthogonal eigenvectors, diagonalisation
+    - change of basis and inner products
+    - general theory of small oscillations (mass and stiffness matrices)
+    - chain of N beads and its dispersion relation
+    - vibrations of simple molecules
+    - numerical linear algebra (solving systems, eigen-solvers, the idea of the singular value decomposition)
+- id: U08
+  title: "Waves and Fourier"
+  book: B1
+  hours: 22
+  prereqs: [U07]
+  forms: {forge: [F03, F04], use: [F02, F01]}
+  cast: [C3, C7]
+  principles: [P3, P6]
+  sun: "The Sun rings like a bell: its normal modes (helioseismology) tell us what is inside."
+  volatility: durable
+  teaches:
+    - partial derivatives
+    - the wave equation from the continuum limit of a chain
+    - travelling and standing waves, boundary conditions
+    - Fourier series as a normal-mode expansion
+    - Fourier transform and the bandwidth theorem
+    - convolution and Parseval theorems
+    - wave packets, dispersion, phase and group velocity
+    - energy transport and impedance, reflection and transmission
+    - sound waves
+    - waves in two and three dimensions, plane and spherical waves
+    - interference, Huygens' principle, double slit
+    - diffraction gratings and single-slit diffraction
+    - Doppler effect
+    - the fast Fourier transform in code
+- id: U09
+  title: "Fields and flows"
+  book: B1
+  hours: 20
+  prereqs: [U08]
+  forms: {forge: [F07], seed: [F05, F06, F18]}
+  cast: [C5, C6]
+  principles: [P6, P5]
+  volatility: durable
+  teaches:
+    - scalar and vector fields
+    - gradient, divergence, curl
+    - flux, line, surface and volume integrals
+    - divergence (Gauss) and Stokes theorems
+    - curvilinear coordinates (cylindrical, spherical)
+    - index notation, Kronecker delta, Levi-Civita symbol, summation convention
+    - the continuity equation
+    - ideal fluids, Euler's equation, Bernoulli's principle
+    - hydrostatics and buoyancy
+    - potential flow and Laplace's equation
+    - vorticity and Kelvin's circulation theorem
+    - viscosity, the Navier-Stokes equation, Reynolds number and similarity
+    - heat conduction and the diffusion equation
+
+# ───────────── Book II: The principle ─────────────
+- id: U10
+  title: "Least action"
+  book: B2
+  hours: 16
+  prereqs: [U06, U09]
+  entry: C
+  forms: {forge: [F08]}
+  cast: [C7, C1, C2]
+  principles: [P1]
+  volatility: durable
+  teaches:
+    - Fermat's principle of stationary time
+    - calculus of variations and the Euler-Lagrange equation
+    - the Lagrangian and Hamilton's principle
+    - d'Alembert's principle and virtual work
+    - generalised coordinates and degrees of freedom
+    - constraints and Lagrange multipliers
+    - cyclic coordinates and conserved momenta
+    - the energy function
+    - brachistochrone and catenary
+    - double pendulum equations
+    - Lagrangian of a continuous string as the limit of a chain
+- id: U11
+  title: "Symmetry and conservation"
+  book: B2
+  hours: 14
+  prereqs: [U10]
+  forms: {forge: [F09], use: [F08, F12], seed: [F20]}
+  cast: [C2]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - Noether's theorem
+    - homogeneity of space and time, isotropy, and their conserved quantities
+    - groups, rotations and generators (first look)
+    - central-force motion from the Lagrangian, orbit equation
+    - stability of circular orbits and precession
+    - "scattering: impact parameter, differential cross-section, Rutherford formula"
+    - laboratory and centre-of-mass frames
+    - virial theorem
+    - mechanical similarity
+    - Laplace-Runge-Lenz vector
+- id: U12
+  title: "Phase space and Hamilton"
+  book: B2
+  hours: 16
+  prereqs: [U11]
+  forms: {forge: [F10], seed: [F23, F16]}
+  cast: [C1]
+  principles: [P1]
+  volatility: durable
+  teaches:
+    - Legendre transform
+    - Hamiltonian and Hamilton's equations
+    - phase-space flow and Liouville's theorem
+    - Poisson brackets
+    - canonical transformations and generating functions
+    - action-angle variables
+    - adiabatic invariants
+    - Hamilton-Jacobi equation and the optics-mechanics analogy
+- id: U13
+  title: "Rotation"
+  book: B2
+  hours: 14
+  prereqs: [U11]
+  forms: {use: [F02, F09]}
+  cast: [C1]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - rotation matrices and the rotation group SO(3)
+    - infinitesimal rotations and angular velocity
+    - rotating frames, centrifugal and Coriolis forces, Foucault pendulum
+    - tensors (first look) and the inertia tensor
+    - principal axes
+    - Euler's equations and torque-free motion
+    - Euler angles
+    - the heavy top, precession and nutation
+- id: U14
+  title: "When lines bend: nonlinearity and chaos"
+  book: B2
+  hours: 14
+  prereqs: [U12]
+  forms: {forge: [F25], use: [F01], seed: [F15, F18]}
+  cast: [C1]
+  principles: [P7]
+  volatility: durable
+  teaches:
+    - phase portraits and fixed points
+    - linear stability analysis
+    - bifurcations and limit cycles
+    - anharmonic oscillator by perturbation, secular terms
+    - parametric resonance
+    - the driven damped pendulum and chaos
+    - Poincare sections and Lyapunov exponents
+    - logistic map, period doubling and its universality
+    - canonical perturbation theory, small denominators and the KAM theorem (qualitative)
+    - the Lorenz system, strange attractors and fractal dimension
+    - Runge-Kutta and symplectic integrators, error control
+- id: U15
+  title: "Spacetime"
+  book: B2
+  hours: 18
+  prereqs: [U11]
+  forms: {use: [F09, F08, F04]}
+  cast: [C7]
+  principles: [P2]
+  sun: "The Sun loses four million tonnes of mass each second; E = mc^2 says how much mass any fuel must give up."
+  volatility: durable
+  teaches:
+    - the relativity principle and the constancy of c
+    - relativity of simultaneity, time dilation, length contraction
+    - the invariant interval and spacetime diagrams
+    - Lorentz transformations and velocity addition
+    - relativistic Doppler effect and aberration
+    - proper time and the twin paradox
+    - four-vectors, Minkowski metric, upper and lower indices
+    - energy-momentum four-vector, E = mc^2
+    - relativistic collisions, decays, thresholds, invariant mass
+    - rapidity and uniformly accelerated motion
+    - the relativistic action of a free particle
+    - the Lorentz group as a symmetry
+
+# ───────────── Book III: Fields and light ─────────────
+- id: U16
+  title: "Charge and the static field"
+  book: B3
+  hours: 16
+  prereqs: [U09, U06]
+  forms: {forge: [F05], use: [F07, F12]}
+  cast: [C2]
+  principles: [P6, P3]
+  volatility: durable
+  teaches:
+    - electric charge and Coulomb's law
+    - electric field and superposition
+    - Gauss's law in integral and differential form
+    - electrostatic potential, Poisson and Laplace equations
+    - electrostatic energy
+    - conductors and capacitance
+    - uniqueness theorems
+    - method of images
+    - electric dipole
+    - the Dirac delta function
+    - Green's function for Poisson's equation
+    - relaxation method on a grid
+- id: U17
+  title: "The potential machine"
+  book: B3
+  hours: 18
+  prereqs: [U16]
+  forms: {use: [F02, F05, F03], seed: [F15]}
+  cast: [C3]
+  principles: [P3]
+  volatility: durable
+  teaches:
+    - separation of variables in Cartesian, spherical and cylindrical coordinates
+    - orthogonal functions and Sturm-Liouville theory (function space as a vector space)
+    - Legendre polynomials and spherical harmonics
+    - Bessel functions
+    - series solutions of differential equations
+    - multipole expansion
+    - eigenfunction expansion of Green's functions
+    - dielectrics, polarisation, bound charge, the D field
+    - boundary conditions at dielectric interfaces
+    - Clausius-Mossotti relation
+- id: U18
+  title: "Magnetism from motion"
+  book: B3
+  hours: 22
+  prereqs: [U15, U16]
+  forms: {use: [F01, F19, F07, F09]}
+  cast: [C1, C2]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - current, current density and Ohm's law
+    - the Lorentz force
+    - the magnetic field as a relativistic consequence of Coulomb's law
+    - Biot-Savart law and Ampere's law
+    - the vector potential
+    - magnetic dipoles, torque and energy
+    - magnetisation, the H field, boundary conditions on B and H, magnetic scalar potential
+    - dia-, para- and ferromagnetism (phenomenology), magnetic circuits (idea)
+    - Faraday's law, Lenz's law, motional emf
+    - inductance, magnetic energy and forces from energy (virtual work)
+    - Kirchhoff's rules; RC, RL and RLC circuits; AC phasors and impedance
+    - Laplace transform for transients
+    - filters, transformers and transmission lines
+    - charged-particle motion in fields (cyclotron, drifts, Hall effect)
+- id: U19
+  title: "Maxwell's equations and light"
+  book: B3
+  hours: 18
+  prereqs: [U18]
+  forms: {forge: [F21], use: [F04, F08, F07, F09], seed: [F11]}
+  cast: [C7, C3]
+  principles: [P6, P2, P1]
+  volatility: durable
+  teaches:
+    - displacement current and Maxwell's equations
+    - electromagnetic waves in vacuum
+    - polarisation states and Jones vectors
+    - Poynting vector, field momentum, radiation pressure, Maxwell stress tensor
+    - scalar and vector potentials, gauge transformations, Coulomb and Lorenz gauges
+    - the field tensor and covariant form of electrodynamics
+    - transformation of E and B, field invariants
+    - Lagrangian of a charge in a field and minimal coupling
+    - the Maxwell action as a first field theory
+    - gauge invariance and charge conservation
+    - SI and Gaussian unit systems
+- id: U20
+  title: "Light in matter"
+  book: B3
+  hours: 18
+  prereqs: [U19, U17]
+  forms: {use: [F01, F19, F04]}
+  cast: [C1, C7]
+  principles: [P3]
+  volatility: durable
+  teaches:
+    - Lorentz oscillator model of the dielectric function
+    - dispersion, absorption, complex refractive index
+    - plasma frequency, conductors and skin depth
+    - causality and the Kramers-Kronig relations
+    - analytic functions, Cauchy's theorem, Laurent series, residues, contour integration
+    - branch cuts and analytic continuation
+    - conformal mapping for two-dimensional potential problems
+    - reflection and refraction, Fresnel equations, Brewster angle
+    - total internal reflection and evanescent waves
+    - birefringence and wave plates
+    - Faraday rotation in a magnetised medium
+    - "nonlinear optics (second-harmonic generation, phase matching, intensity-dependent index: ideas)"
+- id: U21
+  title: "Rays, images and coherence"
+  book: B3
+  hours: 16
+  prereqs: [U19]
+  forms: {use: [F03, F08, F04], seed: [F16]}
+  cast: [C7]
+  principles: [P1, P3]
+  volatility: durable
+  teaches:
+    - geometrical optics as the short-wavelength (eikonal) limit
+    - paraxial rays and ray-transfer matrices
+    - lenses, mirrors, image formation and aberrations
+    - telescope, microscope and the eye
+    - Fraunhofer diffraction as a Fourier transform
+    - resolution and the Rayleigh criterion; spectrometers and resolving power
+    - Fresnel diffraction and zones
+    - interferometers (Michelson, Fabry-Perot, Mach-Zehnder) and thin films
+    - temporal and spatial coherence
+    - Gaussian beams
+    - polarisation optics, Malus's law, Stokes parameters
+    - holography and Fourier optics (idea)
+- id: U22
+  title: "Guided waves and radiation"
+  book: B3
+  hours: 16
+  prereqs: [U20]
+  forms: {use: [F05, F19, F02], seed: [F20]}
+  cast: [C7, C2]
+  principles: [P6]
+  sun: "Light inside the Sun cannot fly straight out: Thomson scattering off electrons sets how opaque the solar interior is."
+  volatility: durable
+  teaches:
+    - waveguides, modes and cutoff
+    - resonant cavities and Q
+    - retarded potentials and the Green's function of the wave equation
+    - fields of a moving charge (Lienard-Wiechert)
+    - Larmor formula and its relativistic generalisation
+    - electric dipole radiation; magnetic dipole and quadrupole scaling
+    - antennas
+    - radiation reaction and its difficulties
+    - Thomson and Rayleigh scattering
+    - bremsstrahlung, synchrotron and Cherenkov radiation
+    - the instability of the classical atom
+
+# ───────────── Book IV: Chance and heat ─────────────
+- id: U23
+  title: "Chance and inference"
+  book: B4
+  hours: 18
+  prereqs: [U09]
+  forms: {forge: [F06], seed: [F16]}
+  cast: [C6]
+  principles: [P4]
+  volatility: durable
+  teaches:
+    - probability rules and combinatorics
+    - binomial, Poisson and Gaussian distributions
+    - mean, variance, moments
+    - central limit theorem
+    - Stirling's approximation, the Gamma function, Gaussian integrals, asymptotic series
+    - random walk and its diffusion limit
+    - Bayes' theorem and inference
+    - likelihood, least squares and chi-squared; fitting by minimisation (gradient descent idea)
+    - propagation of uncertainty
+    - hypothesis tests, p-values and confidence intervals
+    - random-number generation, Monte Carlo sampling and integration
+- id: U24
+  title: "Entropy and temperature"
+  book: B4
+  hours: 16
+  prereqs: [U23, U10]
+  forms: {forge: [F13], use: [F01], seed: [F14, F11]}
+  cast: [C4, C5, C1]
+  principles: [P4]
+  volatility: durable
+  teaches:
+    - microstates, macrostates and multiplicity
+    - the fundamental postulate, the microcanonical ensemble and the ergodic hypothesis
+    - two-state paramagnet and Einstein solid
+    - entropy as the logarithm of multiplicity
+    - temperature, pressure and chemical potential as derivatives of entropy
+    - the second law and the direction of heat flow
+    - negative temperature
+    - multiplicity of an ideal gas and the Sackur-Tetrode entropy
+    - Boltzmann factor and partition function
+    - Shannon entropy and the maximum-entropy principle
+    - Maxwell's demon and Landauer's bound
+    - the arrow of time
+- id: U25
+  title: "Thermodynamics, the engine"
+  book: B4
+  hours: 18
+  prereqs: [U24, U12]
+  forms: {use: [F10], seed: [F22, F17]}
+  cast: [C5]
+  principles: [P4]
+  sun: "A star has negative heat capacity: losing energy makes it hotter. The virial theorem is the Sun's thermostat."
+  volatility: durable
+  teaches:
+    - the four laws of thermodynamics
+    - state functions, heat and work, quasi-static processes
+    - ideal-gas processes and heat capacities
+    - heat engines, Carnot cycle, refrigerators
+    - entropy changes in reversible and irreversible processes, Clausius inequality
+    - thermodynamic potentials (enthalpy, Helmholtz, Gibbs) by Legendre transform
+    - Maxwell relations and response functions
+    - Joule-Thomson effect
+    - phase equilibrium, latent heat, Clausius-Clapeyron equation, Gibbs phase rule
+    - van der Waals gas and the Maxwell construction
+    - chemical potential, chemical equilibrium, law of mass action, Le Chatelier's principle
+    - mixtures and osmotic pressure
+    - thermodynamic stability and convexity
+    - thermodynamics of radiation and of magnetic systems
+- id: U26
+  title: "Ensembles"
+  book: B4
+  hours: 16
+  prereqs: [U25]
+  forms: {use: [F13, F01, F10], seed: [F14]}
+  cast: [C5, C4]
+  principles: [P4]
+  volatility: durable
+  teaches:
+    - canonical ensemble and free energy from the partition function
+    - fluctuations and their relation to response
+    - equipartition theorem
+    - Maxwell-Boltzmann speed distribution
+    - classical ideal gas, Gibbs paradox, thermal de Broglie wavelength
+    - rotational and vibrational degrees of freedom and their freeze-out
+    - paramagnetism and Curie's law
+    - grand canonical ensemble
+    - adsorption (Langmuir isotherm)
+    - equivalence of ensembles
+    - interacting gases and the virial expansion
+    - Lennard-Jones potential and molecular-dynamics simulation
+- id: U27
+  title: "Transport, noise and the road to equilibrium"
+  book: B4
+  hours: 16
+  prereqs: [U26]
+  forms: {forge: [F23], use: [F06, F07, F19]}
+  cast: [C6, C5]
+  principles: [P4, P6, P5]
+  sun: "A photon made in the Sun's core random-walks for tens of thousands of years before it escapes."
+  volatility: durable
+  teaches:
+    - mean free path and collision rate
+    - diffusion, viscosity and thermal conductivity from kinetic arguments
+    - Boltzmann equation and relaxation-time approximation
+    - H-theorem
+    - local equilibrium and hydrodynamics as an effective theory of conserved quantities
+    - sound from hydrodynamics
+    - Brownian motion and the Langevin equation
+    - Einstein relation
+    - Fokker-Planck equation
+    - first-passage and escape times (Kramers' rate, idea)
+    - fluctuation-dissipation theorem
+    - power spectra of noise (Wiener-Khinchin theorem)
+    - Onsager reciprocity (statement)
+    - radiative diffusion
+
+# ───────────── Book V: Quantum ─────────────
+- id: U28
+  title: "The quantum scale"
+  book: B5
+  hours: 12
+  prereqs: [U22, U27]
+  entry: D
+  forms: {use: [F01, F03, F12], seed: [F14, F18]}
+  cast: [C7, C2, C1]
+  principles: [P5]
+  sun: "At the Sun's core temperature two protons cannot classically touch. Something new is needed."
+  volatility: durable
+  teaches:
+    - blackbody radiation and Planck's quantum
+    - photoelectric and Compton effects
+    - atomic spectra and the Bohr model
+    - de Broglie waves and electron diffraction
+    - the double-slit experiment with single particles
+    - probability amplitudes and the rules for combining them
+    - the uncertainty principle from Fourier duality
+    - Planck's constant as a scale; Bohr radius, Rydberg, fine-structure constant, Compton wavelength
+    - atomic units
+    - why atoms are stable and how big things are (atoms, molecules, solids, mountains)
+- id: U29
+  title: "Two states"
+  book: B5
+  hours: 18
+  prereqs: [U28, U19]
+  forms: {forge: [F11], use: [F02, F19]}
+  cast: [C4, C7]
+  principles: [P3]
+  volatility: durable
+  teaches:
+    - photon polarisation and the Stern-Gerlach experiment
+    - state vectors in a complex vector space, Dirac notation
+    - observables as Hermitian operators, eigenvalues as outcomes
+    - Born rule and sequential measurements
+    - commutators and incompatible observables, general uncertainty relation
+    - Pauli matrices and the Bloch sphere
+    - unitary time evolution and the Hamiltonian
+    - spin precession in a magnetic field
+    - Rabi oscillations and magnetic resonance
+    - level splitting and avoided crossing (ammonia)
+    - oscillation between two flavours as the same mathematics
+    - tensor products, singlet and triplet, entanglement (first look)
+    - mixed states of a two-state system (unpolarised light and the density matrix, first look)
+- id: U30
+  title: "Wave mechanics"
+  book: B5
+  hours: 20
+  prereqs: [U29, U08]
+  forms: {use: [F03, F04, F02, F07, F11], seed: [F16]}
+  cast: [C3, C1]
+  principles: [P3]
+  sun: "Tunnelling through the Coulomb barrier lets protons fuse at a temperature a thousand times too low classically."
+  volatility: durable
+  teaches:
+    - wavefunctions, position and momentum operators, the canonical commutator
+    - Hilbert space and continuous bases
+    - the Schrodinger equation and stationary states
+    - free particle and spreading wave packets
+    - infinite and finite wells, bound states
+    - steps, barriers and tunnelling
+    - delta-function potentials
+    - scattering states, reflection and transmission
+    - probability current
+    - parity and the node theorem
+    - double well and its two-state limit
+    - periodic potentials and the first sight of bands
+    - Ehrenfest's theorem and the classical limit
+    - numerical solution (shooting, finite differences, split-step evolution)
+- id: U31
+  title: "The quantum oscillator and the sum over paths"
+  book: B5
+  hours: 16
+  prereqs: [U30, U12]
+  forms: {forge: [F16], use: [F01, F13, F08], seed: [F24]}
+  cast: [C1, C6]
+  principles: [P1, P7]
+  volatility: durable
+  teaches:
+    - ladder operators and the oscillator spectrum, Hermite-polynomial wavefunctions
+    - number states, zero-point energy, coherent and squeezed states
+    - Schrodinger and Heisenberg pictures
+    - the propagator
+    - the path integral
+    - stationary phase, steepest descent and the classical limit
+    - imaginary time and the link to the partition function
+    - WKB approximation and Bohr-Sommerfeld quantisation
+    - tunnelling rates by WKB
+- id: U32
+  title: "Symmetry, rotation and spin"
+  book: B5
+  hours: 18
+  prereqs: [U31, U13]
+  forms: {use: [F09, F02]}
+  cast: [C4, C2]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - symmetries as unitary operators and their generators
+    - conservation laws in quantum mechanics
+    - angular-momentum algebra and its spectrum
+    - orbital angular momentum and spherical harmonics
+    - spin and the relation of SU(2) to SO(3), rotation operators and Wigner D-matrices
+    - addition of angular momenta and Clebsch-Gordan coefficients
+    - tensor operators and the Wigner-Eckart theorem
+    - selection rules
+    - parity and time reversal, Kramers degeneracy
+    - group representations (irreducible representations, characters)
+- id: U33
+  title: "The atom solved"
+  book: B5
+  hours: 14
+  prereqs: [U32]
+  forms: {use: [F12, F21, F09, F01]}
+  cast: [C2]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - central potentials and the radial equation
+    - hydrogen spectrum and wavefunctions
+    - accidental degeneracy and its hidden symmetry
+    - three-dimensional oscillator and spherical well
+    - hydrogen-like systems by scaling (ions, positronium, muonic atoms)
+    - a charged particle in an electromagnetic field, gauge invariance in quantum mechanics
+    - Landau levels
+    - Aharonov-Bohm effect
+    - magnetic moments and the Zeeman effect (simple)
+- id: U34
+  title: "Approximation as an art"
+  book: B5
+  hours: 18
+  prereqs: [U33, U31]
+  forms: {forge: [F15], use: [F23, F11, F21]}
+  cast: [C2, C4]
+  principles: [P7]
+  volatility: durable
+  teaches:
+    - non-degenerate and degenerate perturbation theory
+    - Stark effect and polarisability
+    - fine structure (relativistic correction, spin-orbit, Darwin term)
+    - Zeeman effect in weak and strong fields
+    - hyperfine structure and the 21-cm line
+    - van der Waals interaction
+    - variational method
+    - time-dependent perturbation theory and the interaction picture
+    - Fermi's golden rule
+    - sudden and adiabatic approximations
+    - Berry phase
+    - Landau-Zener transitions
+- id: U35
+  title: "Identical particles, atoms and molecules"
+  book: B5
+  hours: 16
+  prereqs: [U34]
+  forms: {use: [F23, F09, F01, F11], seed: [F22]}
+  cast: [C2, C4]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - exchange symmetry, bosons and fermions
+    - Slater determinants and the Pauli principle
+    - exchange interaction
+    - the helium atom
+    - central-field approximation and the periodic table
+    - term symbols, LS and jj coupling, Hund's rules
+    - X-ray spectra, Moseley's law and the Auger effect
+    - Hartree self-consistent field
+    - Born-Oppenheimer approximation
+    - the chemical bond (H2+ and H2)
+    - rotational and vibrational spectra of molecules, Franck-Condon principle
+- id: U36
+  title: "Light meets atom"
+  book: B5
+  hours: 18
+  prereqs: [U34]
+  forms: {use: [F11, F19], seed: [F14, F24]}
+  cast: [C7, C4]
+  principles: [P7]
+  volatility: mixed
+  teaches:
+    - dipole approximation, absorption and stimulated emission
+    - Einstein A and B coefficients and spontaneous emission
+    - selection rules for radiation
+    - lifetimes and line shapes (natural, Doppler, pressure)
+    - rotating-wave approximation, optical Bloch equations and saturation
+    - dressed states and the AC Stark shift
+    - an atom in a cavity (Jaynes-Cummings model, first look)
+    - lasers (gain, inversion, cavity, threshold)
+    - laser cooling, optical molasses, magneto-optical and dipole traps, optical lattices and tweezers
+    - evaporative cooling
+    - Ramsey spectroscopy and atomic clocks
+    - photon statistics and coherence (first look)
+- id: U37
+  title: "Scattering"
+  book: B5
+  hours: 14
+  prereqs: [U35]
+  forms: {forge: [F20], use: [F03, F05, F19, F12]}
+  cast: [C2, C7]
+  principles: [P3]
+  volatility: durable
+  teaches:
+    - scattering amplitude and cross-section in quantum mechanics
+    - Born approximation and form factors
+    - partial waves and phase shifts
+    - low-energy scattering and the scattering length
+    - resonances and the Breit-Wigner shape
+    - optical theorem
+    - scattering of identical particles
+    - Lippmann-Schwinger equation and the S-matrix (statement)
+- id: U38
+  title: "Mixed states, entanglement and information"
+  book: B5
+  hours: 16
+  prereqs: [U29, U26]
+  forms: {use: [F11, F13]}
+  cast: [C4]
+  principles: [P3, P4]
+  volatility: mixed
+  teaches:
+    - density matrix, pure and mixed states
+    - reduced density matrix, Schmidt decomposition, von Neumann and entanglement entropy
+    - the thermal state
+    - EPR argument and Bell inequalities
+    - measurement (projective and generalised, POVMs), decoherence and open systems (Lindblad form, statement)
+    - qubits, gates and circuits
+    - no-cloning, teleportation, superdense coding
+    - quantum algorithms (Deutsch-Jozsa, Grover, the idea of Shor)
+    - quantum key distribution
+    - quantum simulation and the Trotter formula (idea)
+    - quantum error correction (three-qubit code, stabiliser and threshold ideas)
+    - interpretations of quantum mechanics (a map)
+
+# ───────────── Book VI: Quantum matter ─────────────
+- id: U39
+  title: "Quantum gases"
+  book: B6
+  hours: 16
+  prereqs: [U35, U26]
+  entry: E
+  forms: {forge: [F14], use: [F13, F01], seed: [F24]}
+  cast: [C5, C7]
+  principles: [P4]
+  sun: "When the fuel is gone, what holds the corpse up? Electron degeneracy pressure, and its limit."
+  volatility: durable
+  teaches:
+    - Bose-Einstein and Fermi-Dirac distributions from the grand canonical ensemble
+    - density of states
+    - photon gas, Planck law, Stefan-Boltzmann and Wien laws
+    - phonon gas and the Debye model
+    - ideal Fermi gas, Fermi energy, Sommerfeld expansion
+    - electronic heat capacity, Pauli paramagnetism and Landau diamagnetism
+    - degeneracy pressure, white dwarfs and the Chandrasekhar mass
+    - Bose-Einstein condensation and its dependence on dimension and trapping
+    - relativistic quantum gases
+- id: U40
+  title: "Phase transitions and the renormalisation idea"
+  book: B6
+  hours: 20
+  prereqs: [U26, U14]
+  forms: {forge: [F17, F18, F22], use: [F13, F25]}
+  cast: [C4]
+  principles: [P5, P2, P4]
+  volatility: durable
+  teaches:
+    - phases, order parameters and symmetry breaking
+    - the Ising model; exact solution in one dimension by transfer matrix
+    - mean-field theory
+    - Landau theory
+    - critical exponents and universality
+    - correlation functions and correlation length
+    - fluctuations and the Ginzburg criterion
+    - scaling hypothesis
+    - real-space renormalisation, flows and fixed points
+    - relevant and irrelevant variables; upper and lower critical dimensions
+    - continuous symmetries, Goldstone modes, Mermin-Wagner theorem
+    - XY model and the Kosterlitz-Thouless transition (qualitative)
+    - first-order transitions and nucleation
+    - Metropolis Monte Carlo, simulated annealing and finite-size scaling
+    - percolation
+- id: U41
+  title: "Crystals, bands and electrons"
+  book: B6
+  hours: 22
+  prereqs: [U39, U37]
+  forms: {use: [F03, F04, F02, F20, F01, F15, F14]}
+  cast: [C3, C5]
+  principles: [P2, P3]
+  volatility: durable
+  teaches:
+    - crystal lattices, reciprocal lattice, Brillouin zones
+    - X-ray and neutron diffraction, Bragg's law, structure factor
+    - types of bonding in solids
+    - lattice vibrations, acoustic and optical phonons
+    - elasticity, stress and strain, elastic waves
+    - Bloch's theorem
+    - nearly-free-electron and tight-binding models
+    - band structure; metals, insulators, semiconductors; Fermi surfaces
+    - semiclassical electron dynamics, effective mass, holes
+    - Drude, Sommerfeld and Boltzmann transport, Hall effect, Wiedemann-Franz law
+    - semiconductors, doping, the p-n junction
+    - diode, transistor, LED and solar cell
+    - optical properties of solids, excitons
+    - "probes of electronic structure (photoemission, tunnelling microscopy, quantum oscillations: ideas)"
+- id: U42
+  title: "The many-body language"
+  book: B6
+  hours: 18
+  prereqs: [U41, U40, U31]
+  forms: {forge: [F24], use: [F22, F19, F01]}
+  cast: [C3, C5]
+  principles: [P3, P7]
+  volatility: durable
+  teaches:
+    - Fock space, creation and annihilation operators for bosons and fermions
+    - field operators and operators in second quantisation
+    - the Hubbard model
+    - Hartree-Fock for the electron gas, exchange energy
+    - screening (Thomas-Fermi, random-phase approximation idea) and plasmons
+    - quasiparticles and the Fermi-liquid idea
+    - Green's functions and spectral functions (introduction)
+    - linear response and the Kubo formula
+    - Bogoliubov transformation and the weakly interacting Bose gas
+    - Landau's criterion for superfluidity
+    - electron-phonon coupling
+- id: U43
+  title: "Order: magnets, superfluids, superconductors"
+  book: B6
+  hours: 20
+  prereqs: [U42, U40]
+  forms: {use: [F17, F22, F21, F24, F01, F11]}
+  cast: [C4, C1]
+  principles: [P2]
+  volatility: mixed
+  teaches:
+    - exchange and the Heisenberg model
+    - ferromagnetism and antiferromagnetism, domains
+    - spin waves and magnons
+    - "itinerant magnetism and local moments (Stoner, Kondo: ideas)"
+    - superfluid helium, two-fluid model, quantised vortices
+    - superconductivity phenomena and the London equations
+    - Cooper pairs and BCS theory (gap, critical temperature)
+    - Ginzburg-Landau theory, coherence and penetration lengths, type I and II
+    - flux quantisation and vortices
+    - Josephson effects and SQUIDs
+    - Anderson-Higgs mechanism in a superconductor
+    - unconventional superconductors (a map)
+- id: U44
+  title: "Topology and correlation"
+  book: B6
+  hours: 18
+  prereqs: [U43, U38]
+  forms: {use: [F21, F18, F09, F23]}
+  cast: [C4, C3]
+  principles: [P2, P5]
+  volatility: mixed
+  teaches:
+    - Berry curvature of bands and the Chern number
+    - integer quantum Hall effect, edge states
+    - fractional quantum Hall effect, Laughlin state, anyons (sketch)
+    - topological insulators (SSH model, bulk-boundary correspondence)
+    - graphene, Dirac and Weyl materials
+    - disorder, weak localisation and Anderson localisation, scaling theory
+    - mesoscopic transport and the Landauer formula
+    - Mott insulators and strong correlation
+    - topological order and entanglement (idea)
+    - "computational methods for quantum matter (density-functional theory, tensor networks, quantum Monte Carlo: ideas)"
+- id: U45
+  title: "Soft, living and driven matter"
+  book: B6
+  hours: 16
+  prereqs: [U40, U27, U16]
+  forms: {use: [F06, F13, F17, F25, F18, F22]}
+  cast: [C6, C5]
+  principles: [P4, P5]
+  volatility: mixed
+  teaches:
+    - entropic forces
+    - polymers (ideal chain, Flory exponent, rubber elasticity)
+    - screened electrostatics in solution (Debye-Huckel), colloids, depletion
+    - self-assembly, micelles and membranes
+    - liquid crystals, nematic order, topological defects
+    - surface tension, wetting, capillarity
+    - life at low Reynolds number
+    - molecular motors and ratchets, biological energy scales
+    - stochastic thermodynamics (Jarzynski, Crooks, entropy production)
+    - active matter and flocking
+    - glasses and jamming (a map)
+    - pattern formation (reaction-diffusion, Turing instability)
+    - neural networks as statistical mechanics (Hopfield model)
+
+# ───────────── Book VII: Relativistic quanta ─────────────
+- id: U46
+  title: "Fields become particles"
+  book: B7
+  hours: 18
+  prereqs: [U42, U19]
+  entry: F
+  forms: {use: [F24, F08, F09, F05, F01, F04, F10, F07]}
+  cast: [C3, C1, C7]
+  principles: [P1, P6, P3]
+  volatility: durable
+  teaches:
+    - natural units
+    - Lagrangian densities and field equations
+    - Noether currents and the stress-energy tensor
+    - the Klein-Gordon field
+    - canonical quantisation of a field as a set of oscillators
+    - particles as quanta, Fock space of a relativistic field
+    - causality and commutators
+    - the Feynman propagator
+    - complex fields, charge and antiparticles
+    - the quantised electromagnetic field, photons
+    - Casimir effect
+    - spontaneous emission derived
+    - the vacuum-energy problem
+- id: U47
+  title: "Spin, Dirac and the Lorentz group"
+  book: B7
+  hours: 16
+  prereqs: [U46, U32]
+  forms: {use: [F09, F11, F04]}
+  cast: [C4]
+  principles: [P2]
+  volatility: durable
+  teaches:
+    - representations of the Lorentz group
+    - Weyl, Dirac and Majorana spinors
+    - the Dirac equation and gamma matrices
+    - plane-wave solutions, helicity and chirality
+    - non-relativistic limit, g = 2 and spin-orbit coupling
+    - antiparticles
+    - quantising the Dirac field, anticommutation
+    - the spin-statistics connection
+    - C, P, T and the CPT theorem
+- id: U48
+  title: "Interactions: Feynman diagrams"
+  book: B7
+  hours: 22
+  prereqs: [U47, U37]
+  forms: {use: [F15, F20, F13, F05, F21, F16]}
+  cast: [C7, C6]
+  principles: [P7, P1]
+  volatility: durable
+  teaches:
+    - interaction picture, Dyson series and the S-matrix
+    - Wick's theorem
+    - Feynman rules for scalar and Yukawa theories
+    - path integral for fields and generating functionals; Grassmann variables for fermions (idea)
+    - QED from the gauge principle and its Feynman rules
+    - tree-level QED processes (electron-positron to muons, Compton scattering)
+    - Coulomb and Yukawa potentials from exchange
+    - cross-sections and decay rates, phase space
+    - Mandelstam variables and crossing
+    - spin sums and trace techniques
+- id: U49
+  title: "Renormalisation and effective field theory"
+  book: B7
+  hours: 20
+  prereqs: [U48, U40]
+  forms: {use: [F18, F23, F15, F22]}
+  cast: [C7]
+  principles: [P5]
+  volatility: durable
+  teaches:
+    - loop diagrams and ultraviolet divergences
+    - regularisation (cutoff and dimensional) and renormalised couplings
+    - running couplings and the beta function
+    - vacuum polarisation and charge screening
+    - anomalous magnetic moment (outline of the one-loop result)
+    - Lamb shift (estimate)
+    - Wilsonian renormalisation and its identity with critical phenomena
+    - relevant, marginal and irrelevant operators
+    - effective field theory (Fermi theory, Euler-Heisenberg, Rayleigh scattering)
+    - naturalness and the hierarchy problem
+    - anomalies (chiral anomaly, neutral pion decay)
+    - unitarity and the optical theorem for fields
+- id: U50
+  title: "The strong force"
+  book: B7
+  hours: 20
+  prereqs: [U49]
+  forms: {use: [F21, F09, F18, F17]}
+  cast: [C4]
+  principles: [P2, P5]
+  volatility: mixed
+  teaches:
+    - Lie groups and Lie algebras, SU(2) and SU(3), representations
+    - non-abelian gauge theory (Yang-Mills), gluon self-interaction and its Feynman rules
+    - isospin, flavour SU(3) and the quark model
+    - colour and the QCD Lagrangian
+    - asymptotic freedom
+    - confinement, hadronisation and jets
+    - electron-positron annihilation to hadrons
+    - deep inelastic scattering, Bjorken scaling and partons
+    - chiral symmetry breaking and pions as Goldstone bosons
+    - lattice gauge theory (idea)
+    - quark-gluon plasma and exotic hadrons (a map)
+- id: U51
+  title: "The electroweak theory and the Standard Model"
+  book: B7
+  hours: 22
+  prereqs: [U50, U43]
+  forms: {use: [F17, F21, F11, F09]}
+  cast: [C4, C7]
+  principles: [P2]
+  sun: "Solar neutrinos arrive at a third of the expected rate; neutrino oscillation explains the deficit and confirms the fusion story."
+  volatility: mixed
+  teaches:
+    - weak interactions (beta decay, Fermi theory, parity violation, V-A)
+    - Goldstone's theorem and the Higgs mechanism
+    - the SU(2)xU(1) electroweak theory, W and Z bosons, weak mixing angle
+    - fermion masses and Yukawa couplings
+    - the Higgs boson, its production and decays
+    - quark mixing (CKM), GIM mechanism, neutral-meson mixing and CP violation
+    - neutrino masses and oscillations (PMNS, matter effects)
+    - Dirac and Majorana masses, seesaw idea
+    - anomaly cancellation and accidental symmetries
+    - particle content and quantum numbers of the Standard Model
+    - precision tests
+    - open problems and proposed extensions (a map)
+- id: U52
+  title: "Nuclei"
+  book: B7
+  hours: 16
+  prereqs: [U37, U39]
+  forms: {use: [F20, F16, F19, F14]}
+  cast: [C5, C2]
+  principles: [P5, P7]
+  sun: "The proton-proton chain, step by step: the full answer to why the Sun shines and for how long."
+  volatility: durable
+  teaches:
+    - nuclear sizes, densities and binding energies
+    - semi-empirical mass formula (liquid-drop model)
+    - the nuclear force, the deuteron, isospin in nuclei
+    - shell model and magic numbers
+    - alpha decay by tunnelling
+    - beta decay (allowed and forbidden) and gamma decay
+    - decay chains and radiometric dating
+    - nuclear reactions and resonances
+    - fission, chain reactions and reactors
+    - fusion, the Gamow peak, pp chain, CNO cycle, triple-alpha
+    - origin of the elements (a map)
+    - radiation dose basics
+- id: U53
+  title: "How we know: instruments and discovery"
+  book: B7
+  hours: 16
+  prereqs: [U28]
+  forms: {use: [F06, F19, F03]}
+  cast: [C7, C6]
+  principles: [P4]
+  volatility: mixed
+  teaches:
+    - passage of particles and radiation through matter (Bethe-Bloch, showers)
+    - detectors (tracking, calorimetry, photodetectors, semiconductors)
+    - accelerators and luminosity
+    - noise sources (Johnson noise from the fluctuation-dissipation theorem, shot noise, 1/f noise) and signal-to-noise
+    - lock-in detection, filtering, sampling and aliasing
+    - feedback and basic analogue electronics (op-amp level), oscilloscopes and signal measurement
+    - vacuum and low-temperature techniques (what and why)
+    - precision-measurement strategies, systematic errors and blinding
+    - statistics of discovery (likelihood ratios, significance, look-elsewhere effect, limits)
+    - analysing collider open data (dimuon spectrum)
+    - machine learning as a tool for data analysis (idea)
+
+# ───────────── Book VIII: Gravity and the cosmos ─────────────
+- id: U54
+  title: "Gravity is geometry"
+  book: B8
+  hours: 20
+  prereqs: [U19, U13]
+  forms: {use: [F21, F08, F09]}
+  cast: [C2, C7]
+  principles: [P2, P1]
+  volatility: durable
+  teaches:
+    - the equivalence principle
+    - gravitational redshift and time dilation
+    - tidal forces as true gravity
+    - manifolds, coordinates and the metric
+    - vectors, covectors and tensors on curved space
+    - differential forms and the general Stokes theorem (first look)
+    - geodesics from an action
+    - Christoffel symbols and the covariant derivative
+    - parallel transport and Riemann curvature, Ricci tensor and scalar
+    - geodesic deviation
+    - Killing vectors and conserved quantities
+    - Newtonian limit of geodesic motion
+    - accelerated observers and horizons (first look)
+- id: U55
+  title: "Einstein's equation and black holes"
+  book: B8
+  hours: 20
+  prereqs: [U54]
+  forms: {use: [F12, F08, F21]}
+  cast: [C2, C7]
+  principles: [P1, P2]
+  volatility: mixed
+  teaches:
+    - stress-energy of matter and perfect fluids
+    - Einstein's equation, the Bianchi identity and the Einstein-Hilbert action
+    - Newtonian limit and the cosmological constant
+    - Schwarzschild solution
+    - orbits, perihelion precession, innermost stable orbit
+    - light deflection, gravitational lensing, Shapiro delay
+    - event horizons, Eddington-Finkelstein and Kruskal coordinates, Penrose diagrams
+    - rotating and charged black holes (Kerr features)
+    - singularity theorems (statement)
+    - the area theorem and the laws of black-hole mechanics
+    - experimental tests of general relativity
+- id: U56
+  title: "Gravitational waves"
+  book: B8
+  hours: 12
+  prereqs: [U55, U22, U23]
+  forms: {use: [F04, F05, F03]}
+  cast: [C2, C3]
+  principles: [P7, P6]
+  volatility: mixed
+  teaches:
+    - linearised gravity and gauge choice
+    - gravitational-wave polarisations and their effect on test masses
+    - quadrupole formula and energy loss
+    - binary inspiral, chirp mass, the binary pulsar
+    - interferometric detectors and their noise
+    - matched filtering; analysis of an open gravitational-wave event
+    - sources of gravitational waves (a map)
+    - standard sirens
+- id: U57
+  title: "Flows, turbulence and plasmas"
+  book: B8
+  hours: 22
+  prereqs: [U27, U22, U40]
+  forms: {use: [F07, F25, F18, F22, F01, F23, F04]}
+  cast: [C5]
+  principles: [P6, P5]
+  volatility: mixed
+  teaches:
+    - compressible flow and shock waves
+    - water waves and their dispersion
+    - boundary layers
+    - hydrodynamic instabilities (Kelvin-Helmholtz, Rayleigh-Taylor, Rayleigh-Benard convection)
+    - turbulence and Kolmogorov scaling
+    - plasma parameters, Debye shielding, plasma oscillations
+    - Coulomb collisions
+    - particle orbits in magnetic fields, drifts, mirrors
+    - two-fluid description and magnetohydrodynamics, frozen-in flux, Alfven waves
+    - Vlasov equation and Landau damping
+    - magnetic reconnection and dynamos (ideas)
+    - controlled fusion (Lawson criterion, magnetic and inertial confinement)
+    - particle acceleration at shocks and cosmic rays
+- id: U58
+  title: "Stars and their remnants"
+  book: B8
+  hours: 22
+  prereqs: [U52, U57, U55]
+  forms: {use: [F22, F06, F13, F14, F25, F18, F16]}
+  cast: [C5, C6]
+  principles: [P5, P4]
+  sun: "The whole Sun assembled: structure, energy transport, lifetime, and its death as a white dwarf."
+  volatility: mixed
+  teaches:
+    - hydrostatic equilibrium and stellar timescales
+    - stellar structure equations and scaling relations
+    - radiative transfer, opacity, optical depth
+    - Saha equation, spectral lines and classification
+    - convection criterion and mixing-length idea
+    - the main sequence and the Hertzsprung-Russell diagram
+    - stellar evolution and endpoints (white dwarfs, supernovae, neutron stars, black holes)
+    - relativistic stars, the Tolman-Oppenheimer-Volkoff equation and the maximum mass
+    - neutron stars and pulsars
+    - accretion and the Eddington luminosity
+    - star formation and the Jeans mass
+    - astrophysical radiation processes (thermal, synchrotron, inverse Compton, 21-cm)
+    - binaries and exoplanet detection (methods)
+    - magnitudes, colours, coordinates and photometry
+    - the cosmic distance ladder
+    - the standard solar model checked by helioseismology and neutrinos
+- id: U59
+  title: "The expanding universe"
+  book: B8
+  hours: 20
+  prereqs: [U55, U58]
+  forms: {use: [F07, F13, F14, F09]}
+  cast: [C5, C7]
+  principles: [P2, P4]
+  volatility: mixed
+  teaches:
+    - galaxies and large-scale structure (overview)
+    - Hubble's law and the cosmological principle
+    - Friedmann-Robertson-Walker metric
+    - Friedmann equations; matter, radiation and cosmological constant
+    - redshift, horizons, distances and age
+    - the supernova Hubble diagram (data)
+    - evidence for dark matter (rotation curves and the Tully-Fisher relation, clusters, lensing)
+    - dark energy
+    - thermal history, equilibrium and freeze-out
+    - neutrino decoupling and Big Bang nucleosynthesis
+    - recombination and the cosmic microwave background
+    - relic abundances
+    - the standard cosmological model and its parameters
+- id: U60
+  title: "Structure and the first instants"
+  book: B8
+  hours: 20
+  prereqs: [U59, U51]
+  forms: {use: [F01, F25, F03, F23, F24, F17, F02]}
+  cast: [C1, C5]
+  principles: [P7, P5]
+  volatility: volatile
+  teaches:
+    - gravitational instability in an expanding universe, linear growth
+    - matter power spectrum and baryon acoustic oscillations
+    - cosmic microwave background anisotropies (acoustic peaks, Sachs-Wolfe, polarisation)
+    - non-linear collapse and halos
+    - galaxy formation and reionisation (overview)
+    - horizon and flatness problems, inflation
+    - slow-roll dynamics of a scalar field
+    - quantum fluctuations as the seeds of structure
+    - spectral index and tensor modes
+    - baryon asymmetry and the Sakharov conditions
+    - dark-matter candidates and searches
+    - dark-energy models
+    - current cosmological tensions
+
+# ───────────── Book IX: The edge ─────────────
+- id: U61
+  title: "Where the map ends"
+  book: B9
+  hours: 14
+  prereqs: [U55, U51, U60]
+  forms: {use: [F18, F21, F23, F13]}
+  cast: [C7]
+  principles: [P5]
+  volatility: volatile
+  teaches:
+    - the Planck scale
+    - gravity as an effective field theory and why it resists quantisation
+    - black-hole thermodynamics, Hawking and Unruh radiation (heuristic)
+    - black-hole entropy and the information problem
+    - holographic principle and AdS/CFT (statement and evidence)
+    - string theory in outline
+    - other approaches to quantum gravity (a map)
+    - grand unification and proton decay
+    - supersymmetry and extra dimensions (ideas)
+    - the cosmological-constant problem
+    - conformal field theory (idea)
+    - open questions in quantum foundations
+    - how to weigh speculative physics
+- id: U62
+  title: "Entering a field"
+  book: B9
+  hours: 6
+  prereqs: [U53]
+  forms: {}
+  cast: []
+  principles: []
+  volatility: mixed
+  teaches:
+    - how the research literature is organised (preprints, reviews, collaborations)
+    - reading a paper in three passes
+    - reproducing a published result
+    - building a personal map of a field
+    - finding and sizing an open problem
+    - research habits (notebook, estimates first, checking)
+    - using AI tools in research
+    - choosing a Ladder

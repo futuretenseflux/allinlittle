@@ -1,0 +1,482 @@
+note: Random sample (seed 20261220) of 160 of the 964 independent benchmark items, for the Forms fit test.
+items:
+- id: BB-182
+  area: astro
+  name: Stellar evolution tracks and mass-luminosity relation
+- id: BC-092
+  area: em
+  name: Charged particle motion in uniform fields
+- id: BB-108
+  area: gr
+  name: Tensors, metric, and covariant derivative
+- id: BC-098
+  area: em
+  name: Magnetic energy
+- id: BC-297
+  area: relativity
+  name: Lorentz transformation
+- id: BC-397
+  area: general
+  name: Particle detectors
+- id: BB-129
+  area: gr
+  name: Einstein–Hilbert action and variational principle
+- id: BC-301
+  area: relativity
+  name: Four-vectors
+- id: BC-232
+  area: thermal
+  name: Adiabatic and isothermal processes
+- id: BB-137
+  area: gr
+  name: 'Tests of GR: Pulsar timing, Hulse–Taylor'
+- id: BC-363
+  area: math
+  name: Probability distributions
+- id: BB-180
+  area: astro
+  name: Convection and mixing length theory
+- id: BB-473
+  area: experimental
+  name: Look-elsewhere effect
+- id: BC-016
+  area: mechanics
+  name: Kepler problem and Laplace-Runge-Lenz vector
+- id: BB-177
+  area: astro
+  name: 'Equations of state: ideal, degenerate, radiation pressure'
+- id: BC-168
+  area: quantum
+  name: Orbital angular momentum operators
+- id: BB-115
+  area: gr
+  name: 'Schwarzschild geodesics: perihelion precession, light bending'
+- id: BC-025
+  area: mechanics
+  name: Coupled oscillators and normal modes
+- id: BB-305
+  area: amo
+  name: Ion traps (Paul trap)
+- id: BC-316
+  area: math
+  name: Levi-Civita symbol and Kronecker delta
+- id: BC-241
+  area: thermal
+  name: Helmholtz and Gibbs free energy
+- id: BC-184
+  area: quantum
+  name: Parity
+- id: BB-318
+  area: amo
+  name: Molecular bonding and potential energy surfaces
+- id: BB-045
+  area: qft
+  name: Gauge/gravity (AdS/CFT) idea
+- id: BB-120
+  area: gr
+  name: Kerr solution, ergosphere, frame dragging
+- id: BB-371
+  area: fluids
+  name: Bernoulli's theorem
+- id: BC-261
+  area: thermal
+  name: Liouville theorem in statistical mechanics
+- id: BC-235
+  area: thermal
+  name: Carnot cycle and efficiency
+- id: BC-174
+  area: quantum
+  name: Wigner-Eckart theorem
+- id: BB-057
+  area: particle
+  name: Meson mixing (K0, B0)
+- id: BC-075
+  area: em
+  name: Green's functions for electrostatics
+- id: BC-254
+  area: thermal
+  name: Grand canonical ensemble
+- id: BC-128
+  area: em
+  name: Thin-film interference
+- id: BB-300
+  area: amo
+  name: Evaporative cooling and BEC in trapped gases
+- id: BB-121
+  area: gr
+  name: Reissner–Nordström black holes
+- id: BB-474
+  area: experimental
+  name: Signal-to-noise and Johnson noise
+- id: BC-240
+  area: thermal
+  name: Thermodynamic potentials
+- id: BC-233
+  area: thermal
+  name: Enthalpy
+- id: BB-374
+  area: fluids
+  name: Viscosity and Reynolds number scaling
+- id: BC-134
+  area: em
+  name: Huygens-Fresnel principle and Kirchhoff diffraction
+- id: BC-028
+  area: mechanics
+  name: Constraints and generalized coordinates
+- id: BC-043
+  area: mechanics
+  name: Hamilton-Jacobi equation
+- id: BC-258
+  area: thermal
+  name: Density of states
+- id: BB-070
+  area: particle
+  name: Parity violation in weak interactions, V-A
+- id: BC-072
+  area: em
+  name: Separation of variables in spherical coordinates
+- id: BC-203
+  area: quantum
+  name: Einstein A and B coefficients
+- id: BC-056
+  area: mechanics
+  name: Euler equation for ideal fluids
+- id: BB-238
+  area: condensed
+  name: Landau Fermi liquid theory
+- id: BB-268
+  area: condensed
+  name: Quantum Monte Carlo for lattice models
+- id: BC-139
+  area: quantum
+  name: de Broglie waves and wave-particle duality
+- id: BB-471
+  area: experimental
+  name: Systematic uncertainties
+- id: BC-264
+  area: thermal
+  name: 'Quantum statistics: Fermi-Dirac and Bose-Einstein'
+- id: BB-329
+  area: qinfo
+  name: Quantum teleportation
+- id: BC-034
+  area: mechanics
+  name: Cyclic coordinates and conserved momenta
+- id: BC-377
+  area: general
+  name: Characteristic X-rays and Auger effect
+- id: BC-267
+  area: thermal
+  name: Electronic heat capacity of metals
+- id: BC-207
+  area: quantum
+  name: Optical theorem
+- id: BC-331
+  area: math
+  name: Analytic functions and Cauchy-Riemann equations
+- id: BC-158
+  area: quantum
+  name: Generalized uncertainty relation
+- id: BB-034
+  area: qft
+  name: 'Anomalies: chiral and ABJ anomaly'
+- id: BB-365
+  area: plasma
+  name: Inertial confinement fusion
+- id: BC-013
+  area: mechanics
+  name: Effective potential for radial motion
+- id: BB-124
+  area: gr
+  name: Singularity theorems
+- id: BB-461
+  area: computational
+  name: Automatic differentiation
+- id: BB-017
+  area: qft
+  name: Electron anomalous magnetic moment g-2
+- id: BB-303
+  area: amo
+  name: Atomic clocks and frequency standards
+- id: BC-245
+  area: thermal
+  name: Phase equilibrium and Clausius-Clapeyron equation
+- id: BB-355
+  area: plasma
+  name: Magnetohydrodynamics equations
+- id: BB-016
+  area: qft
+  name: Renormalization of QED
+- id: BC-099
+  area: em
+  name: Displacement current
+- id: BC-114
+  area: em
+  name: Fresnel equations
+- id: BC-310
+  area: relativity
+  name: Field tensor F_mu_nu
+- id: BB-421
+  area: soft_bio
+  name: Surface tension, wetting, capillarity
+- id: BC-119
+  area: em
+  name: Larmor formula
+- id: BC-182
+  area: quantum
+  name: Aharonov-Bohm effect
+- id: BB-370
+  area: fluids
+  name: Navier–Stokes equations
+- id: BB-039
+  area: qft
+  name: Thermal field theory and Matsubara formalism
+- id: BC-284
+  area: thermal
+  name: Fluctuation-dissipation theorem
+- id: BC-309
+  area: relativity
+  name: Covariant formulation of electrodynamics
+- id: BB-038
+  area: qft
+  name: Large-N expansion
+- id: BB-483
+  area: experimental
+  name: Calorimetry and tracking
+- id: BB-496
+  area: math_adv
+  name: Lorentz and Poincaré groups
+- id: BB-001
+  area: qft
+  name: Canonical quantization of free scalar field
+- id: BC-143
+  area: quantum
+  name: Probability current and continuity
+- id: BB-099
+  area: nuclear
+  name: Neutron star matter and nuclear equation of state
+- id: BC-364
+  area: math
+  name: Binomial Poisson and Gaussian distributions
+- id: BC-407
+  area: general
+  name: Effective mass and holes
+- id: BB-521
+  area: math_adv
+  name: Perturbation theory and Borel summation
+- id: BC-161
+  area: quantum
+  name: Measurement and collapse postulate
+- id: BC-367
+  area: math
+  name: Numerical integration
+- id: BC-106
+  area: em
+  name: Poynting theorem and Poynting vector
+- id: BB-436
+  area: computational
+  name: Numerical integration (Simpson, Gaussian quadrature)
+- id: BC-172
+  area: quantum
+  name: Addition of angular momenta
+- id: BB-438
+  area: computational
+  name: 'ODE integration: Runge–Kutta'
+- id: BB-143
+  area: cosmology
+  name: Hubble law and cosmological redshift
+- id: BC-152
+  area: quantum
+  name: Harmonic oscillator by analytic method
+- id: BC-039
+  area: mechanics
+  name: Phase space and Liouville's theorem
+- id: BB-297
+  area: amo
+  name: Magneto-optical trap
+- id: BC-176
+  area: quantum
+  name: Rotation operators and Wigner D-matrices
+- id: BC-250
+  area: thermal
+  name: Boltzmann entropy formula
+- id: BC-206
+  area: quantum
+  name: Partial wave analysis
+- id: BB-306
+  area: amo
+  name: Cavity QED and Jaynes–Cummings model
+- id: BC-024
+  area: mechanics
+  name: Quality factor
+- id: BC-371
+  area: math
+  name: 'Linear algebra: vector spaces and bases'
+- id: BC-020
+  area: mechanics
+  name: Coriolis force and Foucault pendulum
+- id: BC-138
+  area: quantum
+  name: Compton scattering
+- id: BB-035
+  area: qft
+  name: Fujikawa method for anomalies
+- id: BC-097
+  area: em
+  name: Self and mutual inductance
+- id: BB-125
+  area: gr
+  name: Energy conditions
+- id: BC-180
+  area: quantum
+  name: Three-dimensional harmonic oscillator
+- id: BB-216
+  area: condensed
+  name: Effective mass and holes
+- id: BB-341
+  area: qinfo
+  name: Quantum key distribution BB84
+- id: BB-075
+  area: particle
+  name: Strong CP problem and axions
+- id: BC-314
+  area: math
+  name: Curvilinear coordinates and scale factors
+- id: BC-115
+  area: em
+  name: Brewster angle and total internal reflection
+- id: BB-330
+  area: qinfo
+  name: Superdense coding
+- id: BC-319
+  area: math
+  name: Diagonalization of matrices
+- id: BB-011
+  area: qft
+  name: Compton scattering and e+e- to mu+mu-
+- id: BB-348
+  area: plasma
+  name: Plasma definition, Debye shielding
+- id: BC-246
+  area: thermal
+  name: Gibbs phase rule
+- id: BC-292
+  area: thermal
+  name: Transfer matrix method
+- id: BC-303
+  area: relativity
+  name: Relativistic momentum and energy
+- id: BB-276
+  area: condensed
+  name: Thermoelectric effects
+- id: BB-040
+  area: qft
+  name: Schwinger effect and pair production in strong fields
+- id: BB-310
+  area: amo
+  name: Hong–Ou–Mandel effect
+- id: BB-007
+  area: qft
+  name: LSZ reduction formula
+- id: BB-232
+  area: condensed
+  name: Topological insulators
+- id: BB-135
+  area: gr
+  name: Anti-de Sitter space
+- id: BB-236
+  area: condensed
+  name: Hartree–Fock approximation
+- id: BC-033
+  area: mechanics
+  name: Lagrange multipliers for constraints
+- id: BB-262
+  area: condensed
+  name: Landau theory of phase transitions
+- id: BB-117
+  area: gr
+  name: Gravitational waves in linearized gravity
+- id: BB-271
+  area: condensed
+  name: Luttinger liquid and bosonization
+- id: BB-190
+  area: astro
+  name: Active galactic nuclei and quasars
+- id: BB-012
+  area: qft
+  name: Path integral quantization of fields
+- id: BC-384
+  area: general
+  name: Beta decay and neutrino
+- id: BC-045
+  area: mechanics
+  name: Adiabatic invariants
+- id: BC-317
+  area: math
+  name: Matrices and determinants
+- id: BB-047
+  area: qft
+  name: Unruh effect and Hawking radiation derivation
+- id: BB-119
+  area: gr
+  name: Black hole thermodynamics and Hawking radiation
+- id: BB-020
+  area: qft
+  name: Callan–Symanzik equation
+- id: BC-087
+  area: em
+  name: Biot-Savart law
+- id: BC-078
+  area: em
+  name: Polarization and bound charge
+- id: BB-049
+  area: particle
+  name: Electroweak theory and Weinberg angle
+- id: BB-174
+  area: cosmology
+  name: Cosmological gravitational waves and primordial black holes
+- id: BC-171
+  area: quantum
+  name: Angular momentum eigenvalue algebra
+- id: BC-123
+  area: em
+  name: Thomson and Rayleigh scattering
+- id: BB-269
+  area: condensed
+  name: Density matrix renormalization group
+- id: BB-167
+  area: cosmology
+  name: Dark matter relic density (WIMP miracle)
+- id: BB-033
+  area: qft
+  name: Spin-statistics and CPT theorem
+- id: BC-077
+  area: em
+  name: Electric dipole fields and torque
+- id: BC-228
+  area: thermal
+  name: van der Waals equation
+- id: BC-365
+  area: math
+  name: Central limit theorem
+- id: BB-453
+  area: computational
+  name: Exact diagonalization and Lanczos
+- id: BC-141
+  area: quantum
+  name: Time-dependent Schrödinger equation
+- id: BB-308
+  area: amo
+  name: Coherent states and squeezed states
+- id: BB-316
+  area: amo
+  name: Born–Oppenheimer approximation
+- id: BB-361
+  area: plasma
+  name: 'Collisional processes: Coulomb logarithm, resistivity'
+- id: BC-198
+  area: quantum
+  name: Time-dependent perturbation theory
+- id: BC-385
+  area: general
+  name: Gamma decay and internal conversion

@@ -1,0 +1,1380 @@
+items:
+- id: BC-221
+  name: Decoherence and open systems
+  area: quantum
+  grade: explicit
+  where:
+  - U38
+- id: BC-222
+  name: Quantization of the EM field
+  area: quantum
+  grade: explicit
+  where:
+  - U46
+- id: BC-223
+  name: Spontaneous emission
+  area: quantum
+  grade: explicit
+  where:
+  - U36
+  - U46
+- id: BC-224
+  name: Second quantization
+  area: quantum
+  grade: explicit
+  where:
+  - U42
+  - U46
+- id: BC-225
+  name: Creation and annihilation operators for fermions
+  area: quantum
+  grade: explicit
+  where:
+  - U42
+- id: BC-226
+  name: Temperature and zeroth law
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+  - U24
+- id: BC-227
+  name: Equations of state of ideal gas
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+  - U25
+- id: BC-228
+  name: van der Waals equation
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-229
+  name: Virial expansion
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-230
+  name: First law of thermodynamics
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-231
+  name: Heat capacity
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-232
+  name: Adiabatic and isothermal processes
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-233
+  name: Enthalpy
+  area: thermal
+  grade: implied
+  where:
+  - U25
+- id: BC-234
+  name: Second law of thermodynamics
+  area: thermal
+  grade: explicit
+  where:
+  - U24
+  - U25
+- id: BC-235
+  name: Carnot cycle and efficiency
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-236
+  name: Heat engines and refrigerators
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-237
+  name: Entropy as state function
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-238
+  name: Clausius inequality
+  area: thermal
+  grade: implied
+  where:
+  - U25
+- id: BC-239
+  name: Third law of thermodynamics
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-240
+  name: Thermodynamic potentials
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-241
+  name: Helmholtz and Gibbs free energy
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+  - U25
+- id: BC-242
+  name: Maxwell relations
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-243
+  name: Joule-Thomson effect
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-244
+  name: Chemical potential
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+  - U24
+- id: BC-245
+  name: Phase equilibrium and Clausius-Clapeyron equation
+  area: thermal
+  grade: explicit
+  where:
+  - U25
+- id: BC-246
+  name: Gibbs phase rule
+  area: thermal
+  grade: gap
+  where: []
+  suggest: U25
+  note: Gibbs phase rule F=C-P+2 not named.
+- id: BC-247
+  name: Le Chatelier principle
+  area: thermal
+  grade: implied
+  where:
+  - U25
+- id: BC-248
+  name: Microstates and macrostates
+  area: thermal
+  grade: explicit
+  where:
+  - U24
+- id: BC-249
+  name: Microcanonical ensemble
+  area: thermal
+  grade: implied
+  where:
+  - U24
+- id: BC-250
+  name: Boltzmann entropy formula
+  area: thermal
+  grade: explicit
+  where:
+  - U24
+- id: BC-251
+  name: Canonical ensemble and partition function
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+  - U24
+- id: BC-252
+  name: Two-level system thermodynamics
+  area: thermal
+  grade: explicit
+  where:
+  - U24
+- id: BC-253
+  name: Paramagnet in canonical ensemble
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-254
+  name: Grand canonical ensemble
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-255
+  name: Gibbs paradox and indistinguishability
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-256
+  name: Ideal gas partition function
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+  - U24
+- id: BC-257
+  name: Maxwell-Boltzmann velocity distribution
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-258
+  name: Density of states
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-259
+  name: Fluctuations and response functions
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-260
+  name: Energy fluctuations and heat capacity
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-261
+  name: Liouville theorem in statistical mechanics
+  area: thermal
+  grade: explicit
+  where:
+  - U12
+- id: BC-262
+  name: Ergodic hypothesis
+  area: thermal
+  grade: gap
+  where: []
+  suggest: U24
+  note: Ergodic hypothesis and time vs ensemble averages not named.
+- id: BC-263
+  name: Density matrix in statistical mechanics
+  area: thermal
+  grade: explicit
+  where:
+  - U38
+- id: BC-264
+  name: 'Quantum statistics: Fermi-Dirac and Bose-Einstein'
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-265
+  name: Ideal Fermi gas at zero temperature
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-266
+  name: Sommerfeld expansion
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-267
+  name: Electronic heat capacity of metals
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-268
+  name: Ideal Bose gas
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-269
+  name: Bose-Einstein condensation
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-270
+  name: Photon gas and Planck distribution
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-271
+  name: Stefan-Boltzmann law
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-272
+  name: Wien displacement law
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-273
+  name: Einstein model of heat capacity
+  area: thermal
+  grade: implied
+  where:
+  - U24
+  - U39
+- id: BC-274
+  name: Debye model of heat capacity
+  area: thermal
+  grade: explicit
+  where:
+  - U39
+- id: BC-275
+  name: Rotational and vibrational heat capacity of diatomics
+  area: thermal
+  grade: explicit
+  where:
+  - U26
+- id: BC-276
+  name: Kinetic theory of gases
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-277
+  name: Mean free path and collision rate
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-278
+  name: 'Transport coefficients: viscosity and thermal conductivity'
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-279
+  name: Boltzmann transport equation
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-280
+  name: H-theorem
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-281
+  name: Diffusion equation and Fick's law
+  area: thermal
+  grade: explicit
+  where:
+  - U09
+  - U27
+- id: BC-282
+  name: Brownian motion and Einstein relation
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-283
+  name: Langevin equation
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-284
+  name: Fluctuation-dissipation theorem
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-285
+  name: Onsager reciprocal relations
+  area: thermal
+  grade: explicit
+  where:
+  - U27
+- id: BC-286
+  name: Ising model
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-287
+  name: Mean-field theory
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-288
+  name: Landau theory of phase transitions
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-289
+  name: Critical exponents and universality
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-290
+  name: Renormalization group basics
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+  - U49
+- id: BC-291
+  name: Spontaneous symmetry breaking
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-292
+  name: Transfer matrix method
+  area: thermal
+  grade: explicit
+  where:
+  - U40
+- id: BC-293
+  name: Postulates of special relativity
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-294
+  name: Time dilation
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-295
+  name: Length contraction
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-296
+  name: Relativity of simultaneity
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-297
+  name: Lorentz transformation
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-298
+  name: Velocity addition
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-299
+  name: Spacetime diagrams
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-300
+  name: Spacetime interval and causality
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-301
+  name: Four-vectors
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-302
+  name: Proper time and four-velocity
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-303
+  name: Relativistic momentum and energy
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-304
+  name: Energy-momentum invariant and mass shell
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-305
+  name: Relativistic collisions and threshold energy
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-306
+  name: Relativistic Doppler effect
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-307
+  name: Twin paradox
+  area: relativity
+  grade: explicit
+  where:
+  - U15
+- id: BC-308
+  name: Lorentz transformation of electromagnetic fields
+  area: relativity
+  grade: explicit
+  where:
+  - U19
+- id: BC-309
+  name: Covariant formulation of electrodynamics
+  area: relativity
+  grade: explicit
+  where:
+  - U19
+- id: BC-310
+  name: Field tensor F_mu_nu
+  area: relativity
+  grade: explicit
+  where:
+  - U19
+- id: BC-311
+  name: Vector algebra and dot and cross products
+  area: math
+  grade: explicit
+  where:
+  - U03
+  - U04
+- id: BC-312
+  name: Gradient divergence and curl
+  area: math
+  grade: explicit
+  where:
+  - U09
+- id: BC-313
+  name: Divergence theorem and Stokes' theorem
+  area: math
+  grade: explicit
+  where:
+  - U09
+- id: BC-314
+  name: Curvilinear coordinates and scale factors
+  area: math
+  grade: explicit
+  where:
+  - U09
+- id: BC-315
+  name: Tensors and index notation
+  area: math
+  grade: explicit
+  where:
+  - U09
+  - U13
+  - U54
+- id: BC-316
+  name: Levi-Civita symbol and Kronecker delta
+  area: math
+  grade: explicit
+  where:
+  - U09
+- id: BC-317
+  name: Matrices and determinants
+  area: math
+  grade: explicit
+  where:
+  - U07
+- id: BC-318
+  name: Eigenvalues and eigenvectors
+  area: math
+  grade: explicit
+  where:
+  - U07
+- id: BC-319
+  name: Diagonalization of matrices
+  area: math
+  grade: explicit
+  where:
+  - U07
+- id: BC-320
+  name: Hermitian and unitary matrices
+  area: math
+  grade: explicit
+  where:
+  - U29
+- id: BC-321
+  name: Lie groups and Lie algebras
+  area: math
+  grade: explicit
+  where:
+  - U50
+- id: BC-322
+  name: Group representations basics
+  area: math
+  grade: explicit
+  where:
+  - U32
+- id: BC-323
+  name: SU(2) and SO(3)
+  area: math
+  grade: explicit
+  where:
+  - U32
+  - U13
+- id: BC-324
+  name: Taylor series and convergence
+  area: math
+  grade: explicit
+  where:
+  - U02
+- id: BC-325
+  name: Asymptotic series and Stirling's approximation
+  area: math
+  grade: gap
+  where: []
+  suggest: U23
+  note: Asymptotic series concept missing; only Stirling covered.
+- id: BC-326
+  name: Multiple integrals and Jacobians
+  area: math
+  grade: explicit
+  where:
+  - U06
+  - U09
+- id: BC-327
+  name: Gaussian integrals
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-328
+  name: Dirac delta function
+  area: math
+  grade: explicit
+  where:
+  - U16
+- id: BC-329
+  name: Gamma function
+  area: math
+  grade: gap
+  where: []
+  suggest: U23
+  note: Gamma function and its properties not named.
+- id: BC-330
+  name: Complex numbers and Euler's formula
+  area: math
+  grade: explicit
+  where:
+  - U05
+- id: BC-331
+  name: Analytic functions and Cauchy-Riemann equations
+  area: math
+  grade: explicit
+  where:
+  - U20
+- id: BC-332
+  name: Contour integration and residue theorem
+  area: math
+  grade: explicit
+  where:
+  - U20
+- id: BC-333
+  name: Laurent series and singularities
+  area: math
+  grade: implied
+  where:
+  - U20
+- id: BC-334
+  name: Branch cuts
+  area: math
+  grade: gap
+  where: []
+  suggest: U20
+  note: Branch cuts and multivalued functions absent from complex analysis.
+- id: BC-335
+  name: Jordan's lemma and principal value integrals
+  area: math
+  grade: implied
+  where:
+  - U20
+- id: BC-336
+  name: Conformal mapping
+  area: math
+  grade: gap
+  where: []
+  suggest: U17
+  note: Conformal mapping for 2D Laplace problems absent.
+- id: BC-337
+  name: Method of steepest descent
+  area: math
+  grade: gap
+  where: []
+  suggest: U31
+  note: Saddle-point/steepest-descent method not named; only stationary phase.
+- id: BC-338
+  name: Analytic continuation
+  area: math
+  grade: gap
+  where: []
+  suggest: U20
+  note: Analytic continuation not named.
+- id: BC-339
+  name: Fourier series
+  area: math
+  grade: explicit
+  where:
+  - U08
+- id: BC-340
+  name: Fourier transform
+  area: math
+  grade: explicit
+  where:
+  - U08
+- id: BC-341
+  name: Laplace transform
+  area: math
+  grade: gap
+  where: []
+  suggest: U05
+  note: Laplace transform for ODEs and circuits not taught.
+- id: BC-342
+  name: Convolution theorem
+  area: math
+  grade: gap
+  where: []
+  suggest: U08
+  note: Convolution theorem not named.
+- id: BC-343
+  name: Parseval's theorem
+  area: math
+  grade: gap
+  where: []
+  suggest: U08
+  note: Parseval/Plancherel theorem not named.
+- id: BC-344
+  name: First-order ordinary differential equations
+  area: math
+  grade: explicit
+  where:
+  - U02
+- id: BC-345
+  name: Second-order linear ODEs with constant coefficients
+  area: math
+  grade: explicit
+  where:
+  - U05
+- id: BC-346
+  name: Series solutions and Frobenius method
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-347
+  name: Sturm-Liouville theory
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-348
+  name: Legendre polynomials
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-349
+  name: Associated Legendre functions
+  area: math
+  grade: implied
+  where:
+  - U17
+  - U32
+- id: BC-350
+  name: Bessel functions
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-351
+  name: Hermite and Laguerre polynomials
+  area: math
+  grade: implied
+  where:
+  - U31
+  - U33
+- id: BC-352
+  name: Orthogonal function expansions and completeness
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-353
+  name: Green's functions for ODEs
+  area: math
+  grade: implied
+  where:
+  - U17
+  - U16
+- id: BC-354
+  name: Wave equation
+  area: math
+  grade: explicit
+  where:
+  - U08
+- id: BC-355
+  name: Heat and diffusion equation
+  area: math
+  grade: explicit
+  where:
+  - U09
+- id: BC-356
+  name: Laplace equation
+  area: math
+  grade: explicit
+  where:
+  - U16
+- id: BC-357
+  name: Separation of variables for PDEs
+  area: math
+  grade: explicit
+  where:
+  - U17
+- id: BC-358
+  name: Boundary and initial value problems
+  area: math
+  grade: explicit
+  where:
+  - U08
+  - U17
+- id: BC-359
+  name: Calculus of variations
+  area: math
+  grade: explicit
+  where:
+  - U10
+- id: BC-360
+  name: Perturbation methods for ODEs
+  area: math
+  grade: explicit
+  where:
+  - U14
+- id: BC-361
+  name: Linear stability analysis
+  area: math
+  grade: explicit
+  where:
+  - U14
+- id: BC-362
+  name: Phase portraits and fixed points
+  area: math
+  grade: explicit
+  where:
+  - U14
+- id: BC-363
+  name: Probability distributions
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-364
+  name: Binomial Poisson and Gaussian distributions
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-365
+  name: Central limit theorem
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-366
+  name: Random walks
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-367
+  name: Numerical integration
+  area: math
+  grade: gap
+  where: []
+  suggest: U02
+  note: Numerical quadrature (trapezoid, Simpson) not named; only Monte Carlo integration.
+- id: BC-368
+  name: Numerical solution of ODEs
+  area: math
+  grade: explicit
+  where:
+  - U02
+  - U14
+- id: BC-369
+  name: Monte Carlo methods
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-370
+  name: Least squares fitting
+  area: math
+  grade: explicit
+  where:
+  - U23
+- id: BC-371
+  name: 'Linear algebra: vector spaces and bases'
+  area: math
+  grade: explicit
+  where:
+  - U07
+  - U17
+- id: BC-372
+  name: Dimensional analysis
+  area: math
+  grade: explicit
+  where:
+  - U01
+- id: BC-373
+  name: Bohr model of hydrogen
+  area: general
+  grade: explicit
+  where:
+  - U28
+- id: BC-374
+  name: Rydberg formula and spectral series
+  area: general
+  grade: explicit
+  where:
+  - U28
+- id: BC-375
+  name: Atomic spectra and electron configurations
+  area: general
+  grade: explicit
+  where:
+  - U35
+- id: BC-376
+  name: X-ray production and Moseley's law
+  area: general
+  grade: gap
+  where: []
+  suggest: U35
+  note: X-ray tube production and Moseley law not named.
+- id: BC-377
+  name: Characteristic X-rays and Auger effect
+  area: general
+  grade: gap
+  where: []
+  suggest: U35
+  note: Characteristic X-ray lines and Auger effect not named.
+- id: BC-378
+  name: Lasers and population inversion
+  area: general
+  grade: explicit
+  where:
+  - U36
+- id: BC-379
+  name: Spectroscopic notation and term symbols
+  area: general
+  grade: explicit
+  where:
+  - U35
+- id: BC-380
+  name: Nuclear binding energy and semi-empirical mass formula
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-381
+  name: Nuclear size and charge radius
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-382
+  name: Radioactive decay law
+  area: general
+  grade: explicit
+  where:
+  - U52
+  - U02
+- id: BC-383
+  name: Alpha decay and Gamow tunneling
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-384
+  name: Beta decay and neutrino
+  area: general
+  grade: explicit
+  where:
+  - U52
+  - U51
+- id: BC-385
+  name: Gamma decay and internal conversion
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-386
+  name: Nuclear shell model and magic numbers
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-387
+  name: Fission and fusion
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-388
+  name: Nuclear reactions and Q-value
+  area: general
+  grade: explicit
+  where:
+  - U52
+- id: BC-389
+  name: Interaction of radiation with matter
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-390
+  name: Standard Model particles and families
+  area: general
+  grade: explicit
+  where:
+  - U51
+- id: BC-391
+  name: Fundamental interactions
+  area: general
+  grade: explicit
+  where:
+  - U51
+- id: BC-392
+  name: 'Conservation laws: baryon lepton number'
+  area: general
+  grade: implied
+  where:
+  - U51
+- id: BC-393
+  name: Quark model and hadron classification
+  area: general
+  grade: explicit
+  where:
+  - U50
+- id: BC-394
+  name: Feynman diagrams
+  area: general
+  grade: explicit
+  where:
+  - U48
+- id: BC-395
+  name: Weak interaction and parity violation
+  area: general
+  grade: explicit
+  where:
+  - U51
+- id: BC-396
+  name: Mesons and baryons
+  area: general
+  grade: implied
+  where:
+  - U50
+- id: BC-397
+  name: Particle detectors
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-398
+  name: Accelerators and colliders
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-399
+  name: Crystal structure and Bravais lattices
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-400
+  name: Reciprocal lattice and Brillouin zone
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-401
+  name: X-ray and neutron diffraction from crystals
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-402
+  name: Bragg's law
+  area: general
+  grade: implied
+  where:
+  - U41
+- id: BC-403
+  name: Free electron model of metals
+  area: general
+  grade: explicit
+  where:
+  - U41
+  - U39
+- id: BC-404
+  name: Band theory and Bloch electrons
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-405
+  name: Metals insulators and semiconductors
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-406
+  name: Doped semiconductors and p-n junction
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-407
+  name: Effective mass and holes
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-408
+  name: Hall effect
+  area: general
+  grade: explicit
+  where:
+  - U41
+  - U18
+- id: BC-409
+  name: Lattice vibrations and phonons
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-410
+  name: Superconductivity and Meissner effect
+  area: general
+  grade: explicit
+  where:
+  - U43
+- id: BC-411
+  name: BCS theory basics
+  area: general
+  grade: explicit
+  where:
+  - U43
+- id: BC-412
+  name: Magnetism in solids
+  area: general
+  grade: explicit
+  where:
+  - U43
+  - U18
+- id: BC-413
+  name: Fermi surface
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-414
+  name: Stellar structure and hydrostatic equilibrium
+  area: general
+  grade: explicit
+  where:
+  - U58
+- id: BC-415
+  name: Hertzsprung-Russell diagram
+  area: general
+  grade: explicit
+  where:
+  - U58
+- id: BC-416
+  name: Stellar nucleosynthesis
+  area: general
+  grade: explicit
+  where:
+  - U52
+  - U58
+- id: BC-417
+  name: Virial theorem and Jeans mass
+  area: general
+  grade: explicit
+  where:
+  - U58
+  - U25
+- id: BC-418
+  name: Degenerate stars and Chandrasekhar limit
+  area: general
+  grade: explicit
+  where:
+  - U39
+  - U58
+- id: BC-419
+  name: Black holes and Schwarzschild radius
+  area: general
+  grade: explicit
+  where:
+  - U55
+- id: BC-420
+  name: Hubble's law and expanding universe
+  area: general
+  grade: explicit
+  where:
+  - U59
+- id: BC-421
+  name: Cosmic microwave background
+  area: general
+  grade: explicit
+  where:
+  - U59
+  - U60
+- id: BC-422
+  name: Friedmann equations
+  area: general
+  grade: explicit
+  where:
+  - U59
+- id: BC-423
+  name: Dark matter evidence
+  area: general
+  grade: explicit
+  where:
+  - U59
+- id: BC-424
+  name: Oscilloscope and signal measurement
+  area: general
+  grade: gap
+  where: []
+  suggest: U53
+  note: Oscilloscope operation, triggering, bandwidth, probing not named.
+- id: BC-425
+  name: Counting statistics and Poisson noise
+  area: general
+  grade: explicit
+  where:
+  - U23
+  - U53
+- id: BC-426
+  name: Propagation of uncertainty
+  area: general
+  grade: explicit
+  where:
+  - U23
+- id: BC-427
+  name: Systematic versus statistical errors
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-428
+  name: Chi-squared fitting and goodness of fit
+  area: general
+  grade: explicit
+  where:
+  - U23
+- id: BC-429
+  name: Signal-to-noise ratio and noise sources
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-430
+  name: Operational amplifiers
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-431
+  name: Diodes and transistors
+  area: general
+  grade: explicit
+  where:
+  - U41
+- id: BC-432
+  name: Photodetectors and PMTs
+  area: general
+  grade: explicit
+  where:
+  - U53
+- id: BC-433
+  name: Spectrometers and monochromators
+  area: general
+  grade: gap
+  where: []
+  suggest: U21
+  note: Spectrometer and monochromator design and resolving power not named.
+- id: BC-434
+  name: Interferometry in the laboratory
+  area: general
+  grade: explicit
+  where:
+  - U21
+- id: BC-435
+  name: Fourier transforms of data and aliasing
+  area: general
+  grade: explicit
+  where:
+  - U53
+  - U08
+- id: BC-436
+  name: Significant figures and uncertainty reporting
+  area: general
+  grade: explicit
+  where:
+  - U01
+- id: BC-437
+  name: Order-of-magnitude estimation
+  area: general
+  grade: explicit
+  where:
+  - U01
+- id: BC-438
+  name: Fermi problems
+  area: general
+  grade: explicit
+  where:
+  - U01
+- id: BC-439
+  name: Dimensional analysis for estimates
+  area: general
+  grade: explicit
+  where:
+  - U01
+- id: BC-440
+  name: Scaling arguments
+  area: general
+  grade: explicit
+  where:
+  - U01
+  - U11
+- id: BC-441
+  name: Fundamental constants and unit conversions
+  area: general
+  grade: explicit
+  where:
+  - U01
+  - U28
+  - U19

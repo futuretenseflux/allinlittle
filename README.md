@@ -13,6 +13,7 @@ spaces/
     plan/               the plan the chapters are written from
   ai/                   All Artificial Intelligence in Little
   rl/                   All Reinforcement Learning in Little
+  physics/              All Physics in Little
 AUTHORING.md            how to write a page (voice, syntax)
 ```
 
@@ -31,5 +32,8 @@ AUTHORING.md            how to write a page (voice, syntax)
 | `mathematics` | `spaces/mathematics/plan/README.md` | 3 of 127 chapters |
 | `ai` | `spaces/ai/plan/README.md` (45-unit trunk in eight books, 16 Ascents, 37 dated frontier cards) | 3 of 45 chapters (P0, U02, U03: demo, 6 pages each) |
 | `rl` | [Reinforcement Learning](spaces/rl/plan/README.md) (24 units in six books, 65 projects, six research routes) | 1 of 24 chapters ([R01](spaces/rl/content/R01/)) |
+| `physics` | [Physics](spaces/physics/plan/README.md) (62-unit trunk in ten books, 15 Ladders into subfields, 191 dated frontier entries) | 0 of 62 chapters |
 
 The AI plan's page conventions (the Five Questions, the Keys, the Bench) are in `spaces/ai/plan/06-builders-guide/`; its voice is in `voice-and-sample.md` there. `AUTHORING.md` covers the shared page syntax.
+
+The physics plan's unit specs are in `spaces/physics/plan/04-units/`; its conventions, voice and build procedure are in `spaces/physics/plan/06-builders-guide/`, and its plan checks run with `python3 spaces/physics/plan/scripts/validate.py`. Where its guide and `AUTHORING.md` differ on page format, length or spelling, `AUTHORING.md` governs.

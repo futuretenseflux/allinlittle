@@ -1,0 +1,401 @@
+note: Benchmark items the round-one coverage audit found absent from the trunk and assigned to a Ladder. Each Ladder must place every item in a rung or exclude it with a reason.
+ladders:
+- id: L01
+  name: Quantum materials
+  items:
+  - id: BB-221
+    name: Anharmonic effects and thermal expansion
+    note: Anharmonic lattice effects and thermal expansion absent
+  - id: BB-226
+    name: de Haas–van Alphen and Shubnikov–de Haas
+    note: de Haas–van Alphen and Shubnikov–de Haas oscillations absent
+  - id: BB-240
+    name: Feynman diagrams at finite temperature
+    note: Finite-temperature (Matsubara) diagrammatics absent
+  - id: BB-265
+    name: Quantum phase transitions
+    note: No quantum critical points or transverse-field Ising quantum phase transition
+  - id: BB-267
+    name: Spin liquids and frustrated magnetism
+    note: No frustrated magnetism, spin liquids or RVB states
+  - id: BB-270
+    name: Quantum spin chains and Bethe ansatz
+    note: No 1D quantum spin chains, Bethe ansatz or integrability
+  - id: BB-271
+    name: Luttinger liquid and bosonization
+    note: No Luttinger liquids or bosonization; 1D interacting fermions absent
+  - id: BB-274
+    name: Quasicrystals and amorphous solids
+    note: No quasicrystals; amorphous solids only via glass map
+  - id: BB-275
+    name: Defects, dislocations, and mechanical properties
+    note: Elasticity taught, but not dislocations, plasticity, yield or fracture
+  - id: BB-276
+    name: Thermoelectric effects
+    note: No Seebeck/Peltier or thermoelectric figure of merit
+  - id: BB-279
+    name: Neutron scattering and dynamic structure factor
+    note: Static structure factor only; no inelastic neutron scattering or S(q,omega)
+  - id: BB-281
+    name: Fermi liquid instabilities, charge density waves
+    note: No charge-density waves, Peierls instability or spin-density waves
+  - id: BB-489
+    name: Electron microscopy and AFM
+    note: No electron microscopy or scanning probe microscopy
+  - id: BB-522
+    name: Random matrix theory
+    note: No random matrix theory or level statistics
+- id: L02
+  name: Atomic, molecular and optical physics
+  items:
+  - id: BB-256
+    name: Gross–Pitaevskii equation
+    note: Gross–Pitaevskii equation not named
+  - id: BB-293
+    name: Autler–Townes splitting and EIT
+    note: No Autler-Townes splitting or electromagnetically induced transparency
+  - id: BB-298
+    name: Sub-Doppler cooling and Sisyphus
+    note: Optical molasses only; no sub-Doppler or Sisyphus cooling
+  - id: BB-301
+    name: Feshbach resonances
+    note: Scattering length taught; no Feshbach resonances or tunable interactions
+  - id: BB-302
+    name: Ultracold Fermi gases, BEC–BCS crossover
+    note: No BEC-BCS crossover or strongly interacting Fermi gases
+  - id: BB-305
+    name: Ion traps (Paul trap)
+    note: No Paul or ion traps
+  - id: BB-313
+    name: Quantum noise and input-output theory
+    note: No input-output theory or quantum Langevin treatment of noise
+  - id: BB-490
+    name: Mass spectrometry
+    note: No mass spectrometry
+- id: L03
+  name: Quantum information and computing
+  items:
+  - id: BB-331
+    name: Quantum Fourier transform
+    note: Quantum Fourier transform not named; Shor only as an idea
+  - id: BB-334
+    name: Quantum complexity classes BQP
+    note: No complexity classes such as BQP
+  - id: BB-336
+    name: Quantum channels and Kraus operators
+    note: No quantum channels or Kraus operators; Lindblad only stated
+  - id: BB-339
+    name: Surface code idea
+    note: Stabiliser ideas only; no surface code
+  - id: BB-343
+    name: Variational quantum eigensolver
+    note: No variational quantum algorithms or NISQ-era methods
+  - id: BB-344
+    name: Superconducting qubits (transmon)
+    note: No circuit QED or transmon qubit (Josephson effect only)
+  - id: BB-345
+    name: Trapped-ion and neutral-atom qubits
+    note: No ion or neutral-atom qubit platforms and gate implementations
+  - id: BB-347
+    name: Holevo bound and quantum capacity
+    note: No Holevo bound, channel capacity or quantum information theory
+- id: L04
+  name: Optics and photonics
+  items:
+  - id: BB-310
+    name: Hong–Ou–Mandel effect
+    note: No two-photon interference or beam-splitter quantum optics
+  - id: BB-320
+    name: Ultrafast optics and high-harmonic generation
+    note: No femtosecond pulses, mode locking or high-harmonic generation
+- id: L05
+  name: Particle theory and phenomenology
+  items:
+  - id: BB-007
+    name: LSZ reduction formula
+    note: LSZ reduction linking correlators to S-matrix not taught
+  - id: BB-013
+    name: Generating functionals and Schwinger–Dyson equations
+    note: Generating functionals present; Schwinger–Dyson equations absent
+  - id: BB-020
+    name: Callan–Symanzik equation
+    note: Callan–Symanzik equation not taught; only beta function
+  - id: BB-024
+    name: Faddeev–Popov gauge fixing and ghosts
+    note: Faddeev–Popov gauge fixing and ghosts absent
+  - id: BB-027
+    name: BRST symmetry
+    note: BRST symmetry absent
+  - id: BB-028
+    name: Ward–Takahashi identities
+    note: Ward–Takahashi identities not taught beyond gauge invariance
+  - id: BB-029
+    name: Infrared divergences and Bloch–Nordsieck
+    note: IR divergences and Bloch–Nordsieck absent
+  - id: BB-030
+    name: Soft and collinear divergences, KLN theorem
+    note: Soft/collinear divergences and KLN theorem absent
+  - id: BB-032
+    name: Dispersion relations and analyticity of S-matrix
+    note: S-matrix analyticity and dispersion relations absent (only Kramers–Kronig for optics)
+  - id: BB-035
+    name: Fujikawa method for anomalies
+    note: Fujikawa path-integral derivation of anomalies absent
+  - id: BB-036
+    name: Instantons and theta vacuum
+    note: Instantons and theta vacuum absent
+  - id: BB-040
+    name: Schwinger effect and pair production in strong fields
+    note: Schwinger pair production in strong fields absent
+  - id: BB-061
+    name: Parton distribution functions and DGLAP evolution
+    note: DGLAP evolution and PDF fits not taught
+  - id: BB-066
+    name: Chiral perturbation theory
+    note: Chiral perturbation theory not taught
+  - id: BB-067
+    name: Heavy quark effective theory
+    note: Heavy quark effective theory absent
+  - id: BB-075
+    name: Strong CP problem and axions
+    note: Strong CP problem and axion solution absent
+  - id: BB-498
+    name: Young tableaux and tensor products of reps
+    note: No Young tableaux or tensor-product decomposition methods
+- id: L06
+  name: Experimental particle and neutrino physics
+  items:
+  - id: BB-073
+    name: Hadron collider kinematics (rapidity, pT)
+    note: Hadron-collider kinematics (pT, pseudorapidity, transverse variables) not taught
+  - id: BB-102
+    name: Double beta decay and neutrinoless searches
+    note: Double beta decay and neutrinoless searches absent
+  - id: BB-472
+    name: Monte Carlo simulation and unfolding
+    note: No detector simulation or unfolding of measured distributions
+  - id: BB-491
+    name: Time-of-flight and coincidence techniques
+    note: No time-of-flight or coincidence timing techniques
+  - id: BB-492
+    name: Trigger and data acquisition systems
+    note: No trigger or data-acquisition systems
+- id: L07
+  name: Nuclear and hadronic physics
+  items:
+  - id: BB-095
+    name: Compound nucleus and optical model
+    note: Compound nucleus and optical model absent
+  - id: BB-097
+    name: 'Collective models: rotation and vibration'
+    note: Collective rotational and vibrational nuclear models absent
+  - id: BB-103
+    name: Nuclear magnetic moments and Schmidt lines
+    note: Nuclear magnetic moments and Schmidt lines absent
+  - id: BB-105
+    name: Nuclear halos and drip lines
+    note: Halo nuclei and drip lines absent
+  - id: BB-106
+    name: Mössbauer effect
+    note: Mössbauer effect absent
+- id: L08
+  name: Astrophysics
+  items:
+  - id: BB-189
+    name: Black hole accretion disks and shakura-Sunyaev
+    note: Accretion/Eddington present; Shakura–Sunyaev thin disks absent
+  - id: BB-190
+    name: Active galactic nuclei and quasars
+    note: AGN and quasars not taught
+  - id: BB-199
+    name: Galactic structure and Milky Way dynamics
+    note: Galactic structure and Milky Way dynamics absent
+  - id: BB-200
+    name: Dynamical friction and relaxation time
+    note: Dynamical friction and relaxation time absent
+  - id: BB-201
+    name: Interstellar medium phases and HII regions
+    note: ISM phases and HII regions absent
+  - id: BB-203
+    name: Gamma-ray bursts and fireballs
+    note: Gamma-ray bursts and fireball model absent
+  - id: BB-207
+    name: Bondi accretion and Bondi–Hoyle
+    note: Bondi and Bondi–Hoyle accretion absent
+- id: L09
+  name: Cosmology
+  items:
+  - id: BB-165
+    name: Press–Schechter and halo mass function
+    note: Halos named but Press–Schechter and halo mass function absent
+  - id: BB-169
+    name: Weak lensing and cosmic shear
+    note: Weak lensing and cosmic shear as cosmological probe absent
+  - id: BB-170
+    name: N-body simulations of structure formation
+    note: Cosmological N-body simulations not taught
+  - id: BB-174
+    name: Cosmological gravitational waves and primordial black holes
+    note: Stochastic GW background and primordial black holes absent
+- id: L10
+  name: Gravitation and gravitational waves
+  items:
+  - id: BB-125
+    name: Energy conditions
+    note: Energy conditions not named
+  - id: BB-130
+    name: ADM formalism and 3+1 decomposition
+    note: ADM 3+1 formalism absent
+  - id: BB-131
+    name: Numerical relativity basics
+    note: Numerical relativity not taught
+  - id: BB-139
+    name: Quasinormal modes and ringdown
+    note: Quasinormal modes and ringdown absent
+  - id: BB-140
+    name: Tetrad/spin connection formalism
+    note: Tetrad/spin-connection formalism absent
+- id: L11
+  name: Quantum gravity and formal theory
+  items:
+  - id: BB-037
+    name: Solitons, kinks, and monopoles
+    note: Field-theory solitons, kinks, monopoles absent
+  - id: BB-038
+    name: Large-N expansion
+    note: Large-N expansion absent
+  - id: BB-039
+    name: Thermal field theory and Matsubara formalism
+    note: Thermal field theory and Matsubara formalism absent
+  - id: BB-042
+    name: Schwinger–Keldysh closed-time-path formalism
+    note: Schwinger–Keldysh closed-time-path formalism absent
+  - id: BB-043
+    name: Conformal field theory basics (2D, Virasoro)
+    note: CFT only an idea; no 2D conformal symmetry or Virasoro algebra
+  - id: BB-046
+    name: Quantum field theory in curved spacetime
+    note: QFT on curved spacetime not taught
+  - id: BB-047
+    name: Unruh effect and Hawking radiation derivation
+    note: Unruh effect not named; Hawking radiation only heuristic
+  - id: BB-502
+    name: Lie derivatives
+    note: No Lie derivative; Killing vectors named without it
+  - id: BB-503
+    name: Fiber bundles and connections
+    note: No fibre bundles; gauge connections not geometrised
+  - id: BB-504
+    name: Homotopy groups and topological defects
+    note: Topological defects named; no homotopy groups classification
+  - id: BB-505
+    name: Homology, Euler characteristic
+    note: No homology or Euler characteristic
+  - id: BB-506
+    name: Chern–Simons and characteristic classes
+    note: Chern number only; no Chern-Simons or characteristic classes
+  - id: BB-519
+    name: Zeta-function regularization
+    note: No zeta-function regularisation; Casimir energy not derived this way
+  - id: BB-521
+    name: Perturbation theory and Borel summation
+    note: No Borel summation or asymptotic nature of perturbation series
+- id: L12
+  name: Statistical, soft and biological physics
+  items:
+  - id: BB-423
+    name: Granular matter
+    note: Jamming only; no granular flows, pressure saturation or grain physics
+  - id: BB-425
+    name: Reptation and polymer dynamics
+    note: No reptation, Rouse or entangled polymer dynamics
+  - id: BB-426
+    name: Viscoelasticity and rheology
+    note: No viscoelasticity, rheology or non-Newtonian fluids
+  - id: BB-427
+    name: Protein folding and energy landscapes
+    note: No protein folding or rugged energy landscapes
+  - id: BB-429
+    name: 'Neuron membrane: Hodgkin–Huxley, cable equation'
+    note: No Hodgkin-Huxley, cable equation or excitable membranes
+  - id: BB-433
+    name: Stochastic gene expression and chemical master equation
+    note: No chemical master equation or stochastic gene expression
+  - id: BB-434
+    name: Single-molecule force spectroscopy
+    note: No single-molecule force spectroscopy or worm-like chain extension
+- id: L13
+  name: Plasma physics and fusion
+  items:
+  - id: BB-357
+    name: MHD equilibrium and Grad–Shafranov
+    note: No MHD equilibrium, Grad-Shafranov or flux surfaces
+  - id: BB-358
+    name: 'MHD instabilities: kink, sausage, interchange, Rayleigh–Taylor'
+    note: No kink, sausage or interchange instabilities in magnetised plasma
+  - id: BB-366
+    name: Laser–plasma interaction
+    note: No laser-plasma interaction or parametric instabilities
+  - id: BB-367
+    name: 'Space plasmas: solar wind and magnetosphere'
+    note: No solar wind or magnetospheric physics
+  - id: BB-368
+    name: Particle-in-cell simulations
+    note: No particle-in-cell method
+- id: L14
+  name: Fluids, nonlinear dynamics and climate
+  items:
+  - id: BB-380
+    name: Lift, drag, and aerodynamic forces
+    note: No lift, circulation, Kutta condition or airfoil forces
+  - id: BB-389
+    name: Rotating fluids, Coriolis, geostrophic balance
+    note: Coriolis taught (U13) but not geostrophic balance or rotating-fluid dynamics
+  - id: BB-392
+    name: Solitons and KdV equation
+    note: No solitons or KdV equation
+  - id: BB-393
+    name: Elastic beams, plates, buckling
+    note: No beam bending, plate theory or Euler buckling
+  - id: BB-397
+    name: Poincaré–Bendixson theorem
+    note: No Poincare-Bendixson theorem or planar-flow chaos exclusion
+  - id: BB-405
+    name: Synchronization and Kuramoto model
+    note: No coupled-oscillator synchronisation or Kuramoto model
+  - id: BB-432
+    name: Population dynamics, Lotka–Volterra
+    note: No population dynamics or Lotka-Volterra predator-prey model
+  - id: BB-523
+    name: Elliptic integrals and elliptic functions
+    note: No elliptic integrals; pendulum period done numerically only
+- id: L15
+  name: Computational physics and machine learning
+  items:
+  - id: BB-391
+    name: Lattice Boltzmann and CFD basics
+    note: No lattice Boltzmann or CFD numerical methods
+  - id: BB-444
+    name: Stability analysis, CFL condition
+    note: No CFL condition or von Neumann stability of PDE schemes
+  - id: BB-445
+    name: Finite element method
+    note: No finite element method
+  - id: BB-446
+    name: Spectral methods
+    note: No spectral or pseudospectral methods as such
+  - id: BB-450
+    name: Cluster algorithms and critical slowing down
+    note: No cluster updates or critical slowing down
+  - id: BB-453
+    name: Exact diagonalization and Lanczos
+    note: No exact diagonalisation of many-body Hamiltonians or Lanczos
+  - id: BB-459
+    name: Parallel computing and HPC
+    note: No parallel computing or HPC
+  - id: BB-461
+    name: Automatic differentiation
+    note: No automatic differentiation
+  - id: BB-462
+    name: Sparse matrices and iterative solvers (conjugate gradient)
+    note: No sparse matrices or conjugate-gradient solvers

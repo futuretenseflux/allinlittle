@@ -1,0 +1,1912 @@
+items:
+- id: BB-001
+  name: Canonical quantization of free scalar field
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U46
+- id: BB-002
+  name: Klein–Gordon and Dirac equations
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U46
+  - U47
+- id: BB-003
+  name: Dirac spinors, gamma matrices, Lorentz group reps
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U47
+- id: BB-004
+  name: Noether's theorem and conserved currents in field theory
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U46
+  - U11
+- id: BB-005
+  name: Propagators and Green's functions in QFT
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U46
+  - U16
+- id: BB-006
+  name: Wick's theorem
+  area: qft
+  tier: B
+  grade: explicit
+  where:
+  - U48
+- id: BB-007
+  name: LSZ reduction formula
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: LSZ reduction linking correlators to S-matrix not taught
+- id: BB-008
+  name: S-matrix, cross sections, and decay rates
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-009
+  name: Feynman rules for scalar phi^4 theory
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-010
+  name: Feynman rules for QED
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-011
+  name: Compton scattering and e+e- to mu+mu-
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-012
+  name: Path integral quantization of fields
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-013
+  name: Generating functionals and Schwinger–Dyson equations
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Generating functionals present; Schwinger–Dyson equations absent
+- id: BB-014
+  name: Ultraviolet divergences and power counting
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-015
+  name: Dimensional regularization
+  area: qft
+  tier: A
+  grade: gap
+  where: []
+  suggest: U49
+  note: Dimensional regularisation not named; only generic regularisation
+- id: BB-016
+  name: Renormalization of QED
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+  - U48
+- id: BB-017
+  name: Electron anomalous magnetic moment g-2
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-018
+  name: Vacuum polarization and Lamb shift
+  area: qft
+  tier: B
+  grade: explicit
+  where:
+  - U49
+- id: BB-019
+  name: Running coupling and beta function
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-020
+  name: Callan–Symanzik equation
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Callan–Symanzik equation not taught; only beta function
+- id: BB-021
+  name: Wilsonian renormalization group
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-022
+  name: Spontaneous symmetry breaking and Goldstone theorem
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U51
+  - U40
+- id: BB-023
+  name: Effective field theory and operator power counting
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-024
+  name: Faddeev–Popov gauge fixing and ghosts
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Faddeev–Popov gauge fixing and ghosts absent
+- id: BB-025
+  name: Non-abelian gauge theory Feynman rules
+  area: qft
+  tier: A
+  grade: gap
+  where: []
+  suggest: U50
+  note: Yang–Mills named, but non-abelian Feynman rules (gluon self-interaction vertices) not listed
+- id: BB-026
+  name: Yang–Mills asymptotic freedom
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U50
+- id: BB-027
+  name: BRST symmetry
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: BRST symmetry absent
+- id: BB-028
+  name: Ward–Takahashi identities
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Ward–Takahashi identities not taught beyond gauge invariance
+- id: BB-029
+  name: Infrared divergences and Bloch–Nordsieck
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: IR divergences and Bloch–Nordsieck absent
+- id: BB-030
+  name: Soft and collinear divergences, KLN theorem
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Soft/collinear divergences and KLN theorem absent
+- id: BB-031
+  name: Optical theorem and unitarity cuts
+  area: qft
+  tier: B
+  grade: explicit
+  where:
+  - U49
+  - U37
+- id: BB-032
+  name: Dispersion relations and analyticity of S-matrix
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: S-matrix analyticity and dispersion relations absent (only Kramers–Kronig for optics)
+- id: BB-033
+  name: Spin-statistics and CPT theorem
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U47
+- id: BB-034
+  name: 'Anomalies: chiral and ABJ anomaly'
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-035
+  name: Fujikawa method for anomalies
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Fujikawa path-integral derivation of anomalies absent
+- id: BB-036
+  name: Instantons and theta vacuum
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Instantons and theta vacuum absent
+- id: BB-037
+  name: Solitons, kinks, and monopoles
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Field-theory solitons, kinks, monopoles absent
+- id: BB-038
+  name: Large-N expansion
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Large-N expansion absent
+- id: BB-039
+  name: Thermal field theory and Matsubara formalism
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Thermal field theory and Matsubara formalism absent
+- id: BB-040
+  name: Schwinger effect and pair production in strong fields
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Schwinger pair production in strong fields absent
+- id: BB-041
+  name: Casimir effect from field theory
+  area: qft
+  tier: A
+  grade: explicit
+  where:
+  - U46
+- id: BB-042
+  name: Schwinger–Keldysh closed-time-path formalism
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Schwinger–Keldysh closed-time-path formalism absent
+- id: BB-043
+  name: Conformal field theory basics (2D, Virasoro)
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: CFT only an idea; no 2D conformal symmetry or Virasoro algebra
+- id: BB-044
+  name: Supersymmetry basics
+  area: qft
+  tier: B
+  grade: explicit
+  where:
+  - U61
+- id: BB-045
+  name: Gauge/gravity (AdS/CFT) idea
+  area: qft
+  tier: B
+  grade: explicit
+  where:
+  - U61
+- id: BB-046
+  name: Quantum field theory in curved spacetime
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: QFT on curved spacetime not taught
+- id: BB-047
+  name: Unruh effect and Hawking radiation derivation
+  area: qft
+  tier: B
+  grade: gap
+  where: []
+  suggest: L11
+  note: Unruh effect not named; Hawking radiation only heuristic
+- id: BB-048
+  name: Standard Model gauge group SU(3)xSU(2)xU(1) and field content
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-049
+  name: Electroweak theory and Weinberg angle
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-050
+  name: Higgs mechanism
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-051
+  name: Higgs boson production and decay channels
+  area: particle
+  tier: A
+  grade: implied
+  where:
+  - U51
+  - U53
+- id: BB-052
+  name: Fermion masses and Yukawa couplings
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-053
+  name: CKM matrix and unitarity triangle
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-054
+  name: PMNS matrix and neutrino oscillations
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-055
+  name: 'Neutrino mass: Dirac vs Majorana, seesaw'
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U51
+- id: BB-056
+  name: CP violation in K and B systems
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U51
+- id: BB-057
+  name: Meson mixing (K0, B0)
+  area: particle
+  tier: B
+  grade: implied
+  where:
+  - U29
+  - U51
+- id: BB-058
+  name: Quark model, SU(3) flavour, hadron multiplets
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U50
+- id: BB-059
+  name: Color confinement and QCD vacuum
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U50
+- id: BB-060
+  name: Parton model and deep inelastic scattering
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U50
+- id: BB-061
+  name: Parton distribution functions and DGLAP evolution
+  area: particle
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: DGLAP evolution and PDF fits not taught
+- id: BB-062
+  name: Bjorken scaling and structure functions
+  area: particle
+  tier: B
+  grade: implied
+  where:
+  - U50
+- id: BB-063
+  name: Jets and hadronization
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U50
+- id: BB-064
+  name: Lattice QCD idea
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U50
+- id: BB-065
+  name: Chiral symmetry breaking and pions
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U50
+- id: BB-066
+  name: Chiral perturbation theory
+  area: particle
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Chiral perturbation theory not taught
+- id: BB-067
+  name: Heavy quark effective theory
+  area: particle
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Heavy quark effective theory absent
+- id: BB-068
+  name: Z-pole precision observables and electroweak fits
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U51
+- id: BB-069
+  name: W and Z boson properties and gauge boson self-couplings
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U51
+- id: BB-070
+  name: Parity violation in weak interactions, V-A
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-071
+  name: Fermi theory of beta decay and muon decay
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U51
+- id: BB-072
+  name: Cross-section calculation Mandelstam variables, Lorentz invariants
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U48
+- id: BB-073
+  name: Hadron collider kinematics (rapidity, pT)
+  area: particle
+  tier: B
+  grade: gap
+  where: []
+  suggest: L06
+  note: Hadron-collider kinematics (pT, pseudorapidity, transverse variables) not taught
+- id: BB-074
+  name: Dark matter particle candidates (WIMP, axion)
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U60
+  - U59
+- id: BB-075
+  name: Strong CP problem and axions
+  area: particle
+  tier: B
+  grade: gap
+  where: []
+  suggest: L05
+  note: Strong CP problem and axion solution absent
+- id: BB-076
+  name: Hierarchy problem and naturalness
+  area: particle
+  tier: A
+  grade: explicit
+  where:
+  - U49
+- id: BB-077
+  name: Grand unification SU(5)
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U61
+- id: BB-078
+  name: Proton decay
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U61
+- id: BB-079
+  name: 'Beyond-Standard-Model: supersymmetry, extra dimensions'
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U61
+  - U51
+- id: BB-080
+  name: Flavor changing neutral currents and GIM mechanism
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U51
+- id: BB-081
+  name: Electroweak baryogenesis and Sakharov conditions
+  area: particle
+  tier: B
+  grade: explicit
+  where:
+  - U59
+  - U51
+- id: BB-082
+  name: Anomalous magnetic moment of the muon
+  area: particle
+  tier: B
+  grade: implied
+  where:
+  - U49
+- id: BB-083
+  name: Nuclear binding energy and semi-empirical mass formula
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-084
+  name: Nuclear shell model and magic numbers
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-085
+  name: Liquid drop model
+  area: nuclear
+  tier: B
+  grade: implied
+  where:
+  - U52
+- id: BB-086
+  name: Nuclear radii and charge distributions, form factors
+  area: nuclear
+  tier: B
+  grade: explicit
+  where:
+  - U52
+  - U37
+- id: BB-087
+  name: Nucleon-nucleon interaction, deuteron
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-088
+  name: Alpha decay and Gamow tunneling
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-089
+  name: Beta decay and Fermi–Kurie plot
+  area: nuclear
+  tier: A
+  grade: implied
+  where:
+  - U52
+- id: BB-090
+  name: Gamma decay and selection rules
+  area: nuclear
+  tier: B
+  grade: explicit
+  where:
+  - U52
+  - U32
+- id: BB-091
+  name: Radioactive decay law and decay chains
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-092
+  name: Nuclear fission
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-093
+  name: Nuclear fusion and Gamow peak
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+- id: BB-094
+  name: Nuclear reaction cross-sections, Breit–Wigner resonance
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+  - U37
+- id: BB-095
+  name: Compound nucleus and optical model
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L07
+  note: Compound nucleus and optical model absent
+- id: BB-096
+  name: Rutherford scattering
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U06
+  - U11
+- id: BB-097
+  name: 'Collective models: rotation and vibration'
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L07
+  note: Collective rotational and vibrational nuclear models absent
+- id: BB-098
+  name: Isospin symmetry
+  area: nuclear
+  tier: B
+  grade: explicit
+  where:
+  - U52
+- id: BB-099
+  name: Neutron star matter and nuclear equation of state
+  area: nuclear
+  tier: B
+  grade: implied
+  where:
+  - U56
+  - U39
+- id: BB-100
+  name: Big bang and stellar nucleosynthesis networks
+  area: nuclear
+  tier: A
+  grade: explicit
+  where:
+  - U52
+  - U59
+- id: BB-101
+  name: Neutron transport and criticality
+  area: nuclear
+  tier: B
+  grade: implied
+  where:
+  - U52
+- id: BB-102
+  name: Double beta decay and neutrinoless searches
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L06
+  note: Double beta decay and neutrinoless searches absent
+- id: BB-103
+  name: Nuclear magnetic moments and Schmidt lines
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L07
+  note: Nuclear magnetic moments and Schmidt lines absent
+- id: BB-104
+  name: Quark-gluon plasma and heavy-ion collisions
+  area: nuclear
+  tier: B
+  grade: explicit
+  where:
+  - U50
+- id: BB-105
+  name: Nuclear halos and drip lines
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L07
+  note: Halo nuclei and drip lines absent
+- id: BB-106
+  name: Mössbauer effect
+  area: nuclear
+  tier: B
+  grade: gap
+  where: []
+  suggest: L07
+  note: Mössbauer effect absent
+- id: BB-107
+  name: Equivalence principle
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-108
+  name: Tensors, metric, and covariant derivative
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-109
+  name: Christoffel connection and parallel transport
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-110
+  name: Riemann curvature, Ricci, Einstein tensors
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-111
+  name: Geodesic equation
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-112
+  name: Einstein field equations
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-113
+  name: Newtonian limit and weak-field gravity
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+  - U55
+- id: BB-114
+  name: Schwarzschild solution
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-115
+  name: 'Schwarzschild geodesics: perihelion precession, light bending'
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-116
+  name: Gravitational redshift and Shapiro delay
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+  - U55
+- id: BB-117
+  name: Gravitational waves in linearized gravity
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-118
+  name: Quadrupole formula and binary inspiral
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-119
+  name: Black hole thermodynamics and Hawking radiation
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-120
+  name: Kerr solution, ergosphere, frame dragging
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-121
+  name: Reissner–Nordström black holes
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-122
+  name: Penrose diagrams and causal structure
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-123
+  name: Kruskal–Szekeres coordinates, horizons
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-124
+  name: Singularity theorems
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-125
+  name: Energy conditions
+  area: gr
+  tier: B
+  grade: gap
+  where: []
+  suggest: L10
+  note: Energy conditions not named
+- id: BB-126
+  name: Killing vectors and conserved quantities
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U54
+- id: BB-127
+  name: Stress-energy tensor of matter and fluids
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-128
+  name: Bianchi identities and conservation
+  area: gr
+  tier: B
+  grade: implied
+  where:
+  - U55
+- id: BB-129
+  name: Einstein–Hilbert action and variational principle
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U55
+- id: BB-130
+  name: ADM formalism and 3+1 decomposition
+  area: gr
+  tier: B
+  grade: gap
+  where: []
+  suggest: L10
+  note: ADM 3+1 formalism absent
+- id: BB-131
+  name: Numerical relativity basics
+  area: gr
+  tier: B
+  grade: gap
+  where: []
+  suggest: L10
+  note: Numerical relativity not taught
+- id: BB-132
+  name: Tolman–Oppenheimer–Volkoff equation
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-133
+  name: Gravitational lensing
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+- id: BB-134
+  name: Cosmological horizons and de Sitter space
+  area: gr
+  tier: B
+  grade: implied
+  where:
+  - U59
+  - U60
+- id: BB-135
+  name: Anti-de Sitter space
+  area: gr
+  tier: B
+  grade: implied
+  where:
+  - U61
+- id: BB-136
+  name: Gravitational wave detection with interferometers (LIGO)
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-137
+  name: 'Tests of GR: Pulsar timing, Hulse–Taylor'
+  area: gr
+  tier: A
+  grade: explicit
+  where:
+  - U55
+  - U56
+- id: BB-138
+  name: Black hole information paradox
+  area: gr
+  tier: B
+  grade: explicit
+  where:
+  - U61
+- id: BB-139
+  name: Quasinormal modes and ringdown
+  area: gr
+  tier: B
+  grade: gap
+  where: []
+  suggest: L10
+  note: Quasinormal modes and ringdown absent
+- id: BB-140
+  name: Tetrad/spin connection formalism
+  area: gr
+  tier: B
+  grade: gap
+  where: []
+  suggest: L10
+  note: Tetrad/spin-connection formalism absent
+- id: BB-141
+  name: Cosmological principle and FLRW metric
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-142
+  name: Friedmann equations
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-143
+  name: Hubble law and cosmological redshift
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-144
+  name: Cosmic distance ladder and luminosity/angular diameter distance
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U58
+  - U59
+- id: BB-145
+  name: Matter, radiation, and Lambda domination eras
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-146
+  name: Cosmological constant and dark energy equation of state
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-147
+  name: LambdaCDM parameters
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-148
+  name: Horizon problem and flatness problem
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-149
+  name: Inflation and slow-roll dynamics
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-150
+  name: Primordial power spectrum and scalar spectral index
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-151
+  name: Tensor modes and tensor-to-scalar ratio
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+- id: BB-152
+  name: Quantum fluctuations during inflation
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+- id: BB-153
+  name: Thermal history of the universe, freeze-out
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-154
+  name: Big bang nucleosynthesis and light element abundances
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-155
+  name: Recombination and last scattering
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-156
+  name: Cosmic microwave background blackbody spectrum
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+  - U39
+- id: BB-157
+  name: CMB acoustic peaks
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-158
+  name: CMB temperature anisotropy angular power spectrum
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-159
+  name: CMB polarization E and B modes
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+- id: BB-160
+  name: Sachs–Wolfe effect and ISW
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+- id: BB-161
+  name: Baryon acoustic oscillations
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-162
+  name: Linear perturbation theory, Jeans instability
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+  - U58
+- id: BB-163
+  name: Matter power spectrum and transfer function
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-164
+  name: Growth of structure and growth factor
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+- id: BB-165
+  name: Press–Schechter and halo mass function
+  area: cosmology
+  tier: B
+  grade: gap
+  where: []
+  suggest: L09
+  note: Halos named but Press–Schechter and halo mass function absent
+- id: BB-166
+  name: 'Dark matter evidence: rotation curves, bullet cluster'
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-167
+  name: Dark matter relic density (WIMP miracle)
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+  - U60
+- id: BB-168
+  name: Type Ia supernovae and accelerating expansion
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U59
+- id: BB-169
+  name: Weak lensing and cosmic shear
+  area: cosmology
+  tier: B
+  grade: gap
+  where: []
+  suggest: L09
+  note: Weak lensing and cosmic shear as cosmological probe absent
+- id: BB-170
+  name: N-body simulations of structure formation
+  area: cosmology
+  tier: B
+  grade: gap
+  where: []
+  suggest: L09
+  note: Cosmological N-body simulations not taught
+- id: BB-171
+  name: Reionization and 21 cm cosmology
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U60
+  - U58
+- id: BB-172
+  name: Hubble tension
+  area: cosmology
+  tier: A
+  grade: explicit
+  where:
+  - U60
+- id: BB-173
+  name: Baryogenesis and matter-antimatter asymmetry
+  area: cosmology
+  tier: B
+  grade: explicit
+  where:
+  - U59
+- id: BB-174
+  name: Cosmological gravitational waves and primordial black holes
+  area: cosmology
+  tier: B
+  grade: gap
+  where: []
+  suggest: L09
+  note: Stochastic GW background and primordial black holes absent
+- id: BB-175
+  name: Stellar structure equations
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-176
+  name: Hydrostatic equilibrium
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-177
+  name: 'Equations of state: ideal, degenerate, radiation pressure'
+  area: astro
+  tier: A
+  grade: implied
+  where:
+  - U58
+  - U39
+- id: BB-178
+  name: 'Stellar nuclear burning: pp chain and CNO cycle'
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U52
+  - U58
+- id: BB-179
+  name: Opacity and radiative transfer in stars
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-180
+  name: Convection and mixing length theory
+  area: astro
+  tier: B
+  grade: implied
+  where:
+  - U58
+- id: BB-181
+  name: Hertzsprung–Russell diagram and main sequence
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-182
+  name: Stellar evolution tracks and mass-luminosity relation
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-183
+  name: Eddington luminosity
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-184
+  name: Virial theorem for self-gravitating systems
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U11
+- id: BB-185
+  name: Jeans mass and star formation
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-186
+  name: White dwarfs and the Chandrasekhar limit
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U39
+- id: BB-187
+  name: Neutron stars and pulsars
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-188
+  name: Supernovae core collapse and thermonuclear
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-189
+  name: Black hole accretion disks and shakura-Sunyaev
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: Accretion/Eddington present; Shakura–Sunyaev thin disks absent
+- id: BB-190
+  name: Active galactic nuclei and quasars
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: AGN and quasars not taught
+- id: BB-191
+  name: Radiative transfer equation and opacity
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-192
+  name: Blackbody radiation and Planck/Wien/Stefan–Boltzmann in astrophysics
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U39
+- id: BB-193
+  name: Synchrotron radiation
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+  - U22
+- id: BB-194
+  name: Bremsstrahlung and inverse Compton scattering
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U22
+  - U58
+- id: BB-195
+  name: Spectral line formation and Einstein coefficients
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U36
+- id: BB-196
+  name: Doppler shift and radial velocity method
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+  - U08
+- id: BB-197
+  name: 'Exoplanet detection: transit and radial velocity'
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U58
+- id: BB-198
+  name: Galaxy rotation curves and Tully–Fisher
+  area: astro
+  tier: A
+  grade: gap
+  where: []
+  suggest: U59
+  note: Rotation curves present; Tully–Fisher relation not named
+- id: BB-199
+  name: Galactic structure and Milky Way dynamics
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: Galactic structure and Milky Way dynamics absent
+- id: BB-200
+  name: Dynamical friction and relaxation time
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: Dynamical friction and relaxation time absent
+- id: BB-201
+  name: Interstellar medium phases and HII regions
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: ISM phases and HII regions absent
+- id: BB-202
+  name: Cosmic rays and Fermi acceleration
+  area: astro
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-203
+  name: Gamma-ray bursts and fireballs
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: Gamma-ray bursts and fireball model absent
+- id: BB-204
+  name: 'Gravitational wave sources: compact binaries'
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U56
+- id: BB-205
+  name: Solar physics and helioseismology
+  area: astro
+  tier: B
+  grade: explicit
+  where:
+  - U58
+- id: BB-206
+  name: Magnetohydrodynamics in astrophysical settings, dynamos
+  area: astro
+  tier: B
+  grade: explicit
+  where:
+  - U57
+- id: BB-207
+  name: Bondi accretion and Bondi–Hoyle
+  area: astro
+  tier: B
+  grade: gap
+  where: []
+  suggest: L08
+  note: Bondi and Bondi–Hoyle accretion absent
+- id: BB-208
+  name: Astronomical coordinates, magnitudes, and photometry
+  area: astro
+  tier: A
+  grade: gap
+  where: []
+  suggest: U58
+  note: Astronomical coordinates, magnitudes and photometry not taught
+- id: BB-209
+  name: Telescope optics and diffraction limit
+  area: astro
+  tier: A
+  grade: explicit
+  where:
+  - U21
+- id: BB-210
+  name: Crystal lattices, Bravais lattices, reciprocal lattice
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-211
+  name: X-ray, neutron diffraction and structure factor
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-212
+  name: Bloch theorem
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-213
+  name: Nearly free electron model and band gaps
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-214
+  name: Tight-binding model
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-215
+  name: Band structure, Fermi surface
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-216
+  name: Effective mass and holes
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-217
+  name: Drude and Sommerfeld models of metals
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-218
+  name: Boltzmann transport equation in solids
+  area: condensed
+  tier: A
+  grade: implied
+  where:
+  - U41
+  - U27
+- id: BB-219
+  name: 'Phonons: lattice vibrations and dispersions'
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-220
+  name: Debye and Einstein models of specific heat
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U39
+  - U24
+- id: BB-221
+  name: Anharmonic effects and thermal expansion
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: Anharmonic lattice effects and thermal expansion absent
+- id: BB-222
+  name: 'Semiconductors: doping, p-n junction'
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U41
+- id: BB-223
+  name: Transistors and device physics
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U41
+- id: BB-224
+  name: Optical properties of solids, excitons
+  area: condensed
+  tier: B
+  grade: implied
+  where:
+  - U41
+- id: BB-225
+  name: Dielectric function and plasmons
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U20
+  - U42
+- id: BB-226
+  name: de Haas–van Alphen and Shubnikov–de Haas
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: de Haas–van Alphen and Shubnikov–de Haas oscillations absent
+- id: BB-227
+  name: Landau levels and Landau diamagnetism
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U33
+- id: BB-228
+  name: Integer quantum Hall effect
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-229
+  name: Fractional quantum Hall effect and Laughlin state
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-230
+  name: Berry phase and Berry curvature
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+  - U34
+- id: BB-231
+  name: TKNN invariant and Chern number
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-232
+  name: Topological insulators
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-233
+  name: Dirac and Weyl semimetals
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U44
+- id: BB-234
+  name: Graphene band structure
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-235
+  name: Second quantization for many-body systems
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U42
+- id: BB-236
+  name: Hartree–Fock approximation
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U42
+- id: BB-237
+  name: Density functional theory (Hohenberg–Kohn)
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-238
+  name: Landau Fermi liquid theory
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U42
+- id: BB-239
+  name: Green's functions in many-body theory
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U42
+- id: BB-240
+  name: Feynman diagrams at finite temperature
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L01
+  note: Finite-temperature (Matsubara) diagrammatics absent
+- id: BB-241
+  name: Random phase approximation and screening
+  area: condensed
+  tier: A
+  grade: implied
+  where:
+  - U42
+- id: BB-242
+  name: Thomas–Fermi screening
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U42
+- id: BB-243
+  name: Kondo effect
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U43
+- id: BB-244
+  name: Anderson localization
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U44
+- id: BB-245
+  name: Mesoscopic transport and Landauer formula
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U44
+- id: BB-246
+  name: Weak localization
+  area: condensed
+  tier: B
+  grade: implied
+  where:
+  - U44
+- id: BB-247
+  name: Superconductivity phenomenology and Meissner effect
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-248
+  name: London equations
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-249
+  name: BCS theory and gap equation
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-250
+  name: Cooper pairing
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-251
+  name: Ginzburg–Landau theory of superconductors
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-252
+  name: Josephson effect and SQUIDs
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-253
+  name: Type-II superconductors and vortices
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-254
+  name: High-Tc cuprates
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U43
+- id: BB-255
+  name: Bose–Einstein condensation and superfluid helium
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U39
+  - U43
+- id: BB-256
+  name: Gross–Pitaevskii equation
+  area: condensed
+  tier: B
+  grade: gap
+  where: []
+  suggest: L02
+  note: Gross–Pitaevskii equation not named
+- id: BB-257
+  name: Two-fluid model and Landau criterion
+  area: condensed
+  tier: B
+  grade: explicit
+  where:
+  - U43
+  - U42
+- id: BB-258
+  name: 'Magnetism: Heisenberg model and exchange'
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-259
+  name: Spin waves and magnons
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U43
+- id: BB-260
+  name: Ising model and mean field theory
+  area: condensed
+  tier: A
+  grade: explicit
+  where:
+  - U40

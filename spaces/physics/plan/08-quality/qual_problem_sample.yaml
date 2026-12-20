@@ -1,0 +1,884 @@
+compiled: '2026-12-20'
+sources_opened:
+- https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+- https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+- https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+- https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+- https://www.physics.uci.edu/sites/default/files/Fall_2022.pdf
+- https://www.physics.uci.edu/sites/default/files/Spring_2023.pdf
+- https://www.umdphysics.umd.edu/images/Qual_Exam/Spring_21_qual_part_I.pdf
+- https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+- https://www.niu.edu/spmartin/PhDexams
+- https://www.stonybrook.edu/physics/graduate/resources/CompsArchive-1.html
+problems:
+- id: QP-01
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2000 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A bead slides on a hoop spinning about a vertical diameter. Find equilibrium angles, the critical
+    spin rate for the bifurcation, and the small-oscillation frequency about the stable point.
+  techniques:
+  - Lagrangian in rotating constraint
+  - effective potential and stability
+  - small oscillations
+  difficulty: 1
+- id: QP-02
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2009 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A particle moves in a central force that is attractive and exponentially screened. Find whether
+    a circular orbit is stable and its radial oscillation frequency, then derive a scattering cross section.
+  techniques:
+  - effective potential
+  - stability of circular orbit
+  - classical scattering cross section
+  difficulty: 2
+- id: QP-03
+  area: classical mechanics
+  source: Columbia physics qual 2019, sec. 1
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Compare the speed at which a rope leaves a table edge when it starts stretched out versus when
+    it starts as a heap, and prove which is faster.
+  techniques:
+  - energy conservation
+  - variable-length chain dynamics
+  - inequality argument
+  difficulty: 2
+- id: QP-04
+  area: classical mechanics
+  source: Columbia physics qual 2019, sec. 1
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Estimate how many rotations a car makes when driven off a cliff, in terms of drop height, horizontal
+    range and car length.
+  techniques:
+  - projectile fall time
+  - rotational kinematics
+  - order-of-magnitude estimation
+  difficulty: 1
+- id: QP-05
+  area: classical mechanics
+  source: Columbia physics qual 2016, sec. 1
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: A putty ball hits a rod carrying two masses. Find the angular speed after the collision, the
+    kinetic-energy ratio, and how far the system swings before momentarily stopping.
+  techniques:
+  - angular momentum conservation in inelastic collision
+  - moment of inertia
+  - energy conservation
+  difficulty: 1
+- id: QP-06
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2002 spring, 2007 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A block slides on a wedge that is itself free to move on a frictionless floor. Obtain the equations
+    of motion, including constraint forces, using Lagrange multipliers.
+  techniques:
+  - Lagrangian with constraint
+  - Lagrange multipliers
+  - momentum conservation
+  difficulty: 2
+- id: QP-07
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2008 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Describe rigid-body rotation with Euler angles, derive Euler's equations, solve free motion
+    of a symmetric top, and estimate the wobble period of the Earth.
+  techniques:
+  - Euler's equations
+  - free precession of symmetric top
+  - moment-of-inertia ratio
+  difficulty: 3
+- id: QP-08
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 1996 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A pendulum is at latitude theta on the rotating Earth. Write exact and approximate equations
+    of motion, solve for the precession of the swing plane, and construct the Lagrangian and Hamiltonian.
+  techniques:
+  - rotating-frame Coriolis force
+  - small oscillations
+  - Lagrangian/Hamiltonian in rotating frame
+  difficulty: 3
+- id: QP-09
+  area: classical mechanics
+  source: UC Irvine qualifying exam Fall 2018
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: Compute the inertia tensor of a uniform cube about a corner with edges along the axes, and
+    the angular momentum for two given angular-velocity directions.
+  techniques:
+  - inertia tensor integrals
+  - angular momentum L = I omega
+  - non-principal axes
+  difficulty: 2
+- id: QP-10
+  area: classical mechanics
+  source: UC Irvine qualifying exam Fall 2018
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: For a charged particle in scalar and vector potentials, derive the velocity-dependent potential,
+    Lagrangian, canonical momenta and Hamiltonian, verify Hamilton's equations, and say whether H equals
+    the energy.
+  techniques:
+  - velocity-dependent potential
+  - Legendre transform
+  - Hamilton's equations
+  difficulty: 2
+- id: QP-11
+  area: classical mechanics
+  source: Univ. of Maryland physics qualifier Spring 2018, Part I
+  url: https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+  from_memory: false
+  summary: A mass approaches a star with given speed and impact parameter. Show motion is planar, reduce
+    to a radial problem, find the impact parameter below which it hits the star, and compare capture and
+    geometric cross sections.
+  techniques:
+  - angular momentum conservation
+  - effective potential
+  - gravitational focusing cross section
+  difficulty: 2
+- id: QP-12
+  area: classical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2001 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: 'A string with position-dependent density and fixed tension: derive the Lagrangian, wave equation,
+    Hamiltonian density and energy flux, and reflection/transmission at a density step.'
+  techniques:
+  - continuum Lagrangian
+  - wave equation
+  - reflection and transmission at interface
+  difficulty: 3
+- id: QP-13
+  area: classical mechanics
+  source: UC Irvine qualifying exam Spring 2023
+  url: https://www.physics.uci.edu/sites/default/files/Spring_2023.pdf
+  from_memory: false
+  summary: 'Two spring-coupled masses and a hanging mass over a pulley: find potential, Lagrangian, momenta,
+    Hamiltonian, Hamilton''s equations, identify the conserved momentum, and solve the motion and oscillation
+    frequency.'
+  techniques:
+  - Lagrangian with pulley constraint
+  - cyclic coordinate
+  - small oscillations
+  difficulty: 2
+- id: QP-14
+  area: classical mechanics
+  source: Columbia physics qual 2016, sec. 1
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: 'A mass-spring system with damping and a driving force: write the equation of motion, check
+    it is underdamped, find the decay time to lose 99.9% of the energy, and resonance frequency and amplitude.'
+  techniques:
+  - damped driven oscillator
+  - quality factor / decay time
+  - resonance
+  difficulty: 1
+- id: QP-15
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam 2000 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A sheet carries a cosine-modulated surface charge. Find the potential on both sides and check
+    the long-wavelength limit.
+  techniques:
+  - Fourier decomposition
+  - Laplace equation with boundary conditions
+  - limit check
+  difficulty: 1
+- id: QP-16
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam 1999 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A charged pendulum bob swings near a grounded conducting plane with gravity neglected. Find
+    the small-oscillation frequency.
+  techniques:
+  - method of images
+  - force from image charge
+  - small oscillations
+  difficulty: 2
+- id: QP-17
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam 2000 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: 'A U-shaped electromagnet with an air gap: find fields in the core and gap, stored energy,
+    the work at constant current, and the lifting force.'
+  techniques:
+  - Ampere's law with magnetic circuit
+  - magnetic energy
+  - force from energy derivative
+  difficulty: 1
+- id: QP-18
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find the refractive index of a medium of charged oscillators with and without a static magnetic
+    field, plasma frequency, circular-polarization modes in a magnetized ionosphere and the resulting
+    Faraday rotation.
+  techniques:
+  - Lorentz oscillator model
+  - plasma dispersion
+  - circular polarization modes
+  - Faraday rotation
+  difficulty: 3
+- id: QP-19
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find the TM mode fields of a rectangular waveguide from the wave equation for the longitudinal
+    field, and the cutoff frequencies.
+  techniques:
+  - waveguide modes
+  - separation of variables
+  - boundary conditions on conductors
+  - cutoff frequency
+  difficulty: 2
+- id: QP-20
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: State boundary conditions at a dielectric interface and derive reflection and transmission,
+    the Brewster angle for given indices, and coefficients at oblique incidence.
+  techniques:
+  - Fresnel relations
+  - boundary conditions
+  - Brewster angle
+  difficulty: 1
+- id: QP-21
+  area: electromagnetism
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find the fields of a uniformly moving point charge from retarded potentials in present-position
+    form, relativistic corrections, radiation intensity, and radiation from circular motion.
+  techniques:
+  - Lienard-Wiechert potentials
+  - retarded time
+  - relativistic radiation
+  difficulty: 3
+- id: QP-22
+  area: electromagnetism
+  source: Univ. of Maryland physics qualifier Spring 2021, Part I
+  url: https://www.umdphysics.umd.edu/images/Qual_Exam/Spring_21_qual_part_I.pdf
+  from_memory: false
+  summary: A parallel-plate waveguide models ELF propagation between Earth and ionosphere. Find TE and
+    TM modes, dispersion and cutoff, arrival-time delay of frequency components, and check the perfect-conductor
+    assumption via skin depth.
+  techniques:
+  - waveguide modes
+  - group velocity dispersion
+  - skin depth estimate
+  difficulty: 2
+- id: QP-23
+  area: electromagnetism
+  source: Univ. of Maryland physics qualifier Spring 2018, Part I
+  url: https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+  from_memory: false
+  summary: A conducting sphere with surface charge spins about an axis. Give surface current, solve for
+    B via a magnetic scalar potential with boundary conditions, sketch field lines, and estimate the central
+    field.
+  techniques:
+  - surface current density
+  - magnetic scalar potential
+  - Legendre expansion
+  - boundary conditions
+  difficulty: 2
+- id: QP-24
+  area: electromagnetism
+  source: Univ. of Maryland physics qualifier Spring 2018, Part I
+  url: https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+  from_memory: false
+  summary: 'Analyze a Fabry-Perot cavity: round-trip phase, transmission from multiple-beam interference,
+    resonance condition, Q factor, then bistable response when the resonance shifts with intensity.'
+  techniques:
+  - multiple-beam interference
+  - energy conservation at mirrors
+  - resonance width and Q
+  - nonlinear bistability
+  difficulty: 3
+- id: QP-25
+  area: electromagnetism
+  source: UC Irvine qualifying exam Fall 2018
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: A linear antenna carries a piecewise sinusoidal-in-time current. Find the lowest-order radiation
+    pattern at low frequency.
+  techniques:
+  - dipole radiation
+  - continuity equation
+  - angular radiation pattern
+  difficulty: 2
+- id: QP-26
+  area: electromagnetism
+  source: Columbia physics qual 2019, sec. 2
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: A charged cylinder sits between grounded plates with given surface potential; find the potential
+    outside the cylinder.
+  techniques:
+  - separation of variables in cylindrical coordinates
+  - modified Bessel functions
+  - boundary matching
+  difficulty: 3
+- id: QP-27
+  area: electromagnetism
+  source: Columbia physics qual 2019, sec. 2
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: A conducting bar rotates in a uniform magnetic field; find the current, Ohmic loss, and compare
+    with the mechanical work needed.
+  techniques:
+  - motional EMF
+  - Ohm's law
+  - power balance
+  difficulty: 1
+- id: QP-28
+  area: electromagnetism
+  source: Columbia physics qual 2016, sec. 2
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: A small ring moves near a current loop; find the induced current in the ring and the force
+    needed to keep constant speed.
+  techniques:
+  - flux through small loop
+  - Faraday and Lenz
+  - mutual inductance
+  difficulty: 2
+- id: QP-29
+  area: electromagnetism
+  source: Columbia physics qual 2016, sec. 2
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: Find the maximum current in a long solenoid before the wire breaks given a tension limit.
+  techniques:
+  - magnetic pressure
+  - force balance on windings
+  difficulty: 1
+- id: QP-30
+  area: electromagnetism
+  source: UC Irvine qualifying exam Fall 2022
+  url: https://www.physics.uci.edu/sites/default/files/Fall_2022.pdf
+  from_memory: false
+  summary: A charged particle enters a slab region of uniform magnetic field and then travels to a screen;
+    find where it hits and the velocity that prevents it hitting.
+  techniques:
+  - Lorentz force
+  - circular motion geometry
+  - trajectory matching
+  difficulty: 1
+- id: QP-31
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: A charged oscillator sits in a uniform electric field. Write the Hamiltonian, complete the
+    square with a coordinate shift, and obtain the energy levels.
+  techniques:
+  - harmonic oscillator
+  - coordinate shift
+  - energy spectrum
+  difficulty: 1
+- id: QP-32
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find Clebsch-Gordan coefficients for two spin-1 states combining to total m=0 and check an
+    eigenstate of J squared.
+  techniques:
+  - angular momentum addition
+  - Clebsch-Gordan coefficients
+  - raising and lowering operators
+  difficulty: 2
+- id: QP-33
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Estimate tunneling out of a metal through a triangular barrier using WKB and find the field
+    needed for substantial emission.
+  techniques:
+  - WKB approximation
+  - tunneling probability
+  - order-of-magnitude estimate
+  difficulty: 2
+- id: QP-34
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find first- and second-order Stark shifts of the hydrogen ground state and the mixing within
+    n=2 in an electric field, including lifetimes.
+  techniques:
+  - degenerate perturbation theory
+  - hydrogen wavefunctions
+  - parity selection rules
+  - second-order perturbation
+  difficulty: 3
+- id: QP-35
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: For an S dot I interaction find the allowed total angular momentum values and the hyperfine
+    energy splitting.
+  techniques:
+  - angular momentum addition
+  - S.I = (F^2-S^2-I^2)/2
+  difficulty: 1
+- id: QP-36
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Show properties of the time-reversal operator (anti-unitary), its action on momentum and angular-momentum
+    states, and the implications for permanent electric dipole moments.
+  techniques:
+  - anti-unitary operators
+  - time-reversal symmetry
+  - Kramers degeneracy / selection rule
+  difficulty: 3
+- id: QP-37
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: 'A three-spin chain with a Heisenberg-type Hamiltonian: find matrix elements, energies, rotational
+    classification, level diagram and permutation symmetry.'
+  techniques:
+  - Heisenberg exchange Hamiltonian
+  - total spin multiplets
+  - permutation symmetry
+  difficulty: 3
+- id: QP-38
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find transmission through a delta-function barrier, a truncated-box variant, and whether the
+    mean energy outside changes in time.
+  techniques:
+  - delta potential matching
+  - transmission coefficient
+  - time-dependent expectation values
+  difficulty: 1
+- id: QP-39
+  area: quantum mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam year not shown)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Using antisymmetry of a two-electron wavefunction, compute the mean-square separation for same-spin
+    versus opposite-spin electrons in a model helium atom.
+  techniques:
+  - Pauli exclusion/exchange
+  - symmetrized wavefunctions
+  - expectation values
+  difficulty: 2
+- id: QP-40
+  area: quantum mechanics
+  source: Columbia physics qual 2019, sec. 3
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Use a Gaussian trial function to estimate and bound the ground-state energy of an attractive
+    delta-function well.
+  techniques:
+  - variational method
+  - Gaussian integrals
+  difficulty: 2
+- id: QP-41
+  area: quantum mechanics
+  source: Columbia physics qual 2019, sec. 3
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Evolve a free Gaussian wavepacket, repeat with a linear gravitational potential, and explain
+    why replacing t with t minus i gives another solution and where the density peaks.
+  techniques:
+  - Gaussian ansatz in Schroedinger equation
+  - wavepacket spreading
+  - symmetry of the equation
+  difficulty: 3
+- id: QP-42
+  area: quantum mechanics
+  source: Columbia physics qual 2016, sec. 3
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: Find the fractional hydrogen ground-state energy shift from a finite-size uniformly charged
+    proton, and how it changes for a muon.
+  techniques:
+  - first-order perturbation theory
+  - expansion in R/a0
+  - hydrogen ground state
+  difficulty: 2
+- id: QP-43
+  area: quantum mechanics
+  source: Columbia physics qual 2016, sec. 3
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: For a 2D isotropic oscillator find spectrum and degeneracies, write angular momentum with ladder
+    operators, and construct a basis diagonalizing it.
+  techniques:
+  - ladder operators
+  - circular basis
+  - degeneracy
+  difficulty: 2
+- id: QP-44
+  area: quantum mechanics
+  source: UC Irvine qualifying exam Spring 2018 (in Fall 2018 file)
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: For a harmonic oscillator with a quartic term, find first- and second-order ground-state energy
+    shifts and a variational estimate with a Gaussian trial function.
+  techniques:
+  - perturbation theory
+  - variational method
+  - Gaussian integrals
+  difficulty: 2
+- id: QP-45
+  area: quantum mechanics
+  source: UC Irvine qualifying exam Spring 2018 (in Fall 2018 file)
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: An infinite square well is suddenly widened; find the probabilities of finding the particle
+    in the new ground and first-excited states.
+  techniques:
+  - sudden approximation
+  - overlap integrals
+  - infinite well eigenfunctions
+  difficulty: 1
+- id: QP-46
+  area: quantum mechanics
+  source: UC Irvine qualifying exam Fall 2022
+  url: https://www.physics.uci.edu/sites/default/files/Fall_2022.pdf
+  from_memory: false
+  summary: A slow particle scatters off a finite square well; find the differential cross section at two
+    angles and explain near-isotropy.
+  techniques:
+  - Born approximation
+  - Fourier transform of potential
+  - low-energy s-wave scattering
+  difficulty: 2
+- id: QP-47
+  area: quantum mechanics
+  source: UC Irvine qualifying exam Spring 2023
+  url: https://www.physics.uci.edu/sites/default/files/Spring_2023.pdf
+  from_memory: false
+  summary: A spin-1 particle evolves under a Hamiltonian proportional to S_x; find the state at time t
+    and the probability of ending in m=-1.
+  techniques:
+  - spin-1 matrices
+  - diagonalization
+  - time evolution
+  difficulty: 1
+- id: QP-48
+  area: quantum mechanics
+  source: UC Irvine qualifying exam Spring 2023
+  url: https://www.physics.uci.edu/sites/default/files/Spring_2023.pdf
+  from_memory: false
+  summary: A charged oscillator gets a static field perturbation switched on with exponential decay; find
+    lowest-order transition probabilities from the ground state.
+  techniques:
+  - first-order time-dependent perturbation theory
+  - ladder-operator matrix elements
+  difficulty: 2
+- id: QP-49
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2006 spring, 2010 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: 'Treat ideal bosons: grand partition function, chemical potential versus temperature, condensation
+    temperature, low-T pressure, and condensation in 1, 2 and 3 dimensions.'
+  techniques:
+  - grand canonical ensemble
+  - Bose integrals / polylog
+  - density of states
+  - BEC criterion
+  difficulty: 2
+- id: QP-50
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2000 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Compute the partition function of 1D hard rods, find the excluded-length correction and the
+    equation of state versus an ideal gas.
+  techniques:
+  - configurational integral
+  - change of variables for excluded volume
+  - Stirling approximation
+  difficulty: 3
+- id: QP-51
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2008 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Find the grand partition function of electrons in Landau levels, the high-temperature expansion,
+    and the diamagnetic susceptibility and its coefficient.
+  techniques:
+  - Landau levels
+  - grand canonical ensemble
+  - high-T expansion
+  - susceptibility from free energy
+  difficulty: 3
+- id: QP-52
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2009 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: For a degenerate Fermi gas find ground-state energy and heat capacity, derive the white-dwarf
+    mass-radius relation by energy minimization, and the maximum mass relative to the Sun.
+  techniques:
+  - degenerate Fermi gas
+  - energy minimization
+  - ultrarelativistic limit
+  - Chandrasekhar mass scaling
+  difficulty: 3
+- id: QP-53
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 1998 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: Describe low-temperature heat capacity of copper, nuclear-spin magnetization and entropy, and
+    the final temperature after adiabatic demagnetization.
+  techniques:
+  - two-level paramagnet statistics
+  - entropy as function of B/T
+  - adiabatic demagnetization
+  difficulty: 2
+- id: QP-54
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2008 autumn)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: State the phase-equilibrium condition, derive the Clausius-Clapeyron slope, explain the ice-water
+    sign, and obtain the vapor-pressure form ln P = A - B/T.
+  techniques:
+  - equal chemical potentials
+  - Clausius-Clapeyron
+  - ideal-gas vapor approximation
+  difficulty: 1
+- id: QP-55
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Washington PhD qualifying problems collection (exam 2002 spring)
+  url: https://phys.washington.edu/sites/phys/files/documents/grad/phd_qualprobs.pdf
+  from_memory: false
+  summary: For a photon gas show pressure scales as T^4, u = 3p, and derive p = aT^4.
+  techniques:
+  - thermodynamic identities
+  - Maxwell relation
+  - radiation density of states
+  difficulty: 1
+- id: QP-56
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Maryland physics qualifier Spring 2021, Part I
+  url: https://www.umdphysics.umd.edu/images/Qual_Exam/Spring_21_qual_part_I.pdf
+  from_memory: false
+  summary: 'An ideal gas on each side of a piston in a bent tube: find restoring force and frequency,
+    the temperature at which it vanishes, new equilibrium angles below it, stability and a magnetic analogy.'
+  techniques:
+  - force balance
+  - Taylor expansion with symmetry
+  - Landau symmetry-breaking analysis
+  difficulty: 3
+- id: QP-57
+  area: thermodynamics/statistical mechanics
+  source: Univ. of Maryland physics qualifier Spring 2018, Part I
+  url: https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+  from_memory: false
+  summary: 'Analyze an Otto cycle with an ideal diatomic gas: adiabatic exponent, p-V and T-S paths, efficiency
+    from corner temperatures and compression ratio, and why it is below Carnot.'
+  techniques:
+  - adiabatic relations
+  - cycle efficiency
+  - T-S diagram
+  difficulty: 1
+- id: QP-58
+  area: thermodynamics/statistical mechanics
+  source: Columbia physics qual 2019, sec. 5
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: For an ultra-relativistic gas use dimensional analysis for thermal energy, derive C_V/U, F/U
+    and PV/U, and the temperature change under adiabatic compression.
+  techniques:
+  - dimensional analysis
+  - thermodynamic identities
+  - adiabatic relation for E=pc gas
+  difficulty: 2
+- id: QP-59
+  area: thermodynamics/statistical mechanics
+  source: Columbia physics qual 2019, sec. 5
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: 'Two gas containers are connected: find final pressure and entropy, and how the answers change
+    if both hold the same gas.'
+  techniques:
+  - ideal-gas mixing entropy
+  - Sackur-Tetrode / Gibbs paradox
+  difficulty: 1
+- id: QP-60
+  area: thermodynamics/statistical mechanics
+  source: Columbia physics qual 2019, sec. 5
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: For a two-dimensional gas with linear dispersion find the BEC temperature, heat capacity below
+    it, and behavior of dN/d mu near it.
+  techniques:
+  - density of states in 2D linear dispersion
+  - Bose integrals
+  - grand canonical ensemble
+  difficulty: 2
+- id: QP-61
+  area: thermodynamics/statistical mechanics
+  source: UC Irvine qualifying exam Fall 2022
+  url: https://www.physics.uci.edu/sites/default/files/Fall_2022.pdf
+  from_memory: false
+  summary: Count phase-space volume for N ideal-gas particles using the d-dimensional sphere volume, derive
+    entropy with Stirling, and the equation of state.
+  techniques:
+  - microcanonical phase-space counting
+  - Stirling approximation
+  - thermodynamic derivatives
+  difficulty: 2
+- id: QP-62
+  area: thermodynamics/statistical mechanics
+  source: UC Irvine qualifying exam Fall 2018
+  url: https://www.physics.uci.edu/sites/default/files/Qualifying-Exam-Fall-2018.pdf
+  from_memory: false
+  summary: Derive Planck's law in two spatial dimensions, the Stefan-Boltzmann analog, and compare temperature
+    scaling with 3D.
+  techniques:
+  - Bose-Einstein statistics
+  - 2D density of states
+  - polylog/zeta integral
+  difficulty: 2
+- id: QP-63
+  area: general/modern
+  source: Columbia physics qual 2019, sec. 4
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: A ship fires a laser while accelerating away; find lab-frame laser frequency and power, ship
+    mass when it stops, and proper time to stop.
+  techniques:
+  - relativistic Doppler shift
+  - photon recoil momentum balance
+  - rocket equation
+  difficulty: 3
+- id: QP-64
+  area: general/modern
+  source: Columbia physics qual 2019, sec. 4
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Find threshold proton energy for neutral pion production on a stationary neutron and the photon
+    energy from pion decay.
+  techniques:
+  - four-momentum conservation
+  - invariant mass threshold
+  - decay kinematics
+  difficulty: 2
+- id: QP-65
+  area: general/modern
+  source: Columbia physics qual 2019, sec. 4
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: For an electron in a weak periodic potential show the Bloch form of the wavefunction and find
+    the energy-oscillation frequency in the first band under an applied field.
+  techniques:
+  - Bloch's theorem
+  - nearly free electron model
+  - semiclassical dynamics / Bloch oscillation
+  difficulty: 2
+- id: QP-66
+  area: general/modern
+  source: Columbia physics qual 2019, sec. 6
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Estimate the Sun's mass, radius, interior pressure and temperature, typical proton energy and
+    the p-p Coulomb barrier, and explain how fusion proceeds.
+  techniques:
+  - Fermi estimates
+  - hydrostatic equilibrium
+  - quantum tunneling
+  difficulty: 2
+- id: QP-67
+  area: general/modern
+  source: Columbia physics qual 2016, sec. 6
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: For a given nucleon density find the Fermi momentum, then the energy spread from Fermi motion
+    in heavy-ion collisions at two collider energies.
+  techniques:
+  - Fermi gas model
+  - relativistic kinematics
+  - nuclear density
+  difficulty: 2
+- id: QP-68
+  area: general/modern
+  source: Columbia physics qual 2016, sec. 6
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: From flat galactic rotation curves infer the dark-matter density profile and total mass, and
+    argue why Standard Model particles are unlikely candidates.
+  techniques:
+  - circular orbit enclosed mass
+  - isothermal halo profile
+  - astrophysical estimation
+  difficulty: 2
+- id: QP-69
+  area: general/modern
+  source: Columbia physics qual 2016, sec. 6
+  url: https://www.physics.columbia.edu/sites/default/files/content/2016.QualExam.pdf
+  from_memory: false
+  summary: Find the maximum background pressure so that adsorbed gas on a surface stays below 10% of a
+    monolayer over a given time, with a numerical estimate.
+  techniques:
+  - kinetic theory impingement rate
+  - order-of-magnitude estimation
+  - vacuum physics
+  difficulty: 1
+- id: QP-70
+  area: general/modern
+  source: Univ. of Maryland physics qualifier Spring 2021, Part I
+  url: https://www.umdphysics.umd.edu/images/Qual_Exam/Spring_21_qual_part_I.pdf
+  from_memory: false
+  summary: At an asymmetric electron-positron collider producing the Upsilon(4S), find the positron beam
+    energy for threshold, B-meson speed, and the vertex separation in rest and lab frames.
+  techniques:
+  - invariant mass threshold
+  - Lorentz boost
+  - time dilation / decay length
+  difficulty: 2
+- id: QP-71
+  area: general/modern
+  source: Univ. of Maryland physics qualifier Spring 2018, Part I
+  url: https://www.umdphysics.umd.edu/images/pdfs/grad/qual18S_partI.pdf
+  from_memory: false
+  summary: Derive the Compton formula using four-momenta in the lab and centre-of-mass frames, and explain
+    why the effect needed X-ray diffraction to be seen.
+  techniques:
+  - four-vectors
+  - Lorentz boost
+  - energy-momentum conservation
+  difficulty: 1
+- id: QP-72
+  area: general/modern
+  source: Columbia physics qual 2019, sec. 6
+  url: https://www.physics.columbia.edu/sites/default/files/content/2019.QualExam.pdf
+  from_memory: false
+  summary: Estimate electronic, vibrational and rotational transition energies of a diatomic molecule,
+    order them, and identify the EM spectral bands.
+  techniques:
+  - Born-Oppenheimer scaling with mass
+  - atomic energy scales
+  - spectral regions
+  difficulty: 2

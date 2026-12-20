@@ -1,0 +1,1349 @@
+items:
+- id: BC-001
+  name: Newton's laws
+  area: mechanics
+  grade: explicit
+  where:
+  - U03
+- id: BC-002
+  name: Inertial frames and Galilean relativity
+  area: mechanics
+  grade: explicit
+  where:
+  - U03
+- id: BC-003
+  name: Projectile motion with air resistance
+  area: mechanics
+  grade: explicit
+  where:
+  - U03
+- id: BC-004
+  name: Work-energy theorem
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-005
+  name: Conservative forces and potential energy
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-006
+  name: Energy conservation in one dimension
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-007
+  name: Momentum conservation and collisions
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-008
+  name: Elastic and inelastic collisions
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-009
+  name: Center of mass and two-body reduction
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+  - U06
+- id: BC-010
+  name: Variable-mass systems and rocket equation
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-011
+  name: Angular momentum and torque
+  area: mechanics
+  grade: explicit
+  where:
+  - U04
+- id: BC-012
+  name: Central force motion
+  area: mechanics
+  grade: explicit
+  where:
+  - U11
+- id: BC-013
+  name: Effective potential for radial motion
+  area: mechanics
+  grade: explicit
+  where:
+  - U06
+- id: BC-014
+  name: Kepler's laws
+  area: mechanics
+  grade: explicit
+  where:
+  - U06
+- id: BC-015
+  name: Orbit equation and conic sections
+  area: mechanics
+  grade: explicit
+  where:
+  - U06
+- id: BC-016
+  name: Kepler problem and Laplace-Runge-Lenz vector
+  area: mechanics
+  grade: explicit
+  where:
+  - U11
+- id: BC-017
+  name: Rutherford scattering and cross section
+  area: mechanics
+  grade: explicit
+  where:
+  - U06
+  - U11
+- id: BC-018
+  name: Classical scattering by central potentials
+  area: mechanics
+  grade: explicit
+  where:
+  - U11
+- id: BC-019
+  name: Non-inertial frames and fictitious forces
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-020
+  name: Coriolis force and Foucault pendulum
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-021
+  name: Simple harmonic oscillator
+  area: mechanics
+  grade: explicit
+  where:
+  - U05
+- id: BC-022
+  name: Damped oscillator
+  area: mechanics
+  grade: explicit
+  where:
+  - U05
+- id: BC-023
+  name: Driven oscillator and resonance
+  area: mechanics
+  grade: explicit
+  where:
+  - U05
+- id: BC-024
+  name: Quality factor
+  area: mechanics
+  grade: explicit
+  where:
+  - U05
+- id: BC-025
+  name: Coupled oscillators and normal modes
+  area: mechanics
+  grade: explicit
+  where:
+  - U07
+- id: BC-026
+  name: Small oscillations about equilibrium
+  area: mechanics
+  grade: explicit
+  where:
+  - U07
+  - U05
+- id: BC-027
+  name: Waves on a string and normal modes of continuous systems
+  area: mechanics
+  grade: explicit
+  where:
+  - U08
+- id: BC-028
+  name: Constraints and generalized coordinates
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-029
+  name: D'Alembert's principle
+  area: mechanics
+  grade: gap
+  where: []
+  suggest: U10
+  note: D'Alembert's principle / virtual work route to Lagrange's equations not taught.
+- id: BC-030
+  name: Principle of least action
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-031
+  name: Calculus of variations and Euler-Lagrange equation
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-032
+  name: Lagrange's equations
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-033
+  name: Lagrange multipliers for constraints
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-034
+  name: Cyclic coordinates and conserved momenta
+  area: mechanics
+  grade: explicit
+  where:
+  - U10
+- id: BC-035
+  name: Noether's theorem
+  area: mechanics
+  grade: explicit
+  where:
+  - U11
+- id: BC-036
+  name: Lagrangian for charged particle in EM field
+  area: mechanics
+  grade: explicit
+  where:
+  - U19
+- id: BC-037
+  name: Hamilton's equations
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-038
+  name: Legendre transformation
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-039
+  name: Phase space and Liouville's theorem
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-040
+  name: Poisson brackets
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-041
+  name: Canonical transformations
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-042
+  name: Generating functions
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-043
+  name: Hamilton-Jacobi equation
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-044
+  name: Action-angle variables
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-045
+  name: Adiabatic invariants
+  area: mechanics
+  grade: explicit
+  where:
+  - U12
+- id: BC-046
+  name: Canonical perturbation theory
+  area: mechanics
+  grade: gap
+  where: []
+  suggest: U14
+  note: Canonical perturbation theory (action-angle, small denominators) absent; only
+    secular-term perturbation.
+- id: BC-047
+  name: Integrability and chaos basics
+  area: mechanics
+  grade: explicit
+  where:
+  - U14
+- id: BC-048
+  name: Rigid body kinematics and rotation matrices
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-049
+  name: Inertia tensor and principal axes
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-050
+  name: Euler's equations for rigid body
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-051
+  name: Euler angles
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-052
+  name: Free rotation of symmetric top
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-053
+  name: Heavy symmetric top and precession
+  area: mechanics
+  grade: explicit
+  where:
+  - U13
+- id: BC-054
+  name: Stress and strain in elastic media
+  area: mechanics
+  grade: explicit
+  where:
+  - U41
+- id: BC-055
+  name: Fluid statics and Bernoulli's equation
+  area: mechanics
+  grade: explicit
+  where:
+  - U09
+- id: BC-056
+  name: Euler equation for ideal fluids
+  area: mechanics
+  grade: explicit
+  where:
+  - U09
+- id: BC-057
+  name: Continuity equation and incompressible flow
+  area: mechanics
+  grade: explicit
+  where:
+  - U09
+- id: BC-058
+  name: Viscosity and Navier-Stokes equation
+  area: mechanics
+  grade: explicit
+  where:
+  - U09
+- id: BC-059
+  name: Moment of inertia and parallel-axis theorem
+  area: mechanics
+  grade: implied
+  where:
+  - U04
+- id: BC-060
+  name: Rolling motion
+  area: mechanics
+  grade: gap
+  where: []
+  suggest: U04
+  note: 'Rolling without slipping: combined translation-rotation kinetic energy, friction
+    on rolling bodies.'
+- id: BC-061
+  name: Coulomb's law
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-062
+  name: Electric field and superposition
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-063
+  name: Gauss's law
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-064
+  name: Electric potential
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-065
+  name: Poisson and Laplace equations
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-066
+  name: Uniqueness theorems
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-067
+  name: Electrostatic energy and field energy density
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-068
+  name: Conductors and induced charge
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-069
+  name: Capacitance and capacitors
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-070
+  name: Method of images
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-071
+  name: Separation of variables in Cartesian coordinates
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-072
+  name: Separation of variables in spherical coordinates
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-073
+  name: Separation of variables in cylindrical coordinates
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-074
+  name: Legendre polynomials in potential problems
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-075
+  name: Green's functions for electrostatics
+  area: em
+  grade: explicit
+  where:
+  - U16
+  - U17
+- id: BC-076
+  name: Multipole expansion
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-077
+  name: Electric dipole fields and torque
+  area: em
+  grade: explicit
+  where:
+  - U16
+- id: BC-078
+  name: Polarization and bound charge
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-079
+  name: Electric displacement field D
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-080
+  name: Linear dielectrics and boundary conditions
+  area: em
+  grade: explicit
+  where:
+  - U17
+- id: BC-081
+  name: Dielectric sphere in uniform field
+  area: em
+  grade: implied
+  where:
+  - U17
+- id: BC-082
+  name: Ohm's law and resistivity
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-083
+  name: Kirchhoff's rules
+  area: em
+  grade: implied
+  where:
+  - U18
+- id: BC-084
+  name: RC RL and RLC circuits
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-085
+  name: AC circuits and impedance
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-086
+  name: Resonance and power in AC circuits
+  area: em
+  grade: implied
+  where:
+  - U18
+  - U05
+- id: BC-087
+  name: Biot-Savart law
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-088
+  name: Ampere's law
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-089
+  name: Magnetic vector potential
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-090
+  name: Magnetic dipole and multipole expansion
+  area: em
+  grade: explicit
+  where:
+  - U18
+  - U17
+- id: BC-091
+  name: Lorentz force
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-092
+  name: Charged particle motion in uniform fields
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-093
+  name: Magnetization and H field
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-094
+  name: Boundary conditions for B and H
+  area: em
+  grade: implied
+  where:
+  - U20
+  - U18
+- id: BC-095
+  name: Faraday's law of induction
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-096
+  name: Lenz's law
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-097
+  name: Self and mutual inductance
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-098
+  name: Magnetic energy
+  area: em
+  grade: explicit
+  where:
+  - U18
+- id: BC-099
+  name: Displacement current
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-100
+  name: Maxwell's equations in vacuum
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-101
+  name: Maxwell's equations in matter
+  area: em
+  grade: implied
+  where:
+  - U19
+  - U17
+  - U18
+- id: BC-102
+  name: Electromagnetic potentials and gauge freedom
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-103
+  name: Lorenz and Coulomb gauges
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-104
+  name: Retarded potentials
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-105
+  name: Liénard-Wiechert potentials
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-106
+  name: Poynting theorem and Poynting vector
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-107
+  name: Maxwell stress tensor
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-108
+  name: Electromagnetic momentum and radiation pressure
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-109
+  name: Conservation laws of electrodynamics
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-110
+  name: Plane electromagnetic waves
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-111
+  name: Wave polarization
+  area: em
+  grade: explicit
+  where:
+  - U19
+- id: BC-112
+  name: Stokes parameters and Jones calculus
+  area: em
+  grade: explicit
+  where:
+  - U21
+  - U19
+- id: BC-113
+  name: Reflection and refraction at interfaces
+  area: em
+  grade: explicit
+  where:
+  - U20
+- id: BC-114
+  name: Fresnel equations
+  area: em
+  grade: explicit
+  where:
+  - U20
+- id: BC-115
+  name: Brewster angle and total internal reflection
+  area: em
+  grade: explicit
+  where:
+  - U20
+- id: BC-116
+  name: Dispersion in dielectrics and Drude-Lorentz model
+  area: em
+  grade: explicit
+  where:
+  - U20
+- id: BC-117
+  name: Waveguides and cavity resonators
+  area: em
+  grade: explicit
+  where:
+  - U20
+- id: BC-118
+  name: Electric dipole radiation
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-119
+  name: Larmor formula
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-120
+  name: Antenna radiation patterns
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-121
+  name: Radiation from relativistic charges
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-122
+  name: Synchrotron radiation
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-123
+  name: Thomson and Rayleigh scattering
+  area: em
+  grade: explicit
+  where:
+  - U22
+- id: BC-124
+  name: Scattering of waves by small particles
+  area: em
+  grade: implied
+  where:
+  - U22
+- id: BC-125
+  name: Geometrical optics and Fermat's principle
+  area: em
+  grade: explicit
+  where:
+  - U21
+  - U10
+- id: BC-126
+  name: Thin lenses and mirrors
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-127
+  name: Young's double slit interference
+  area: em
+  grade: explicit
+  where:
+  - U08
+- id: BC-128
+  name: Thin-film interference
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-129
+  name: Michelson interferometer
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-130
+  name: Fabry-Perot interferometer
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-131
+  name: Fraunhofer diffraction by a slit
+  area: em
+  grade: explicit
+  where:
+  - U08
+  - U21
+- id: BC-132
+  name: Diffraction grating
+  area: em
+  grade: explicit
+  where:
+  - U08
+- id: BC-133
+  name: Fresnel diffraction and zone plates
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-134
+  name: Huygens-Fresnel principle and Kirchhoff diffraction
+  area: em
+  grade: implied
+  where:
+  - U21
+  - U08
+- id: BC-135
+  name: Rayleigh resolution criterion
+  area: em
+  grade: explicit
+  where:
+  - U21
+- id: BC-136
+  name: Photoelectric effect
+  area: quantum
+  grade: explicit
+  where:
+  - U28
+- id: BC-137
+  name: Blackbody radiation and Planck's law
+  area: quantum
+  grade: explicit
+  where:
+  - U28
+- id: BC-138
+  name: Compton scattering
+  area: quantum
+  grade: explicit
+  where:
+  - U28
+- id: BC-139
+  name: de Broglie waves and wave-particle duality
+  area: quantum
+  grade: explicit
+  where:
+  - U28
+- id: BC-140
+  name: Wave function and Born interpretation
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+  - U29
+- id: BC-141
+  name: Time-dependent Schrödinger equation
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-142
+  name: Time-independent Schrödinger equation
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-143
+  name: Probability current and continuity
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-144
+  name: Stationary states
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-145
+  name: Infinite square well
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-146
+  name: Finite square well
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-147
+  name: Delta-function potential
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-148
+  name: Potential step and barrier tunneling
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-149
+  name: Transmission and reflection coefficients
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-150
+  name: Double well and tunneling splitting
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-151
+  name: Bloch's theorem and Kronig-Penney model
+  area: quantum
+  grade: explicit
+  where:
+  - U41
+  - U30
+- id: BC-152
+  name: Harmonic oscillator by analytic method
+  area: quantum
+  grade: gap
+  where: []
+  suggest: U31
+  note: Analytic (Hermite series) solution of oscillator wavefunctions not named.
+- id: BC-153
+  name: Ladder operators for harmonic oscillator
+  area: quantum
+  grade: explicit
+  where:
+  - U31
+- id: BC-154
+  name: Hilbert space and Dirac notation
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+  - U30
+- id: BC-155
+  name: Observables as Hermitian operators
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-156
+  name: Commutators and compatible observables
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-157
+  name: Heisenberg uncertainty principle
+  area: quantum
+  grade: explicit
+  where:
+  - U28
+  - U29
+- id: BC-158
+  name: Generalized uncertainty relation
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-159
+  name: Position and momentum representations
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-160
+  name: Expectation values and Ehrenfest's theorem
+  area: quantum
+  grade: explicit
+  where:
+  - U30
+- id: BC-161
+  name: Measurement and collapse postulate
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+  - U38
+- id: BC-162
+  name: Schrödinger Heisenberg and interaction pictures
+  area: quantum
+  grade: explicit
+  where:
+  - U31
+  - U34
+- id: BC-163
+  name: Unitary time evolution
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-164
+  name: Two-level systems
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-165
+  name: Spin-1/2 and Pauli matrices
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-166
+  name: Stern-Gerlach experiment
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-167
+  name: Spin precession in magnetic field
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+- id: BC-168
+  name: Orbital angular momentum operators
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-169
+  name: Angular momentum commutation relations
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-170
+  name: Spherical harmonics
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-171
+  name: Angular momentum eigenvalue algebra
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-172
+  name: Addition of angular momenta
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-173
+  name: Clebsch-Gordan coefficients
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-174
+  name: Wigner-Eckart theorem
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-175
+  name: Tensor operators
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-176
+  name: Rotation operators and Wigner D-matrices
+  area: quantum
+  grade: implied
+  where:
+  - U32
+- id: BC-177
+  name: Central potentials and radial equation
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-178
+  name: Hydrogen atom spectrum and wave functions
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-179
+  name: Degeneracy of hydrogen levels and hidden symmetry
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-180
+  name: Three-dimensional harmonic oscillator
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-181
+  name: Charged particle in magnetic field and Landau levels
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-182
+  name: Aharonov-Bohm effect
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-183
+  name: Gauge invariance in quantum mechanics
+  area: quantum
+  grade: explicit
+  where:
+  - U33
+- id: BC-184
+  name: Parity
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-185
+  name: Time-reversal symmetry
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-186
+  name: Translational symmetry and momentum conservation
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-187
+  name: Symmetries and conservation laws
+  area: quantum
+  grade: explicit
+  where:
+  - U32
+- id: BC-188
+  name: Nondegenerate perturbation theory
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-189
+  name: Degenerate perturbation theory
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-190
+  name: Fine structure of hydrogen
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-191
+  name: Hyperfine structure and 21 cm line
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-192
+  name: Zeeman effect
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+  - U33
+- id: BC-193
+  name: Stark effect
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-194
+  name: Variational principle
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-195
+  name: Helium atom variational calculation
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+  - U34
+- id: BC-196
+  name: WKB approximation
+  area: quantum
+  grade: explicit
+  where:
+  - U31
+- id: BC-197
+  name: Bohr-Sommerfeld quantization
+  area: quantum
+  grade: explicit
+  where:
+  - U31
+- id: BC-198
+  name: Time-dependent perturbation theory
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-199
+  name: Fermi's golden rule
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-200
+  name: Sudden and adiabatic approximations
+  area: quantum
+  grade: explicit
+  where:
+  - U34
+- id: BC-201
+  name: Harmonic perturbation and absorption emission
+  area: quantum
+  grade: explicit
+  where:
+  - U36
+- id: BC-202
+  name: Selection rules for dipole transitions
+  area: quantum
+  grade: explicit
+  where:
+  - U36
+- id: BC-203
+  name: Einstein A and B coefficients
+  area: quantum
+  grade: explicit
+  where:
+  - U36
+- id: BC-204
+  name: Rabi oscillations
+  area: quantum
+  grade: explicit
+  where:
+  - U29
+  - U36
+- id: BC-205
+  name: Scattering amplitude and cross section
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-206
+  name: Partial wave analysis
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-207
+  name: Optical theorem
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-208
+  name: Born approximation
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-209
+  name: Scattering length and low-energy scattering
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-210
+  name: Resonance scattering and Breit-Wigner
+  area: quantum
+  grade: explicit
+  where:
+  - U37
+- id: BC-211
+  name: Identical particles and exchange symmetry
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+- id: BC-212
+  name: Pauli exclusion principle
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+- id: BC-213
+  name: Slater determinants
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+- id: BC-214
+  name: Atomic structure and Hund's rules
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+- id: BC-215
+  name: LS and jj coupling
+  area: quantum
+  grade: implied
+  where:
+  - U35
+- id: BC-216
+  name: Born-Oppenheimer approximation
+  area: quantum
+  grade: explicit
+  where:
+  - U35
+- id: BC-217
+  name: Density matrix
+  area: quantum
+  grade: explicit
+  where:
+  - U38
+- id: BC-218
+  name: Pure and mixed states
+  area: quantum
+  grade: explicit
+  where:
+  - U38
+- id: BC-219
+  name: Entanglement and Bell inequalities
+  area: quantum
+  grade: explicit
+  where:
+  - U38
+- id: BC-220
+  name: EPR paradox
+  area: quantum
+  grade: explicit
+  where:
+  - U38
